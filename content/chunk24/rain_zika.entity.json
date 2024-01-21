@@ -6469,11 +6469,11 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
-		"feedeb622e9aa0cd": {
+		"feed6a5cbc4e1d5c": {
 			"parent": "feedcc7d5590afde",
-			"name": "VAE_Rain_TinRoof",
-			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/volumetricaudioemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/volumetricaudioemitter.entitytemplate].pc_entityblueprint",
+			"name": "AG_Outside_Rain",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -6490,43 +6490,81 @@
 						}
 					}
 				},
-				"m_eMixingMode": {
-					"type": "EAudioVolumetricMixingMode",
-					"value": "AUDIO_VOLUMETRIC_MIXING_MAX_ALL"
+				"Music_AmbientBiome": {
+					"type": "int32",
+					"value": 0
 				},
-				"m_f2DMultichannelSpread": {
-					"type": "float32",
-					"value": 50
+				"m_sAuxBusName": {
+					"type": "ZString",
+					"value": "FX_ConvReverb_Urban_CityStreet_Large"
 				},
-				"m_fAttenuationSpreadDistance": {
-					"type": "float32",
-					"value": 5
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "0018AB110B83E417",
+						"flag": "5F"
+					}
 				},
-				"m_fMasterVolume": {
-					"type": "float32",
-					"value": 8
+				"m_bIsInside": {
+					"type": "bool",
+					"value": false
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				},
-				"m_bUseRoomOcclusion": {
-					"type": "bool",
-					"value": false
+					"value": "fffffffffffffffe"
 				}
 			},
 			"subsets": {
-				"AudioEmitters": [
+				"AudioVolumetricGeom": [
 					"fffffffffffffffe"
 				]
 			}
 		},
-		"feed45d5975c221b": {
-			"parent": "feedeb622e9aa0cd",
+		"feeddefeb7d4c96a": {
+			"parent": "feed6a5cbc4e1d5c",
+			"name": "SoundOcclusionGroup",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed6a5cbc4e1d5c",
+					"postInit": true
+				}
+			}
+		},
+		"feedc105a5c65956": {
+			"parent": "feed6a5cbc4e1d5c",
+			"name": "POS",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"feed9bd3fb6e5a49": {
+			"parent": "feed6a5cbc4e1d5c",
+			"name": "Ref",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"feed8899cade59eb": {
+			"parent": "feeddefeb7d4c96a",
 			"name": "Front Outdoors",
-			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
-			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -6553,103 +6591,16 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "feedeb622e9aa0cd",
+					"value": "feeddefeb7d4c96a",
 					"postInit": true
 				}
-			},
-			"subsets": {
-				"AudioVolumetricGeom": [
-					"feedeb622e9aa0cd"
-				]
 			}
 		},
-		"feed2b100c722a1d": {
-			"parent": "feedeb622e9aa0cd",
-			"name": "Central Rooftop",
-			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
-			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -180
-						},
-						"position": {
-							"x": 0.202,
-							"y": 65.656,
-							"z": 26.098946
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 25,
-						"y": 60,
-						"z": 30
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "feedeb622e9aa0cd",
-					"postInit": true
-				}
-			},
-			"subsets": {
-				"AudioVolumetricGeom": [
-					"feedeb622e9aa0cd"
-				]
-			}
-		},
-		"feed0cf3c621bd08": {
-			"parent": "feedeb622e9aa0cd",
-			"name": "TBD Back Area",
-			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
-			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 90
-						},
-						"position": {
-							"x": 17.559450149536133,
-							"y": -44.26124954223633,
-							"z": -0.6224520206451416
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 2.8989999294281006,
-						"y": 3.8171699047088623,
-						"z": 1.0835800170898438
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "feedeb622e9aa0cd",
-					"postInit": true
-				}
-			},
-			"subsets": {
-				"AudioVolumetricGeom": [
-					"feedeb622e9aa0cd"
-				]
-			}
-		},
-		"feed98807fd97719": {
-			"parent": "feedeb622e9aa0cd",
+		"feed87fb136ab240": {
+			"parent": "feeddefeb7d4c96a",
 			"name": "Front Entrance Doorway",
-			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
-			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -6676,50 +6627,16 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "feedeb622e9aa0cd",
+					"value": "feeddefeb7d4c96a",
 					"postInit": true
 				}
-			},
-			"subsets": {
-				"AudioVolumetricGeom": [
-					"feedeb622e9aa0cd"
-				]
 			}
 		},
-		"feedc72fbab03a6f": {
-			"parent": "feedeb622e9aa0cd",
-			"name": "play_sfx_rain",
-			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
-			"properties": {
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "0018AB110B83E417",
-						"flag": "5F"
-					}
-				},
-				"m_aEmitters": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"feedeb622e9aa0cd"
-					]
-				},
-				"m_eCullingBehavior": {
-					"type": "AudioEventCullingBehavior",
-					"value": "AutoSendStop"
-				},
-				"m_bUseOcclusionForCulling": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
-		"feed40f22c8a58a4": {
-			"parent": "feedeb622e9aa0cd",
-			"name": "TBD Side Area",
-			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
-			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
+		"feedd28a5a2e3b5a": {
+			"parent": "feeddefeb7d4c96a",
+			"name": "Central Rooftop",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -6746,14 +6663,9 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "feedeb622e9aa0cd",
+					"value": "feeddefeb7d4c96a",
 					"postInit": true
 				}
-			},
-			"subsets": {
-				"AudioVolumetricGeom": [
-					"feedeb622e9aa0cd"
-				]
 			}
 		}
 	},

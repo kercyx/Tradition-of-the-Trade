@@ -19,6 +19,10 @@
 					"type": "ZRuntimeResourceID",
 					"value": { "resource": "00F13CEE9515DF17", "flag": "5F" }
 				}
+			},
+			"inputCopying": {
+				"ConstantVector1D_14_Value": { "ConstantVector1D_14_Value": ["84603a452ae84eeb"] },
+				"ConstantVector1D_01_Value": { "ConstantVector1D_01_Value": ["84603a452ae84eeb"] }
 			}
 		},
 		"6e345b286f6404d9": {
@@ -140,6 +144,8 @@
 					"type": "SMatrix43",
 					"value": { "rotation": { "x": -0.0, "y": 0.0, "z": -0.0 }, "position": { "x": 0.0, "y": 0.0, "z": 0.0 } }
 				},
+				"ConstantVector1D_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
+				"ConstantVector1D_14_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
 				"Texture2D_01": { "type": "ZRuntimeResourceID", "value": { "resource": "00A7F0860D3C47A5", "flag": "5F" } },
 				"Texture2D_01_enab": { "type": "bool", "value": true },
 				"Texture2DNormal_01_enab": { "type": "bool", "value": true },
@@ -324,6 +330,75 @@
 					"value": { "x": 0.8999999761581421, "y": 0.8999999761581421, "z": 1.1624900102615356 }
 				},
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe884bac219e92" }
+			}
+		},
+		"cafeccb4ccdf65d4": {
+			"parent": "2c727498a5e95785",
+			"name": "Albedo",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_B": { "type": "float32", "value": 0.15 },
+				"m_fT": { "type": "float32", "value": 0.0 },
+				"m_A": { "type": "float32", "value": 0.5 }
+			},
+			"events": { "Lerp": { "ConstantVector1D_01_Value": ["3130c6364bf1e645", "38bbbc8a505e6432"] } }
+		},
+		"cafee37fe982ef75": {
+			"parent": "2c727498a5e95785",
+			"name": "Albedo 1",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_B": { "type": "float32", "value": 1.5 },
+				"m_fT": { "type": "float32", "value": 0.0 },
+				"m_A": { "type": "float32", "value": 5.0 }
+			},
+			"events": { "Lerp": { "ConstantVector1D_01_Value": ["cafe9f37ac2269fc", "cafe2629fa0cdf95"] } }
+		},
+		"cafeadc512153ffc": {
+			"parent": "2c727498a5e95785",
+			"name": "Specular",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_B": { "type": "float32", "value": 0.5 },
+				"m_fT": { "type": "float32", "value": 0.0 },
+				"m_A": { "type": "float32", "value": 0.0 }
+			},
+			"events": {
+				"Lerp": {
+					"ConstantVector1D_04_Value": ["cafe9f37ac2269fc"],
+					"ConstantVector1D_14_Value": ["cafe2629fa0cdf95", "38bbbc8a505e6432"]
+				}
+			}
+		},
+		"cafe6d6f512e2b59": {
+			"parent": "2c727498a5e95785",
+			"name": "Specular 1",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_B": { "type": "float32", "value": 1.0 },
+				"m_fT": { "type": "float32", "value": 0.0 },
+				"m_A": { "type": "float32", "value": 0.25999999046325684 }
+			},
+			"events": { "Lerp": { "ConstantVector1D_04_Value": ["5c621246717940c3"] } }
+		},
+		"cafedd504b8bef14": {
+			"parent": "2c727498a5e95785",
+			"name": "FX_Hitman_Wet_Logic_Character",
+			"factory": "0067CFB703A80787",
+			"blueprint": "00AA88C960CD2080",
+			"properties": {
+				"HeadMaterialToOverride": {
+					"type": "ZRuntimeResourceID",
+					"value": { "resource": "009F7978C601815A", "flag": "5F" }
+				},
+				"HeadMaterialOverride": { "type": "TArray<SEntityTemplateReference>", "value": ["2c727498a5e95785"] }
+			},
+			"events": {
+				"HitmanWetness": { "T": ["cafeccb4ccdf65d4", "cafee37fe982ef75", "cafeadc512153ffc", "cafe6d6f512e2b59"] }
 			}
 		}
 	},

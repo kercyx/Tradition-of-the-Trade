@@ -81214,6 +81214,10 @@
 					}
 				},
 				"LightOn": { "type": "bool", "value": true },
+				"LightCastShadows": { "type": "bool", "value": true },
+				"EngineOn": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 150 },
+				"GlowPower": { "type": "float32", "value": 2000 },
 				"VehiclePaintDiffuse": { "type": "SColorRGB", "value": "#bababa" },
 				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
 			},
@@ -297016,6 +297020,7 @@
 					}
 				},
 				"m_nNumWires": { "type": "uint32", "value": 1 },
+				"m_nIterations": { "type": "uint32", "value": 100 },
 				"m_fWireMaterialLength": { "type": "float32", "value": 0.30000001192092896 },
 				"m_nNumRenderSegments": { "type": "uint32", "value": 64 },
 				"m_fWireWidth": { "type": "float32", "value": 0.029999999329447746 },
@@ -297077,6 +297082,7 @@
 					}
 				},
 				"m_nNumWires": { "type": "uint32", "value": 1 },
+				"m_nIterations": { "type": "uint32", "value": 100 },
 				"m_fWireMaterialLength": { "type": "float32", "value": 0.30000001192092896 },
 				"m_nNumRenderSegments": { "type": "uint32", "value": 64 },
 				"m_fWireWidth": { "type": "float32", "value": 0.029999999329447746 },
@@ -297137,6 +297143,7 @@
 						"flag": "5F"
 					}
 				},
+				"m_nIterations": { "type": "uint32", "value": 100 },
 				"m_nNumWires": { "type": "uint32", "value": 1 },
 				"m_fWireMaterialLength": { "type": "float32", "value": 0.30000001192092896 },
 				"m_nNumRenderSegments": { "type": "uint32", "value": 64 },
@@ -297168,6 +297175,7 @@
 						"flag": "5F"
 					}
 				},
+				"m_nIterations": { "type": "uint32", "value": 100 },
 				"m_nNumWires": { "type": "uint32", "value": 1 },
 				"m_fWireMaterialLength": { "type": "float32", "value": 0.30000001192092896 },
 				"m_nNumRenderSegments": { "type": "uint32", "value": 64 },
@@ -297188,8 +297196,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -89.9999965849052 },
-						"position": { "x": 92.77508544921875, "y": -1.843389868736267, "z": 51.67976379394531 }
+						"rotation": { "x": 0, "y": 0, "z": -89.999995674289 },
+						"position": { "x": 92.71485, "y": -1.8433899, "z": 53.11052 }
 					}
 				},
 				"m_vBoxSize": { "type": "SVector3", "value": { "x": 0.5, "y": 2, "z": 1.5 } },
@@ -309718,6 +309726,50 @@
 					}
 				},
 				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feed1f956bbadecf": {
+			"parent": "feeda7b5bcaaaa3a",
+			"name": "47 should not be allowed to stand or run",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": { "type": "TArray<SEntityTemplateReference>", "value": ["feed8beb06f9413f"], "postInit": true }
+			},
+			"events": { "OnTrue": { "Activate": ["feed2715409dfc8c"] }, "OnFalse": { "Deactivate": ["feed2715409dfc8c"] } }
+		},
+		"feed2715409dfc8c": {
+			"parent": "feed1f956bbadecf",
+			"name": "Maintenance tunnel crouch cripplebox",
+			"factory": "[modules:/zhm5cripplebox.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5cripplebox.class].pc_entityblueprint",
+			"properties": {
+				"m_bRun": { "type": "bool", "value": false },
+				"m_bStandUp": { "type": "bool", "value": false },
+				"m_bFastWalk": { "type": "bool", "value": false }
+			}
+		},
+		"feed8beb06f9413f": {
+			"parent": "feed1f956bbadecf",
+			"name": "Tape Doorway",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": { "m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["feed3becf9ef79ae"] } }
+		},
+		"feed3becf9ef79ae": {
+			"parent": "feed8beb06f9413f",
+			"name": "B2 Maintenance tunnel Cripple volume",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 90 },
+						"position": { "x": 92.775085, "y": -1.983501, "z": 50.373806 }
+					}
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 2, "y": 2, "z": 1.5 } }
 			}
 		}
 	},

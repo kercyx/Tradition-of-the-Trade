@@ -95957,8 +95957,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -124.11876345151407, "y": -89.73120671911077, "z": 144.9533077227319 },
-						"position": { "x": -13.205787658691406, "y": -1.957763671875, "z": 1.3259239196777344 }
+						"rotation": { "x": -124.43428305667238, "y": -89.73171311407407, "z": 55.855624338916904 },
+						"position": { "x": 10.833915710449219, "y": -45.80863571166992, "z": 6.736347198486328 }
 					}
 				},
 				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 1, "y": 1, "z": 0.9380000233650208 } },
@@ -95968,7 +95968,8 @@
 						"ref": "416e399988a01a89",
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					}
-				}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
 			}
 		},
 		"feeda6c53b5e162e": {
@@ -96000,8 +96001,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -21.62510736129839, "y": -90, "z": -21.05084510754819 },
-						"position": { "x": -6.863349914550781, "y": 6.1538496017456055, "z": 1.0091400146484375 }
+						"rotation": { "x": -124.13888613472919, "y": -89.73123016726032, "z": -34.32279294700392 },
+						"position": { "x": 16.245941162109375, "y": -38.35737991333008, "z": -4.0555267333984375 }
 					}
 				},
 				"m_PrimitiveScale": {
@@ -96015,7 +96016,8 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					},
 					"postInit": true
-				}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
 			}
 		},
 		"feed1ba4e5f5be21": {
@@ -389471,6 +389473,1028 @@
 				},
 				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
 				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 1, "y": 1, "z": 1 } }
+			}
+		},
+		"feed82ced9c193b8": {
+			"parent": "feed1039d535327c",
+			"name": "Wall Lamps",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"feede204f2e12e7c": {
+			"parent": "feed82ced9c193b8",
+			"name": "Lamp_Wall_Toilet_A_00_5",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_wall_toilet_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_wall_toilet_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -90 },
+						"position": { "x": -13.204310417175293, "y": 1.797111988067627, "z": 0.9796029925346375 }
+					}
+				},
+				"FarAttenuation": { "type": "SVector2", "value": { "x": 1.2899999618530273, "y": 3.380000114440918 } },
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"GlowPower": { "type": "float32", "value": 300 },
+				"m_diffuseColor": { "type": "SColorRGB", "value": "#ff9d52" },
+				"DiffusePower": { "type": "float32", "value": 20 },
+				"On": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feed248281afca2c": {
+			"parent": "feede204f2e12e7c",
+			"name": "Light_Slave",
+			"factory": "[modules:/zlightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -57.297006186958164, "y": 55.67975320370783, "z": 69.57398142052271 },
+						"position": { "x": 0.1047229990363121, "y": -0.3630230128765106, "z": 0.09613499790430069 },
+						"scale": { "x": 0.9999994334085338, "y": 0.9999998983060563, "z": 0.9999998753490518 }
+					}
+				},
+				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": { "x": 0.0010000000474974513, "y": 0.785398006439209 }
+				},
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 3.5620579719543457, "y": 6.817999839782715 } },
+				"m_fAspectXByY": { "type": "float32", "value": 0.46000000834465027 },
+				"m_fDiffusePower": { "type": "float32", "value": 0.5 },
+				"m_MasterLight": {
+					"type": "SEntityTemplateReference",
+					"value": { "ref": "feede204f2e12e7c", "externalScene": null, "exposedEntity": "Light_Master" },
+					"postInit": true
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede204f2e12e7c", "postInit": true }
+			}
+		},
+		"feed4b5c336139d4": {
+			"parent": "feed82ced9c193b8",
+			"name": "Lamp_Wall_Toilet_A_00_1",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_wall_toilet_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_wall_toilet_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 180, "y": 0, "z": -180 },
+						"position": { "x": 112.15606689453125, "y": -53.61109161376953, "z": 57.419559478759766 }
+					}
+				},
+				"FarAttenuation": { "type": "SVector2", "value": { "x": 1.2899999618530273, "y": 3.380000114440918 } },
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"GlowPower": { "type": "float32", "value": 300 },
+				"m_diffuseColor": { "type": "SColorRGB", "value": "#ff9d52" },
+				"DiffusePower": { "type": "float32", "value": 20 },
+				"On": { "type": "bool", "value": true },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feed63c44f2177cb": {
+			"parent": "feed4b5c336139d4",
+			"name": "Light_Slave",
+			"factory": "[modules:/zlightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -57.297006186958164, "y": 55.67975320370783, "z": 69.57398142052271 },
+						"position": { "x": 0.1047229990363121, "y": -0.3630230128765106, "z": 0.09613499790430069 },
+						"scale": { "x": 0.9999994334085338, "y": 0.9999998983060563, "z": 0.9999998753490518 }
+					}
+				},
+				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": { "x": 0.0010000000474974513, "y": 0.785398006439209 }
+				},
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 3.5620579719543457, "y": 6.817999839782715 } },
+				"m_fAspectXByY": { "type": "float32", "value": 0.46000000834465027 },
+				"m_fDiffusePower": { "type": "float32", "value": 0.5 },
+				"m_MasterLight": {
+					"type": "SEntityTemplateReference",
+					"value": { "ref": "feed4b5c336139d4", "externalScene": null, "exposedEntity": "Light_Master" },
+					"postInit": true
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed4b5c336139d4", "postInit": true }
+			}
+		},
+		"feedb373efaa7322": {
+			"parent": "feed82ced9c193b8",
+			"name": "Lamp_Wall_Toilet_A_00_3",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_wall_toilet_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_wall_toilet_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -180, "y": 0, "z": -180 },
+						"position": { "x": 104.71441650390625, "y": -53.61104965209961, "z": 57.41999816894531 }
+					}
+				},
+				"FarAttenuation": { "type": "SVector2", "value": { "x": 1.2899999618530273, "y": 3.380000114440918 } },
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"GlowPower": { "type": "float32", "value": 300 },
+				"m_diffuseColor": { "type": "SColorRGB", "value": "#ff9d52" },
+				"DiffusePower": { "type": "float32", "value": 20 },
+				"On": { "type": "bool", "value": true },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feedb141efe24822": {
+			"parent": "feedb373efaa7322",
+			"name": "Light_Slave",
+			"factory": "[modules:/zlightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -57.297006186958164, "y": 55.67975320370783, "z": 69.57398142052271 },
+						"position": { "x": 0.1047229990363121, "y": -0.3630230128765106, "z": 0.09613499790430069 },
+						"scale": { "x": 0.9999994334085338, "y": 0.9999998983060563, "z": 0.9999998753490518 }
+					}
+				},
+				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": { "x": 0.0010000000474974513, "y": 0.785398006439209 }
+				},
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 3.5620579719543457, "y": 6.817999839782715 } },
+				"m_fAspectXByY": { "type": "float32", "value": 0.46000000834465027 },
+				"m_fDiffusePower": { "type": "float32", "value": 0.5 },
+				"m_MasterLight": {
+					"type": "SEntityTemplateReference",
+					"value": { "ref": "feedb373efaa7322", "externalScene": null, "exposedEntity": "Light_Master" },
+					"postInit": true
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedb373efaa7322", "postInit": true }
+			}
+		},
+		"feedbdfc45946262": {
+			"parent": "feed82ced9c193b8",
+			"name": "Lamp_Wall_Toilet_A_00_4",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_wall_toilet_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_wall_toilet_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -180, "y": 0, "z": -180 },
+						"position": { "x": 95.78678894042969, "y": -53.61164093017578, "z": 57.41999816894531 }
+					}
+				},
+				"FarAttenuation": { "type": "SVector2", "value": { "x": 1.2899999618530273, "y": 3.380000114440918 } },
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"GlowPower": { "type": "float32", "value": 300 },
+				"m_diffuseColor": { "type": "SColorRGB", "value": "#ff9d52" },
+				"DiffusePower": { "type": "float32", "value": 20 },
+				"On": { "type": "bool", "value": true },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feedb3a02a855780": {
+			"parent": "feedbdfc45946262",
+			"name": "Light_Slave",
+			"factory": "[modules:/zlightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -57.297006186958164, "y": 55.67975320370783, "z": 69.57398142052271 },
+						"position": { "x": 0.1047229990363121, "y": -0.3630230128765106, "z": 0.09613499790430069 },
+						"scale": { "x": 0.9999994334085338, "y": 0.9999998983060563, "z": 0.9999998753490518 }
+					}
+				},
+				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": { "x": 0.0010000000474974513, "y": 0.785398006439209 }
+				},
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 3.5620579719543457, "y": 6.817999839782715 } },
+				"m_fAspectXByY": { "type": "float32", "value": 0.46000000834465027 },
+				"m_fDiffusePower": { "type": "float32", "value": 0.5 },
+				"m_MasterLight": {
+					"type": "SEntityTemplateReference",
+					"value": { "ref": "feedbdfc45946262", "externalScene": null, "exposedEntity": "Light_Master" },
+					"postInit": true
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedbdfc45946262", "postInit": true }
+			}
+		},
+		"feed7716646e620f": {
+			"parent": "feed82ced9c193b8",
+			"name": "Lamp_Wall_Toilet_A_00_2",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_wall_toilet_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_wall_toilet_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -180, "y": 0, "z": -180 },
+						"position": { "x": 108.47915649414062, "y": -53.6110725402832, "z": 57.41999816894531 }
+					}
+				},
+				"FarAttenuation": { "type": "SVector2", "value": { "x": 1.2899999618530273, "y": 3.380000114440918 } },
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"GlowPower": { "type": "float32", "value": 300 },
+				"m_diffuseColor": { "type": "SColorRGB", "value": "#ff9d52" },
+				"DiffusePower": { "type": "float32", "value": 20 },
+				"On": { "type": "bool", "value": true },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feed38cdb3e3a6b6": {
+			"parent": "feed7716646e620f",
+			"name": "Light_Slave",
+			"factory": "[modules:/zlightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -57.297006186958164, "y": 55.67975320370783, "z": 69.57398142052271 },
+						"position": { "x": 0.1047229990363121, "y": -0.3630230128765106, "z": 0.09613499790430069 },
+						"scale": { "x": 0.9999994334085338, "y": 0.9999998983060563, "z": 0.9999998753490518 }
+					}
+				},
+				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": { "x": 0.0010000000474974513, "y": 0.785398006439209 }
+				},
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 3.5620579719543457, "y": 6.817999839782715 } },
+				"m_fAspectXByY": { "type": "float32", "value": 0.46000000834465027 },
+				"m_fDiffusePower": { "type": "float32", "value": 0.5 },
+				"m_MasterLight": {
+					"type": "SEntityTemplateReference",
+					"value": { "ref": "feed7716646e620f", "externalScene": null, "exposedEntity": "Light_Master" },
+					"postInit": true
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed7716646e620f", "postInit": true }
+			}
+		},
+		"feede917e5c8b462": {
+			"parent": "feed82ced9c193b8",
+			"name": "Lamp_Wall_Toilet_A_00_6",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_wall_toilet_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_wall_toilet_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -90 },
+						"position": { "x": -13.204310417175293, "y": 1.797111988067627, "z": 0.9796029925346375 }
+					}
+				},
+				"FarAttenuation": { "type": "SVector2", "value": { "x": 1.2899999618530273, "y": 3.380000114440918 } },
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"GlowPower": { "type": "float32", "value": 300 },
+				"m_diffuseColor": { "type": "SColorRGB", "value": "#ff9d52" },
+				"DiffusePower": { "type": "float32", "value": 20 },
+				"On": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feede5dcc29a81f2": {
+			"parent": "feede917e5c8b462",
+			"name": "Light_Slave",
+			"factory": "[modules:/zlightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -57.297006186958164, "y": 55.67975320370783, "z": 69.57398142052271 },
+						"position": { "x": 0.1047229990363121, "y": -0.3630230128765106, "z": 0.09613499790430069 },
+						"scale": { "x": 0.9999994334085338, "y": 0.9999998983060563, "z": 0.9999998753490518 }
+					}
+				},
+				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": { "x": 0.0010000000474974513, "y": 0.785398006439209 }
+				},
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 3.5620579719543457, "y": 6.817999839782715 } },
+				"m_fAspectXByY": { "type": "float32", "value": 0.46000000834465027 },
+				"m_fDiffusePower": { "type": "float32", "value": 0.5 },
+				"m_MasterLight": {
+					"type": "SEntityTemplateReference",
+					"value": { "ref": "feede917e5c8b462", "externalScene": null, "exposedEntity": "Light_Master" },
+					"postInit": true
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede917e5c8b462", "postInit": true }
+			}
+		},
+		"feede99618ab0e91": {
+			"parent": "fffffffffffffffe",
+			"name": "Sgail props",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"feedc9174d7498f4": {
+			"parent": "feede99618ab0e91",
+			"name": "Shelving_Unit_Wooden_Tuscan_A_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/shelving_unit_wooden_tuscan_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/shelving_unit_wooden_tuscan_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": { "x": 3.4987831115722656, "y": -2.4419589042663574, "z": -6.077079772949219 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feed65a0a17044e4": {
+			"parent": "feedc9174d7498f4",
+			"name": "Library_Books_B_00",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_b_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_b_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0.23964299261569977, "y": 0.03633899986743927, "z": 1.8862799406051636 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedc9174d7498f4", "postInit": true }
+			}
+		},
+		"feed96efcb6c2460": {
+			"parent": "feedc9174d7498f4",
+			"name": "Ship_Museum_B",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/museum_props_a.template?/ship_museum_b.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/museum_props_a.template?/ship_museum_b.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 9.383915389802311 },
+						"position": { "x": -0.00710699986666441, "y": 0.039257001131772995, "z": 1.4131970405578613 },
+						"scale": { "x": 1.0000000187631992, "y": 1.0000000187631992, "z": 1 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedc9174d7498f4", "postInit": true }
+			}
+		},
+		"feedc06bf8dd03fe": {
+			"parent": "feedc9174d7498f4",
+			"name": "Library_Books_A_00_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -0.01976704358638215 },
+						"position": { "x": 0.468192994594574, "y": 0.0362670011818409, "z": 2.3442060947418213 },
+						"scale": { "x": 1.0000001190250052, "y": 1.0000001190250052, "z": 1 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedc9174d7498f4", "postInit": true }
+			}
+		},
+		"feed4d9d4d913319": {
+			"parent": "feedc9174d7498f4",
+			"name": "Library_Books_C_00",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -0.01976704358638215 },
+						"position": { "x": 0.49104300141334534, "y": 0.0362670011818409, "z": 1.004418969154358 },
+						"scale": { "x": 1.0000001190250052, "y": 1.0000001190250052, "z": 1 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedc9174d7498f4", "postInit": true }
+			}
+		},
+		"feedc1ee2915c6cc": {
+			"parent": "feedc9174d7498f4",
+			"name": "Library_Books_A_00",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -0.01976704358638215 },
+						"position": { "x": -0.4631420075893402, "y": 0.03626500070095062, "z": 1.004418969154358 },
+						"scale": { "x": 1.0000001190250052, "y": 1.0000001190250052, "z": 1 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedc9174d7498f4" }
+			}
+		},
+		"feed9621c7ee21fa": {
+			"parent": "feedc9174d7498f4",
+			"name": "Library_Books_B_00_02",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_b_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_b_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -0.01976704358638215 },
+						"position": { "x": -0.24329400062561035, "y": -0.08263300359249115, "z": 2.342421054840088 },
+						"scale": { "x": 1.0000001190250052, "y": 1.0000001190250052, "z": 1 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedc9174d7498f4" }
+			}
+		},
+		"feed9b10909f4d1a": {
+			"parent": "feede99618ab0e91",
+			"name": "Shelving_Unit_Wooden_Tuscan_A_02",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/shelving_unit_wooden_tuscan_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/shelving_unit_wooden_tuscan_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": { "x": 1.9825400114059448, "y": -2.4419589042663574, "z": -6.077079772949219 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feedcac8e3f0001f": {
+			"parent": "feed9b10909f4d1a",
+			"name": "Pot_Copper_Marrakesh_A_00",
+			"factory": "[assembly:/_pro/environment/templates/props/utensils/marrakesh_utensils_a.template?/pot_copper_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/utensils/marrakesh_utensils_a.template?/pot_copper_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0.012622999958693981, "y": -0.009548000060021877, "z": 1.4292490482330322 }
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 0.800000011920929, "y": 0.800000011920929, "z": 0.800000011920929 }
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9b10909f4d1a" }
+			}
+		},
+		"feed9d0814464d35": {
+			"parent": "feed9b10909f4d1a",
+			"name": "Library_Books_A_00_02",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": -0.1297910064458847, "y": 0.03626300022006035, "z": 1.0044169425964355 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9b10909f4d1a" }
+			}
+		},
+		"feed3d21ddcf4815": {
+			"parent": "feed9b10909f4d1a",
+			"name": "Library_Books_A_00",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0.16709500551223755, "y": 0.03626300022006035, "z": 1.0044169425964355 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9b10909f4d1a" }
+			}
+		},
+		"feedb2ad84f96295": {
+			"parent": "feed9b10909f4d1a",
+			"name": "Library_Books_A_00_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": -0.43526801466941833, "y": 0.03626599907875061, "z": 1.891379952430725 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9b10909f4d1a" }
+			}
+		},
+		"feed4a1e378b5cb1": {
+			"parent": "feed9b10909f4d1a",
+			"name": "Library_Books_C_00",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -0.01976704358638215 },
+						"position": { "x": 0.49104300141334534, "y": 0.0362670011818409, "z": 1.004418969154358 },
+						"scale": { "x": 1.0000001190250052, "y": 1.0000001190250052, "z": 1 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9b10909f4d1a" }
+			}
+		},
+		"feed7456bafb549d": {
+			"parent": "feed9b10909f4d1a",
+			"name": "Library_Books_B_00",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_b_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_b_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0.23964299261569977, "y": 0.03633899986743927, "z": 1.9022250175476074 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9b10909f4d1a" }
+			}
+		},
+		"feedbfacbd4a3726": {
+			"parent": "feed9b10909f4d1a",
+			"name": "Library_Books_B_00_02",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_b_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/library_furniture_a.template?/library_books_b_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -0.01976704358638215 },
+						"position": { "x": -0.24329400062561035, "y": -0.08263300359249115, "z": 2.342421054840088 },
+						"scale": { "x": 1.0000001190250052, "y": 1.0000001190250052, "z": 1 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9b10909f4d1a" }
+			}
+		},
+		"feed4aa064a107ef": {
+			"parent": "feede99618ab0e91",
+			"name": "Shelving_Unit_Wooden_Tuscan_A",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/shelving_unit_wooden_tuscan_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/shelving_unit_wooden_tuscan_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 5.4236578941345215, "y": 8.0361328125, "z": -0.00014099999680183828 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feed5bc89a9852a7": {
+			"parent": "feed4aa064a107ef",
+			"name": "Vase_Metal_Marrakesh_A_00_02",
+			"factory": "[assembly:/_pro/environment/templates/props/utensils/marrakesh_utensils_a.template?/vase_metal_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/utensils/marrakesh_utensils_a.template?/vase_metal_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 41.38190267740219 },
+						"position": { "x": 0.04488399997353554, "y": -0.04005400091409683, "z": 2.342418909072876 },
+						"scale": { "x": 1.000000278747013, "y": 1.000000278747013, "z": 1 }
+					}
+				},
+				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 0.5, "y": 0.5, "z": 0.5 } },
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed4aa064a107ef", "postInit": true }
+			}
+		},
+		"feedd63ad6772d9d": {
+			"parent": "feed4aa064a107ef",
+			"name": "decorative_plate_c07",
+			"factory": "004517B422BF2639",
+			"blueprint": "007C569FBDA3ABDF",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 89.99971352110967, "y": -0.00034377468921919065, "z": 50.000047213962006 },
+						"position": { "x": 0.36490699648857117, "y": 0.023445000872015953, "z": 1.439568042755127 },
+						"scale": { "x": 1.0000000039318735, "y": 1.0000000039958734, "z": 1.000000000061 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed4aa064a107ef", "postInit": true }
+			}
+		},
+		"feed83fdf4ed6906": {
+			"parent": "feed4aa064a107ef",
+			"name": "glass_book_stand_a",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/display_case_modern_a.template?/glass_book_stand_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/display_case_modern_a.template?/glass_book_stand_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": -0.007563999854028225, "y": 0.012679999694228172, "z": 1.439568042755127 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed4aa064a107ef" }
+			}
+		},
+		"feed4d7b4d3cc0b0": {
+			"parent": "feed4aa064a107ef",
+			"name": "decorative_plate_c06",
+			"factory": "004517B422BF2639",
+			"blueprint": "007C569FBDA3ABDF",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 89.99971352110967, "y": -0.00034377468921919065, "z": 50.000047213962006 },
+						"position": { "x": -0.36424800753593445, "y": 0.023445000872015953, "z": 1.439568042755127 },
+						"scale": { "x": 1.0000000039318735, "y": 1.0000000039958734, "z": 1.000000000061 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed4aa064a107ef" }
+			}
+		},
+		"feed0d8b174dffa4": {
+			"parent": "feede99618ab0e91",
+			"name": "Shelving_Unit_Wooden_Tuscan_A_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/shelving_unit_wooden_tuscan_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/shelving_unit_wooden_tuscan_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 6.988471984863281, "y": 8.0361328125, "z": -0.00014099999680183828 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feed34c76e1ebced": {
+			"parent": "feed0d8b174dffa4",
+			"name": "Pot_Copper_Marrakesh_A_00_01",
+			"factory": "[assembly:/_pro/environment/templates/props/utensils/marrakesh_utensils_a.template?/pot_copper_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/utensils/marrakesh_utensils_a.template?/pot_copper_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 89.97203966235674 },
+						"position": { "x": 0.025522999465465546, "y": -0.05444300174713135, "z": 1.8973350524902344 },
+						"scale": { "x": 1.0000002381439907, "y": 1.0000002381439907, "z": 1 }
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 0.800000011920929, "y": 0.800000011920929, "z": 0.800000011920929 }
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed0d8b174dffa4", "postInit": true }
+			}
+		},
+		"feed6550c7bbb386": {
+			"parent": "feed0d8b174dffa4",
+			"name": "Church_Cup_Wine_A_00_01",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/church_props_a.template?/church_cup_wine_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/church_props_a.template?/church_cup_wine_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0.006378000136464834, "y": 0.011864000000059605, "z": 1.439568042755127 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed0d8b174dffa4", "postInit": true }
+			}
+		},
+		"feedd062904c3940": {
+			"parent": "feed0d8b174dffa4",
+			"name": "silver_plate_a",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/silver_plate_a.template?/silver_plate_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/silver_plate_a.template?/silver_plate_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 87.86460851253872 },
+						"position": { "x": -1.5510070323944092, "y": -0.04799700155854225, "z": 1.005215048789978 },
+						"scale": { "x": 1.0000009100982545, "y": 1.0000009100982545, "z": 1 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed0d8b174dffa4", "postInit": true }
+			}
+		},
+		"feed59b7b55dd23e": {
+			"parent": "feed0d8b174dffa4",
+			"name": "vase_hottub_bathroom_a_00",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/vase_bangkok_a.template?/vase_hottub_bathroom_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/vase_bangkok_a.template?/vase_hottub_bathroom_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 173.00030971279938 },
+						"position": { "x": 0.009232000447809696, "y": -0.05587799847126007, "z": 1.005215048789978 },
+						"scale": { "x": 1.0000003329215512, "y": 1.0000003329215512, "z": 1 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed0d8b174dffa4", "postInit": true }
+			}
+		},
+		"feed8d3e635aa7ae": {
+			"parent": "feed0d8b174dffa4",
+			"name": "statue_rodeo_ornament_a",
+			"factory": "00E6DA4203CE37F9",
+			"blueprint": "003B9B949EB30000",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -84.72069115003895 },
+						"position": { "x": 0.01857900060713291, "y": 0.03489699959754944, "z": 2.342418909072876 },
+						"scale": { "x": 1.000000012273429, "y": 1.000000012273429, "z": 1 }
+					}
+				},
+				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 1, "y": 1, "z": 1 } },
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed0d8b174dffa4" }
+			}
+		},
+		"feed4164c23a0ac1": {
+			"parent": "feedd062904c3940",
+			"name": "SnuffBox_Napoleon_A",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/decorative_props_palace_a.template?/snuffbox_napoleon_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/decorative_props_palace_a.template?/snuffbox_napoleon_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -88.3770688589001 },
+						"position": { "x": -0.010700980201363564, "y": -0.009706134907901287, "z": 0.06163405999541283 },
+						"scale": { "x": 0.9999990472755185, "y": 0.9999990472755185, "z": 1 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedd062904c3940" }
+			}
+		},
+		"feed6a16be29cac9": {
+			"parent": "feede99618ab0e91",
+			"name": "Painting_Classic_NakedGirl_A_01",
+			"factory": "[assembly:/_pro/environment/templates/props/paintings/paintings_classic_a.template?/painting_classic_nakedgirl_a_01.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/paintings/paintings_classic_a.template?/painting_classic_nakedgirl_a_01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 89.98023295641362 },
+						"position": { "x": 3.5530099868774414, "y": -0.13961000740528107, "z": 1.4924010038375854 },
+						"scale": { "x": 1.0000001190250052, "y": 1.0000001190250052, "z": 1 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feed53959473604e": {
+			"parent": "feede99618ab0e91",
+			"name": "Painting_Classic_Frame_A",
+			"factory": "[assembly:/_pro/environment/templates/props/paintings/paintings_classic_a.template?/painting_classic_frame_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/paintings/paintings_classic_a.template?/painting_classic_frame_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -58.37805600779572, "y": 89.66865983891769, "z": -31.621963730816418 },
+						"position": { "x": 10.84302043914795, "y": 1.6601790189743042, "z": 3.3908960819244385 },
+						"scale": { "x": 0.999999746241868, "y": 0.9999989746178107, "z": 1.00000074733117 }
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 0.9138889908790588, "y": 1, "z": 0.9082030057907104 }
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feed74184d0c01e1": {
+			"parent": "feede99618ab0e91",
+			"name": "Table_Drawer_Antique_A_00_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/drawer_antique_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/drawer_antique_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 90 },
+						"position": { "x": 10.026100158691406, "y": 0.22965200245380402, "z": -0.00003400000059627928 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feed4ed482a7bec9": {
+			"parent": "feed74184d0c01e1",
+			"name": "book_antique_b",
+			"factory": "[assembly:/_pro/environment/templates/props/books/books_magpie_a.template?/book_antique_b.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/books/books_magpie_a.template?/book_antique_b.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 90, "y": 0, "z": -90.27152566031543 },
+						"position": { "x": -1.291167974472046, "y": -4.259185791015625, "z": 0.8787649869918823 },
+						"scale": { "x": 1.00000040452399, "y": 1.00000040452399, "z": 1 }
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 0.7584419846534729, "y": 1, "z": 0.8243920207023621 }
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed74184d0c01e1", "postInit": true }
+			}
+		},
+		"feed9205ec0df9a4": {
+			"parent": "feed74184d0c01e1",
+			"name": "Lamp_Table_A_00",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_palace_a.template?/lamp_table_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_palace_a.template?/lamp_table_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 90 },
+						"position": { "x": -0.9494479894638062, "y": 0.4080530107021332, "z": 1.0037729740142822 }
+					}
+				},
+				"LightVisible": { "type": "bool", "value": false },
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 0.6995499730110168, "y": 4.239999771118164 } },
+				"DiffusePower": { "type": "float32", "value": 2 },
+				"GlowPower": { "type": "float32", "value": 3 },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed74184d0c01e1", "postInit": true }
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"feedf1f00db05fa2": {
+			"parent": "feed74184d0c01e1",
+			"name": "book_antique_c",
+			"factory": "[assembly:/_pro/environment/templates/props/books/books_magpie_a.template?/book_antique_c.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/books/books_magpie_a.template?/book_antique_c.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 90, "y": 0, "z": -90.27152566031543 },
+						"position": { "x": -1.291167974472046, "y": -4.777239799499512, "z": 0.8787649869918823 },
+						"scale": { "x": 1.00000040452399, "y": 1.00000040452399, "z": 1 }
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 0.7584419846534729, "y": 1, "z": 0.8243920207023621 }
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed74184d0c01e1", "postInit": true }
+			}
+		},
+		"feed75cd9e076dac": {
+			"parent": "feed74184d0c01e1",
+			"name": "Lamp_Table_A_00_01",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_palace_a.template?/lamp_table_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_palace_a.template?/lamp_table_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 90 },
+						"position": { "x": -4.945899963378906, "y": -2.0157439708709717, "z": 1.0040860176086426 }
+					}
+				},
+				"LightVisible": { "type": "bool", "value": true },
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 0.5, "y": 5.699999809265137 } },
+				"DiffusePower": { "type": "float32", "value": 10 },
+				"GlowPower": { "type": "float32", "value": 5 },
+				"m_vNearAttenuation": {
+					"type": "SVector2",
+					"value": { "x": 0.20000000298023224, "y": 0.30000001192092896 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed74184d0c01e1", "postInit": true }
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"feedac6318b5864d": {
+			"parent": "feed74184d0c01e1",
+			"name": "Book_Antique_A_V002",
+			"factory": "[assembly:/_pro/environment/templates/props/books/books_magpie_a.template?/book_antique_a_v002.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/books/books_magpie_a.template?/book_antique_a_v002.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 90, "y": 0, "z": -90.27152566031543 },
+						"position": { "x": -1.291167974472046, "y": -3.8301970958709717, "z": 0.8787649869918823 },
+						"scale": { "x": 1.00000040452399, "y": 1.00000040452399, "z": 1 }
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 0.7584419846534729, "y": 1, "z": 0.8243920207023621 }
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed74184d0c01e1" }
+			}
+		},
+		"feedc8a98bfb2bdd": {
+			"parent": "feede99618ab0e91",
+			"name": "Cabinet_Wooden_Tuscan_A_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/cabinet_wooden_tuscan_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/cabinet_wooden_tuscan_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": { "x": -4.358904838562012, "y": -7.2373199462890625, "z": -0.00003400000059627928 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feedb1e7a51e88c4": {
+			"parent": "feede99618ab0e91",
+			"name": "Painting_Classic_French_Huntress_00",
+			"factory": "[assembly:/_pro/environment/templates/props/paintings/paintings_classic_a.template?/painting_classic_french_huntress_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/paintings/paintings_classic_a.template?/painting_classic_french_huntress_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": -90, "z": 0 },
+						"position": { "x": 6.991581916809082, "y": 12.202750205993652, "z": 2.0109939575195313 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+			}
+		},
+		"feed439070b11670": {
+			"parent": "feede99618ab0e91",
+			"name": "painting_corridor_a",
+			"factory": "00F91BD3BDC815B2",
+			"blueprint": "00C8B83C02065B02",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 90 },
+						"position": { "x": 7.374022960662842, "y": -3.4481348991394043, "z": 2.732203960418701 }
+					}
+				},
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
 			}
 		}
 	},

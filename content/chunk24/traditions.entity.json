@@ -91446,7 +91446,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -89.9999965849052 },
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.9999965849052 },
 						"position": { "x": 87.64286041259766, "y": -84.69723510742188, "z": 54.4531135559082 }
 					}
 				},
@@ -91455,7 +91455,14 @@
 				"GlowPower": { "type": "float32", "value": 1000 },
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 1, "y": 6.579999923706055 } },
 				"On": { "type": "bool", "value": true },
-				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"Lamp_Position": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": -1.1449999809265137 }
+					}
+				}
 			},
 			"subsets": { "Activatable_NormalGameplay, IEntity": ["fffffffffffffffe"], "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -133307,9 +133314,10 @@
 				"m_bValueUnlockIfOpened": { "type": "bool", "value": true },
 				"m_bValueOpenFromInside": { "type": "bool", "value": true },
 				"Visible_Sign_dnd_hotel": { "type": "bool", "value": false },
-				"m_InitialState": { "type": "IHM5Door.EInitialState", "value": "IS_OPEN" },
-				"m_bAutoClose": { "type": "bool", "value": false },
-				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+				"m_InitialState": { "type": "IHM5Door.EInitialState", "value": "IS_CLOSED" },
+				"m_bAutoClose": { "type": "bool", "value": true },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bIsLocked": { "type": "bool", "value": true }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -142756,11 +142764,12 @@
 					}
 				},
 				"Visible_Sign_dnd_hotel": { "type": "bool", "value": false },
-				"m_InitialState": { "type": "IHM5Door.EInitialState", "value": "IS_OPEN" },
-				"m_bAutoClose": { "type": "bool", "value": false },
+				"m_InitialState": { "type": "IHM5Door.EInitialState", "value": "IS_CLOSED" },
+				"m_bAutoClose": { "type": "bool", "value": true },
 				"m_bValueUnlockIfOpened": { "type": "bool", "value": true },
 				"m_bValueOpenFromInside": { "type": "bool", "value": true },
-				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bIsLocked": { "type": "bool", "value": true }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -323049,7 +323058,8 @@
 					}
 				},
 				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 1, "y": 1, "z": 1 } },
-				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bPCCastShadows": { "type": "bool", "value": true }
 			}
 		},
 		"feedd26b64669597": {
@@ -324803,8 +324813,18 @@
 					}
 				},
 				"GlowPower": { "type": "float32", "value": 200 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 0.23900100588798523, "y": 9.279999732971191 } },
-				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 0.23900100588798523, "y": 7.448999881744385 } },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"m_bCrowdCastShadows": { "type": "bool", "value": true },
+				"m_fShadowFadeLength": { "type": "float32", "value": 11.399999618530273 },
+				"m_bUseDynamicShadowMap": { "type": "bool", "value": true },
+				"m_bUseStaticShadowMap": { "type": "bool", "value": true },
+				"m_fLightFadeLength": { "type": "float32", "value": 10.5 },
+				"m_bHighShadowPriority": { "type": "bool", "value": true },
+				"Draw_emissive_in_BoxReflection": { "type": "bool", "value": true },
+				"On": { "type": "bool", "value": true },
+				"m_eRoomLightFlow": { "type": "ILightEntity.ERoomLightFlow", "value": "AUTOMATIC" }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -327510,7 +327530,7 @@
 				"m_bActionHasValidDisguise": { "type": "bool", "value": false },
 				"m_bValueuseonce": { "type": "bool", "value": false },
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedee7779110835" },
-				"m_aValuesusable": { "type": "TArray<SEntityTemplateReference>", "value": ["feed4c38beafc8a2"] },
+				"m_aValuesusable": { "type": "TArray<SEntityTemplateReference>", "value": ["cafed3c5b8a59d2c"] },
 				"m_bIsIllegal": { "type": "bool", "value": false },
 				"m_rPromptTextPassiveResource": {
 					"type": "ZRuntimeResourceID",
@@ -407955,6 +407975,26 @@
 		{
 			"entities": [
 				{
+					"ref": "a30909d6b328c77a",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "3662524058c09b2d",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "a5be3c13ba69f70e",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"DiffusePower": { "type": "float32", "value": 15 },
+				"GlowPower": { "type": "float32", "value": 100 }
+			}
+		},
+		{
+			"entities": [
+				{
 					"ref": "3eaad964817cfee9",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				}
@@ -408380,7 +408420,8 @@
 			],
 			"properties": {
 				"m_bEnabled": { "type": "bool", "value": true },
-				"m_bManualClose": { "type": "bool", "value": true }
+				"m_bManualClose": { "type": "bool", "value": true },
+				"m_InitialState": { "type": "IHM5Door.EInitialState", "value": "IS_CLOSED" }
 			}
 		},
 		{
@@ -409529,6 +409570,22 @@
 				},
 				{
 					"ref": "6dd373878dec8546",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "733961d4489a6d67",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "67d1cdbace0ae55b",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "b53fd531d830985d",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "16e21a838a9fc08d",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				}
 			],
@@ -418648,6 +418705,10 @@
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
 		},
 		{
+			"ref": "672255676a9e27b4",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+		},
+		{
 			"ref": "10505b15594e06aa",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_deliveryarea.brick].pc_entitytype"
 		},
@@ -422898,6 +422959,18 @@
 		{
 			"ref": "e3fdd75b311d5760",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_wing_b_floor1_restaurant_lounge.brick].pc_entitytype"
+		},
+		{
+			"ref": "a4f4ce88ec292db9",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+		},
+		{
+			"ref": "e556317e3803955d",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+		},
+		{
+			"ref": "29d49d8f7e8b3bb2",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 		}
 	],
 	"pinConnectionOverrides": [],

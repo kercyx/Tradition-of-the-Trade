@@ -1,0 +1,472 @@
+{
+	"tempHash": "0079ABAFB12DF31E",
+	"tbluHash": "00B0A66EF39DC572",
+	"rootEntity": "ac6a4c1dd90e8a18",
+	"entities": {
+		"e281b76c71561a0c": {
+			"parent": "ac6a4c1dd90e8a18",
+			"name": "SetPieceHelpers_InteractionSpatialsAndGizmos",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"InteractionPoint": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": -0.6000000238418579,
+							"z": 1.0
+						}
+					}
+				},
+				"PromptPoint": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.014999999664723873,
+							"z": 0.03099999949336052
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "ac6a4c1dd90e8a18",
+					"postInit": true
+				}
+			}
+		},
+		"f663bdbd68b871ac": {
+			"parent": "ac6a4c1dd90e8a18",
+			"name": "AreClosed",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "NONE"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			},
+			"events": { "OnTrue": { "TurnOff": ["b6f0d1fac10a411e"] } }
+		},
+		"c729911e7312c14c": {
+			"parent": "ac6a4c1dd90e8a18",
+			"name": "AreOpen",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			},
+			"events": { "OnTrue": { "TurnOn": ["b6f0d1fac10a411e"] } }
+		},
+		"1bc077bd1d92c6b4": {
+			"parent": "ac6a4c1dd90e8a18",
+			"name": "light_switch_a",
+			"factory": "[assembly:/_pro/environment/geometry/props/electronics/light_switches_a.wl2?/light_switch_a_00.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 180 },
+						"position": {
+							"x": 0.01864599995315075,
+							"y": -0.6499999761581421,
+							"z": 1
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "e281b76c71561a0c"
+				},
+				"m_fLODOffset": { "type": "float32", "value": 10.0 },
+				"m_bDisablePAC": { "type": "bool", "value": true }
+			}
+		},
+		"0ddc639a4c8b9ec3": {
+			"parent": "1bc077bd1d92c6b4",
+			"name": "fx_screen_sound",
+			"factory": "[assembly:/_pro/effects/materials/screens/fx_screen_sound.mi].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/materials/screens/fx_screen_sound.mi].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["1bc077bd1d92c6b4"]
+				},
+				"ConstantVector1D_27_Value": {
+					"type": "float32",
+					"value": 100.0
+				},
+				"ConstantVector1D_27_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "1bc077bd1d92c6b4"
+				}
+			}
+		},
+		"19be5c08725059f4": {
+			"parent": "ac6a4c1dd90e8a18",
+			"name": "3DAudioEmitter",
+			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.009135999716818333,
+							"y": -0.6108440160751343,
+							"z": 0.9577839970588684
+						}
+					}
+				},
+				"m_ObstructionShapeRoot": {
+					"type": "SEntityTemplateReference",
+					"value": "1bc077bd1d92c6b4"
+				},
+				"m_bUseRoomOcclusion": { "type": "bool", "value": false },
+				"m_bUseRaycastObstruction": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "ac6a4c1dd90e8a18",
+					"postInit": true
+				}
+			},
+			"subsets": { "AudioEmitters": ["ac6a4c1dd90e8a18"] }
+		},
+		"832170437e3565f3": {
+			"parent": "ac6a4c1dd90e8a18",
+			"name": "play_sfx_activator_controlpanael_a_mid_01",
+			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_pEmitter": {
+					"type": "SEntityTemplateReference",
+					"value": "19be5c08725059f4"
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "00275495DE28892B",
+						"flag": "5F"
+					}
+				}
+			}
+		},
+		"9f28559038f49f5e": {
+			"parent": "ac6a4c1dd90e8a18",
+			"name": "Music_MusicKeywordTransmitter",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/music_musickeywordtransmitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/music_musickeywordtransmitter.entitytemplate].pc_entityblueprint"
+		},
+		"b6f0d1fac10a411e": {
+			"parent": "ac6a4c1dd90e8a18",
+			"name": "SetPieceHelpers_Activator_NoTool",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_notool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_notool.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -180.0 },
+						"position": {
+							"x": -4.988649848769455e-8,
+							"y": -0.00036498060217127204,
+							"z": 0.0
+						}
+					}
+				},
+				"m_aPromptPositions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "e281b76c71561a0c",
+							"externalScene": null,
+							"exposedEntity": "PromptSpatial"
+						}
+					]
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "e281b76c71561a0c"
+				},
+				"m_TurnOnAnim": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_TurnOffAnim": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_bIsOn": { "type": "bool", "value": true },
+				"m_sTurnOnPromptText": {
+					"type": "ZString",
+					"value": "Turn On"
+				},
+				"m_bUseOnlyOnce": { "type": "bool", "value": false },
+				"m_bIsToggleAction": { "type": "bool", "value": true },
+				"m_aUIHighlightGeom": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["1bc077bd1d92c6b4"]
+				},
+				"name_metricvalue": {
+					"type": "ZString",
+					"value": "WindowBlinds_Activator"
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "00446199-9994-4c76-8fb5-3d859fcfb6b6"
+				},
+				"m_bPlayFastSwipeOutsideLocomotion": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bPlaySwipeIfThereIsNoAnim": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rPromptTextResourceOff": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_turnoff.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_turnon.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"Onm_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_lamp.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"Offm_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_lamp.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_rContextObjectSpatial": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "e281b76c71561a0c",
+						"externalScene": null,
+						"exposedEntity": "InteractionPointSpatial"
+					},
+					"postInit": true
+				},
+				"VisibilityConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["0ba7bb45fb9d8ba2"],
+					"postInit": true
+				},
+				"m_bIsIllegal": { "type": "bool", "value": false }
+			},
+			"events": {
+				"OnTurnOn_AnimEvent_Generic07_Sound": {
+					"MUSIC_STARTTENSION_GetKeyword": ["9f28559038f49f5e"],
+					"Send": ["832170437e3565f3"]
+				},
+				"OnTurnOff_AnimEvent_Generic07_Sound": {
+					"MUSIC_STARTTENSION_GetKeyword": ["9f28559038f49f5e"],
+					"Send": ["832170437e3565f3"]
+				}
+			},
+			"outputCopying": {
+				"Started": { "Started": ["ac6a4c1dd90e8a18"] },
+				"Completed": { "Completed": ["ac6a4c1dd90e8a18"] },
+				"OnTurnOn": { "OnTurnOn": ["ac6a4c1dd90e8a18"] },
+				"OnTurnOff": { "OnTurnOff": ["ac6a4c1dd90e8a18"] }
+			}
+		},
+		"0ba7bb45fb9d8ba2": {
+			"parent": "ac6a4c1dd90e8a18",
+			"name": "NoBlindsMoving",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "NONE"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			}
+		},
+		"ac6a4c1dd90e8a18": {
+			"parent": null,
+			"name": "SetPiece_Activator_WindowBlinds_ControlPanel",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -10.66454029083252,
+							"y": -2.043242931365967,
+							"z": 0.0
+						}
+					}
+				}
+			},
+			"propertyAliases": {
+				"AnyBlindsMoving": [
+					{
+						"originalProperty": "m_aValues",
+						"originalEntity": "0ba7bb45fb9d8ba2"
+					}
+				],
+				"BlindsAreOpen": [
+					{
+						"originalProperty": "m_aValues",
+						"originalEntity": "c729911e7312c14c"
+					},
+					{
+						"originalProperty": "m_aValues",
+						"originalEntity": "f663bdbd68b871ac"
+					}
+				],
+				"EnableAction": [
+					{
+						"originalProperty": "EnableAction",
+						"originalEntity": "b6f0d1fac10a411e"
+					}
+				],
+				"m_bIsIllegal": [
+					{
+						"originalProperty": "m_bIsIllegal",
+						"originalEntity": "b6f0d1fac10a411e"
+					}
+				]
+			},
+			"exposedEntities": {
+				"LegalProfession": {
+					"isArray": false,
+					"refersTo": [
+						{
+							"ref": "b6f0d1fac10a411e",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						}
+					]
+				},
+				"IsOn": {
+					"isArray": false,
+					"refersTo": [
+						{
+							"ref": "b6f0d1fac10a411e",
+							"externalScene": null,
+							"exposedEntity": "Value_Bool_On"
+						}
+					]
+				}
+			},
+			"exposedInterfaces": { "ZGeomEntity": "1bc077bd1d92c6b4" }
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.1,
+	"extraFactoryDependencies": [
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/electronics/audio_controller_a.wl2?/audio_controller_a.prim].pc_prim",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/electronics/audio_controller_a.wl2?/audio_controller_a.prim].pc_coll",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/constants/color_black.texture?/diffuse_a.tex](ascolormap).pc_tex",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/constants/normalmap.texture?/normal_a.tex](asnormalmap).pc_tex",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/detailmaps/default.texture?/detail_a.tex](ascompoundnormal).pc_tex",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/_pro/effects/textures/detail/fx_detail_broken_glass_01.texture?/normal_b.tex](asnormalmap).pc_tex",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/constants/color_grey.texture?/diffuse_60.tex](ascolormap).pc_tex",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/constants/color_white.texture?/diffuse_a.tex](ascolormap).pc_tex",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/_pro/effects/textures/detail/fx_detail_broken_glass_01.texture?/mask_b.tex](ascolormap).pc_tex",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/_pro/effects/textures/detail/fx_detail_broken_glass_01.texture?/emissive_b.tex](ascolormap).pc_tex",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/props/electronics/audio_controller_a.texture?/emissive_b.tex](ascolormap).pc_tex",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/props/electronics/audio_controller_a.texture?/emissive_a.tex](ascolormap).pc_tex",
+			"flag": "5F"
+		}
+	],
+	"extraBlueprintDependencies": [],
+	"comments": []
+}

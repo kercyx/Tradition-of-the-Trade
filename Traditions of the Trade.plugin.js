@@ -1,6 +1,6 @@
 const { log, LogLevel } = require("@peacockproject/core/loggingInterop")
 
-module.exports = function PassengerTrainPlugin(controller) {
+module.exports = function TraditionsOfTheTrade(controller) {
 	if (!controller.smf.modIsInstalled("Kercyx.Tradition")) {
 		log(LogLevel.ERROR, "[Taditions of the Trade] Mod currently not deployed, please deploy it in SMF")
 		return

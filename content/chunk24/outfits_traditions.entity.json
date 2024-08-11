@@ -481,6 +481,154 @@
 			"name": "TraditionsOutfits",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe294464e35a3c": {
+			"parent": "cafe389e5325ba0e",
+			"name": "Traditions_Fritz_Fuchs_M",
+			"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
+			"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
+			"properties": {
+				"m_DamageMultipliers": {
+					"type": "SBodyPartDamageMultipliers",
+					"value": {
+						"m_fHeadDamageMultiplier": 3.0,
+						"m_fFaceDamageMultiplier": 3.0,
+						"m_fArmDamageMultiplier": 1.0,
+						"m_fLArmDamageScalar": 0.0,
+						"m_fRArmDamageScalar": 0.0,
+						"m_fHandDamageMultiplier": 0.5,
+						"m_fLHandDamageScalar": 0.0,
+						"m_fRHandDamageScalar": 0.0,
+						"m_fLegDamageMultiplier": 0.6000000238418579,
+						"m_fLLegDamageScalar": 0.0,
+						"m_fRLegDamageScalar": 0.0,
+						"m_fTorsoDamageMultiplier": 1.0,
+						"m_bApplyLeftRightScalars": false
+					}
+				},
+				"m_eActorType": {
+					"type": "EActorType",
+					"value": "eAT_Civilian"
+				},
+				"m_eActorCCClass": {
+					"type": "EActorCCPreset",
+					"value": "ACCP_CivilianeMale"
+				},
+				"m_bHeroDisguiseAvailable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eSoundFootwearType": {
+					"type": "EHM5SoundFootwearType",
+					"value": "EFWT_LEATHER"
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "46dd13a8-6e36-4b9d-b237-e1a31e6eae0e"
+				},
+				"m_pParentOutfit": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "6736fcbbd3e73209",
+						"externalScene": "[assembly:/_pro/scenes/bricks/globaldata.brick].pc_entitytype"
+					}
+				},
+				"m_sCommonName": {
+					"type": "ZString",
+					"value": "Traditions_Fritz_Fuchs_M"
+				},
+				"m_sTitle": { "type": "ZString", "value": "Fritz Fuchs" },
+				"m_rNameTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_traditions.sweetmenutext?/outfits_traditions_fritz_fuchs_m_name_4678f98b-8bb9-483c-882d-338349a94123.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_rDefaultVoiceVariations": {
+					"type": "TArray<EActorVoiceVariation>",
+					"value": ["eAVV_CIVMALE03"]
+				},
+				"m_rDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_traditions.sweetmenutext?/outfits_traditions_fritz_fuchs_m_description_4678f98b-8bb9-483c-882d-338349a94123.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_aCharSets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafec3afc5340f09"],
+					"postInit": true
+				}
+			}
+		},
+		"cafec3afc5340f09": {
+			"parent": "cafe294464e35a3c",
+			"name": "CHARSET_Fritz_Fuchs",
+			"factory": "[assembly:/_pro/characters/templates/bangkok/char_bangkok_targets.template?/charset_traditions_fritz_fuchs_m.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/templates/bangkok/char_bangkok_targets.template?/charset_traditions_fritz_fuchs_m.entitytemplate].pc_entityblueprint"
+		},
+		"cafe5d8536a3e348": {
+			"parent": "cafe294464e35a3c",
+			"name": "Keyword_FOLEY_OUTFIT_CIV_CLOTH_LIGHT",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_foley_outfit_civ_cloth_light.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_foley_outfit_civ_cloth_light.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rHolder": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe294464e35a3c"
+				}
+			}
+		},
+		"cafecb987f852442": {
+			"parent": "cafe294464e35a3c",
+			"name": "Keyword_Prof_Class_Default",
+			"factory": "007A51A2AFEC0D1A",
+			"blueprint": "00B0282A41C1CF2E",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe294464e35a3c"]
+				}
+			}
+		},
+		"cafe1e4681f13474": {
+			"parent": "cafe294464e35a3c",
+			"name": "Prof_Bangkok",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe294464e35a3c"]
+				}
+			}
+		},
+		"cafeec178db7d90a": {
+			"parent": "cafe294464e35a3c",
+			"name": "Prof_Bangkok_Civilian",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe294464e35a3c"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe7ab969870d47": {
+			"parent": "cafe294464e35a3c",
+			"name": "Prof_Bangkok_Civilian_HotelGuest",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian_hotelguest.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian_hotelguest.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe294464e35a3c"]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [

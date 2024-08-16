@@ -95948,7 +95948,8 @@
 					}
 				},
 				"DiffusePower": { "type": "float32", "value": 200 },
-				"GlowPower": { "type": "float32", "value": 125.0999984741211 }
+				"GlowPower": { "type": "float32", "value": 125.0999984741211 },
+				"On": { "type": "bool", "value": false }
 			},
 			"subsets": { "Activatable_NormalGameplay, IEntity": ["fffffffffffffffe"], "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -96029,7 +96030,9 @@
 				"m_eType": { "type": "ZBoxReflectionEntity.EType", "value": "eLocal" },
 				"m_eBoundsType": { "type": "ZBoxReflectionEntity.EBoundsType", "value": "eRoom" },
 				"m_vSampleOffset": { "type": "SVector3", "value": { "x": 0, "y": 0, "z": -0.20000000298023224 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed43d412739bb7" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed43d412739bb7" },
+				"m_fWeight": { "type": "float32", "value": 0.10000000149011612 },
+				"m_fColorIntensity": { "type": "float32", "value": 0.05000000074505806 }
 			}
 		},
 		"feed3c2a1230cb88": {
@@ -96338,7 +96341,8 @@
 						"position": { "x": 0.1810230016708374, "y": -1.2238620519638062, "z": 4.385211944580078 }
 					}
 				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed2932a09171ee", "postInit": true }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed2932a09171ee", "postInit": true },
+				"On": { "type": "bool", "value": false }
 			},
 			"subsets": { "Activatable_NormalGameplay, IEntity": ["fffffffffffffffe"], "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -96765,7 +96769,8 @@
 					}
 				},
 				"m_pDecalMesh": { "type": "ZRuntimeResourceID", "value": { "resource": "00DD0DB6A5CEE9E4", "flag": "5F" } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedbc5d5da859a3", "postInit": true }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedbc5d5da859a3", "postInit": true },
+				"m_bVisible": { "type": "bool", "value": false }
 			}
 		},
 		"feedc203283035e7": {
@@ -99366,7 +99371,7 @@
 					}
 				},
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed7b9dd08ed62f", "postInit": true },
-				"On": { "type": "bool", "value": true }
+				"On": { "type": "bool", "value": false }
 			},
 			"subsets": { "Activatable_NormalGameplay, IEntity": ["fffffffffffffffe"], "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -103759,25 +103764,6 @@
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed43d412739bb7" }
 			}
 		},
-		"feed9d331a2af650": {
-			"parent": "feed47a9b0176f88",
-			"name": "Fan_Stand_A_00",
-			"factory": "[assembly:/_pro/environment/templates/props/electronics/electronics_fans_a.template?/fan_stand_a_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/electronics_fans_a.template?/fan_stand_a_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 123.20505224846949 },
-						"position": { "x": 3.6906280517578125, "y": -4.885937213897705, "z": -0.49040600657463074 },
-						"scale": { "x": 0.9999999265993189, "y": 0.9999999265993189, "z": 1 }
-					}
-				},
-				"RTPC_StaticProps_ATT": { "type": "float32", "value": -3 },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed43d412739bb7" }
-			},
-			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
 		"feed77b14612419a": {
 			"parent": "feed47a9b0176f88",
 			"name": "coffee_table_hotel_classic_a_00",
@@ -103826,8 +103812,13 @@
 						"scale": { "x": 0.9999998175945928, "y": 0.9999998175945928, "z": 1 }
 					}
 				},
-				"On": { "type": "bool", "value": false },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed43d412739bb7" }
+				"On": { "type": "bool", "value": true },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed43d412739bb7" },
+				"DiffuseColor": { "type": "SColorRGB", "value": "#e4b458" },
+				"DiffusePower": { "type": "float32", "value": 20.0 },
+				"GlowPower": { "type": "float32", "value": 389.1000061035156 },
+				"m_fLightFadeDistance": { "type": "float32", "value": 30.0 },
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 0.8999999761581421, "y": 10.010000228881836 } }
 			}
 		},
 		"feed3bc3ff0bd559": {
@@ -116284,23 +116275,6 @@
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed052140149003", "postInit": true }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feedbd5e40ebd7bc": {
-			"parent": "feed052140149003",
-			"name": "tv_remote_a",
-			"factory": "[assembly:/_pro/environment/templates/props/electronics/tv_remote_a.template?/tv_remote_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/tv_remote_a.template?/tv_remote_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 166.22468782167755 },
-						"position": { "x": -0.6432499885559082, "y": -2.3116629123687744, "z": 0.5146980285644531 },
-						"scale": { "x": 1.0000000697076123, "y": 1.0000000697076123, "z": 1 }
-					}
-				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed052140149003", "postInit": true }
-			}
 		},
 		"feed6e7db5b21880": {
 			"parent": "feedc7226bde5423",
@@ -170295,24 +170269,6 @@
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9997504aea0b", "postInit": true }
 			}
 		},
-		"feed35eeaf56643e": {
-			"parent": "feed581dcb07d263",
-			"name": "window_hokkaido_200x360_mirror_dripping01",
-			"factory": "[assembly:/_pro/environment/templates/props/bathroom/bathroom_props_a.template?/window_hokkaido_200x360_mirror_dripping.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/bathroom/bathroom_props_a.template?/window_hokkaido_200x360_mirror_dripping.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -180 },
-						"position": { "x": 4.412804126739502, "y": -12.896960258483887, "z": 0.016721999272704124 }
-					}
-				},
-				"ConstantVector1D_22_Value": { "type": "float32", "value": 0.10000000149011612 },
-				"ConstantVector1D_25_Value": { "type": "float32", "value": 300 },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9997504aea0b", "postInit": true }
-			}
-		},
 		"feede6b54ffea12c": {
 			"parent": "feed581dcb07d263",
 			"name": "Drawers_Wooden_Modern_A03",
@@ -172063,29 +172019,6 @@
 					"type": "SVector3",
 					"value": { "x": 0, "y": 0.5899999737739563, "z": -1.100000023841858 }
 				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9997504aea0b", "postInit": true }
-			}
-		},
-		"feed4572b48c5921": {
-			"parent": "feed8274ff0075a9",
-			"name": "Mirror",
-			"factory": "[modules:/zmirrorentity.class].pc_entitytype",
-			"blueprint": "[modules:/zmirrorentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 89.99925515487477, "y": 0, "z": 0 },
-						"position": { "x": 4.161993026733398, "y": -12.874420166015625, "z": 1.7210030555725098 },
-						"scale": { "x": 1, "y": 1.000000000169, "z": 1.000000000169 }
-					}
-				},
-				"m_vPortalSize": {
-					"type": "SVector3",
-					"value": { "x": 2.111180067062378, "y": 5, "z": 3.7652499675750732 }
-				},
-				"m_fDrawDistance": { "type": "float32", "value": 50 },
-				"m_Quality": { "type": "ZMirrorEntity.EMirrorQuality", "value": "QUALITY_MEDIUM" },
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9997504aea0b", "postInit": true }
 			}
 		},
@@ -310137,8 +310070,8 @@
 					}
 				},
 				"ConstantVector1D_26_Value": { "type": "float32", "value": -0.029999999329447746 },
-				"ConstantVector1D_31_Value": { "type": "float32", "value": 1.5 },
-				"ConstantVector1D_25_Value": { "type": "float32", "value": 1000 },
+				"ConstantVector1D_31_Value": { "type": "float32", "value": 0.5 },
+				"ConstantVector1D_25_Value": { "type": "float32", "value": 300.0 },
 				"ConstantVector1D_22_Value": { "type": "float32", "value": 0.20000000298023224 },
 				"Mirror": { "type": "SEntityTemplateReference", "value": "feed497c178aa1b5", "postInit": true },
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9997504aea0b", "postInit": true },

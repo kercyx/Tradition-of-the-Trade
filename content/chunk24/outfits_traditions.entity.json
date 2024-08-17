@@ -635,9 +635,150 @@
 			"name": "charset_bodyguardb",
 			"factory": "[assembly:/_pro/characters/templates/guards/bodyguard.template?/charset_bodyguardb.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/characters/templates/guards/bodyguard.template?/charset_bodyguardb.entitytemplate].pc_entityblueprint"
+		},
+		"cafee852deb7b093": {
+			"parent": "cafe7e058bfd930e",
+			"name": "VIPs",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe1b2336c2f320": {
+			"parent": "cafebae9f039e231",
+			"name": "CHARSET_MuseCustomerMale",
+			"factory": "[assembly:/_pro/characters/templates/individuals/characters_individuals_paris.template?/charset_musecustomermale.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/templates/individuals/characters_individuals_paris.template?/charset_musecustomermale.entitytemplate].pc_entityblueprint"
+		},
+		"cafee70648cda7b6": {
+			"parent": "cafebae9f039e231",
+			"name": "Keyword_FOLEY_OUTFIT_CIV_CLOTH_LIGHT",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_foley_outfit_civ_cloth_light.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_foley_outfit_civ_cloth_light.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rHolder": {
+					"type": "SEntityTemplateReference",
+					"value": "cafebae9f039e231",
+					"postInit": true
+				}
+			}
+		},
+		"cafebae9f039e231": {
+			"parent": "cafee852deb7b093",
+			"name": "Paris_Unique_MuseCustomerA_M_HPA252",
+			"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
+			"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
+			"properties": {
+				"m_fHitPoints": { "type": "float32", "value": -1.0 },
+				"m_DamageMultipliers": {
+					"type": "SBodyPartDamageMultipliers",
+					"value": {
+						"m_fHeadDamageMultiplier": 3.0,
+						"m_fFaceDamageMultiplier": 3.0,
+						"m_fArmDamageMultiplier": 1.0,
+						"m_fLArmDamageScalar": 0.0,
+						"m_fRArmDamageScalar": 0.0,
+						"m_fHandDamageMultiplier": 0.5,
+						"m_fLHandDamageScalar": 0.0,
+						"m_fRHandDamageScalar": 0.0,
+						"m_fLegDamageMultiplier": 0.6000000238418579,
+						"m_fLLegDamageScalar": 0.0,
+						"m_fRLegDamageScalar": 0.0,
+						"m_fTorsoDamageMultiplier": 1.0,
+						"m_bApplyLeftRightScalars": false
+					}
+				},
+				"m_eActorType": {
+					"type": "EActorType",
+					"value": "eAT_Civilian"
+				},
+				"m_bIsFemale": { "type": "bool", "value": false },
+				"m_eActorCCClass": {
+					"type": "EActorCCPreset",
+					"value": "ACCP_CivilianFemale"
+				},
+				"m_bHeroDisguiseAvailable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eSoundFootwearType": {
+					"type": "EHM5SoundFootwearType",
+					"value": "EFWT_LEATHER"
+				},
+				"m_aCharSets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1b2336c2f320"]
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "d98809f8-dd08-435b-befa-e4889373a7ab"
+				},
+				"m_pParentOutfit": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "6736fcbbd3e73209",
+						"externalScene": "[assembly:/_pro/scenes/bricks/globaldata.brick].pc_entitytype"
+					}
+				},
+				"m_sCommonName": {
+					"type": "ZString",
+					"value": "Paris_Unique_MuseCustomerA_M_HPA252"
+				},
+				"m_sTitle": { "type": "ZString", "value": "Tren Po" },
+				"m_rNameTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_paris.sweetmenutext?/outfits_paris_unique_musecustomera_m_hpa252_name_d98809f8-dd08-435b-befa-e4889373a7ab.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_rDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_paris.sweetmenutext?/outfits_paris_unique_musecustomera_m_hpa252_description_d98809f8-dd08-435b-befa-e4889373a7ab.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				}
+			}
+		},
+		"cafe133e5067733e": {
+			"parent": "cafebae9f039e231",
+			"name": "Keyword_Prof_Class_Default",
+			"factory": "007A51A2AFEC0D1A",
+			"blueprint": "00B0282A41C1CF2E",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafebae9f039e231"]
+				}
+			}
+		},
+		"cafed9f803301dd4": {
+			"parent": "cafebae9f039e231",
+			"name": "Prof_Paris",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_paris.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_paris.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafebae9f039e231"]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "ed588c1d998181fc",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/bangkok_outfits.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_aCharSets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe14e5b512452e"]
+				}
+			}
+		},
 		{
 			"entities": [
 				{
@@ -837,7 +978,8 @@
 	"pinConnectionOverrideDeletes": [],
 	"externalScenes": [
 		"[assembly:/_pro/scenes/missions/bangkok/bangkok_outfits.brick].pc_entitytype",
-		"[assembly:/_pro/scenes/bricks/globaldata.brick].pc_entitytype"
+		"[assembly:/_pro/scenes/bricks/globaldata.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/golden/mission_gecko/outfits_gecko.brick].pc_entitytype"
 	],
 	"subType": "brick",
 	"quickEntityVersion": 3.1,

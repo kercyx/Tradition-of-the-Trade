@@ -10,7 +10,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 
 	controller.configManager.configs.LocationsData["parents"]["LOCATION_PARENT_BUDAPEST"] = {
 		Id: "LOCATION_PARENT_BUDAPEST",
-		Guid: "418d5063-6948-4cda-bd84-f9f575a4bb4d",
+		Guid: "fda6cdff-4ae0-45d6-8d82-f80e2b4e647d",
 		Type: "location",
 		Subtype: "location",
 		RMTPrice: -1,
@@ -41,7 +41,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 
 	controller.configManager.configs.LocationsData["children"]["LOCATION_BUDAPEST"] = {
 		Id: "LOCATION_BUDAPEST",
-		Guid: "7d1de2f1-60ec-44e6-b646-2f020ca8779b",
+		Guid: "33edd1c0-d327-440f-92b0-f9a251f195d3",
 		Type: "location",
 		Subtype: "sublocation",
 		RMTPrice: -1,

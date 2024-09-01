@@ -4137,7 +4137,7 @@
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
 		"cafef87980f1da2a": {
-			"parent": "cafee6da07cb8c21",
+			"parent": "cafe4d2f670dd5ff",
 			"name": "Worker_M_MiniBar",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
@@ -4971,6 +4971,180 @@
 						"externalScene": null,
 						"exposedEntity": "Spatial_MatePosition"
 					},
+					"postInit": true
+				}
+			}
+		},
+		"cafe4d2f670dd5ff": {
+			"parent": "cafee6da07cb8c21",
+			"name": "Worker_M_MiniBar",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe5526fed5ace1": {
+			"parent": "cafee6da07cb8c21",
+			"name": "Worker_M_WineBarIdle",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe08b24ffcbd07": {
+			"parent": "cafe5526fed5ace1",
+			"name": "Worker_M_WineBarIdle",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -2.9192672 },
+						"position": {
+							"x": 72.938354,
+							"y": -86.518616,
+							"z": 49.697174
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "7af86858-df9d-478b-b5d8-803379cd165f"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "57669117-fbf3-4630-80e3-53e5420a8f30"
+				},
+				"m_nOutfitVariation": { "type": "int32", "value": 0 },
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Richard Wilson"
+				},
+				"m_nOutfitCharset": { "type": "int32", "value": 1 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_WAITER02"
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafe515b6113629b": {
+			"parent": "cafe08b24ffcbd07",
+			"name": "ActorDeath",
+			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08b24ffcbd07"
+				}
+			},
+			"events": {
+				"OnDead": {
+					"SetFalse": ["cafee3bb77b0bcc9", "cafe5dfd2c7a6b27"]
+				},
+				"OnPacified": { "SetFalse": ["cafe5dfd2c7a6b27"] },
+				"OnAlive": {
+					"SetTrue": ["cafe5dfd2c7a6b27", "cafee3bb77b0bcc9"]
+				}
+			}
+		},
+		"cafedcfc6a81a4db": {
+			"parent": "cafe08b24ffcbd07",
+			"name": "Values",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafef1e3ffb89405": {
+			"parent": "cafe08b24ffcbd07",
+			"name": "ActorProxy",
+			"factory": "[modules:/zactorproxyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactorproxyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08b24ffcbd07"
+				}
+			}
+		},
+		"cafee3bb77b0bcc9": {
+			"parent": "cafedcfc6a81a4db",
+			"name": "Alive",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": { "m_bValue": { "type": "bool", "value": true } }
+		},
+		"cafe5dfd2c7a6b27": {
+			"parent": "cafedcfc6a81a4db",
+			"name": "Conscious",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": { "m_bValue": { "type": "bool", "value": true } }
+		},
+		"cafef94970b09f57": {
+			"parent": "cafe08b24ffcbd07",
+			"name": "DramaSituation",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe2ee076cacc72"]
+				}
+			}
+		},
+		"cafe2ee076cacc72": {
+			"parent": "cafef94970b09f57",
+			"name": "Worker_M_WineBarIdle",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08b24ffcbd07",
+					"postInit": true
+				}
+			}
+		},
+		"cafe514226337706": {
+			"parent": "cafef94970b09f57",
+			"name": "DramaSituationProxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef94970b09f57"
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe12b4bd9f3d5a"] } }
+		},
+		"cafe12b4bd9f3d5a": {
+			"parent": "cafef94970b09f57",
+			"name": "Act_MR_Stand_Befuddled",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_befuddled.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_befuddled.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -2.9192672 },
+						"position": {
+							"x": 72.938354,
+							"y": -86.518616,
+							"z": 49.697174
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": -1 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2ee076cacc72",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
 					"postInit": true
 				}
 			}

@@ -1,0 +1,449 @@
+{
+	"tempHash": "002F1E8D985081AA",
+	"tbluHash": "00EA31281298EFF3",
+	"rootEntity": "725dbb56405db476",
+	"entities": {
+		"c4c70cac49e18bb3": {
+			"parent": "725dbb56405db476",
+			"name": "ConvertToVoid_float32_",
+			"factory": "[modules:/zconverttovoidentity_float32.class].pc_entitytype",
+			"blueprint": "[modules:/zconverttovoidentity_float32.class].pc_entityblueprint",
+			"events": { "Out": { "Activate": ["2c2ab1e54268c045"] } }
+		},
+		"d56476cc4ca1268c": {
+			"parent": "725dbb56405db476",
+			"name": "GameEventListener",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"events": { "EventOccurred": { "In": ["21de0ff5d2dd07fd"] } }
+		},
+		"3206ffed8b195194": {
+			"parent": "725dbb56405db476",
+			"name": "TokenID",
+			"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+			"properties": {
+				"m_sName": { "type": "ZString", "value": "FrantzWet" }
+			}
+		},
+		"37afafa8edc69378": {
+			"parent": "725dbb56405db476",
+			"name": "CurveEvaluator 4",
+			"factory": "[modules:/zcurveevaluator.class].pc_entitytype",
+			"blueprint": "[modules:/zcurveevaluator.class].pc_entityblueprint",
+			"properties": {
+				"m_Curve": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0.8500000238418579, 0.0, 0.0, 0.0, 0.0, 0.0, 3.0, 0.0],
+							[1.0, 3.0, 0.0, 0.0, 0.0, 0.0, 0.0, 3.0]
+						]
+					}
+				},
+				"m_bSendValueOnInit": { "type": "bool", "value": false }
+			},
+			"events": {
+				"Output": {
+					"ConstantVector1D_02_Value": ["2c2ab1e54268c045"]
+				}
+			},
+			"outputCopying": {
+				"Output": { "DrippingBumpscale": ["725dbb56405db476"] }
+			}
+		},
+		"ed35a653e7395001": {
+			"parent": "725dbb56405db476",
+			"name": "GameEventListener 2",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eEvent": {
+					"type": "EGameEventType",
+					"value": "GET_SavegameRestored"
+				}
+			},
+			"events": { "EventOccurred": { "In": ["21de0ff5d2dd07fd"] } }
+		},
+		"9ae4038bcbe1116f": {
+			"parent": "725dbb56405db476",
+			"name": "CurveEvaluator 7",
+			"factory": "[modules:/zcurveevaluator.class].pc_entitytype",
+			"blueprint": "[modules:/zcurveevaluator.class].pc_entityblueprint",
+			"properties": {
+				"m_Curve": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0.699999988079071, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0],
+							[1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+						]
+					}
+				},
+				"m_bSendValueOnInit": { "type": "bool", "value": false }
+			},
+			"events": {
+				"Output": { "RainFadeAwayStatic": ["2c2ab1e54268c045"] }
+			},
+			"outputCopying": {
+				"Output": { "RainFadeAwayStatic": ["725dbb56405db476"] }
+			}
+		},
+		"d67cef26e8ffbb3c": {
+			"parent": "725dbb56405db476",
+			"name": "WaveformGenerator 7",
+			"factory": "[modules:/zwaveformgeneratorentity.class].pc_entitytype",
+			"blueprint": "[modules:/zwaveformgeneratorentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eCurveType": {
+					"type": "ZWaveformGeneratorEntity.ECurveType",
+					"value": "CURVE_TYPE_SAWTOOTH"
+				},
+				"m_nLoopCount": { "type": "uint32", "value": 0 },
+				"m_bInitiallyActive": { "type": "bool", "value": false },
+				"m_fScale": { "type": "float32", "value": 1.0 },
+				"m_fFrequency": { "type": "float32", "value": 0.25 }
+			},
+			"events": {
+				"Value": {
+					"ConstantVector1D_16_Value": ["2c2ab1e54268c045"]
+				}
+			},
+			"outputCopying": {
+				"Value": { "RainTimeWaveform": ["725dbb56405db476"] }
+			}
+		},
+		"d57e237d3cb29a9a": {
+			"parent": "725dbb56405db476",
+			"name": "EventChannelReceiver_float32",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_float32.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_float32.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rChannelToken": {
+					"type": "SEntityTemplateReference",
+					"value": "3206ffed8b195194"
+				}
+			},
+			"events": {
+				"EventReceived": {
+					"Input": ["37afafa8edc69378", "1c0ee586d4d1e0d2", "9ae4038bcbe1116f"],
+					"A": ["3ce1715a26e3e975"],
+					"In": ["c4c70cac49e18bb3"]
+				}
+			},
+			"outputCopying": {
+				"EventReceived": { "FrantzWetness": ["725dbb56405db476"] }
+			}
+		},
+		"2c2ab1e54268c045": {
+			"parent": "725dbb56405db476",
+			"name": "head_clubowner_wet",
+			"factory": "00F42C88EABBE918",
+			"blueprint": "0007E31DB74BF4EE",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -0.7135310173034668,
+							"y": 5.600197792053223,
+							"z": -2.4523749351501465
+						}
+					}
+				},
+				"Override": { "type": "bool", "value": true },
+				"Global": { "type": "bool", "value": false },
+				"Active": { "type": "bool", "value": false },
+				"ConstantVector1D_02_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_13_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_16_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_21_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_21_Value": {
+					"type": "float32",
+					"value": 1.0
+				},
+				"ConstantVector1D_02_Value": {
+					"type": "float32",
+					"value": 3.0
+				},
+				"Texture2D_03_enab": { "type": "bool", "value": false },
+				"ConstantVector1D_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eLeave"
+				},
+				"OverrideInherit": { "type": "bool", "value": true },
+				"MIPSELECTRainTextures_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"MIPSELECTRainTextures": {
+					"type": "float32",
+					"value": 0.0
+				},
+				"AddRainRoughnessMin_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"RainFadeAwayStatic_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"RainFadeAwayStatic": { "type": "float32", "value": 0.0 },
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"MaterialInstanceOverrideDest": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"Texture2D_03": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "00335FB770A75902",
+						"flag": "5F"
+					}
+				},
+				"Texture2D_01_enab": { "type": "bool", "value": false },
+				"Texture2D_01": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "00DA054690444279",
+						"flag": "5F"
+					}
+				},
+				"Texture2DNormal_01_enab": {
+					"type": "bool",
+					"value": false
+				},
+				"Texture2DNormal_01": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "00C9515A4B075DC8",
+						"flag": "5F"
+					}
+				},
+				"ConstantVector1D_01_Value": {
+					"type": "float32",
+					"value": 0.5
+				}
+			}
+		},
+		"3ce1715a26e3e975": {
+			"parent": "725dbb56405db476",
+			"name": "MultiplyDivide 3",
+			"factory": "[modules:/zmathmultiplydivide.class].pc_entitytype",
+			"blueprint": "[modules:/zmathmultiplydivide.class].pc_entityblueprint",
+			"properties": { "m_fB": { "type": "float32", "value": 1.0 } },
+			"events": {
+				"Out": { "AddRainRoughnessMin": ["2c2ab1e54268c045"] }
+			}
+		},
+		"1c0ee586d4d1e0d2": {
+			"parent": "725dbb56405db476",
+			"name": "CurveEvaluator 6",
+			"factory": "[modules:/zcurveevaluator.class].pc_entitytype",
+			"blueprint": "[modules:/zcurveevaluator.class].pc_entityblueprint",
+			"properties": {
+				"m_Curve": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0.4000000059604645, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0],
+							[0.550000011920929, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+						]
+					}
+				},
+				"m_bSendValueOnInit": { "type": "bool", "value": false }
+			},
+			"events": {
+				"Output": {
+					"ConstantVector1D_21_Value": ["2c2ab1e54268c045"]
+				}
+			},
+			"outputCopying": {
+				"Output": { "RainLookAway": ["725dbb56405db476"] }
+			}
+		},
+		"725dbb56405db476": {
+			"parent": null,
+			"name": "FX_Frantz_Wet_Logic_Character",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+			"inputCopying": {
+				"DebugActivateOverride": {
+					"Activate": ["2c2ab1e54268c045"],
+					"Start": ["d67cef26e8ffbb3c"],
+					"Enable": ["d57e237d3cb29a9a"]
+				},
+				"DebugDeactivateOverride": {
+					"Deactivate": ["2c2ab1e54268c045"],
+					"Stop": ["d67cef26e8ffbb3c"],
+					"Disable": ["d57e237d3cb29a9a"]
+				},
+				"DebugWetness": {
+					"Input": ["37afafa8edc69378", "1c0ee586d4d1e0d2", "9ae4038bcbe1116f"],
+					"A": ["3ce1715a26e3e975"]
+				}
+			},
+			"propertyAliases": {
+				"ConstantVector1D_01_Value": [
+					{
+						"originalProperty": "ConstantVector1D_01_Value",
+						"originalEntity": "2c2ab1e54268c045"
+					}
+				],
+				"ConstantVector1D_01_Value_op": [
+					{
+						"originalProperty": "ConstantVector1D_01_Value_op",
+						"originalEntity": "2c2ab1e54268c045"
+					}
+				],
+				"HeadMaterialOverride": [
+					{
+						"originalProperty": "Clients",
+						"originalEntity": "2c2ab1e54268c045"
+					}
+				],
+				"HeadMaterialToOverride": [
+					{
+						"originalProperty": "MaterialInstanceOverrideDest",
+						"originalEntity": "2c2ab1e54268c045"
+					}
+				],
+				"Texture2DNormal_01": [
+					{
+						"originalProperty": "Texture2DNormal_01",
+						"originalEntity": "2c2ab1e54268c045"
+					}
+				],
+				"Texture2DNormal_01_enab": [
+					{
+						"originalProperty": "Texture2DNormal_01_enab",
+						"originalEntity": "2c2ab1e54268c045"
+					}
+				],
+				"Texture2D_01": [
+					{
+						"originalProperty": "Texture2D_01",
+						"originalEntity": "2c2ab1e54268c045"
+					}
+				],
+				"Texture2D_01_enab": [
+					{
+						"originalProperty": "Texture2D_01_enab",
+						"originalEntity": "2c2ab1e54268c045"
+					}
+				],
+				"Texture2D_03": [
+					{
+						"originalProperty": "Texture2D_03",
+						"originalEntity": "2c2ab1e54268c045"
+					}
+				],
+				"Texture2D_03_enab": [
+					{
+						"originalProperty": "Texture2D_03_enab",
+						"originalEntity": "2c2ab1e54268c045"
+					}
+				]
+			}
+		},
+		"ea87830a310e5fc1": {
+			"parent": "725dbb56405db476",
+			"name": "Frantz showering",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_bool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_bool.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rChannelToken": {
+					"type": "SEntityTemplateReference",
+					"value": "3206ffed8b195194"
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Start": ["d67cef26e8ffbb3c"],
+					"Activate": ["2c2ab1e54268c045"],
+					"Abort": ["21de0ff5d2dd07fd"],
+					"MIPSELECTRainTextures": [
+						{
+							"ref": "2c2ab1e54268c045",
+							"value": { "type": "float32", "value": 0.0 }
+						}
+					]
+				},
+				"OnTrue": {
+					"Stop": ["d67cef26e8ffbb3c"],
+					"Activate": ["2c2ab1e54268c045"],
+					"Abort": ["21de0ff5d2dd07fd"],
+					"MIPSELECTRainTextures": [
+						{
+							"ref": "2c2ab1e54268c045",
+							"value": { "type": "float32", "value": 0.0 }
+						}
+					]
+				}
+			},
+			"outputCopying": {
+				"OnTrue": {
+					"ChangedDisguiseTrigger": ["725dbb56405db476"]
+				},
+				"OnFalse": {
+					"ChangedDisguiseTrigger": ["725dbb56405db476"]
+				}
+			}
+		},
+		"21de0ff5d2dd07fd": {
+			"parent": "725dbb56405db476",
+			"name": "TimerSimple",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": { "type": "int32", "value": 33 }
+			},
+			"events": {
+				"Out": {
+					"Deactivate": ["2c2ab1e54268c045"],
+					"MIPSELECTRainTextures": [
+						{
+							"ref": "2c2ab1e54268c045",
+							"value": { "type": "float32", "value": 10.0 }
+						}
+					]
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.1,
+	"extraFactoryDependencies": [
+		{ "resource": "00BA875C0B896D3B", "flag": "5F" },
+		{ "resource": "00F3ECAD0113004C", "flag": "5F" },
+		{ "resource": "000AE1689C533ADB", "flag": "5F" },
+		{ "resource": "00F257212A1AC32E", "flag": "5F" },
+		{ "resource": "002EF83BFA69007B", "flag": "5F" },
+		{ "resource": "007BC73A9E575B1B", "flag": "5F" },
+		{ "resource": "00BC38B1FBD65A9A", "flag": "5F" },
+		{ "resource": "00F3654BB38A68EC", "flag": "5F" }
+	],
+	"extraBlueprintDependencies": [],
+	"comments": []
+}

@@ -6124,6 +6124,2280 @@
 					"postInit": true
 				}
 			}
+		},
+		"cafe3c0b96abe4b2": {
+			"parent": "cafe9f651ce24037",
+			"name": "Sentries",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe76cd75562a7d": {
+			"parent": "cafe3c0b96abe4b2",
+			"name": "SentryZones_ID Check Main",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe5527b2ed7727": {
+			"parent": "cafe76cd75562a7d",
+			"name": "CHAR_IDSentry",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "0cb9d334-99b3-4cab-9dba-6d7c3691a300"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_bStartEnabled": { "type": "bool", "value": true },
+				"m_sActorName": { "type": "ZString", "value": "John Doe" },
+				"m_nWeaponIndex": { "type": "int32", "value": 0 },
+				"m_nOutfitVariation": { "type": "int32", "value": 0 },
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97c3ceb226c6",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafea4ac70076a45": {
+			"parent": "cafebd24c38d0823",
+			"name": "Entrance",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 90 },
+						"position": {
+							"x": 63.85218811035156,
+							"y": -39.091434478759766,
+							"z": 49.69040298461914
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5.639080047607422,
+						"y": 7.103600025177002,
+						"z": 3.8167099952697754
+					}
+				}
+			}
+		},
+		"cafed700e7b48b09": {
+			"parent": "cafebd24c38d0823",
+			"name": "Greeting",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 0 },
+						"position": {
+							"x": 60.85883331298828,
+							"y": -39.18250274658203,
+							"z": 49.69040298461914
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.708750009536743,
+						"y": 8.003069877624512,
+						"z": 3.3574399948120117
+					}
+				}
+			}
+		},
+		"cafe6dfa7bfffe4d": {
+			"parent": "cafe76cd75562a7d",
+			"name": "IdleGuardFrontGate",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed64177a2c57d"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5527b2ed7727"]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "cafea339f423e966"
+					}
+				]
+			}
+		},
+		"cafea2ad5ca04f14": {
+			"parent": "cafebd24c38d0823",
+			"name": "Refrisk",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 89.63650513125961
+						},
+						"position": {
+							"x": 62.50112533569336,
+							"y": -39.17556381225586,
+							"z": 49.69040298461914
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 5, "y": 7.3, "z": 3.5 }
+				}
+			}
+		},
+		"cafebd24c38d0823": {
+			"parent": "cafe76cd75562a7d",
+			"name": "SentryZone01",
+			"factory": "[modules:/zsentryzoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsentryzoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5527b2ed7727"]
+				},
+				"m_aEntranceZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafea4ac70076a45"]
+				},
+				"m_aReFriskZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafea2ad5ca04f14"]
+				},
+				"m_aGreetingZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafed700e7b48b09"]
+				},
+				"m_aWarningZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafed1a1e4a31cbf"]
+				},
+				"m_aWaypointActs": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe97c3ceb226c6"]
+				},
+				"m_fLookAtRange": { "type": "float32", "value": 10 },
+				"m_aDisguisesAllowed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe352042be440d", "cafec102b9f5eab1"],
+					"postInit": true
+				},
+				"m_aDisguisesFriskExempt": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe62bb22b46163", "cafecc98cda597db"],
+					"postInit": true
+				},
+				"m_rRequiredItemKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe816594590a4c"
+				}
+			}
+		},
+		"cafed1a1e4a31cbf": {
+			"parent": "cafebd24c38d0823",
+			"name": "Warning",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 88.63984849260326
+						},
+						"position": {
+							"x": 64.66351318359375,
+							"y": -39.09754180908203,
+							"z": 49.690406799316406
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 4, "y": 3, "z": 3.67497992515564 }
+				}
+			}
+		},
+		"cafe97c3ceb226c6": {
+			"parent": "cafe6dfa7bfffe4d",
+			"name": "act_mr_guard_stand_armsside",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 123.33067407132914
+						},
+						"position": {
+							"x": 62.33100509643555,
+							"y": -39.93962860107422,
+							"z": 49.68544387817383
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea339f423e966",
+					"postInit": true
+				}
+			}
+		},
+		"cafea339f423e966": {
+			"parent": "cafe6dfa7bfffe4d",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5527b2ed7727"]
+				}
+			}
+		},
+		"cafed64177a2c57d": {
+			"parent": "cafe6dfa7bfffe4d",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafea339f423e966"],
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe97c3ceb226c6"] } }
+		},
+		"cafe62e7db3ef568": {
+			"parent": "cafe3c0b96abe4b2",
+			"name": "SentryZones_Frisk Main",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafea14e9a626d44": {
+			"parent": "cafe62e7db3ef568",
+			"name": "CHAR_SentryTest1",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "f7aa1122-215b-4a4c-8492-662bf32e0065"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_bStartEnabled": { "type": "bool", "value": true },
+				"m_sActorName": { "type": "ZString", "value": "John Doe" },
+				"m_bWeaponUnholstered": { "type": "bool", "value": true },
+				"m_nWeaponIndex": { "type": "int32", "value": 0 },
+				"m_nOutfitVariation": { "type": "int32", "value": 1 },
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe734291c12706",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafeaf9dc5f1ed7a": {
+			"parent": "cafe62e7db3ef568",
+			"name": "CHAR_SentryTest2",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "f7aa1122-215b-4a4c-8492-662bf32e0064"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_Undefined"
+				},
+				"m_bStartEnabled": { "type": "bool", "value": true },
+				"m_sActorName": { "type": "ZString", "value": "John Doe" },
+				"m_nOutfitVariation": { "type": "int32", "value": 2 },
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafedef83f0911a0",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafee49813a4d9d7": {
+			"parent": "cafe62e7db3ef568",
+			"name": "Entrance",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.22506411507625
+						},
+						"position": {
+							"x": 71.64248657226562,
+							"y": -39.140045166015625,
+							"z": 49.709529876708984
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5.639080047607422,
+						"y": 7.103600025177002,
+						"z": 3.8167099952697754
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafea82a3cc2455d": {
+			"parent": "cafe62e7db3ef568",
+			"name": "Warning",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.22506411507625
+						},
+						"position": {
+							"x": 72.32904052734375,
+							"y": -39.14932632446289,
+							"z": 49.709999084472656
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.823220014572144,
+						"y": 6.516769886016846,
+						"z": 3.67497992515564
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe696b4ba63d32": {
+			"parent": "cafe62e7db3ef568",
+			"name": "Greeting",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.32697522586548
+						},
+						"position": {
+							"x": 65.39171600341797,
+							"y": -39.41855239868164,
+							"z": 49.69040298461914
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.708750009536743,
+						"y": 8.003069877624512,
+						"z": 3.3574399948120117
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe108f40429de2": {
+			"parent": "cafe62e7db3ef568",
+			"name": "IdleGuardFrontGate",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe710e989bced7"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafea14e9a626d44"]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "cafed3f9b14e8d56"
+					}
+				]
+			}
+		},
+		"cafe734291c12706": {
+			"parent": "cafe108f40429de2",
+			"name": "act_mr_guard_stand_armsside",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 64.54296245274674
+						},
+						"position": {
+							"x": 70.60714721679688,
+							"y": -38.20878219604492,
+							"z": 49.709529876708984
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3f9b14e8d56",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafed3f9b14e8d56": {
+			"parent": "cafe108f40429de2",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafea14e9a626d44"]
+				}
+			}
+		},
+		"cafe710e989bced7": {
+			"parent": "cafe108f40429de2",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafed3f9b14e8d56"],
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe734291c12706"] } }
+		},
+		"cafe2289ba4b0b12": {
+			"parent": "cafe62e7db3ef568",
+			"name": "IdleGuardFrontGate01",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe881bced3a106"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeaf9dc5f1ed7a"]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "cafe2bef551ec6e9"
+					}
+				]
+			}
+		},
+		"cafedef83f0911a0": {
+			"parent": "cafe2289ba4b0b12",
+			"name": "act_mr_guard_stand_idle",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_idle.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_idle.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 97.12005525859438
+						},
+						"position": {
+							"x": 70.42437744140625,
+							"y": -40.343997955322266,
+							"z": 49.709529876708984
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2bef551ec6e9",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe2bef551ec6e9": {
+			"parent": "cafe2289ba4b0b12",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeaf9dc5f1ed7a"]
+				}
+			}
+		},
+		"cafe881bced3a106": {
+			"parent": "cafe2289ba4b0b12",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe2bef551ec6e9"],
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafedef83f0911a0"] } }
+		},
+		"cafe32a3c2b30376": {
+			"parent": "cafe62e7db3ef568",
+			"name": "SentryZone01",
+			"factory": "[modules:/zsentryzoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsentryzoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafea14e9a626d44", "cafeaf9dc5f1ed7a"]
+				},
+				"m_aEntranceZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafee49813a4d9d7"]
+				},
+				"m_aReFriskZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe8975b8b087e3"]
+				},
+				"m_aGreetingZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe696b4ba63d32"]
+				},
+				"m_aWarningZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafea82a3cc2455d"]
+				},
+				"m_aWaypointActs": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe734291c12706", "cafedef83f0911a0"]
+				},
+				"m_fLookAtRange": { "type": "float32", "value": 20 },
+				"m_aDisguisesAllowed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe352042be440d", "cafec102b9f5eab1"],
+					"postInit": true
+				},
+				"m_aDisguisesFriskExempt": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe62bb22b46163", "cafecc98cda597db"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe8975b8b087e3": {
+			"parent": "cafe62e7db3ef568",
+			"name": "Refrisk",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.08914907704586
+						},
+						"position": {
+							"x": 68.03589630126953,
+							"y": -39.15617370605469,
+							"z": 49.69040298461914
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 5, "y": 7.300000190734863, "z": 3.5 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe9cbe095d7398": {
+			"parent": "cafe3c0b96abe4b2",
+			"name": "SentryZones_Frisk Restaurant",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe8919ba6601a2": {
+			"parent": "cafe9cbe095d7398",
+			"name": "CHAR_SentryTest1",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "f7aa1122-215b-4a4c-8492-662bf32e0065"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_bStartEnabled": { "type": "bool", "value": true },
+				"m_sActorName": { "type": "ZString", "value": "John Doe" },
+				"m_bWeaponUnholstered": { "type": "bool", "value": true },
+				"m_nWeaponIndex": { "type": "int32", "value": 0 },
+				"m_nOutfitVariation": { "type": "int32", "value": 0 },
+				"m_nOutfitCharset": { "type": "int32", "value": 1 },
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeaa9102f5ffac",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafec979b3ac5a1d": {
+			"parent": "cafe9cbe095d7398",
+			"name": "CHAR_SentryTest2",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "f7aa1122-215b-4a4c-8492-662bf32e0064"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_Undefined"
+				},
+				"m_bStartEnabled": { "type": "bool", "value": true },
+				"m_sActorName": { "type": "ZString", "value": "John Doe" },
+				"m_nOutfitVariation": { "type": "int32", "value": 1 },
+				"m_nOutfitCharset": { "type": "int32", "value": 1 },
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe19108281bab0",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafe62af8916538d": {
+			"parent": "cafe9cbe095d7398",
+			"name": "Entrance",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -88.99813099796465
+						},
+						"position": {
+							"x": 63.97197723388672,
+							"y": -68.13028717041016,
+							"z": 49.687843322753906
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5.639080047607422,
+						"y": 7.103600025177002,
+						"z": 3.8167099952697754
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe043d863200da": {
+			"parent": "cafe9cbe095d7398",
+			"name": "Warning",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.1277720180577
+						},
+						"position": {
+							"x": 66.13389587402344,
+							"y": -68.13257598876953,
+							"z": 49.70839309692383
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.823220014572144,
+						"y": 6.516769886016846,
+						"z": 3.67497992515564
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe1bd9d983a519": {
+			"parent": "cafe9cbe095d7398",
+			"name": "Greeting",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 179.7529184749806
+						},
+						"position": {
+							"x": 60.723907470703125,
+							"y": -68.23714447021484,
+							"z": 49.68783950805664
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.708750009536743,
+						"y": 8.003069877624512,
+						"z": 3.3574399948120117
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb6d18468ec29": {
+			"parent": "cafe9cbe095d7398",
+			"name": "IdleGuardFrontGate",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb9336b0d4d82"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe8919ba6601a2"]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "cafe0cfc93301a45"
+					}
+				]
+			}
+		},
+		"cafeaa9102f5ffac": {
+			"parent": "cafeb6d18468ec29",
+			"name": "act_mr_guard_stand_armsside",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 54.19167625685525
+						},
+						"position": {
+							"x": 63.06245422363281,
+							"y": -66.07736206054688,
+							"z": 49.687843322753906
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe0cfc93301a45",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe0cfc93301a45": {
+			"parent": "cafeb6d18468ec29",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe8919ba6601a2"]
+				}
+			}
+		},
+		"cafeb9336b0d4d82": {
+			"parent": "cafeb6d18468ec29",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe0cfc93301a45"],
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafeaa9102f5ffac"] } }
+		},
+		"cafe1000135092ae": {
+			"parent": "cafe9cbe095d7398",
+			"name": "IdleGuardFrontGate01",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2bb4f5bfe1d4"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafec979b3ac5a1d"]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "cafef94ce7636913"
+					}
+				]
+			}
+		},
+		"cafe19108281bab0": {
+			"parent": "cafe1000135092ae",
+			"name": "act_mr_guard_stand_idle",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_idle.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_idle.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 121.67507909922232
+						},
+						"position": {
+							"x": 62.974727630615234,
+							"y": -69.91171264648438,
+							"z": 49.687843322753906
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef94ce7636913",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafef94ce7636913": {
+			"parent": "cafe1000135092ae",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafec979b3ac5a1d"]
+				}
+			}
+		},
+		"cafe2bb4f5bfe1d4": {
+			"parent": "cafe1000135092ae",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafef94ce7636913"],
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe19108281bab0"] } }
+		},
+		"cafe772b4c634211": {
+			"parent": "cafe9cbe095d7398",
+			"name": "SentryZone01",
+			"factory": "[modules:/zsentryzoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsentryzoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe8919ba6601a2", "cafec979b3ac5a1d"]
+				},
+				"m_aEntranceZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe62af8916538d"]
+				},
+				"m_aReFriskZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe6e0d167e09d4"]
+				},
+				"m_aGreetingZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1bd9d983a519"]
+				},
+				"m_aWarningZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe043d863200da"]
+				},
+				"m_aWaypointActs": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeaa9102f5ffac", "cafe19108281bab0"]
+				},
+				"m_fLookAtRange": { "type": "float32", "value": 20 },
+				"m_aDisguisesAllowed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe352042be440d", "cafec102b9f5eab1"],
+					"postInit": true
+				},
+				"m_aDisguisesFriskExempt": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe62bb22b46163", "cafecc98cda597db"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe6e0d167e09d4": {
+			"parent": "cafe9cbe095d7398",
+			"name": "Refrisk",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -91.17558533567424
+						},
+						"position": {
+							"x": 62.05595397949219,
+							"y": -68.19763946533203,
+							"z": 49.687843322753906
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 5, "y": 7.300000190734863, "z": 3.5 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafebb7187de93e8": {
+			"parent": "fffffffffffffffe",
+			"name": "Professions",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafea5030ecc1716": {
+			"parent": "cafe34744c76abf8",
+			"name": "Prof_Bangkok_Civilian_HotelGuest",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian_hotelguest.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian_hotelguest.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			}
+		},
+		"cafe34744c76abf8": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok_Civilian",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			}
+		},
+		"cafe352042be440d": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			}
+		},
+		"cafeed0dea825a67": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok_Civilian_HotelGuest",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian_hotelguest.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian_hotelguest.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			}
+		},
+		"cafe221021451b4f": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok_Guard_HotelSecurity",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			}
+		},
+		"cafecc98cda597db": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok_Guard",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			}
+		},
+		"cafe3d4143d61cca": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok_Worker_DockWorker",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_dockworker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_dockworker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			}
+		},
+		"cafe62bb22b46163": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok_Worker",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			}
+		},
+		"cafe94d75cf0f94d": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok_Worker_HotelStaff",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_hotelstaff.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_hotelstaff.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			}
+		},
+		"cafe7cef91ae25b9": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok_Worker_KitchenStaff",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_kitchenstaff.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_kitchenstaff.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			}
+		},
+		"cafe72d14a2a1711": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok_Worker_RestaurantWaiter",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_restaurantwaiter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_restaurantwaiter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			}
+		},
+		"cafe5e9c4a0a29f2": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok_Guard_CrossBodyGuard",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_crossbodyguard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_crossbodyguard.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			}
+		},
+		"cafe57a8cb6be14c": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok_Guard_MorganBodyGuard FUCHS GUARD",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_morganbodyguard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_morganbodyguard.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			}
+		},
+		"cafec102b9f5eab1": {
+			"parent": "cafebb7187de93e8",
+			"name": "prof_agent47",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entityblueprint"
+		},
+		"cafe816594590a4c": {
+			"parent": "cafe76cd75562a7d",
+			"name": "Keyword_KEYCARD_MIAMI_DEREKMCINNISID",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordkeys.template?/keyword_keycard_miami_derekmcinnisid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordkeys.template?/keyword_keycard_miami_derekmcinnisid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			}
+		},
+		"cafeab83f0e024a8": {
+			"parent": "cafe816594590a4c",
+			"name": "ItemKey_Keycard_Miami_DerekMcinnisID",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "2859db35-3805-49b7-9129-07da1309930c"
+				}
+			}
+		},
+		"cafe02af17b273e0": {
+			"parent": "cafeab83f0e024a8",
+			"name": "ID Card DEBUG",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -58.21093540936386
+						},
+						"position": {
+							"x": 56.187278747558594,
+							"y": -32.54790496826172,
+							"z": 49.38256072998047
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeab83f0e024a8"
+				},
+				"m_bSpawnOnStart": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafeed5a2449d4c9": {
+			"parent": "cafe3c0b96abe4b2",
+			"name": "SentryZones_ID Check Restaurant to Lobby",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe2134369d1c38": {
+			"parent": "cafeed5a2449d4c9",
+			"name": "CHAR_IDSentry",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "0cb9d334-99b3-4cab-9dba-6d7c3691a300"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_bStartEnabled": { "type": "bool", "value": true },
+				"m_sActorName": { "type": "ZString", "value": "John Doe" },
+				"m_nWeaponIndex": { "type": "int32", "value": 0 },
+				"m_nOutfitVariation": { "type": "int32", "value": 6 },
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe35afec7f14f8",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafe3e1d7a118938": {
+			"parent": "cafe5b6198e48c5b",
+			"name": "Entrance",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -178.06366233279002
+						},
+						"position": {
+							"x": 77.97985076904297,
+							"y": -52.88764572143555,
+							"z": 49.69644546508789
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5.639080047607422,
+						"y": 3.2039999961853027,
+						"z": 3.8167099952697754
+					}
+				}
+			}
+		},
+		"cafefebfeb2bf162": {
+			"parent": "cafe5b6198e48c5b",
+			"name": "Greeting",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 177.24963476351715
+						},
+						"position": {
+							"x": 78.2421875,
+							"y": -56.53632354736328,
+							"z": 49.697174072265625
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 6.400000095367432,
+						"y": 3.799999952316284,
+						"z": 3.3574399948120117
+					}
+				}
+			}
+		},
+		"cafe525371ea5dc8": {
+			"parent": "cafeed5a2449d4c9",
+			"name": "IdleGuardFrontGate",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8810268c4d78"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe2134369d1c38"]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "cafe6266c077795a"
+					}
+				]
+			}
+		},
+		"cafe1b52c81291c2": {
+			"parent": "cafe5b6198e48c5b",
+			"name": "Refrisk",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -177.92509703617435
+						},
+						"position": {
+							"x": 78.04217529296875,
+							"y": -53.607391357421875,
+							"z": 49.697174072265625
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5.0,
+						"y": 2.9000000953674316,
+						"z": 3.5
+					}
+				}
+			}
+		},
+		"cafe5b6198e48c5b": {
+			"parent": "cafeed5a2449d4c9",
+			"name": "SentryZone01",
+			"factory": "[modules:/zsentryzoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsentryzoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe2134369d1c38"]
+				},
+				"m_aEntranceZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe3e1d7a118938"]
+				},
+				"m_aReFriskZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1b52c81291c2"]
+				},
+				"m_aGreetingZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafefebfeb2bf162"]
+				},
+				"m_aWarningZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafec5fabd41def6"]
+				},
+				"m_aWaypointActs": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe35afec7f14f8"]
+				},
+				"m_fLookAtRange": { "type": "float32", "value": 10 },
+				"m_aDisguisesAllowed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe352042be440d", "cafec102b9f5eab1"],
+					"postInit": true
+				},
+				"m_aDisguisesFriskExempt": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe62bb22b46163", "cafecc98cda597db"],
+					"postInit": true
+				},
+				"m_rRequiredItemKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe816594590a4c"
+				}
+			}
+		},
+		"cafec5fabd41def6": {
+			"parent": "cafe5b6198e48c5b",
+			"name": "Warning",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -178.49493784824608
+						},
+						"position": {
+							"x": 77.97852325439453,
+							"y": -51.652626037597656,
+							"z": 49.69644546508789
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 4, "y": 3, "z": 3.67497992515564 }
+				}
+			}
+		},
+		"cafe35afec7f14f8": {
+			"parent": "cafe525371ea5dc8",
+			"name": "act_mr_guard_stand_armsside",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -4.463351307645933
+						},
+						"position": {
+							"x": 76.83563995361328,
+							"y": -53.730655670166016,
+							"z": 49.697174072265625
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6266c077795a",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6266c077795a": {
+			"parent": "cafe525371ea5dc8",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe2134369d1c38"]
+				}
+			}
+		},
+		"cafe8810268c4d78": {
+			"parent": "cafe525371ea5dc8",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe6266c077795a"],
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe35afec7f14f8"] } }
+		},
+		"cafe27bda02dd0e8": {
+			"parent": "cafe3c0b96abe4b2",
+			"name": "SentryZones_ID Check Restaurant to Lounge",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe30ddfff1f48c": {
+			"parent": "cafe27bda02dd0e8",
+			"name": "CHAR_IDSentry",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "0cb9d334-99b3-4cab-9dba-6d7c3691a300"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_bStartEnabled": { "type": "bool", "value": true },
+				"m_sActorName": { "type": "ZString", "value": "John Doe" },
+				"m_nWeaponIndex": { "type": "int32", "value": 0 },
+				"m_nOutfitVariation": { "type": "int32", "value": 5 },
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe09e7a4942335",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafe8debe7a99416": {
+			"parent": "cafeadc5c234036e",
+			"name": "Entrance",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -91.6111807594214
+						},
+						"position": {
+							"x": 92.82716369628906,
+							"y": -68.8152084350586,
+							"z": 54.911006927490234
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5.639080047607422,
+						"y": 4.504000186920166,
+						"z": 3.8167099952697754
+					}
+				}
+			}
+		},
+		"cafe8f3f2d51ef54": {
+			"parent": "cafeadc5c234036e",
+			"name": "Greeting",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -172.18502991365727
+						},
+						"position": {
+							"x": 91.33795928955078,
+							"y": -67.96800231933594,
+							"z": 54.89680862426758
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.708750009536743,
+						"y": 7.203000068664551,
+						"z": 3.3574399948120117
+					}
+				}
+			}
+		},
+		"cafe4312be4072ec": {
+			"parent": "cafe27bda02dd0e8",
+			"name": "IdleGuardFrontGate",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1b0be87d9841"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe30ddfff1f48c"]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "cafe1602c52475a8"
+					}
+				]
+			}
+		},
+		"cafe84ef2a4aad84": {
+			"parent": "cafeadc5c234036e",
+			"name": "Refrisk",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 89.2908818990679
+						},
+						"position": {
+							"x": 92.15618133544922,
+							"y": -68.86338806152344,
+							"z": 54.89681243896485
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 5.0, "y": 4.699999809265137, "z": 3.5 }
+				}
+			}
+		},
+		"cafeadc5c234036e": {
+			"parent": "cafe27bda02dd0e8",
+			"name": "SentryZone01",
+			"factory": "[modules:/zsentryzoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsentryzoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe30ddfff1f48c"]
+				},
+				"m_aEntranceZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe8debe7a99416"]
+				},
+				"m_aReFriskZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe84ef2a4aad84"]
+				},
+				"m_aGreetingZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe8f3f2d51ef54"]
+				},
+				"m_aWarningZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe6ba63d8d3817"]
+				},
+				"m_aWaypointActs": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe09e7a4942335"]
+				},
+				"m_fLookAtRange": { "type": "float32", "value": 10 },
+				"m_aDisguisesAllowed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe352042be440d", "cafec102b9f5eab1"],
+					"postInit": true
+				},
+				"m_aDisguisesFriskExempt": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe62bb22b46163", "cafecc98cda597db"],
+					"postInit": true
+				},
+				"m_rRequiredItemKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe816594590a4c"
+				}
+			}
+		},
+		"cafe6ba63d8d3817": {
+			"parent": "cafeadc5c234036e",
+			"name": "Warning",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.68403043450193
+						},
+						"position": {
+							"x": 94.49642944335938,
+							"y": -68.70638275146484,
+							"z": 54.89681625366211
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 4.5,
+						"y": 4.400000095367432,
+						"z": 3.67497992515564
+					}
+				}
+			}
+		},
+		"cafe09e7a4942335": {
+			"parent": "cafe4312be4072ec",
+			"name": "act_mr_guard_stand_armsside",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 101.33339734628498
+						},
+						"position": {
+							"x": 91.9968032836914,
+							"y": -67.1552505493164,
+							"z": 54.89680862426758
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1602c52475a8",
+					"postInit": true
+				}
+			}
+		},
+		"cafe1602c52475a8": {
+			"parent": "cafe4312be4072ec",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe30ddfff1f48c"]
+				}
+			}
+		},
+		"cafe1b0be87d9841": {
+			"parent": "cafe4312be4072ec",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1602c52475a8"],
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe09e7a4942335"] } }
+		},
+		"cafeac61017409e2": {
+			"parent": "cafe3c0b96abe4b2",
+			"name": "SentryZones_ID Check Restaurant to Balcony",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe72a3c2646066": {
+			"parent": "cafeac61017409e2",
+			"name": "CHAR_IDSentry",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "0cb9d334-99b3-4cab-9dba-6d7c3691a300"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_bStartEnabled": { "type": "bool", "value": true },
+				"m_sActorName": { "type": "ZString", "value": "John Doe" },
+				"m_nWeaponIndex": { "type": "int32", "value": 0 },
+				"m_nOutfitVariation": { "type": "int32", "value": 6 },
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5c59958076f3",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafe2f1683cc194d": {
+			"parent": "cafe106e312d54c2",
+			"name": "Entrance",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -178.11944811274486
+						},
+						"position": {
+							"x": 84.97378540039062,
+							"y": -53.28255081176758,
+							"z": 55.034549713134766
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5.639080047607422,
+						"y": 3.2039999961853027,
+						"z": 3.8167099952697754
+					}
+				}
+			}
+		},
+		"cafefee4afe86fca": {
+			"parent": "cafe106e312d54c2",
+			"name": "Greeting",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 179.18195071479326
+						},
+						"position": {
+							"x": 85.14756774902344,
+							"y": -56.557586669921875,
+							"z": 54.91498565673828
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 4.099999904632568,
+						"y": 3.799999952316284,
+						"z": 3.3574399948120117
+					}
+				}
+			}
+		},
+		"cafe9b4f182aed6e": {
+			"parent": "cafeac61017409e2",
+			"name": "IdleGuardFrontGate",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe9425ddd288df"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe72a3c2646066"]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "cafe14f74af1c564"
+					}
+				]
+			}
+		},
+		"cafe6f4d9bce2bb4": {
+			"parent": "cafe106e312d54c2",
+			"name": "Refrisk",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 179.51867346914162
+						},
+						"position": {
+							"x": 84.9317855834961,
+							"y": -54.678688049316406,
+							"z": 54.91498947143555
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5.0,
+						"y": 2.9000000953674316,
+						"z": 3.5
+					}
+				}
+			}
+		},
+		"cafe106e312d54c2": {
+			"parent": "cafeac61017409e2",
+			"name": "SentryZone01",
+			"factory": "[modules:/zsentryzoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsentryzoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe72a3c2646066"]
+				},
+				"m_aEntranceZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe2f1683cc194d"]
+				},
+				"m_aReFriskZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe6f4d9bce2bb4"]
+				},
+				"m_aGreetingZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafefee4afe86fca"]
+				},
+				"m_aWarningZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe8c136a6972d7"]
+				},
+				"m_aWaypointActs": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5c59958076f3"]
+				},
+				"m_fLookAtRange": { "type": "float32", "value": 10 },
+				"m_aDisguisesAllowed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe352042be440d", "cafec102b9f5eab1"],
+					"postInit": true
+				},
+				"m_aDisguisesFriskExempt": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe62bb22b46163", "cafecc98cda597db"],
+					"postInit": true
+				},
+				"m_rRequiredItemKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe816594590a4c"
+				}
+			}
+		},
+		"cafe8c136a6972d7": {
+			"parent": "cafe106e312d54c2",
+			"name": "Warning",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 179.1215129133103
+						},
+						"position": {
+							"x": 84.89457702636719,
+							"y": -50.524662017822266,
+							"z": 54.98200225830078
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 4.199999809265137,
+						"y": 4.0,
+						"z": 3.67497992515564
+					}
+				}
+			}
+		},
+		"cafe5c59958076f3": {
+			"parent": "cafe9b4f182aed6e",
+			"name": "act_mr_guard_stand_armsside",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 26.79251673298384
+						},
+						"position": {
+							"x": 85.99190521240234,
+							"y": -53.85160827636719,
+							"z": 54.91498947143555
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe14f74af1c564",
+					"postInit": true
+				}
+			}
+		},
+		"cafe14f74af1c564": {
+			"parent": "cafe9b4f182aed6e",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe72a3c2646066"]
+				}
+			}
+		},
+		"cafe9425ddd288df": {
+			"parent": "cafe9b4f182aed6e",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe14f74af1c564"],
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe5c59958076f3"] } }
 		}
 	},
 	"propertyOverrides": [],

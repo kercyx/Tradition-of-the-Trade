@@ -356995,7 +356995,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00005209774826653302, "y": -0.021306149661540985, "z": 0.05853845924139023 }
 					}
 				},
@@ -357011,7 +357011,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.000034090619010385126, "y": -0.013911079615354538, "z": 0.03822071850299835 }
 					}
 				},
@@ -357027,7 +357027,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00001691587021923624, "y": -0.00685783801600337, "z": 0.018842149525880817 }
 					}
 				},
@@ -357043,7 +357043,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00007012394053163007, "y": -0.0287090502679348, "z": 0.07887770980596542 }
 					}
 				},
@@ -476264,6 +476264,601 @@
 				"DiffusePower": { "type": "float32", "value": 20 },
 				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
 			}
+		},
+		"cafef4a5e804f785": {
+			"parent": "feed959f8412942e",
+			"name": "Disguise Rules",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafebc8a78f31219": {
+			"parent": "cafe880bfb4d20be",
+			"name": "Dock Areas",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_aExitPoints": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe603763107e08"] },
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafea119ced0b6a5", "cafe2a4c84d5fa2f", "cafef225e196d098", "cafe9d4ddcccb402"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe880bfb4d20be": {
+			"parent": "cafef4a5e804f785",
+			"name": "Guest Suite Trespass Rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": { "type": "bool", "value": false },
+				"m_Zones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafebc8a78f31219"] },
+				"m_ExcludedFromDeepTrespassingProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [] },
+				"m_KeeperProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true },
+				"m_AllowedProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true }
+			}
+		},
+		"cafe2a4c84d5fa2f": {
+			"parent": "cafebc8a78f31219",
+			"name": "PortZoneMain",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 0 }, "position": { "x": 20, "y": 30.1, "z": 0 } }
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 200.86589813232425, "y": 102, "z": 42 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_LOW" }
+			}
+		},
+		"cafef225e196d098": {
+			"parent": "cafebc8a78f31219",
+			"name": "PortZoneParking",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 0 }, "position": { "x": 92, "y": 68, "z": -13 } }
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 90, "y": 26, "z": 20 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_LOW" }
+			}
+		},
+		"cafe9d4ddcccb402": {
+			"parent": "cafebc8a78f31219",
+			"name": "PortZoneParking2",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 90 }, "position": { "x": 117.6, "y": 2.57063, "z": -13 } }
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 48, "y": 10, "z": 10 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_LOW" }
+			}
+		},
+		"cafef416e3acaf8a": {
+			"parent": "cafef4a5e804f785",
+			"name": "Conference Lower Trespass Rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": { "type": "bool", "value": false },
+				"m_Zones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe41ba5227b590"] },
+				"m_ExcludedFromDeepTrespassingProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [] },
+				"m_KeeperProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true },
+				"m_AllowedProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true }
+			}
+		},
+		"cafe41ba5227b590": {
+			"parent": "cafef416e3acaf8a",
+			"name": "Ship Areas",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_aExitPoints": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe603763107e08"] },
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe806a71f45777"], "postInit": true }
+			}
+		},
+		"cafe806a71f45777": {
+			"parent": "cafe41ba5227b590",
+			"name": "Ship Lower",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 0 }, "position": { "x": 74, "y": -45, "z": -0.331109 } }
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 250, "y": 55, "z": 20 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_NORMAL" }
+			}
+		},
+		"cafe8c92117fa72f": {
+			"parent": "cafef4a5e804f785",
+			"name": "Pool Area Trespass Rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": { "type": "bool", "value": false },
+				"m_Zones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe88370939537a"] },
+				"m_ExcludedFromDeepTrespassingProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [] },
+				"m_KeeperProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true },
+				"m_AllowedProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true }
+			}
+		},
+		"cafe88370939537a": {
+			"parent": "cafe8c92117fa72f",
+			"name": "Ship Areas",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_aExitPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe590d13bf0817", "cafed82bc9ca02f8"]
+				},
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafed69fb6f94390"], "postInit": true }
+			}
+		},
+		"cafed69fb6f94390": {
+			"parent": "cafe88370939537a",
+			"name": "Ship Upper",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 0 }, "position": { "x": 74, "y": -45, "z": 30.331109 } }
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 250, "y": 55, "z": 43 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_NORMAL" }
+			}
+		},
+		"cafe603763107e08": {
+			"parent": "cafebc8a78f31219",
+			"name": "Escort out point Dock",
+			"factory": "008B662A16642728",
+			"blueprint": "003621696476C9AC",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -97.05663293604437 },
+						"position": { "x": 126.72691, "y": 35.305756, "z": -13.000004 }
+					}
+				}
+			}
+		},
+		"cafe395c20b1098f": {
+			"parent": "cafe41ba5227b590",
+			"name": "Escort out point Ship",
+			"factory": "008B662A16642728",
+			"blueprint": "003621696476C9AC",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -167.47051475018822 },
+						"position": { "x": 10.658729, "y": -12.658063, "z": -13 }
+					}
+				}
+			}
+		},
+		"cafed82bc9ca02f8": {
+			"parent": "cafe88370939537a",
+			"name": "Escort out point Ship Upper 2",
+			"factory": "008B662A16642728",
+			"blueprint": "003621696476C9AC",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 71.93749211229857 },
+						"position": { "x": 133.77234, "y": -63.933277, "z": -0.2613961 }
+					}
+				}
+			}
+		},
+		"cafe590d13bf0817": {
+			"parent": "cafe88370939537a",
+			"name": "Escort out point Ship Upper 1",
+			"factory": "008B662A16642728",
+			"blueprint": "003621696476C9AC",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 71.58036451564428 },
+						"position": { "x": 133.9549, "y": -26.314962, "z": -0.33388084 },
+						"scale": { "x": 1.0, "y": 1.0, "z": 1 }
+					}
+				}
+			}
+		},
+		"cafe64d9e6349ad3": {
+			"parent": "cafef4a5e804f785",
+			"name": "Atrium Store Trespass Rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": { "type": "bool", "value": false },
+				"m_Zones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe6b46e586a917"] },
+				"m_ExcludedFromDeepTrespassingProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [] },
+				"m_KeeperProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true },
+				"m_AllowedProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true }
+			}
+		},
+		"cafe6b46e586a917": {
+			"parent": "cafe64d9e6349ad3",
+			"name": "Security Areas",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_aExitPoints": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe603763107e08"] },
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe816440400d83"], "postInit": true }
+			}
+		},
+		"cafe816440400d83": {
+			"parent": "cafe6b46e586a917",
+			"name": "Office",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 72.2206, "y": 9.5156, "z": -6.80392 }
+					}
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 34, "y": 40, "z": 5 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_NORMAL" }
+			}
+		},
+		"cafe4f029364eec5": {
+			"parent": "cafe6b46e586a917",
+			"name": "Escort out point Security",
+			"factory": "008B662A16642728",
+			"blueprint": "003621696476C9AC",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -167.47051475018822 },
+						"position": { "x": 10.658729, "y": -12.658063, "z": -13 }
+					}
+				}
+			}
+		},
+		"cafe327efd129ce0": {
+			"parent": "cafef4a5e804f785",
+			"name": "Ghost Wing Trespass Rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": { "type": "bool", "value": false },
+				"m_Zones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafef231bf2583d1"] },
+				"m_ExcludedFromDeepTrespassingProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [] },
+				"m_KeeperProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true },
+				"m_AllowedProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true }
+			}
+		},
+		"cafef231bf2583d1": {
+			"parent": "cafe327efd129ce0",
+			"name": "Security Areas",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_aExitPoints": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe603763107e08"] },
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe4be1723944d2"], "postInit": true }
+			}
+		},
+		"cafe4be1723944d2": {
+			"parent": "cafef231bf2583d1",
+			"name": "Security",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 75.4297, "y": 24.9703, "z": -6.80392 }
+					}
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 10, "y": 11, "z": 5 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_HIGH" }
+			}
+		},
+		"cafee0dbd71c02d8": {
+			"parent": "cafef231bf2583d1",
+			"name": "Escort out point Security",
+			"factory": "008B662A16642728",
+			"blueprint": "003621696476C9AC",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -167.47051475018822 },
+						"position": { "x": 10.658729, "y": -12.658063, "z": -13 }
+					}
+				}
+			}
+		},
+		"cafe674a3238aed0": {
+			"parent": "cafef4a5e804f785",
+			"name": "Casino Back Area Trespass Rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": { "type": "bool", "value": false },
+				"m_Zones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe05299ded2bfe"] },
+				"m_ExcludedFromDeepTrespassingProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [] },
+				"m_KeeperProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true },
+				"m_AllowedProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true }
+			}
+		},
+		"cafe05299ded2bfe": {
+			"parent": "cafe674a3238aed0",
+			"name": "Casino Back Area",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_aExitPoints": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe90ca50e744de"] },
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafed6c159a1986d"], "postInit": true }
+			}
+		},
+		"cafed6c159a1986d": {
+			"parent": "cafe05299ded2bfe",
+			"name": "HutZoneMain",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 90 }, "position": { "x": 155, "y": 11.7, "z": -12.99 } }
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 8.3, "y": 12.7, "z": 5 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_NORMAL" }
+			}
+		},
+		"cafe90ca50e744de": {
+			"parent": "cafe05299ded2bfe",
+			"name": "Escort out point Hut",
+			"factory": "008B662A16642728",
+			"blueprint": "003621696476C9AC",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -97.05663293604437 },
+						"position": { "x": 149.58, "y": 22.4793, "z": -13 }
+					}
+				}
+			}
+		},
+		"cafea119ced0b6a5": {
+			"parent": "cafebc8a78f31219",
+			"name": "PortZoneSniperCrane",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 0 }, "position": { "x": 49.3, "y": 102, "z": 0 } }
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 58, "y": 45, "z": 50 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_LOW" }
+			}
+		},
+		"cafe25c5013d869d": {
+			"parent": "cafef4a5e804f785",
+			"name": "Conference Upper Trespass Rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": { "type": "bool", "value": true },
+				"m_Zones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafed56df6ee399e"] },
+				"m_ExcludedFromDeepTrespassingProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [] },
+				"m_KeeperProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true },
+				"m_AllowedProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true }
+			}
+		},
+		"cafed56df6ee399e": {
+			"parent": "cafe25c5013d869d",
+			"name": "Hut Area",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_aExitPoints": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe3dfa7c84a22b"] },
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe2bc073a66a81"], "postInit": true }
+			}
+		},
+		"cafe2bc073a66a81": {
+			"parent": "cafed56df6ee399e",
+			"name": "HutZoneMain",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 179.86294834830366 },
+						"position": { "x": -24.548429489135746, "y": -6.1, "z": -12 }
+					}
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 11, "y": 5.4, "z": 5 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_HIGH" }
+			}
+		},
+		"cafe3dfa7c84a22b": {
+			"parent": "cafed56df6ee399e",
+			"name": "Escort out point Hut",
+			"factory": "008B662A16642728",
+			"blueprint": "003621696476C9AC",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -97.05663293604437 },
+						"position": { "x": -21.6461, "y": 2.07517, "z": -13 }
+					}
+				}
+			}
+		},
+		"cafe59803b2ac9c1": {
+			"parent": "cafef4a5e804f785",
+			"name": "Dentist Trespass Rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": { "type": "bool", "value": true },
+				"m_Zones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe6a76af4036c2"] },
+				"m_ExcludedFromDeepTrespassingProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [] },
+				"m_KeeperProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true },
+				"m_AllowedProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true }
+			}
+		},
+		"cafe6a76af4036c2": {
+			"parent": "cafe59803b2ac9c1",
+			"name": "Dentist Area",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_aExitPoints": { "type": "TArray<SEntityTemplateReference>", "value": [] },
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafefc05893578ca"], "postInit": true }
+			}
+		},
+		"cafefc05893578ca": {
+			"parent": "cafe6a76af4036c2",
+			"name": "Dentist",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 180 },
+						"position": { "x": 132.25, "y": -35.5782, "z": 33.4 }
+					}
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 5, "y": 5, "z": 4 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_HIGH" }
+			}
+		},
+		"cafe0f8921577134": {
+			"parent": "cafef4a5e804f785",
+			"name": "Professions",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe0c8afc878d5e": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok_Civilian_HotelGuest",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian_hotelguest.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian_hotelguest.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true } }
+		},
+		"cafeece1c33b1342": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok_Civilian",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_civilian.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true } }
+		},
+		"cafec3c0107ac165": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [] } }
+		},
+		"cafe3962684920a7": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok_Guard_HotelSecurity",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [] } }
+		},
+		"cafe89b5478153d7": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok_Guard",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [] } }
+		},
+		"cafed0bd05a4f995": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok_Worker_DockWorker",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_dockworker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_dockworker.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true } }
+		},
+		"cafe98e190255779": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok_Worker",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [] } }
+		},
+		"cafe9d1efeaa837d": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok_Worker_HotelStaff",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_hotelstaff.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_hotelstaff.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true } }
+		},
+		"cafe7ae5311892ca": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok_Worker_KitchenStaff",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_kitchenstaff.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_kitchenstaff.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true } }
+		},
+		"cafecf0d2c4deaac": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok_Worker_RestaurantWaiter",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_restaurantwaiter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_restaurantwaiter.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [] } }
+		},
+		"cafefec1ff2127d7": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok_Guard_CrossBodyGuard",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_crossbodyguard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_crossbodyguard.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [] } }
+		},
+		"cafed3ee47f01a84": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok_Guard_MorganBodyGuard FUCHS GUARD",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_morganbodyguard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_morganbodyguard.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [] } }
+		},
+		"cafe647c2c146177": {
+			"parent": "cafe0f8921577134",
+			"name": "prof_agent47",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entityblueprint"
+		},
+		"cafe896b696bc0b2": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Sapienza_Worker_MansionStaff",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_sapienza_worker_mansionstaff.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_sapienza_worker_mansionstaff.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true } }
 		}
 	},
 	"propertyOverrides": [

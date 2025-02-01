@@ -46925,6 +46925,229 @@
 					"postInit": true
 				}
 			}
+		},
+		"cafef8a71a624200": {
+			"parent": "fffffffffffffffe",
+			"name": "Sound",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe684e7255f46b": {
+			"parent": "cafef8a71a624200",
+			"name": "AG_Outside_Rain",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 90 },
+						"position": { "x": 30.409592, "y": -38.987152, "z": 46.919556 }
+					}
+				},
+				"Music_AmbientBiome": { "type": "int32", "value": 0 },
+				"m_sAuxBusName": { "type": "ZString", "value": "FX_ConvReverb_Urban_CityStreet_Large" },
+				"m_pMainEvent": { "type": "ZRuntimeResourceID", "value": { "resource": "0054B24545816F08", "flag": "5F" } },
+				"m_bIsInside": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
+			},
+			"subsets": { "AudioVolumetricGeom": ["fffffffffffffffe"] }
+		},
+		"cafe03b2d8a5ed83": {
+			"parent": "cafe684e7255f46b",
+			"name": "SoundOcclusionGroup",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 0 }, "position": { "x": 0, "y": 0, "z": 0 } }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe684e7255f46b", "postInit": true }
+			}
+		},
+		"cafe3558a6fef223": {
+			"parent": "cafe684e7255f46b",
+			"name": "POS",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe1ceb8875d195": {
+			"parent": "cafe684e7255f46b",
+			"name": "Ref",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafee1d37d104c8e": {
+			"parent": "cafe03b2d8a5ed83",
+			"name": "Back Roof",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.055952911904113965 },
+						"position": { "x": -1.5347824096679688, "y": 129.05848693847656, "z": 33.792884826660156 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 292.6000061035156, "y": 67.4000015258789, "z": 46.5 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe03b2d8a5ed83", "postInit": true }
+			}
+		},
+		"cafe079ed5792504": {
+			"parent": "cafe03b2d8a5ed83",
+			"name": "Front Entrance Doorway",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 180 },
+						"position": { "x": 0.285, "y": 37.11, "z": 2.7930336 }
+					}
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 25.0, "y": 8.600000381469727, "z": 60.0 } },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe03b2d8a5ed83", "postInit": true }
+			}
+		},
+		"cafe6cf201f74a40": {
+			"parent": "cafe03b2d8a5ed83",
+			"name": "Central Rooftop",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": { "x": 0.202, "y": 65.656, "z": 26.098946 }
+					}
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 25, "y": 60, "z": 30 } },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe03b2d8a5ed83", "postInit": true }
+			}
+		},
+		"cafed762307fc8e7": {
+			"parent": "cafe03b2d8a5ed83",
+			"name": "Right Outdoors",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 90 }, "position": { "x": 101.149, "y": 25.974, "z": 18 } }
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 260, "y": 100, "z": 60 } },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe03b2d8a5ed83", "postInit": true }
+			}
+		},
+		"cafec9c7d17c93e0": {
+			"parent": "cafe03b2d8a5ed83",
+			"name": "Back Loading Bay",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.9999965849052 },
+						"position": { "x": 41.00051498413086, "y": 108.26953887939452, "z": 5.252876281738281 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 26.100000381469727, "y": 29.100000381469727, "z": 30.0 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe03b2d8a5ed83", "postInit": true }
+			}
+		},
+		"cafeb4639c57ce4b": {
+			"parent": "cafe03b2d8a5ed83",
+			"name": "Front Outdoors",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 0 }, "position": { "x": -1.545, "y": -16.944, "z": 18 } }
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 260, "y": 100, "z": 60 } },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe03b2d8a5ed83", "postInit": true }
+			}
+		},
+		"cafe231f4ab41cd9": {
+			"parent": "cafe03b2d8a5ed83",
+			"name": "Back Street",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -0.055952911904113965 },
+						"position": { "x": -1.5397682189941406, "y": 154.71949768066406, "z": 18 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 292.6000061035156, "y": 67.4000015258789, "z": 46.5 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe03b2d8a5ed83", "postInit": true }
+			}
+		},
+		"cafe268f415ba0e7": {
+			"parent": "cafe03b2d8a5ed83",
+			"name": "Left Outdoors",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 90 }, "position": { "x": -98.791, "y": 19.388, "z": 18 } }
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 260, "y": 100, "z": 60 } },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe03b2d8a5ed83", "postInit": true }
+			}
+		},
+		"cafea3be6851607f": {
+			"parent": "cafe03b2d8a5ed83",
+			"name": "Back Car Park",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.9999965849052 },
+						"position": { "x": -40.73032760620117, "y": 108.2801513671875, "z": 5.252876281738281 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 25.100000381469727, "y": 28.600000381469727, "z": 30.0 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe03b2d8a5ed83", "postInit": true }
+			}
+		},
+		"cafed287021a59ca": {
+			"parent": "cafef8a71a624200",
+			"name": "PARIS SOUND BANK",
+			"factory": "[modules:/zsoundbankentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsoundbankentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pBankResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/soundbanks/levelspecific/paris.wwisesoundbank].pc_wwisebank",
+						"flag": "5F"
+					}
+				}
+			}
 		}
 	},
 	"propertyOverrides": [

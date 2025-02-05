@@ -63,6 +63,11 @@
 					"type": "SEntityTemplateReference",
 					"value": null
 				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "466529f7d2926296",
+					"postInit": true
+				},
 				"Enabled": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
@@ -88,21 +93,6 @@
 				"m_bValue": {
 					"type": "bool",
 					"value": false
-				}
-			}
-		},
-		"b0c307d89ff24fe2": {
-			"parent": "4e1b86f02fc2a237",
-			"name": "Active Camera Track",
-			"factory": "[modules:/zrenderdestinationtrack.class].pc_entitytype",
-			"blueprint": "[modules:/zrenderdestinationtrack.class].pc_entityblueprint",
-			"properties": {
-				"m_aItems": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"bd85ae6a30a448e8"
-					],
-					"postInit": true
 				}
 			}
 		},
@@ -347,6 +337,64 @@
 				}
 			}
 		},
+		"8dc6cb92892eb3fb": {
+			"parent": "7626d6889b53b904",
+			"name": "AccessoryItem_Cushion_A_Left",
+			"factory": "[assembly:/_pro/items/templates/accessories/pillows_a.template?/accessoryitem_cushion_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/items/templates/accessories/pillows_a.template?/accessoryitem_cushion_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -29.88560852321695,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 0.7987520098686218,
+							"y": -1.1899399757385254,
+							"z": 0.6756590008735657
+						},
+						"scale": {
+							"x": 1.0000001080346168,
+							"y": 1,
+							"z": 1.0000001080346168
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "95d69922c44004a9",
+					"postInit": true
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					}
+				},
+				"m_bVisibleOnStartup": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"7626d6889b53b904"
+				]
+			}
+		},
 		"1cfdf804584d56b6": {
 			"parent": "7626d6889b53b904",
 			"name": "MultiParentSpatial_47Pos",
@@ -374,6 +422,11 @@
 						"95d69922c44004a9",
 						"b10324c59f2974ce"
 					],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "466529f7d2926296",
 					"postInit": true
 				}
 			}
@@ -460,12 +513,28 @@
 				}
 			},
 			"events": {
+				"Event_Track_StartChoking": {
+					"WrinkleFXActivate": [
+						"1f574795b9a43a1e"
+					],
+					"ActivateDustFX": [
+						"1f574795b9a43a1e"
+					]
+				},
+				"Event_Track_QuitChoking": {
+					"WrinkleFXDeactivate": [
+						"1f574795b9a43a1e"
+					]
+				},
 				"OnStart": {
 					"Start": [
 						"cef00e634d7c105e"
 					],
 					"ContextKillStart": [
 						"9d81d24b719a45a2"
+					],
+					"AttachRightHand": [
+						"3540a019bf7b4f7a"
 					]
 				},
 				"Stopped": {
@@ -489,11 +558,19 @@
 				"OnAbort": {
 					"Abort": [
 						"cef00e634d7c105e"
+					],
+					"Drop": [
+						"3540a019bf7b4f7a"
 					]
 				},
 				"Death_Fired": {
 					"In": [
 						"ba48add27d8df135"
+					]
+				},
+				"Event_Track_Pillow_Detach_Fired": {
+					"Drop": [
+						"3540a019bf7b4f7a"
 					]
 				}
 			},
@@ -588,8 +665,7 @@
 					"value": [
 						"a9886a1ff3fef281",
 						"6220fd3725793eb2",
-						"03eb1d2716d42456",
-						"b0c307d89ff24fe2"
+						"03eb1d2716d42456"
 					],
 					"postInit": true
 				},
@@ -601,8 +677,27 @@
 			},
 			"events": {
 				"OnAbort": {
+					"ResetToDetachPoint": [
+						"48bc0094bc320627"
+					],
+					"Detach": [
+						"48bc0094bc320627"
+					],
 					"Abort": [
 						"4d50f497dc96a43e"
+					]
+				},
+				"Event_Track_StartChoking": {
+					"WrinkleFXActivate": [
+						"8dc6cb92892eb3fb"
+					],
+					"ActivateDustFX": [
+						"8dc6cb92892eb3fb"
+					]
+				},
+				"Event_Track_QuitChoking": {
+					"WrinkleFXDeactivate": [
+						"8dc6cb92892eb3fb"
 					]
 				},
 				"OnStart": {
@@ -611,6 +706,9 @@
 					],
 					"ContextKillStart": [
 						"9d81d24b719a45a2"
+					],
+					"AttachRightHand": [
+						"48bc0094bc320627"
 					]
 				},
 				"Stopped": {
@@ -634,6 +732,11 @@
 				"Death_Fired": {
 					"In": [
 						"5c0297a47382e43f"
+					]
+				},
+				"Event_Track_Pillow_Detach_Fired": {
+					"Drop": [
+						"48bc0094bc320627"
 					]
 				}
 			},
@@ -841,6 +944,80 @@
 				}
 			}
 		},
+		"3540a019bf7b4f7a": {
+			"parent": "7626d6889b53b904",
+			"name": "HeroAccessoryItemAction_Right",
+			"factory": "[modules:/zheroaccessoryitemaction.class].pc_entitytype",
+			"blueprint": "[modules:/zheroaccessoryitemaction.class].pc_entityblueprint",
+			"properties": {
+				"m_rAccessoryItem": {
+					"type": "SEntityTemplateReference",
+					"value": "1f574795b9a43a1e",
+					"postInit": true
+				},
+				"m_pDetachPoint": {
+					"type": "SEntityTemplateReference",
+					"value": "3d2f39bb3fc49a25",
+					"postInit": true
+				}
+			}
+		},
+		"b343695a67e582f7": {
+			"parent": "7626d6889b53b904",
+			"name": "DetachPoint_Pillow",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						},
+						"position": {
+							"x": -1.2897690534591675,
+							"y": -0.912722110748291,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "64af9094afdda90b",
+					"postInit": true
+				}
+			}
+		},
+		"3d2f39bb3fc49a25": {
+			"parent": "7626d6889b53b904",
+			"name": "DetachPoint_Pillow_Right",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						},
+						"position": {
+							"x": 1.40201997756958,
+							"y": 0.391728013753891,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "7626d6889b53b904",
+					"postInit": true
+				}
+			}
+		},
 		"a9886a1ff3fef281": {
 			"parent": "4e1b86f02fc2a237",
 			"name": "EntityTrack_ Agent47_Default",
@@ -918,6 +1095,11 @@
 						}
 					],
 					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "466529f7d2926296",
+					"postInit": true
 				}
 			}
 		},
@@ -978,6 +1160,11 @@
 				"SleepAct": {
 					"type": "SEntityTemplateReference",
 					"value": null
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "466529f7d2926296",
+					"postInit": true
 				}
 			},
 			"events": {
@@ -1463,6 +1650,27 @@
 						"95d69922c44004a9",
 						"b10324c59f2974ce"
 					]
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "466529f7d2926296",
+					"postInit": true
+				}
+			}
+		},
+		"48bc0094bc320627": {
+			"parent": "7626d6889b53b904",
+			"name": "HeroAccessoryItemAction_Left",
+			"factory": "[modules:/zheroaccessoryitemaction.class].pc_entitytype",
+			"blueprint": "[modules:/zheroaccessoryitemaction.class].pc_entityblueprint",
+			"properties": {
+				"m_rAccessoryItem": {
+					"type": "SEntityTemplateReference",
+					"value": "8dc6cb92892eb3fb"
+				},
+				"m_pDetachPoint": {
+					"type": "SEntityTemplateReference",
+					"value": "b343695a67e582f7"
 				}
 			}
 		},
@@ -1536,12 +1744,6 @@
 					"postInit": true
 				}
 			}
-		},
-		"7c122037b0f50f72": {
-			"parent": "7626d6889b53b904",
-			"name": "HeroCameraStandIn",
-			"factory": "[modules:/zherocamerastandin.class].pc_entitytype",
-			"blueprint": "[modules:/zherocamerastandin.class].pc_entityblueprint"
 		},
 		"df60888bb85c8137": {
 			"parent": "7626d6889b53b904",
@@ -1682,6 +1884,74 @@
 				"m_entityGroup": {
 					"type": "SEntityTemplateReference",
 					"value": "5ad8e5a03c78f026",
+					"postInit": true
+				}
+			}
+		},
+		"c8db6bbdc87d957e": {
+			"parent": "466529f7d2926296",
+			"name": "DarkLight",
+			"factory": "[modules:/zdarklightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdarklightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -0.2926063537597656,
+							"y": -0.5887966752052307,
+							"z": 0.1730194091796875
+						}
+					}
+				},
+				"m_eLightType": {
+					"type": "ILightEntity.ELightType",
+					"value": "LT_ENVIRONMENT"
+				},
+				"m_fDiffusePower": {
+					"type": "float32",
+					"value": 0.800000011920929
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5.224430084228516,
+						"y": 5.007410049438477,
+						"z": 1.075279951095581
+					}
+				},
+				"m_vBoxFadeNeg": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.3435300588607788,
+						"y": 1.1809300184249878,
+						"z": 0
+					}
+				},
+				"m_vBoxFadePos": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.5840100049972534,
+						"y": 1.101430058479309,
+						"z": 0.5142080187797546
+					}
+				},
+				"m_bEnableLightFade": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "466529f7d2926296",
 					"postInit": true
 				}
 			}
@@ -1967,30 +2237,6 @@
 				}
 			}
 		},
-		"bd85ae6a30a448e8": {
-			"parent": "b0c307d89ff24fe2",
-			"name": "ActiveCameraItem",
-			"factory": "[modules:/zsingleactivecamerasource.class].pc_entitytype",
-			"blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
-			"properties": {
-				"m_startTime": {
-					"type": "ZGameTime",
-					"value": {
-						"m_nTicks": 0
-					}
-				},
-				"m_duration": {
-					"type": "ZGameTime",
-					"value": {
-						"m_nTicks": 12582910
-					}
-				},
-				"m_pCamera": {
-					"type": "SEntityTemplateReference",
-					"value": "7c122037b0f50f72"
-				}
-			}
-		},
 		"905b6e0188499a1d": {
 			"parent": "e3cc860a641d805b",
 			"name": "BoneResourceItem",
@@ -2196,6 +2442,64 @@
 				}
 			}
 		},
+		"1f574795b9a43a1e": {
+			"parent": "7626d6889b53b904",
+			"name": "AccessoryItem_Cushion_A_Right",
+			"factory": "[assembly:/_pro/items/templates/accessories/pillows_a.template?/accessoryitem_cushion_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/items/templates/accessories/pillows_a.template?/accessoryitem_cushion_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -29.88560852321695,
+							"y": 0,
+							"z": -90
+						},
+						"position": {
+							"x": -0.7990000247955322,
+							"y": -1.1901359558105469,
+							"z": 0.6696379780769348
+						},
+						"scale": {
+							"x": 1.0000001080346168,
+							"y": 1,
+							"z": 1.0000001080346168
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bVisibleOnStartup": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "b10324c59f2974ce",
+					"postInit": true
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					}
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"7626d6889b53b904"
+				]
+			}
+		},
 		"811dc61c7fce481d": {
 			"parent": "7626d6889b53b904",
 			"name": "SetPieceHelpers_Activator_NoTool",
@@ -2274,7 +2578,7 @@
 				"m_rPromptTextResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_drown.sweetline].pc_sweetline",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_smother.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -2309,7 +2613,7 @@
 				"m_aUIHighlightGeom": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-
+						"8dc6cb92892eb3fb"
 					]
 				},
 				"m_rContextObjectSpatial": {
@@ -2800,6 +3104,65 @@
 				}
 			}
 		},
+		"466529f7d2926296": {
+			"parent": "7626d6889b53b904",
+			"name": "bed_penthouse_gestroom_a_NoBlanket",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_gestroom_a.wl2?/bed_penthouse_gestroom_b_noblanket.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_gestroom_a.wl2?/bed_penthouse_gestroom_b_noblanket.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entityblueprint",
+			"properties": {
+				"942491253": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/environment/materials/props/furniture/bed_penthouse_gestroom_b.mi].pc_mi",
+						"flag": "5F"
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0,
+							"y": 0.000003337860107421875,
+							"z": 0.00390625
+						}
+					}
+				},
+				"DarkLightVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "7626d6889b53b904",
+					"postInit": true
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"propertyAliases": {
+				"DarkLightVisible": [
+					{
+						"originalProperty": "m_bVisible",
+						"originalEntity": "c8db6bbdc87d957e"
+					}
+				]
+			}
+		},
 		"7626d6889b53b904": {
 			"parent": null,
 			"name": "Setpiece_NewZea_BedSmotherKill",
@@ -2824,7 +3187,10 @@
 			},
 			"propertyAliases": {
 				"DarkLightVisible": [
-
+					{
+						"originalProperty": "DarkLightVisible",
+						"originalEntity": "466529f7d2926296"
+					}
 				],
 				"SleepActLeftSide": [
 					{

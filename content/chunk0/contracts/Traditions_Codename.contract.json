@@ -1,0 +1,127 @@
+{
+	"Data": {
+		"EnableSaving": true,
+		"Objectives": [
+			{
+				"Id": "cd1a896d-6371-4df1-a61b-b341cd822753",
+				"IsHidden": false,
+				"Primary": true,
+				"SuccessEvent": {
+					"EventName": "Kill",
+					"EventValues": {
+						"RepositoryId": "7a43073b-f3cc-42d6-92b7-ad6e1a46ccea"
+					}
+				}
+			},
+			{
+				"Id": "ac2bd6ba-421a-4f29-9338-c6e7fe769ab5",
+				"IsHidden": false,
+				"Primary": true,
+				"SuccessEvent": {
+					"EventName": "Kill",
+					"EventValues": {
+						"RepositoryId": "4678f98b-8bb9-483c-882d-338349a94123"
+					}
+				}
+			},
+			{
+				"Id": "0c5eb0aa-6b87-4006-a80a-074612c9e782",
+				"Type": "statemachine",
+				"Category": "primary",
+				"Image": "images/unlockables/item_perspective_d299f56d-120a-4395-adb7-98310ee725d4_0.jpg",
+				"BriefingName": "$loc UI_CONTRACT_HELLEBORE_RETRIEVE_SNIPER_NAME",
+				"BriefingText": "$loc UI_TRADITIONS_BOMB_TITLE",
+				"IsHidden": false,
+				"LongBriefingText": "$loc UI_TRADITIONS_BOMB_DESC",
+				"ObjectiveType": "custom",
+				"ForceShowOnLoadingScreen": true,
+				"HUDTemplate": {
+					"display": "$loc UI_TRADITIONS_BOMB_TITLE",
+					"iconType": 17
+				},
+				"Scope": "hit",
+				"Definition": {
+					"Context": {
+						"Targets": []
+					},
+					"States": {
+						"Start": {
+							"ItemPickedUp": {
+								"Condition": {
+									"$eq": ["$Value.RepositoryId", "d299f56d-120a-4395-adb7-98310ee725d4"]
+								},
+								"Transition": "Success"
+							},
+							"ItemDropped": {
+								"Condition": {
+									"$eq": ["$Value.RepositoryId", "d299f56d-120a-4395-adb7-98310ee725d4"]
+								},
+								"Transition": "Start"
+							}
+						},
+						"Success": {
+							"ItemDropped": {
+								"Condition": {
+									"$eq": ["$Value.RepositoryId", "d299f56d-120a-4395-adb7-98310ee725d4"]
+								},
+								"Transition": "Start"
+							},
+							"ItemThrown": {
+								"Condition": {
+									"$eq": ["$Value.RepositoryId", "d299f56d-120a-4395-adb7-98310ee725d4"]
+								},
+								"Transition": "Start"
+							}
+						}
+					}
+				}
+			}
+		],
+		"Bricks": [
+			"assembly:/_pro/scenes/missions/bangkok/traditions.brick",
+			"assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick",
+			"assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick"
+		],
+		"GameDifficulties": [
+			{
+				"Difficulty": "easy",
+				"Bricks": []
+			},
+			{
+				"Difficulty": "normal",
+				"Bricks": []
+			},
+			{
+				"Difficulty": "hard",
+				"Bricks": []
+			}
+		],
+		"GameChangers": [],
+		"Stashpoints": [],
+		"Entrances": []
+	},
+	"Metadata": {
+		"CodeName_Hint": "Zika",
+		"CreationTimestamp": "2012-12-12T12:12:12.743Z",
+		"CreatorUserId": "00000000-0000-0000-0000-000000000000",
+		"Description": "UI_TRADITION_BRIEFING",
+		"Id": "8ca492f0-f5c0-4d8f-8f3d-414604464428",
+		"IsPublished": true,
+		"LastUpdate": "2015-03-10T12:00:00.441Z",
+		"Location": "LOCATION_BUDAPEST",
+		"Release": "1.13.x",
+		"ScenePath": "assembly:/_pro/scenes/missions/bangkok/scene_traditions_contracts.entity",
+		"TileImage": "images/traditions/traditions_tile_day.jpg",
+		"Title": "UI_LOCATION_BUDAPEST__DAY_TITLE",
+		"Type": "mission",
+		"Drops": [],
+		"Entitlements": []
+	},
+	"UserData": {},
+	"SMF": {
+		"destinations": {
+			"addToDestinations": true,
+			"narrativeContext": "Mission"
+		}
+	}
+}

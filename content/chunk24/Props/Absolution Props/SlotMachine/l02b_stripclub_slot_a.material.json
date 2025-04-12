@@ -3,8 +3,8 @@
 	"MATI": "[assembly:/modded/materials/slotmachine/l02b_stripclub_slot_a.mi].pc_mi",
 	"MATT": "[assembly:/modded/materials/slotmachine/l02b_stripclub_slot_a.mi].pc_entitytype",
 	"MATB": "[assembly:/modded/materials/slotmachine/l02b_stripclub_slot_a.mi].pc_entityblueprint",
-	"MATE": "[[assembly:/_pro/environment/materialclasses/basicmaterial.materialclass].fx](dx11).pc_mate",
-	"ERES": "[assembly:/_pro/effects/templates/materialdescriptors/fx_md_env_stone_concrete.template?/fx_md_env_stone_concrete.entitytemplate].pc_entityresource",
+	"MATE": "[[assembly:/_pro/environment/materialclasses/basicmaterial_emissive_anisotropic.materialclass].fx](dx11).pc_mate",
+	"ERES": "[assembly:/_pro/effects/templates/materialdescriptors/fx_md_env_wood.template?/fx_md_env_wood.entitytemplate].pc_entityresource",
 	"TYPE": "Standard",
 	"Material": {
 		"Instance": [
@@ -17,6 +17,8 @@
 							{
 								"Name": "RenderState",
 								"Enabled": 1,
+								"Blend Mode": "OPAQUE",
+								"Opacity": 1,
 								"Blend Enabled": 0,
 								"Decal Blend Diffuse": 0,
 								"Decal Blend Normal": 0,
@@ -28,11 +30,11 @@
 								"Fog Enabled": 1,
 								"Culling Mode": "DontCare",
 								"Z Bias": 0,
-								"Z Offset": 0.0,
-								"Subsurface Red": 0.0,
-								"Subsurface Green": 0.0,
-								"Subsurface Blue": 0.0,
-								"Subsurface Value": 0.0
+								"Z Offset": 0,
+								"Subsurface Red": 0,
+								"Subsurface Green": 0,
+								"Subsurface Blue": 0,
+								"Subsurface Value": 0
 							}
 						],
 						"Texture": [
@@ -55,7 +57,7 @@
 							{
 								"Name": "mapTexture2D_03",
 								"Enabled": 1,
-								"Texture Id": "",
+								"Texture Id": "[assembly:/modded/textures/slotmachine/l02b_stripclub_slot_a.texture?/specular.tex](ascolormap).pc_tex",
 								"Tiling U": "",
 								"Tiling V": "",
 								"Type": "AsColorMap"
@@ -63,7 +65,7 @@
 							{
 								"Name": "mapTexture2D_04",
 								"Enabled": 1,
-								"Texture Id": "[assembly:/_pro/environment/textures/constants/color_black.texture?/diffuse_a.tex](ascolormap).pc_tex",
+								"Texture Id": "[assembly:/modded/textures/slotmachine/l02b_stripclub_slot_a.texture?/emissive.tex](ascolormap).pc_tex",
 								"Tiling U": "",
 								"Tiling V": "",
 								"Type": "AsColorMap"
@@ -73,69 +75,49 @@
 							{
 								"Name": "gm_mTransform2D_01",
 								"Enabled": 1,
-								"Value": [1.0, -0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
-							},
-							{
-								"Name": "ConstantVector1D_01_Value",
-								"Enabled": 1,
-								"Value": 300.0
-							},
-							{
-								"Name": "ShaderLOD_Distance",
-								"Enabled": 1,
-								"Value": 40.0
-							},
-							{
-								"Name": "ShaderLOD_FadeLength",
-								"Enabled": 1,
-								"Value": 5.0
+								"Value": [1, 0, 0, 0, 0, 1, 0, 0]
 							},
 							{
 								"Name": "ConstantVector1D_06_Value",
 								"Enabled": 1,
-								"Value": 1.0
+								"Value": 1
 							},
 							{
-								"Name": "Specular_Multiplier_Value",
+								"Name": "ConstantVector1D_01_Value",
 								"Enabled": 1,
-								"Value": 0.0
+								"Value": 0.5
 							},
 							{
 								"Name": "ConstantVector1D_04_Value",
 								"Enabled": 1,
-								"Value": 0.0
+								"Value": 0
 							},
 							{
 								"Name": "ConstantVector1D_05_Value",
 								"Enabled": 1,
-								"Value": 1.0
+								"Value": 1
 							},
 							{
-								"Name": "ShaderLOD_Gloss",
+								"Name": "Specular_Multiplier_Value",
 								"Enabled": 1,
-								"Value": 0.0
+								"Value": 1
 							},
 							{
 								"Name": "ConstantVector1D_07_Value",
 								"Enabled": 1,
-								"Value": 0.0
+								"Value": 40
 							}
 						],
 						"Color": [
 							{
 								"Name": "ConstantColorRGB_02_Value",
 								"Enabled": 1,
-								"Value": [1.0, 1.0, 1.0]
-							},
-							{
-								"Name": "ShaderLOD_Speccolor",
-								"Enabled": 1,
-								"Value": [0.21960780024528503, 0.21960780024528503, 0.21960780024528503]
+								"Value": [1, 1, 1]
 							},
 							{
 								"Name": "ConstantColorRGB_01_Value",
 								"Enabled": 1,
-								"Value": [1.0, 1.0, 1.0]
+								"Value": [1, 1, 1]
 							}
 						]
 					}
@@ -147,23 +129,19 @@
 		"Texture": {
 			"Texture2D_01": "[assembly:/modded/textures/slotmachine/l02b_stripclub_slot_a.texture?/diffuse.tex](ascolormap).pc_tex",
 			"Texture2DNormal_01": "[assembly:/modded/textures/slotmachine/l02b_stripclub_slot_a.texture?/normal.tex](asnormalmap).pc_tex",
-			"Texture2D_03": "",
-			"Texture2D_04": "[assembly:/_pro/environment/textures/constants/color_black.texture?/diffuse_a.tex](ascolormap).pc_tex"
+			"Texture2D_03": "[assembly:/modded/textures/slotmachine/l02b_stripclub_slot_a.texture?/specular.tex](ascolormap).pc_tex",
+			"Texture2D_04": "[assembly:/modded/textures/slotmachine/l02b_stripclub_slot_a.texture?/emissive.tex](ascolormap).pc_tex"
 		},
-		"ConstantVector1D_01_Value": 0.5,
-		"ShaderLOD_Distance": 40.0,
-		"ShaderLOD_FadeLength": 5.0,
-		"ConstantVector1D_06_Value": 1.0,
-		"Specular_Multiplier_Value": 0.0,
-		"ConstantVector1D_04_Value": 0.0,
-		"ConstantVector1D_05_Value": 1.0,
-		"ShaderLOD_Gloss": 0.0,
-		"ConstantVector1D_07_Value": 0.0,
 		"Color": {
-			"ConstantColorRGB_02_Value": [1.0, 1.0, 1.0],
-			"ShaderLOD_Speccolor": [0.21960780024528503, 0.21960780024528503, 0.21960780024528503],
-			"ConstantColorRGB_01_Value": [1.0, 1.0, 1.0]
-		}
+			"ConstantColorRGB_02_Value": [1, 1, 1],
+			"ConstantColorRGB_01_Value": [1, 1, 1]
+		},
+		"ConstantVector1D_06_Value": 1,
+		"ConstantVector1D_01_Value": 0.5,
+		"ConstantVector1D_04_Value": 0,
+		"ConstantVector1D_05_Value": 1,
+		"Specular_Multiplier_Value": 1,
+		"ConstantVector1D_07_Value": 40
 	},
 	"Flags": {
 		"Class": {
@@ -184,16 +162,17 @@
 			"USES_SIMPLE_SHADER": true,
 			"DISABLE_INSTANCING": false,
 			"LM_HAIR": false,
-			"UNKNOWN_1": false,
-			"UNKNOWN_2": false,
+			"SAMPLE_LIGHTING": false,
+			"HORIZONMAPPING": false,
 			"UNKNOWN_3": false,
 			"UNKNOWN_4": false,
 			"UNKNOWN_5": false
 		},
 		"Instance": {
-			"OPAQUE_EMISSIVE": false,
+			"OPAQUE_EMISSIVE": true,
 			"TRANS_EMISSIVE": false,
 			"TRANSADD_EMISSIVE": false,
+			"TRANSALL": false,
 			"OPAQUE_LIT": true,
 			"TRANS_LIT": false,
 			"DECAL": false,
@@ -204,7 +183,11 @@
 			"DISABLE_SHADER_LOD": true,
 			"DISCARD": false,
 			"DECAL_EMISSIVE": false,
-			"WATER_CLIPPING": false
+			"DECAL_ALL": false,
+			"WATER_CLIPPING": false,
+			"SAMPLE_LIGHTING": false,
+			"EXCLUDE_GLOBAL_SHADOWS": false,
+			"ALL": false
 		}
 	}
 }

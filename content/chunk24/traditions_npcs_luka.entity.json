@@ -658,7 +658,7 @@
 			"properties": { "m_bValue": { "type": "bool", "value": true } }
 		},
 		"cafea65ce100c2c6": {
-			"parent": "cafe0b5c61686636",
+			"parent": "cafe7dbd52e77d5d",
 			"name": "CHAR_Wet_Civilian_Streets_F_01",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
@@ -738,11 +738,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.231964
+						},
 						"position": {
-							"x": -21.153160095214844,
-							"y": 126.17569732666016,
-							"z": 101.01110076904295
+							"x": 31.301435,
+							"y": 39.505634,
+							"z": 49.695316
 						}
 					}
 				},
@@ -774,11 +778,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 137.05086
+						},
 						"position": {
-							"x": -11.35155963897705,
-							"y": 68.43673706054688,
-							"z": 101.00420379638672
+							"x": 59.663704,
+							"y": -28.22175,
+							"z": 49.68779
 						}
 					}
 				},
@@ -1005,12 +1013,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -90.49194
+							"z": -85.575356
 						},
 						"position": {
-							"x": 172.38121,
-							"y": 16.474194,
-							"z": 49.69517
+							"x": 172.94615,
+							"y": 14.5952215,
+							"z": 49.693077
 						}
 					}
 				},
@@ -1061,16 +1069,16 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 177.2593568353968
+							"z": 90.231964
 						},
 						"position": {
-							"x": -21.155609130859375,
-							"y": 126.84200286865234,
-							"z": 101.01110076904295
+							"x": 31.301435,
+							"y": 39.505634,
+							"z": 49.695316
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": 7.0 },
+				"m_fActTimeout": { "type": "float32", "value": 12.0 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe608b13b99ba3",
@@ -1093,11 +1101,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -85.575356
+						},
 						"position": {
-							"x": -85.78594207763672,
-							"y": 115.01290130615234,
-							"z": 101.01100158691406
+							"x": 172.94615,
+							"y": 14.5952215,
+							"z": 49.693077
 						}
 					}
 				},
@@ -1146,12 +1158,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -102.82473
+							"z": -89.767365
 						},
 						"position": {
-							"x": 37.59356,
-							"y": -1.4918368,
-							"z": 49.687782
+							"x": 37.175053,
+							"y": -2.032485,
+							"z": 49.687775
 						}
 					}
 				},
@@ -1283,6 +1295,170 @@
 		"cafee325947da8d9": {
 			"parent": "cafe224607de3cf1",
 			"name": "Items",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe3d09c72f9bd1": {
+			"parent": "cafeedbf2bd32c05",
+			"name": "Main Target X is Conscious",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": { "m_bValue": { "type": "bool", "value": true } }
+		},
+		"cafe0cc78d172193": {
+			"parent": "cafeedbf2bd32c05",
+			"name": "Main Target X is Dead",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe9ae7c74a3b46": {
+			"parent": "cafeedbf2bd32c05",
+			"name": "ActorDeath",
+			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeedbf2bd32c05",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnDead": {
+					"SetTrue": ["cafe0cc78d172193"],
+					"SetFalse": ["cafe3d09c72f9bd1"]
+				},
+				"OnAlive": {
+					"SetFalse": ["cafe0cc78d172193"],
+					"SetTrue": ["cafe3d09c72f9bd1"]
+				},
+				"OnPacified": { "SetFalse": ["cafe3d09c72f9bd1"] }
+			}
+		},
+		"cafeedbf2bd32c05": {
+			"parent": "cafe0b5c61686636",
+			"name": "CHAR_Wet_Civilian_Streets_M_01 SmokeIdle",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 91.00382 },
+						"position": {
+							"x": 58.483784,
+							"y": -15.077414,
+							"z": 49.68782
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "1466264a-8026-42ef-9670-9734ee4e59d3"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "998b3a27-9b40-46b4-8d05-7a54493f209c"
+				},
+				"m_nOutfitVariation": { "type": "int32", "value": 4 },
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Nianzu Shao"
+				},
+				"m_nOutfitCharset": { "type": "int32", "value": 1 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALECH02"
+				},
+				"m_nWeaponIndex": { "type": "int32", "value": 1 },
+				"m_InventoryItemKeys": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafe40f46052220d": {
+			"parent": "cafe8802f5186126",
+			"name": "DramaSituation2Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8802f5186126",
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe69f8faa3fcbf"] } }
+		},
+		"cafe5773c0ae246f": {
+			"parent": "cafe8802f5186126",
+			"name": "StreetMen01",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeedbf2bd32c05"
+				}
+			}
+		},
+		"cafe8802f5186126": {
+			"parent": "cafeedbf2bd32c05",
+			"name": "Smoke Idle",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5773c0ae246f"]
+				},
+				"m_nBasePriority": { "type": "int32", "value": 0 }
+			}
+		},
+		"cafe69f8faa3fcbf": {
+			"parent": "cafe8802f5186126",
+			"name": "Act_MR_Stand_Smoke_ArmsCrossed",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_smoke_armscrossed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_smoke_armscrossed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 91.00382 },
+						"position": {
+							"x": 58.483784,
+							"y": -15.077414,
+							"z": 49.68782
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": -1 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5773c0ae246f",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": { "Replicable": ["fffffffffffffffe"] }
+		},
+		"cafe7dbd52e77d5d": {
+			"parent": "cafe0b5c61686636",
+			"name": "Umbrella & Wet Npcs",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		}

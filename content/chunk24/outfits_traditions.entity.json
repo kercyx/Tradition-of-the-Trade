@@ -2116,6 +2116,176 @@
 					]
 				}
 			}
+		},
+		"cafe0a9371949472": {
+			"parent": "cafeccae04068ce3",
+			"name": "Civilian (Day)",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafec464f5565fc3": {
+			"parent": "cafe5138bd35c60b",
+			"name": "KeywordEntity_FOLEY_OUTFIT_NAKED",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_naked.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_naked.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rHolder": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5138bd35c60b",
+					"postInit": true
+				}
+			}
+		},
+		"cafebca7029d6797": {
+			"parent": "cafe5138bd35c60b",
+			"name": "Prof_Skunk_Unique_Jogger",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_skunk_unique_jogger.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_skunk_unique_jogger.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5138bd35c60b"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe1de90a445e48": {
+			"parent": "cafe5138bd35c60b",
+			"name": "AnimSet_Civ_Female",
+			"factory": "[assembly:/_pro/design/actor/animvariation.template?/animset_civ_female.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/animvariation.template?/animset_civ_female.entitytemplate].pc_entityblueprint"
+		},
+		"cafe5138bd35c60b": {
+			"parent": "cafe0a9371949472",
+			"name": "Skunk_Unique_Jogger_F_PRO108105",
+			"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
+			"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
+			"properties": {
+				"m_DamageMultipliers": {
+					"type": "SBodyPartDamageMultipliers",
+					"value": {
+						"m_fHeadDamageMultiplier": 3.0,
+						"m_fFaceDamageMultiplier": 3.0,
+						"m_fArmDamageMultiplier": 1.0,
+						"m_fLArmDamageScalar": 0.0,
+						"m_fRArmDamageScalar": 0.0,
+						"m_fHandDamageMultiplier": 0.5,
+						"m_fLHandDamageScalar": 0.0,
+						"m_fRHandDamageScalar": 0.0,
+						"m_fLegDamageMultiplier": 0.6000000238418579,
+						"m_fLLegDamageScalar": 0.0,
+						"m_fRLegDamageScalar": 0.0,
+						"m_fTorsoDamageMultiplier": 1.0,
+						"m_bApplyLeftRightScalars": false
+					}
+				},
+				"m_eActorType": {
+					"type": "EActorType",
+					"value": "eAT_Civilian"
+				},
+				"m_bIsFemale": { "type": "bool", "value": true },
+				"m_eActorCCClass": {
+					"type": "EActorCCPreset",
+					"value": "ACCP_CivilianFemale"
+				},
+				"m_bHeroDisguiseAvailable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eSoundFootwearType": {
+					"type": "EHM5SoundFootwearType",
+					"value": "EFWT_BAREFOOT"
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "59d52e11-75a0-4185-8632-20009afdc6bb"
+				},
+				"m_pParentOutfit": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f76365f15c816405",
+						"externalScene": "[assembly:/_pro/scenes/bricks/globaldata.brick].pc_entitytype"
+					}
+				},
+				"m_sCommonName": {
+					"type": "ZString",
+					"value": "Skunk_Unique_Jogger_F_PRO108105"
+				},
+				"m_sTitle": { "type": "ZString", "value": "Jogger" },
+				"m_rNameTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_skunk.sweetmenutext?/outfits_skunk_unique_jogger_f_pro108105_name_59d52e11-75a0-4185-8632-20009afdc6bb.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_rDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_skunk.sweetmenutext?/outfits_skunk_unique_jogger_f_pro108105_description_59d52e11-75a0-4185-8632-20009afdc6bb.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_eOutfitAICategory": {
+					"type": "EOutfitAICategory",
+					"value": "OAC_Fallback"
+				},
+				"m_aAnimationSets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1de90a445e48"]
+				},
+				"m_rDefaultVoiceVariations": {
+					"type": "TArray<EActorVoiceVariation>",
+					"value": ["eAVV_CIVFEM05"]
+				},
+				"m_aCharSets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe180856c3d337"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe69ad68212b0c": {
+			"parent": "cafe5138bd35c60b",
+			"name": "Keyword_Prof_Class_Default",
+			"factory": "007A51A2AFEC0D1A",
+			"blueprint": "00B0282A41C1CF2E",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5138bd35c60b"]
+				}
+			}
+		},
+		"cafe369d1fee4052": {
+			"parent": "cafe5138bd35c60b",
+			"name": "Prof_Skunk_Unique",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_skunk_unique.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_skunk_unique.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5138bd35c60b"]
+				}
+			}
+		},
+		"cafe180856c3d337": {
+			"parent": "cafe5138bd35c60b",
+			"name": "CHARSET_Skunk_Civilian_Resident_F",
+			"factory": "[assembly:/_pro/characters/templates/skunk/char_skunk_civilians.template?/charset_skunk_civilian_resident_f.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/templates/skunk/char_skunk_civilians.template?/charset_skunk_civilian_resident_f.entitytemplate].pc_entityblueprint"
+		},
+		"cafe9b67596fed68": {
+			"parent": "cafe5138bd35c60b",
+			"name": "Prof_Skunk",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_skunk.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_skunk.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5138bd35c60b"]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [

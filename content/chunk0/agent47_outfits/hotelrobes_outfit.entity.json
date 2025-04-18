@@ -164,6 +164,14 @@
 					"type": "IRenderMaterialEntity.EModifierOperation",
 					"value": "eReplace"
 				},
+				"ConstantVector1D_06_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_04_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["83858c5cf7b92aa7"],
@@ -1533,6 +1541,110 @@
 			"exposedInterfaces": {
 				"ZBodyPartEntity": "cafed71f604309e2",
 				"ZClothColliderGroupAspect": "cafed71f604309e2"
+			}
+		},
+		"cafe99f703a16bb8": {
+			"parent": "83858c5cf7b92aa7",
+			"name": "FX_Hitman_Wet_Logic_Character",
+			"factory": "0067CFB703A80787",
+			"blueprint": "00AA88C960CD2080",
+			"properties": {
+				"HeadMaterialToOverride": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "009F7978C601815A",
+						"flag": "5F"
+					}
+				},
+				"HeadMaterialOverride": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["83858c5cf7b92aa7"],
+					"postInit": true
+				}
+			},
+			"events": {
+				"HitmanWetness": {
+					"T": ["cafe642750460d6c", "cafe63c974165495", "cafe969a7fc50efd", "cafea34242b6d117", "cafeec66dd858ffd"]
+				}
+			}
+		},
+		"cafe642750460d6c": {
+			"parent": "83858c5cf7b92aa7",
+			"name": "Robe Min",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_A": { "type": "float32", "value": 0.0 },
+				"m_fT": { "type": "float32", "value": 0.0 },
+				"m_B": { "type": "float32", "value": 10.0 }
+			},
+			"events": {
+				"Lerp": {
+					"ConstantVector1D_04_Value": ["cafe37af342c5114"]
+				}
+			}
+		},
+		"cafe63c974165495": {
+			"parent": "83858c5cf7b92aa7",
+			"name": "Robe Diffuse",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_A": { "type": "float32", "value": 0.6 },
+				"m_fT": { "type": "float32", "value": 0.0 },
+				"m_B": { "type": "float32", "value": 0.2 }
+			},
+			"events": {
+				"Lerp": {
+					"ConstantVector1D_01_Value": ["cafe37af342c5114"]
+				}
+			}
+		},
+		"cafe969a7fc50efd": {
+			"parent": "83858c5cf7b92aa7",
+			"name": "Robe Normal",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_A": { "type": "float32", "value": 1.0 },
+				"m_fT": { "type": "float32", "value": 0.0 },
+				"m_B": { "type": "float32", "value": 1.25 }
+			},
+			"events": {
+				"Lerp": {
+					"ConstantVector1D_06_Value": ["cafe37af342c5114"]
+				}
+			}
+		},
+		"cafea34242b6d117": {
+			"parent": "83858c5cf7b92aa7",
+			"name": "baseRough",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_B": { "type": "float32", "value": 0.5099999904632568 },
+				"m_fT": { "type": "float32", "value": 0.0 }
+			},
+			"events": {
+				"Lerp": {
+					"ConstantVector1D_04_Value": ["d8109e9e63de6155"]
+				}
+			}
+		},
+		"cafeec66dd858ffd": {
+			"parent": "83858c5cf7b92aa7",
+			"name": "Shoes Min",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_A": { "type": "float32", "value": 0.0 },
+				"m_fT": { "type": "float32", "value": 0.0 },
+				"m_B": { "type": "float32", "value": 1.0 }
+			},
+			"events": {
+				"Lerp": {
+					"ConstantVector1D_04_Value": ["cafe2c6e9d950d14"]
+				}
 			}
 		}
 	},

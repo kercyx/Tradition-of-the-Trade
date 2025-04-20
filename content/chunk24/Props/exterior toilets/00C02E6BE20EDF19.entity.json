@@ -3,70 +3,6 @@
 	"tbluHash": "00CC0240E78A38C9",
 	"rootEntity": "1d210feb0dfce16c",
 	"entities": {
-		"3dac3350d8c99f01": {
-			"parent": "1d210feb0dfce16c",
-			"name": "PublicToilet_Door",
-			"factory": "[assembly:/_pro/environment/geometry/props/street_props/paris_public_toilets_a.wl2?/publictoilet_door.prim].pc_entitytype",
-			"blueprint": "[assembly:/templates/geometrytemplaterigidbody.template?/geomentity01.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 89.9999965849052
-						},
-						"position": {
-							"x": 1.8006057739257812,
-							"y": -0.6246930360794067,
-							"z": 0.10000000149011612
-						}
-					}
-				},
-				"m_bKinematic": {
-					"type": "bool",
-					"value": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "1d210feb0dfce16c",
-					"postInit": true
-				}
-			}
-		},
-		"85b187be7bfe070f": {
-			"parent": "1d210feb0dfce16c",
-			"name": "PublicToilet_Door2",
-			"factory": "[assembly:/_pro/environment/geometry/props/street_props/paris_public_toilets_a.wl2?/publictoilet_door2.prim].pc_entitytype",
-			"blueprint": "[assembly:/templates/geometrytemplaterigidbody.template?/geomentity01.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 89.9999965849052
-						},
-						"position": {
-							"x": 1.8016223907470703,
-							"y": 0.5890215635299683,
-							"z": 0.10000000149011612
-						}
-					}
-				},
-				"m_bKinematic": {
-					"type": "bool",
-					"value": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "1d210feb0dfce16c",
-					"postInit": true
-				}
-			}
-		},
 		"1d210feb0dfce16c": {
 			"parent": null,
 			"name": "Paris_Public_Toilets_A",
@@ -87,6 +23,77 @@
 							"z": 0
 						}
 					}
+				}
+			}
+		},
+		"feed638c80468d1d": {
+			"parent": "1d210feb0dfce16c",
+			"name": "Door_Doubledoor_Sliding_Expo_Entrance_A_02",
+			"factory": "009B4B50445ACEE6",
+			"blueprint": "0081ED4513AC319F",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 89.9999965849052
+						},
+						"position": {
+							"x": 1.4244842529296875,
+							"y": -0.040117375552654266,
+							"z": 0.09399795532226562
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "1d210feb0dfce16c",
+					"postInit": true
+				}
+			}
+		},
+		"feed97905c7c9575": {
+			"parent": "feed638c80468d1d",
+			"name": "VolumeTriggerCharacter 2",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"feed3fa6a454dee2"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"OpenDoorIn": [
+						"feed638c80468d1d"
+					]
+				}
+			}
+		},
+		"feed3fa6a454dee2": {
+			"parent": "feed638c80468d1d",
+			"name": "VolumeBox 2",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 2,
+						"y": 2.5,
+						"z": 0.9231209754943848
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed638c80468d1d",
+					"postInit": true
 				}
 			}
 		}

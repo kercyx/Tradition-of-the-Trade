@@ -95,5 +95,9 @@ module.exports = function TraditionsOfTheTrade(controller) {
 			{}
 		)
 
+	controller.configManager.configs["Entrances"][
+		"assembly:/_pro/scenes/missions/bangkok/scene_traditions_contracts.entity"
+	] = ["f1a49231-137a-4f18-8b77-989e041f7142"]
+
 	log(LogLevel.INFO, "[Traditions of the Trade] Plugin active.")
 }

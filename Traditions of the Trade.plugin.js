@@ -2,6 +2,300 @@ const { log, LogLevel } = require("@peacockproject/core/loggingInterop")
 
 const budapestChallenges = [
 	{
+		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+		Image: "images/challenges/categories/assassination/tile.jpg",
+		Icon: "challenge_category_assassination",
+		CategoryId: "assassination",
+		Description: "UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_SIGNATUREKILL",
+		OrderIndex: 0,
+		Challenges: [
+			{
+				Id: "e827c221-37b0-4e27-865b-d2e771a3a27c",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_FIBER_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_fiberwire.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_FIBER_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.KillItemCategory", "fiberwire"]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "b64a36c7-0bf3-4b29-baf9-59a4c6305f4b",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_DROWN_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_drown.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_DROWN_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.KillMethodStrict", "accident_drown"]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "1a875353-e0b0-4365-af03-5d26aab6d1bc",
+				Name: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_TRADE_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_versatile.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_TRADE_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						RequiredChallenges: [
+							"7ca94dc8-4a75-4397-b726-df83e37eee0d",
+							"719e1bf4-62f2-4cc1-a98f-daa4b4d26f77",
+							"6081dfa8-56c8-407b-8434-639e36a47d5f",
+							"b64a36c7-0bf3-4b29-baf9-59a4c6305f4b",
+							"e827c221-37b0-4e27-865b-d2e771a3a27c"
+						]
+					},
+					Context: {
+						CompletedChallenges: []
+					},
+					ContextListeners: {
+						CompletedChallenges: {
+							comparand: "$.RequiredChallenges",
+							type: "challengetree"
+						}
+					},
+					Scope: "hit",
+					States: {
+						Start: {
+							ChallengeCompleted: [
+								{
+									$pushunique: ["CompletedChallenges", "$Value.ChallengeId"]
+								},
+								{
+									Condition: {
+										$all: {
+											"?": {
+												$any: {
+													"?": {
+														$eq: ["$.#", "$.##"]
+													},
+													in: "$.CompletedChallenges"
+												}
+											},
+											in: "$.RequiredChallenges"
+										}
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: ["story", "hard", "assassination"]
+			},
+			{
+				Id: "7ca94dc8-4a75-4397-b726-df83e37eee0d",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_HEADSHOT_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_headshot.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_HEADSHOT_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.IsHeadshot", true]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "719e1bf4-62f2-4cc1-a98f-daa4b4d26f77",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_POISON_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_poison.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_POISON_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.KillClass", "poison"]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "6081dfa8-56c8-407b-8434-639e36a47d5f",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_ACCIDENT_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_accident.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_ACCIDENT_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.Accident", true]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			}
+		]
+	},
+	{
 		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_PROFESSIONAL",
 		Image: "images/challenges/categories/targets/tile.jpg",
 		Icon: "challenge_category_targets",

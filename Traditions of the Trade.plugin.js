@@ -1,4 +1,5 @@
 const { log, LogLevel } = require("@peacockproject/core/loggingInterop")
+const { loadUserData, writeUserData } = require("@peacockproject/core/databaseHandler")
 
 const budapestChallenges = [
 	{
@@ -1077,13 +1078,27 @@ const budapestChallenges = [
 	}
 ]
 
+const budapestMastery = {
+	LocationId: "LOCATION_PARENT_BUDAPEST",
+	GameVersions: ["h3"],
+	Drops: [
+		/*
+		*** To be determined
+        {
+            "Id": "AGENCYPICKUP_ANCESTRAL_SMALL_DELIVERIES",
+            "Level": 2
+        }
+		*/
+	]
+}
+
 module.exports = function TraditionsOfTheTrade(controller) {
 	if (!controller.smf.modIsInstalled("Kercyx.Tradition")) {
-		log(LogLevel.ERROR, "[Taditions of the Trade] Mod currently not deployed, please deploy it in SMF")
+		log(LogLevel.ERROR, "[Traditions of the Trade] Mod currently not deployed, please deploy it in SMF")
 		return
 	}
 
-	controller.missionsInLocations["LOCATION_BUDAPEST"] = ["124b6964-b3bb-4457-b085-08f9a7dc7fb7"]
+	controller.missionsInLocation["LOCATION_BUDAPEST"] = ["124b6964-b3bb-4457-b085-08f9a7dc7fb7"]
 
 	controller.configManager.configs.LocationsData["parents"]["LOCATION_PARENT_BUDAPEST"] = {
 		Id: "LOCATION_PARENT_BUDAPEST",
@@ -1186,6 +1201,25 @@ module.exports = function TraditionsOfTheTrade(controller) {
 			"h3"
 		)
 	}
+
+	controller.hooks.onUserLogin.tap("Traditions of the Trade", async (version, userId) => {
+		loadUserData(userId, version).then((userData) => {
+			if (!userData.Extensions.progression.Locations["LOCATION_PARENT_BUDAPEST"]) {
+				log(
+					LogLevel.INFO,
+					"[Traditions of the Trade] LOCATION_PARENT_BUDAPEST not found in userdata. Creating entry..."
+				)
+				userData.Extensions.progression.Locations["LOCATION_PARENT_BUDAPEST"] = {
+					Xp: 0,
+					Level: 1,
+					PreviouslySeenXp: 0
+				}
+				writeUserData(userId, version)
+			}
+		})
+	})
+
+	controller.masteryService.registerMasteryData(budapestMastery)
 
 	log(LogLevel.INFO, "[Traditions of the Trade] Plugin active.")
 }

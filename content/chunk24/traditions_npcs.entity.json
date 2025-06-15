@@ -2724,7 +2724,10 @@
 				}
 			},
 			"events": {
-				"OnDone": {},
+				"OnDone": {
+					"TransmitEvent": [],
+					"In": ["cafe908995240b90"]
+				},
 				"OnStart": { "Start": ["cafe90a18771a19e"] }
 			}
 		},
@@ -2789,13 +2792,9 @@
 			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"Delay time (ms)": { "type": "int32", "value": 10000 }
+				"Delay time (ms)": { "type": "int32", "value": 7100 }
 			},
-			"events": {
-				"Out": {
-					"Enable": ["cafe8d52e2fad2c3", "cafe6f31f4b5c27b", "cafe3fe8258eb10a"]
-				}
-			}
+			"events": { "Out": { "TransmitEvent": ["cafe8b0c1c388b50"] } }
 		},
 		"cafe3fe8258eb10a": {
 			"parent": "cafe30da56932405",
@@ -2866,7 +2865,7 @@
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": 2 },
+				"m_fActTimeout": { "type": "float32", "value": 15.0 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe819117f81199",
@@ -2881,10 +2880,7 @@
 			"events": {
 				"TowelGrab": { "TransmitEvent": ["cafe6155c80bb71f"] },
 				"OnStart": { "SetFalse": ["cafeca3777858300"] },
-				"OnActTimeout": {
-					"Start": ["cafefc45897edcd7"],
-					"TransmitEvent": ["cafe8b0c1c388b50"]
-				}
+				"OnActTimeout": { "Done": ["cafe430ffadce711"] }
 			},
 			"subsets": { "Replicable": ["fffffffffffffffe"] }
 		},
@@ -2952,7 +2948,8 @@
 					"value": ["cafe0d916d6131d8"],
 					"postInit": true
 				},
-				"m_nPriority": { "type": "int32", "value": 1 }
+				"m_nPriority": { "type": "int32", "value": 1 },
+				"m_nCooldown": { "type": "float32", "value": 3 }
 			},
 			"events": { "OnDone": { "SetTrue": [], "Signal": [] } }
 		},
@@ -3176,8 +3173,8 @@
 		"cafe9e9988632bc4": {
 			"parent": "cafe93280fe7df2c",
 			"name": "Bathroom_Towel_Hanging_A_Green_B",
-			"factory": "[assembly:/_pro/environment/templates/props/toilets/toilet_modern_props_a.template?/bathroom_towel_hanging_a_green_b.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/toilets/toilet_modern_props_a.template?/bathroom_towel_hanging_a_green_b.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/_pro/environment/templates/props/toilets/toilet_modern_props_a.template?/bathroom_towel_hanging_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/toilets/toilet_modern_props_a.template?/bathroom_towel_hanging_a.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",

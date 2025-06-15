@@ -1441,10 +1441,10 @@ const budapestChallenges = [
 				Definition: {
 					Constants: {
 						RequiredChallenges: [
-							"6d0be9e5-1a8b-49b9-a433-ed9ac733ccf9",
-							"c423d9c6-65bb-4efc-8dcc-99ae1f849615",
-							"5f801945-7315-470d-a602-f7891030fb63",
-							"a4eefaf7-b885-4f0f-a947-8eb1ae865cd9"
+							"99cb02bd-7dbb-48ca-b49a-42499c4519ed",
+							"144aa400-b022-4849-96e4-1e90da0d255a",
+							"69032b79-a27f-43f7-ab5a-5db2f622c060",
+							"19009f73-d4be-408d-9920-92cedfd8d4d6"
 						]
 					},
 					Context: {

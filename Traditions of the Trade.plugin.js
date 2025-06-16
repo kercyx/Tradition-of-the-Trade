@@ -1203,7 +1203,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 	}
 
 	controller.hooks.onUserLogin.tap("Traditions of the Trade", async (version, userId) => {
-		loadUserData(userId, version).then((userData) => {
+		await loadUserData(userId, version).then((userData) => {
 			if (!userData.Extensions.progression.Locations["LOCATION_PARENT_BUDAPEST"]) {
 				log(
 					LogLevel.INFO,

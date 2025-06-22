@@ -1,0 +1,593 @@
+{
+	"tempHash": "0087D82BD31A8BD0",
+	"tbluHash": "00D34FF1C065CE68",
+	"rootEntity": "df33ad21d0aba32a",
+	"entities": {
+		"b2a86e6444c42e43": {
+			"parent": "df33ad21d0aba32a",
+			"name": "HeroKeywordCondition",
+			"factory": "[modules:/zherokeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zherokeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_bUseInventory": { "type": "bool", "value": true },
+				"m_bCheckInsideContainers": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bCheckRightHand": { "type": "bool", "value": false },
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "373c4c3808def9fe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTrue": { "MakeInvisible": ["11ff768cd2e5acd6"] },
+				"OnFalse": { "MakeVisible": ["11ff768cd2e5acd6"] }
+			}
+		},
+		"9704f14ef086c6bd": {
+			"parent": "df33ad21d0aba32a",
+			"name": "ItemArt_grenade_a_Guru_Emetic_A",
+			"factory": "[assembly:/_pro/items/templates/ica/modular_explosive_a.template?/itemart_grenade_a_guru_emetic_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/items/templates/ica/modular_explosive_a.template?/itemart_grenade_a_guru_emetic_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -1.5358819961547852,
+							"y": 1.002689003944397,
+							"z": -0.06624799966812134
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": null,
+					"postInit": true
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 3.0, "y": 3.0, "z": 3.0 }
+				}
+			}
+		},
+		"db18c9ca8d9fe64c": {
+			"parent": "df33ad21d0aba32a",
+			"name": "Prop_Suitcase",
+			"factory": "[modules:/zvariationresourceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvariationresourceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_VariationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/animationdatabases/hm5_weapons.aset?/prop_suitcase.asva].pc_asva",
+						"flag": "5F"
+					}
+				}
+			}
+		},
+		"3b53946dea4d008a": {
+			"parent": "df33ad21d0aba32a",
+			"name": "Lerp 2",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_fT": { "type": "float32", "value": 0.0 },
+				"m_A": { "type": "float32", "value": 0.0 },
+				"m_B": { "type": "float32", "value": 4.0 }
+			},
+			"events": { "Lerp": { "DiffusePower": ["8e455f5eb18fc1b1"] } }
+		},
+		"e16c16b9c6c3ac39": {
+			"parent": "df33ad21d0aba32a",
+			"name": "SoundSetup_Item",
+			"factory": "[assembly:/templates/itemtemplates/item_soundsetup.template?/soundsetup_item.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/itemtemplates/item_soundsetup.template?/soundsetup_item.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "9704f14ef086c6bd"
+				},
+				"Equipped_Foley_Keyword": {
+					"type": "ZString",
+					"value": "FOLEY_ITEM_NO_SOUND"
+				},
+				"m_rHolder": {
+					"type": "SEntityTemplateReference",
+					"value": "9704f14ef086c6bd"
+				},
+				"PropEquipped_Sound": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "00D68BF5592743CB",
+						"flag": "5F"
+					}
+				},
+				"Prop_Placed_Sound": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_suitcase_metal/play_foley_suitcase_metal_placed.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"PropUnEquipped_Sound": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "00E2082FF78E4A26",
+						"flag": "5F"
+					}
+				},
+				"CloseCombatImpact_Sound": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_suitcase_metal/sfx_melee_suitcase_impact_metal_01.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"DeadlyThrowImpact_Sound": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_suitcase_metal/sfx_melee_suitcase_impact_metal_01.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"ItemImpactLow": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"Close_Comba_Impact_Back_Soundt": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_suitcase_metal/sfx_melee_suitcase_impact_metal_01.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_eidParent1": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "9704f14ef086c6bd",
+						"externalScene": null,
+						"exposedEntity": "ItemPlacement"
+					},
+					"postInit": true
+				}
+			},
+			"subsets": { "AudioEmitters": ["df33ad21d0aba32a"] }
+		},
+		"b6da3adb03f0ea73": {
+			"parent": "df33ad21d0aba32a",
+			"name": "CurveEvaluator",
+			"factory": "[modules:/zcurveevaluator.class].pc_entitytype",
+			"blueprint": "[modules:/zcurveevaluator.class].pc_entityblueprint",
+			"properties": {
+				"m_bSendValueOnInit": { "type": "bool", "value": false },
+				"m_Curve": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0],
+							[0.15000000596046448, 1.0, 0.0, 0.0, 0.0, 0.0, -1.0, 1.0],
+							[0.3499999940395355, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+						]
+					}
+				}
+			},
+			"events": {
+				"Output": { "T": ["3d342b27da9fc8d7", "3b53946dea4d008a"] }
+			}
+		},
+		"98aba5aa8fe3fa15": {
+			"parent": "df33ad21d0aba32a",
+			"name": "Keyword_ITEM_DESC_ONEHANDED_CONTAINER",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditemdescriptors.template?/keyword_item_desc_onehanded_container.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditemdescriptors.template?/keyword_item_desc_onehanded_container.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["9704f14ef086c6bd"]
+				}
+			}
+		},
+		"11ff768cd2e5acd6": {
+			"parent": "df33ad21d0aba32a",
+			"name": "Tracker Icon",
+			"factory": "[assembly:/templates/ui/maptrackercontrols.template?/ld_maptracker_customobjective.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/maptrackercontrols.template?/ld_maptracker_customobjective.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_bVisible": { "type": "bool", "value": false },
+				"m_bShowOnMenuMap": { "type": "bool", "value": true },
+				"m_bShowOnMainMap": { "type": "bool", "value": true },
+				"m_bShowOnMiniMap": { "type": "bool", "value": true },
+				"m_bVisibilityCheckCurrentMap": {
+					"type": "bool",
+					"value": false
+				},
+				"m_sIconId": { "type": "ZString", "value": "discovery_c" },
+				"m_eLayer": {
+					"type": "UIMapLayer.EUIMapLayerID",
+					"value": "eUIMLI_OBJECTIVE"
+				},
+				"m_vScale": {
+					"type": "SVector2",
+					"value": { "x": 120.0, "y": 120.0 }
+				},
+				"m_bFixedRotation": { "type": "bool", "value": true },
+				"m_bLevelCheck": { "type": "bool", "value": true },
+				"m_pImage": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/online/default/cloudstorage/resources/images/unlockables/item_perspective_7f90421c-fd20-499e-8821-0950cc8995bc_0.jpg].pc_gfx",
+						"flag": "9F"
+					}
+				},
+				"m_pHeader": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "0094E38B7FEB89C9",
+						"flag": "5F"
+					}
+				},
+				"m_pTitle": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "0094E38B7FEB89C9",
+						"flag": "5F"
+					}
+				},
+				"m_pDescription": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "00EEDBCF0852D82B",
+						"flag": "5F"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "9704f14ef086c6bd"
+				}
+			}
+		},
+		"3d342b27da9fc8d7": {
+			"parent": "df33ad21d0aba32a",
+			"name": "Lerp",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_fT": { "type": "float32", "value": 0.0 },
+				"m_A": { "type": "float32", "value": 0.0 },
+				"m_B": { "type": "float32", "value": 5000.0 }
+			},
+			"events": {
+				"Lerp": {
+					"ConstantVector1D_07_Value": ["632f915ae8dbadf8"]
+				}
+			}
+		},
+		"632f915ae8dbadf8": {
+			"parent": "df33ad21d0aba32a",
+			"name": "server_cabinet_rack_mcguffin_a",
+			"factory": "[assembly:/_pro/environment/materials/props/electronics/server_cabinet_rack_mcguffin_a.mi].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/materials/props/electronics/server_cabinet_rack_mcguffin_a.mi].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -2.3426830768585205,
+							"y": -8.434528350830078,
+							"z": -2.006804943084717
+						}
+					}
+				},
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "9704f14ef086c6bd",
+							"externalScene": null,
+							"exposedEntity": "SuitCaseModel"
+						}
+					]
+				},
+				"Override": { "type": "bool", "value": false },
+				"ConstantVector1D_07_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_07_Value": {
+					"type": "float32",
+					"value": 100.0
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "df33ad21d0aba32a",
+					"postInit": true
+				}
+			}
+		},
+		"8e455f5eb18fc1b1": {
+			"parent": "df33ad21d0aba32a",
+			"name": "Blinking_Light",
+			"factory": "[modules:/zlightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "9704f14ef086c6bd"
+				},
+				"m_eLightType": {
+					"type": "ILightEntity.ELightType",
+					"value": "LT_OMNI"
+				},
+				"m_bVisibleInBoxReflection": {
+					"type": "bool",
+					"value": false
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": { "x": 5.0, "y": 5.0, "z": 5.0 }
+				},
+				"m_diffuseColor": {
+					"type": "SColorRGB",
+					"value": "#ff0000"
+				},
+				"m_bVisible": { "type": "bool", "value": false },
+				"m_fDiffusePower": { "type": "float32", "value": 0.0 },
+				"m_vNearAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.009999999776482582,
+						"y": 0.019999999552965164
+					}
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.337787002325058,
+						"y": 0.5648999810218811
+					}
+				}
+			}
+		},
+		"26e9761413997baf": {
+			"parent": "df33ad21d0aba32a",
+			"name": "WaveformGenerator",
+			"factory": "[modules:/zwaveformgeneratorentity.class].pc_entitytype",
+			"blueprint": "[modules:/zwaveformgeneratorentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bInitiallyActive": { "type": "bool", "value": false },
+				"m_fFrequency": { "type": "float32", "value": 2.0 },
+				"m_eCurveType": {
+					"type": "ZWaveformGeneratorEntity.ECurveType",
+					"value": "CURVE_TYPE_TRIANGLE"
+				}
+			},
+			"events": {
+				"Value": { "Input": ["b6da3adb03f0ea73"] },
+				"OnStarted": {
+					"MakeVisible": ["8e455f5eb18fc1b1"],
+					"T": [
+						{
+							"ref": "3b53946dea4d008a",
+							"value": { "type": "float32", "value": 0.0 }
+						},
+						{
+							"ref": "3d342b27da9fc8d7",
+							"value": { "type": "float32", "value": 0.0 }
+						}
+					]
+				},
+				"OnStopped": {
+					"MakeInvisible": ["8e455f5eb18fc1b1"],
+					"T": [
+						{
+							"ref": "3b53946dea4d008a",
+							"value": { "type": "float32", "value": 0.0 }
+						},
+						{
+							"ref": "3d342b27da9fc8d7",
+							"value": { "type": "float32", "value": 0.0 }
+						}
+					]
+				}
+			}
+		},
+		"56a66d15a995ce90": {
+			"parent": "df33ad21d0aba32a",
+			"name": "CCWeaponCoreNoPhys",
+			"factory": "[assembly:/_pro/design/gamecore/itemcore.template?/ccweaponcorenophys.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/itemcore.template?/ccweaponcorenophys.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rGeomentity": {
+					"type": "SEntityTemplateReference",
+					"value": "9704f14ef086c6bd"
+				},
+				"m_PosHandAttach": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "9704f14ef086c6bd",
+						"externalScene": null,
+						"exposedEntity": "HandAttacherSpatial"
+					}
+				},
+				"m_PosFreeBoneAttach": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "9704f14ef086c6bd",
+						"externalScene": null,
+						"exposedEntity": "HandAttacherSpatial"
+					}
+				},
+				"m_pVariationResource": {
+					"type": "SEntityTemplateReference",
+					"value": "db18c9ca8d9fe64c"
+				},
+				"m_PosPlacementAttach": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "9704f14ef086c6bd",
+						"externalScene": null,
+						"exposedEntity": "ItemPlacement"
+					}
+				},
+				"m_PlacementVolume": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "9704f14ef086c6bd",
+						"externalScene": null,
+						"exposedEntity": "PlacementVolume"
+					}
+				},
+				"m_eAnimSetFrontSide": {
+					"type": "ECCWeaponAnimSet",
+					"value": "AS_BASH_2H"
+				},
+				"m_eAnimSetBack": {
+					"type": "ECCWeaponAnimSet",
+					"value": "AS_BASH_2H"
+				},
+				"m_eDeathTypeFront": {
+					"type": "EDeathType",
+					"value": "eDT_PACIFY"
+				},
+				"m_eDeathTypeBack": {
+					"type": "EDeathType",
+					"value": "eDT_PACIFY"
+				},
+				"m_Object": {
+					"type": "SEntityTemplateReference",
+					"value": "df33ad21d0aba32a",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnAttach": {
+					"Item_Equipped": ["e16c16b9c6c3ac39"],
+					"Start": ["26e9761413997baf"]
+				},
+				"OnPlaced": {
+					"ItemPlaced": ["e16c16b9c6c3ac39"],
+					"Stop": ["26e9761413997baf"]
+				},
+				"OwnedByHitman": {
+					"Item_Equipped": ["e16c16b9c6c3ac39"],
+					"Start": ["26e9761413997baf"]
+				},
+				"OnDrop": {
+					"Item_UnEquipped": ["e16c16b9c6c3ac39"],
+					"OnDrop_MixingEvent": ["e16c16b9c6c3ac39"],
+					"Stop": ["26e9761413997baf"]
+				},
+				"ImpactFrontSide": { "Impact": ["e16c16b9c6c3ac39"] },
+				"ImpactBack": { "Impact_Back": ["e16c16b9c6c3ac39"] },
+				"DeadlyThrowImpact": {
+					"DeadlyThrowImpact": ["e16c16b9c6c3ac39"],
+					"Stop": ["26e9761413997baf"]
+				},
+				"ThrowImpact": { "ItemPlaced": ["e16c16b9c6c3ac39"] },
+				"OnThrown": { "Stop": ["26e9761413997baf"] },
+				"OnDestroyed": { "Stop": ["26e9761413997baf"] },
+				"OnHide": { "Stop": ["26e9761413997baf"] },
+				"AddedToPhysicsWorld": { "Get": ["b2a86e6444c42e43"] }
+			},
+			"subsets": { "Replicable": ["df33ad21d0aba32a"] }
+		},
+		"df33ad21d0aba32a": {
+			"parent": null,
+			"name": "Prop_Tool_McGuffin_Runtime",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -1.5358819961547852,
+							"y": 1.002689003944397,
+							"z": -0.06624799966812134
+						}
+					}
+				}
+			},
+			"propertyAliases": {
+				"m_eidParent": [
+					{
+						"originalProperty": "m_eidParent",
+						"originalEntity": "9704f14ef086c6bd"
+					}
+				],
+				"m_mTransform": [
+					{
+						"originalProperty": "m_mTransform",
+						"originalEntity": "9704f14ef086c6bd"
+					}
+				]
+			},
+			"exposedInterfaces": {
+				"IItemWeapon": "56a66d15a995ce90",
+				"ZHM5ItemCCWeapon": "56a66d15a995ce90",
+				"IItemBase": "56a66d15a995ce90",
+				"IDynamicPhysics": "9704f14ef086c6bd",
+				"ZSpatialEntity": "9704f14ef086c6bd",
+				"ZGeomEntity": "9704f14ef086c6bd",
+				"IPhysicsAccessor": "9704f14ef086c6bd",
+				"ZHM5Item": "56a66d15a995ce90",
+				"IItem": "56a66d15a995ce90"
+			}
+		},
+		"373c4c3808def9fe": {
+			"parent": "df33ad21d0aba32a",
+			"name": "keyword_questitem_raccoon_mcguffin",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_mcguffin.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_mcguffin.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["9704f14ef086c6bd"]
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.1,
+	"extraFactoryDependencies": [
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/electronics/server_cabinet_rack_mcguffin_a.wl2?/server_cabinet_rack_mcguffin_a.prim].pc_prim",
+			"flag": "5F"
+		},
+		{ "resource": "00B45E28645E42AB", "flag": "5F" },
+		{ "resource": "009535CF481D1DA3", "flag": "5F" },
+		{ "resource": "00B51364E0A99C6F", "flag": "5F" },
+		{ "resource": "00605DDA28C266E0", "flag": "5F" },
+		{
+			"resource": "[assembly:/templates/ui/maptrackercontrols.template?/ui_tracker_icon_customobjective.entitytemplate].pc_entitytemplate",
+			"flag": "5F"
+		}
+	],
+	"extraBlueprintDependencies": [],
+	"comments": []
+}

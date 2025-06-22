@@ -2666,8 +2666,7 @@
 					"value": "cafe90a18771a19e",
 					"postInit": true
 				}
-			},
-			"events": { "TimeOut": { "SetTrue": ["cafeca3777858300"] } }
+			}
 		},
 		"cafee4d32952642b": {
 			"parent": "cafe30da56932405",
@@ -2745,29 +2744,6 @@
 				}
 			}
 		},
-		"cafeca3777858300": {
-			"parent": "cafe30da56932405",
-			"name": "Shower FX",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rValueEntity": {
-					"type": "SEntityTemplateReference",
-					"value": null,
-					"postInit": true
-				}
-			},
-			"events": {
-				"OnTrue": {
-					"In": ["cafe908995240b90"],
-					"Set": ["cafe56cf40205b1a"]
-				},
-				"OnFalse": {
-					"In": ["cafe173ba689635d"],
-					"Clear": ["cafe56cf40205b1a"]
-				}
-			}
-		},
 		"cafe8e65d492cc59": {
 			"parent": "cafe30da56932405",
 			"name": "EventTransmitter_void_",
@@ -2832,15 +2808,17 @@
 		},
 		"cafe173ba689635d": {
 			"parent": "cafe30da56932405",
-			"name": "TimerSimple 1",
+			"name": "TimerSimple Shower Length",
 			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"Delay time (ms)": { "type": "int32", "value": 40000 }
+				"Delay time (ms)": { "type": "int32", "value": 400000 }
 			},
 			"events": {
 				"Out": {
-					"Disable": ["cafe3fe8258eb10a", "cafe6f31f4b5c27b", "cafe8d52e2fad2c3"]
+					"Start": ["cafe258df37059aa"],
+					"In": ["cafe955a83ee109f"],
+					"Clear": ["cafe56cf40205b1a"]
 				}
 			}
 		},
@@ -2882,8 +2860,10 @@
 				}
 			},
 			"events": {
-				"TowelGrab": { "TransmitEvent": ["cafe6155c80bb71f"] },
-				"OnStart": { "SetFalse": ["cafeca3777858300"] },
+				"TowelGrab": {
+					"TransmitEvent": ["cafe6155c80bb71f"],
+					"Start": ["cafe4a293ffd4ecd"]
+				},
 				"OnActTimeout": { "Done": ["cafe430ffadce711"] }
 			},
 			"subsets": { "Replicable": ["fffffffffffffffe"] }
@@ -2961,7 +2941,8 @@
 				}
 			},
 			"events": {
-				"OnDone": { "SetTrue": ["cafefbfeaebff16a"], "Signal": [] }
+				"OnDone": { "SetTrue": ["cafefbfeaebff16a"] },
+				"OnStart": { "In": ["cafe173ba689635d"] }
 			}
 		},
 		"cafee6c66539583c": {
@@ -3081,11 +3062,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 87.99948 },
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 87.99948199927793
+						},
 						"position": {
-							"x": 76.5655,
-							"y": -68.97168,
-							"z": 60.099106
+							"x": 76.39225769042969,
+							"y": -68.9716796875,
+							"z": 60.09910583496094
 						}
 					}
 				},
@@ -3106,11 +3091,7 @@
 				}
 			},
 			"events": {
-				"OnActTimeout": {
-					"In": ["cafe955a83ee109f"],
-					"Start": ["cafe258df37059aa"],
-					"Clear": ["cafe56cf40205b1a"]
-				},
+				"OnActTimeout": { "Start": ["cafeae1c3e4dc6f9"] },
 				"OnReached": {
 					"Activate": ["cafe718178ad9c24"],
 					"SetTrue": ["cafe47730b7915b5"],
@@ -11912,7 +11893,7 @@
 							"z": 93.2943008802552
 						},
 						"position": {
-							"x": 78.2705307006836,
+							"x": 78.3429183959961,
 							"y": -68.26937866210938,
 							"z": 60.041751861572266
 						}
@@ -12148,6 +12129,69 @@
 					"Deactivate": ["cafe718178ad9c24"]
 				}
 			}
+		},
+		"cafeae1c3e4dc6f9": {
+			"parent": "cafe30da56932405",
+			"name": "Act_MR_Stand_Showering 180",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_showering.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_showering.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -112.23150820328758
+						},
+						"position": {
+							"x": 76.08379364013672,
+							"y": -68.9716796875,
+							"z": 60.09910583496094
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 30 },
+				"m_aApproachPath": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeb46038e9baaa"]
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe819117f81199",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": { "Start": ["cafe90a18771a19e"] },
+				"OnReached": { "Start": ["cafe4a293ffd4ecd"] }
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"cafe4a293ffd4ecd": {
+			"parent": "cafeae1c3e4dc6f9",
+			"name": "Shower Whistling",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ai/janus/gen_reveal_janus.sweetdialog].pc_dialogevent",
+						"flag": "5F"
+					}
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe819117f81199"
+				}
+			},
+			"events": {}
 		}
 	},
 	"propertyOverrides": [],

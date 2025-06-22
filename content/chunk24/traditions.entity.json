@@ -574393,6 +574393,55 @@
 				"m_rMainItemKey": { "type": "SEntityTemplateReference", "value": "cafe746f09c557ea" },
 				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
 			}
+		},
+		"cafeb6069544b7f8": {
+			"parent": "cafeba465560030c",
+			"name": "McGuffinGotEvent",
+			"factory": "[modules:/zcontractsevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zcontractsevententity.class].pc_entityblueprint",
+			"properties": { "m_sName": { "type": "ZString", "value": "McGuffinGotEvent" } }
+		},
+		"cafeecdee59a4c07": {
+			"parent": "cafeba465560030c",
+			"name": "McGuffinLostEvent",
+			"factory": "[modules:/zcontractsevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zcontractsevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_sName": { "type": "ZString", "value": "McGuffinLostEvent" },
+				"m_bSendDirectly": { "type": "bool", "value": false },
+				"m_bTriggerOnValue": { "type": "bool", "value": false }
+			}
+		},
+		"cafe2c66b6cf9d82": {
+			"parent": "cafeba465560030c",
+			"name": "Keyword_QUESTITEM_RACCOON_MCGUFFIN",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_mcguffin.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_mcguffin.entitytemplate].pc_entityblueprint"
+		},
+		"cafec6cd4580250c": {
+			"parent": "cafeba465560030c",
+			"name": "HeroItemCondition 1",
+			"factory": "[modules:/zherokeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zherokeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": { "type": "SEntityTemplateReference", "value": "cafe2c66b6cf9d82" },
+				"m_bCheckLeftHand": { "type": "bool", "value": true },
+				"m_bUseInventory": { "type": "bool", "value": true },
+				"m_bCheckInsideContainers": { "type": "bool", "value": true },
+				"m_bIncludeItemHiddenInInventory": { "type": "bool", "value": true }
+			},
+			"events": { "OnTrue": { "SetTrue": [] }, "OnFalse": { "SetFalse": [] } }
+		},
+		"cafeba465560030c": {
+			"parent": "cafeafdb917329ce",
+			"name": "McGuffin Obtained from Vault 1",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": { "type": "TArray<SEntityTemplateReference>", "value": ["cafec6cd4580250c"] },
+				"m_eEvaluation": { "type": "ZValueBool_Operation_Signal.EEvaluationType", "value": "ANY" }
+			},
+			"events": { "OnTrue": { "Trigger": ["cafeb6069544b7f8"] }, "OnFalse": { "Trigger": ["cafeecdee59a4c07"] } }
 		}
 	},
 	"propertyOverrides": [

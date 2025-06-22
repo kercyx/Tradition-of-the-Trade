@@ -46,30 +46,15 @@
 					},
 					"States": {
 						"Start": {
-							"ItemPickedUp": {
-								"Condition": {
-									"$eq": ["$Value.RepositoryId", "7f90421c-fd20-499e-8821-0950cc8995ba"]
-								},
+							"McGuffinGotEvent": {
 								"Transition": "Success"
 							},
-							"ItemDropped": {
-								"Condition": {
-									"$eq": ["$Value.RepositoryId", "7f90421c-fd20-499e-8821-0950cc8995ba"]
-								},
+							"McGuffinLostEvent": {
 								"Transition": "Start"
 							}
 						},
 						"Success": {
-							"ItemDropped": {
-								"Condition": {
-									"$eq": ["$Value.RepositoryId", "7f90421c-fd20-499e-8821-0950cc8995ba"]
-								},
-								"Transition": "Start"
-							},
-							"ItemThrown": {
-								"Condition": {
-									"$eq": ["$Value.RepositoryId", "7f90421c-fd20-499e-8821-0950cc8995ba"]
-								},
+							"McGuffinLostEvent": {
 								"Transition": "Start"
 							}
 						}

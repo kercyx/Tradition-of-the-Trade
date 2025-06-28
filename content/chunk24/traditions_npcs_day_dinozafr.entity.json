@@ -3541,6 +3541,879 @@
 					"postInit": true
 				}
 			}
+		},
+		"cafea0d8c1f24ed1": {
+			"parent": "cafe9e7798ec1b5d",
+			"name": "NPC",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "7af86858-df9d-478b-b5d8-803379cd165f"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "44f30ddb-cad9-402b-a307-6076fae3aa74"
+				},
+				"m_nOutfitVariation": { "type": "int32", "value": 0 },
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Richard Wilson"
+				},
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALEES03"
+				}
+			},
+			"subsets": { "AudioEmitters": [], "Replicable": [] }
+		},
+		"cafe65aa772e9fe8": {
+			"parent": "cafe69bfcabc60b2",
+			"name": "NPC",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "7af86858-df9d-478b-b5d8-803379cd165f"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "44f30ddb-cad9-402b-a307-6076fae3aa74"
+				},
+				"m_nOutfitVariation": { "type": "int32", "value": 0 },
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Richard Wilson"
+				},
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALEES03"
+				}
+			},
+			"subsets": { "AudioEmitters": [], "Replicable": [] }
+		},
+		"cafe6e6a56070e0c": {
+			"parent": "cafea2743ecf4575",
+			"name": "NPC",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "7af86858-df9d-478b-b5d8-803379cd165f"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "44f30ddb-cad9-402b-a307-6076fae3aa74"
+				},
+				"m_nOutfitVariation": { "type": "int32", "value": 0 },
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Richard Wilson"
+				},
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALEES03"
+				}
+			},
+			"subsets": { "AudioEmitters": [], "Replicable": [] }
+		},
+		"cafe454f24a54949": {
+			"parent": "cafe6e6a56070e0c",
+			"name": "ActorDeath",
+			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6e6a56070e0c"
+				}
+			},
+			"events": {
+				"OnDead": {
+					"SetFalse": ["cafece22d11188d3", "cafe138458432cbc"]
+				},
+				"OnPacified": { "SetFalse": ["cafe138458432cbc"] },
+				"OnAlive": {
+					"SetTrue": ["cafe138458432cbc", "cafece22d11188d3"]
+				}
+			}
+		},
+		"cafe214cd22a202e": {
+			"parent": "cafe6e6a56070e0c",
+			"name": "Values",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe40f1971ad29c": {
+			"parent": "cafe6e6a56070e0c",
+			"name": "ActorProxy",
+			"factory": "[modules:/zactorproxyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactorproxyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6e6a56070e0c"
+				}
+			}
+		},
+		"cafece22d11188d3": {
+			"parent": "cafe214cd22a202e",
+			"name": "Alive",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": { "m_bValue": { "type": "bool", "value": true } }
+		},
+		"cafe138458432cbc": {
+			"parent": "cafe214cd22a202e",
+			"name": "Conscious",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": { "m_bValue": { "type": "bool", "value": true } }
+		},
+		"cafe8df373dfcba3": {
+			"parent": "cafe9e7798ec1b5d",
+			"name": "NPC",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "7af86858-df9d-478b-b5d8-803379cd165f"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "44f30ddb-cad9-402b-a307-6076fae3aa74"
+				},
+				"m_nOutfitVariation": { "type": "int32", "value": 0 },
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Richard Wilson"
+				},
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALEES03"
+				}
+			},
+			"subsets": { "AudioEmitters": [], "Replicable": [] }
+		},
+		"cafed2c3441699c0": {
+			"parent": "cafe69bfcabc60b2",
+			"name": "NPC",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "7af86858-df9d-478b-b5d8-803379cd165f"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "44f30ddb-cad9-402b-a307-6076fae3aa74"
+				},
+				"m_nOutfitVariation": { "type": "int32", "value": 0 },
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Richard Wilson"
+				},
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALEES03"
+				}
+			},
+			"subsets": { "AudioEmitters": [], "Replicable": [] }
+		},
+		"cafe3c755bb6fd0c": {
+			"parent": "cafe69bfcabc60b2",
+			"name": "NPC",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "7af86858-df9d-478b-b5d8-803379cd165f"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "44f30ddb-cad9-402b-a307-6076fae3aa74"
+				},
+				"m_nOutfitVariation": { "type": "int32", "value": 0 },
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Richard Wilson"
+				},
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALEES03"
+				}
+			},
+			"subsets": { "AudioEmitters": [], "Replicable": [] }
+		},
+		"cafe96dcf6009af8": {
+			"parent": "cafe06f8088ec660",
+			"name": "Cafe_Chair_A_02",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 38.76231 },
+						"position": {
+							"x": 33.539818,
+							"y": -139.06207,
+							"z": 44.489876
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafee5bb4e9d2891": {
+			"parent": "cafe06f8088ec660",
+			"name": "Cafe_Chair_A_04",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -141.23764 },
+						"position": {
+							"x": 32.220787,
+							"y": -140.61304,
+							"z": 44.489876
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe898f81c00e1a": {
+			"parent": "cafe06f8088ec660",
+			"name": "Cafe_Chair_A_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -21.963404 },
+						"position": {
+							"x": 32.220787,
+							"y": -139.06207,
+							"z": 44.489876
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe94eb638b2225": {
+			"parent": "cafe06f8088ec660",
+			"name": "Cafe_Chair_A_03",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 158.03671 },
+						"position": {
+							"x": 33.539818,
+							"y": -140.61304,
+							"z": 44.489876
+						},
+						"scale": { "x": 1.0000001, "y": 1.0000001, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe779569b94a07": {
+			"parent": "cafeb4504ccfa625",
+			"name": "Cafe_Chair_A_02",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 131.28 },
+						"position": {
+							"x": 28.32061,
+							"y": -140.24008,
+							"z": 44.489876
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe7f9427bece52": {
+			"parent": "cafeb4504ccfa625",
+			"name": "Cafe_Chair_A_04",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -48.72012 },
+						"position": {
+							"x": 26.444511,
+							"y": -139.44904,
+							"z": 44.489876
+						},
+						"scale": { "x": 1.0000001, "y": 1.0000001, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe4545277b9172": {
+			"parent": "cafeb4504ccfa625",
+			"name": "Cafe_Chair_A_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -167.99437 },
+						"position": {
+							"x": 27.142784,
+							"y": -140.83392,
+							"z": 44.489876
+						},
+						"scale": { "x": 1.0000002, "y": 1.0000002, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8ec0f8cebfe8": {
+			"parent": "cafeb4504ccfa625",
+			"name": "Cafe_Chair_A_03",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 12.005595 },
+						"position": {
+							"x": 27.622337,
+							"y": -138.85516,
+							"z": 44.489876
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafec841cf673ac8": {
+			"parent": "cafeb392516babe0",
+			"name": "Cafe_Chair_A_02",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -174.6834 },
+						"position": {
+							"x": 32.6661,
+							"y": -147.09854,
+							"z": 44.489876
+						},
+						"scale": { "x": 1.0000005, "y": 1.0000005, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafecba75e35247e": {
+			"parent": "cafeb392516babe0",
+			"name": "Cafe_Chair_A_04",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 5.31651 },
+						"position": {
+							"x": 32.204613,
+							"y": -145.11548,
+							"z": 44.489876
+						},
+						"scale": {
+							"x": 0.99999994,
+							"y": 0.99999994,
+							"z": 1
+						}
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8ba585da32fa": {
+			"parent": "cafeb392516babe0",
+			"name": "Cafe_Chair_A_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -113.95773 },
+						"position": {
+							"x": 31.493767,
+							"y": -146.49396,
+							"z": 44.489876
+						},
+						"scale": {
+							"x": 0.99999994,
+							"y": 0.99999994,
+							"z": 1
+						}
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe111142a0f0cc": {
+			"parent": "cafeb392516babe0",
+			"name": "Cafe_Chair_A_03",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 66.04223 },
+						"position": {
+							"x": 33.376976,
+							"y": -145.72006,
+							"z": 44.489876
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe17f9bc02fe8b": {
+			"parent": "cafe7eab7c89ada8",
+			"name": "Cafe_Chair_A_02",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -76.59977 },
+						"position": {
+							"x": 26.917534,
+							"y": -150.63254,
+							"z": 44.489876
+						},
+						"scale": { "x": 1.0000002, "y": 1.0000002, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe4e66c0210eb6": {
+			"parent": "cafe7eab7c89ada8",
+			"name": "Cafe_Chair_A_04",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 103.40014 },
+						"position": {
+							"x": 28.945763,
+							"y": -150.4545,
+							"z": 44.489876
+						},
+						"scale": { "x": 1.0000001, "y": 1.0000001, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe139b8e0e2bdc": {
+			"parent": "cafe7eab7c89ada8",
+			"name": "Cafe_Chair_A_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -15.874116 },
+						"position": {
+							"x": 27.680931,
+							"y": -149.55685,
+							"z": 44.489876
+						},
+						"scale": {
+							"x": 0.99999994,
+							"y": 0.99999994,
+							"z": 1
+						}
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe2810ba1fb57c": {
+			"parent": "cafe7eab7c89ada8",
+			"name": "Cafe_Chair_A_03",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 164.12584 },
+						"position": {
+							"x": 28.182335,
+							"y": -151.53018,
+							"z": 44.489876
+						},
+						"scale": { "x": 1.0000004, "y": 1.0000004, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe9cd814287487": {
+			"parent": "cafea979b534542b",
+			"name": "Cafe_Chair_A_02",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -169.04857 },
+						"position": {
+							"x": 32.993492,
+							"y": -156.61755,
+							"z": 44.489876
+						},
+						"scale": { "x": 1.0000004, "y": 1.0000004, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafef510f41538f4": {
+			"parent": "cafea979b534542b",
+			"name": "Cafe_Chair_A_04",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 10.951332 },
+						"position": {
+							"x": 32.728966,
+							"y": -154.59875,
+							"z": 44.489876
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafeca3453d2ab95": {
+			"parent": "cafea979b534542b",
+			"name": "Cafe_Chair_A_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0,
+							"z": -108.322914
+						},
+						"position": {
+							"x": 31.886192,
+							"y": -155.90079,
+							"z": 44.489876
+						},
+						"scale": { "x": 1.0000002, "y": 1.0000002, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe91198293430c": {
+			"parent": "cafea979b534542b",
+			"name": "Cafe_Chair_A_03",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_italy_a.template?/cafe_chair_italy_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 71.67705 },
+						"position": {
+							"x": 33.836266,
+							"y": -155.31552,
+							"z": 44.489876
+						},
+						"scale": { "x": 0.9999999, "y": 0.9999999, "z": 1 }
+					}
+				},
+				"m_bForceVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
 		}
 	},
 	"propertyOverrides": [],
@@ -3591,6 +4464,86 @@
 		},
 		{
 			"ref": "feed9e7eac4657e9",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feedad9cdd8c9601",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feed4ae5c2ac64c2",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feed3b4de5b756a9",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feed59343ff43d47",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feedcd31a6dbd9e4",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feed93991fc61816",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feedcc9b090e7f85",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feeda3cb8ec99e1c",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feedfe1158113380",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feed3943680551c9",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feed285ef1660cae",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feedfe1ade01452d",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feeddfe040c8c7bb",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feedc615c378fe35",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feed4ecc082a1d41",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feed488c4d8054cb",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feed580d6c23ee2f",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feed12dabf78315a",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feedf75a5eebfe71",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		},
+		{
+			"ref": "feed3653cf834fb6",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
 		}
 	],

@@ -27,7 +27,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -94.91844003105076
+							"z": -94.91843989853778
 						},
 						"position": {
 							"x": 125.72947692871094,
@@ -55,6 +55,10 @@
 					"type": "float32",
 					"value": 1.5
 				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_STUYVESANT"
+				},
 				"m_aEnforcedOutfits": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [],
@@ -64,10 +68,6 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
-				},
-				"m_eRequiredVoiceVariation": {
-					"type": "EActorVoiceVariation",
-					"value": "eAVV_STUYVESANT"
 				}
 			},
 			"subsets": {
@@ -87,7 +87,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -92.95308978555416
+							"z": -92.95308982277416
 						},
 						"position": {
 							"x": 137.7825164794922,
@@ -141,9 +141,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -87.7894584214705
+							"x": 0,
+							"y": 0,
+							"z": -87.78945833991179
 						},
 						"position": {
 							"x": 129.90931701660156,
@@ -212,7 +212,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -91.06725825089543
+							"z": -91.06725831450532
 						},
 						"position": {
 							"x": 130.96905517578125,
@@ -259,8 +259,7 @@
 				},
 				"m_nOutfitVariation": { "type": "int32", "value": 0 },
 				"m_bUpdateOnSet": { "type": "bool", "value": false }
-			},
-			"events": { "OnChangedOutfit": { "Start": [] } }
+			}
 		},
 		"cafec4e3d66c7f33": {
 			"parent": "cafefeb64b180aaf",
@@ -305,8 +304,8 @@
 		"cafe39ebb5c3884f": {
 			"parent": "cafedc535e812e19",
 			"name": "Setpiece_DrownKill",
-			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_unique.template?/setpiece_drownkill.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_unique.template?/setpiece_drownkill.entitytemplate].pc_entityblueprint",
+			"factory": "007AC78B9BBEAEC6",
+			"blueprint": "008102516B34C4C1",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -323,25 +322,12 @@
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
 				},
-				"SleepActLeftSide": {
+				"ActorToKill": {
 					"type": "SEntityTemplateReference",
-					"value": null
-				},
-				"SleepActRightSide": {
-					"type": "SEntityTemplateReference",
-					"value": "cafec244c89ee883",
-					"postInit": true
+					"value": "cafe832b10011dd5"
 				}
 			},
-			"events": {
-				"LeftOnStart": { "TransmitTrue": ["cafed8e6595ae6b3"] },
-				"RightOnStart": { "TransmitTrue": ["cafed8e6595ae6b3"] },
-				"LeftStopped": { "TransmitFalse": ["cafed8e6595ae6b3"] },
-				"RightStopped": { "TransmitFalse": ["cafed8e6595ae6b3"] },
-				"Event_Track_Last_Shot_Fired": {
-					"TransmitFalse": ["cafed8e6595ae6b3"]
-				}
-			},
+			"events": { "FritzWasKilled": { "TransmitTrue": [] } },
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
 		"cafed8e6595ae6b3": {
@@ -371,15 +357,19 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": {
-							"x": 1.75,
-							"y": -0.30000001192092896,
-							"z": 0
-						}
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90.00000000000001
+						},
+						"position": { "x": 0, "y": 0, "z": 0 }
 					}
 				},
 				"m_fActTimeout": { "type": "float32", "value": 20 },
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_WALK"
+				},
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafec1d36364a2d7",
@@ -394,19 +384,20 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe16979daf77fa"],
 					"postInit": true
-				},
-				"m_MovementType": {
-					"type": "ZActBehaviorEntity.EMovementType",
-					"value": "MT_WALK"
 				}
 			},
 			"events": {
+				"OnStart": {
+					"MakeActivatorVisible": ["cafe39ebb5c3884f"],
+					"Set": ["feed85cddbe4dac2"]
+				},
 				"OnActTimeout": {
 					"SetTrue": ["cafe13a8e9d0b0fa"],
-					"Done": ["cafe14b7e1492d2e"]
+					"Done": ["cafe14b7e1492d2e"],
+					"MakeActivatorInvisible": ["cafe39ebb5c3884f"],
+					"Clear": ["feed85cddbe4dac2"]
 				}
-			},
-			"subsets": { "Replicable": [] }
+			}
 		},
 		"cafee995a2313ab2": {
 			"parent": "cafefeb64b180aaf",
@@ -514,7 +505,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -70.72109985623948
+							"z": -70.72109872868859
 						},
 						"position": {
 							"x": 129.36207580566406,
@@ -704,7 +695,7 @@
 							"z": 44.35027189236659
 						},
 						"position": {
-							"x": 143.50967407226562,
+							"x": 143.50967407226565,
 							"y": -17.790218353271484,
 							"z": 49.71908187866211
 						}
@@ -953,14 +944,14 @@
 				},
 				"m_nOutfitVariation": { "type": "int32", "value": 1 },
 				"m_nOutfitCharset": { "type": "int32", "value": 1 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_INGRAM"
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
-				},
-				"m_eRequiredVoiceVariation": {
-					"type": "EActorVoiceVariation",
-					"value": "eAVV_INGRAM"
 				}
 			},
 			"subsets": {
@@ -1197,6 +1188,7 @@
 						}
 					}
 				},
+				"m_fActTimeout": { "type": "float32", "value": 20 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe71a1bf4e4e86",
@@ -1211,8 +1203,7 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
-				},
-				"m_fActTimeout": { "type": "float32", "value": 20 }
+				}
 			},
 			"events": { "OnActTimeout": { "Start": ["cafebd76390a27eb"] } }
 		},
@@ -1493,7 +1484,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 51.688158748392894
+							"z": 51.688156631235024
 						},
 						"position": {
 							"x": 118.18492126464844,
@@ -1502,6 +1493,7 @@
 						}
 					}
 				},
+				"m_fActTimeout": { "type": "float32", "value": 20 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe22f7b5db8791",
@@ -1516,8 +1508,7 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
-				},
-				"m_fActTimeout": { "type": "float32", "value": 20 }
+				}
 			},
 			"events": { "OnActTimeout": { "Start": ["cafe95b530b4a769"] } }
 		},
@@ -1669,7 +1660,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -121.53229797700295
+							"z": -121.53229976302616
 						},
 						"position": {
 							"x": 82.27841186523438,
@@ -1807,6 +1798,7 @@
 						}
 					}
 				},
+				"m_fActTimeout": { "type": "float32", "value": 20 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe6835dbcc7703",
@@ -1821,8 +1813,7 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
-				},
-				"m_fActTimeout": { "type": "float32", "value": 20 }
+				}
 			},
 			"events": { "OnActTimeout": { "Start": ["cafe56b19ac44caf"] } }
 		},
@@ -2126,6 +2117,11 @@
 						}
 					}
 				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bKinematic": { "type": "bool", "value": true },
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": {
@@ -2134,12 +2130,7 @@
 						"exposedEntity": "Spatial_ChairPosition"
 					},
 					"postInit": true
-				},
-				"m_eRoomBehaviour": {
-					"type": "ZSpatialEntity.ERoomBehaviour",
-					"value": "ROOM_DYNAMIC"
-				},
-				"m_bKinematic": { "type": "bool", "value": true }
+				}
 			}
 		},
 		"cafe6e4f7065f7b0": {
@@ -2234,7 +2225,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -175.9664797947692
+							"z": -175.96647979476916
 						},
 						"position": {
 							"x": 112.2534408569336,
@@ -2468,7 +2459,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 88.2402357275137
+							"z": 88.24023572571598
 						},
 						"position": {
 							"x": 65.82112884521484,
@@ -2477,6 +2468,7 @@
 						}
 					}
 				},
+				"m_fActTimeout": { "type": "float32", "value": 20 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafee6ec6eb2f893",
@@ -2491,8 +2483,7 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
-				},
-				"m_fActTimeout": { "type": "float32", "value": 20 }
+				}
 			},
 			"events": { "OnActTimeout": { "Start": ["cafe637594586a03"] } }
 		},
@@ -2647,6 +2638,10 @@
 					"type": "float32",
 					"value": 1.5
 				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_STRANDBERG"
+				},
 				"m_aEnforcedOutfits": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [],
@@ -2656,10 +2651,6 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
-				},
-				"m_eRequiredVoiceVariation": {
-					"type": "EActorVoiceVariation",
-					"value": "eAVV_STRANDBERG"
 				}
 			},
 			"subsets": {
@@ -2736,10 +2727,7 @@
 				}
 			},
 			"events": {
-				"OnDone": {
-					"TransmitEvent": [],
-					"In": ["cafe908995240b90"]
-				},
+				"OnDone": { "In": ["cafe908995240b90"] },
 				"OnStart": { "Start": ["cafe90a18771a19e"] }
 			}
 		},
@@ -2794,7 +2782,11 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90.00000000000001
+						},
 						"position": {
 							"x": 11.882980346679688,
 							"y": -23.397449493408203,
@@ -2856,7 +2848,7 @@
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": 15.0 },
+				"m_fActTimeout": { "type": "float32", "value": 15 },
 				"m_aApproachPath": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafeb46038e9baaa"]
@@ -2940,13 +2932,13 @@
 					"value": ["cafe819117f81199"]
 				},
 				"m_bTerminateOnDone": { "type": "bool", "value": false },
+				"m_nPriority": { "type": "int32", "value": 1 },
+				"m_nCooldown": { "type": "float32", "value": 3 },
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe0d916d6131d8"],
 					"postInit": true
 				},
-				"m_nPriority": { "type": "int32", "value": 1 },
-				"m_nCooldown": { "type": "float32", "value": 3 },
 				"m_aEnableConditions": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe5fda7347937a"],
@@ -3041,7 +3033,11 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90.00000000000001
+						},
 						"position": {
 							"x": 15.82997989654541,
 							"y": -21.405189514160156,
@@ -3076,9 +3072,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 87.99948199927793
+							"x": 0,
+							"y": 0,
+							"z": 87.99948188006199
 						},
 						"position": {
 							"x": 76.39225769042969,
@@ -3125,7 +3121,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 114.89401166890164
+							"z": 114.89401178024396
 						},
 						"position": {
 							"x": 76.45352172851562,
@@ -3134,14 +3130,14 @@
 						}
 					}
 				},
+				"m_aApproachPath": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeb46038e9baaa"]
+				},
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe819117f81199",
 					"postInit": true
-				},
-				"m_aApproachPath": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafeb46038e9baaa"]
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -3235,7 +3231,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -89.9999965849052
+							"z": -89.99999658490542
 						},
 						"position": {
 							"x": 75.72944641113281,
@@ -3253,8 +3249,8 @@
 		"cafe55d19927947a": {
 			"parent": "cafeb9dc4df8b4c4",
 			"name": "SetPiece_Activator_LightSwitch Bathroom",
-			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/SetPiece_Activator_LightSwitch.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/SetPiece_Activator_LightSwitch.entitytemplate].pc_entityblueprint",
+			"factory": "0079ABAFB12DF31E",
+			"blueprint": "00B0A66EF39DC572",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -3296,6 +3292,7 @@
 			},
 			"events": {
 				"OnTrue": {
+					"Disable": ["cafee3145d0222a7", "cafed6fdca319e46"],
 					"TurnOn": [
 						{
 							"ref": "311b9366c36db5ff",
@@ -3321,10 +3318,10 @@
 							"ref": "cafe714cefcffa2f",
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 						}
-					],
-					"Disable": ["cafee3145d0222a7", "cafed6fdca319e46"]
+					]
 				},
 				"OnFalse": {
+					"Enable": ["cafee3145d0222a7", "cafed6fdca319e46"],
 					"TurnOff": [
 						{
 							"ref": "311b9366c36db5ff",
@@ -3350,8 +3347,7 @@
 							"ref": "cafe714cefcffa2f",
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 						}
-					],
-					"Enable": ["cafee3145d0222a7", "cafed6fdca319e46"]
+					]
 				}
 			}
 		},
@@ -3416,7 +3412,11 @@
 				},
 				"m_vPortalSize": {
 					"type": "SVector3",
-					"value": { "x": 5.4, "y": 0.30000001192092896, "z": 4 }
+					"value": {
+						"x": 5.400000095367432,
+						"y": 0.30000001192092896,
+						"z": 4
+					}
 				},
 				"m_bVisible": { "type": "bool", "value": true },
 				"m_bEnabled": { "type": "bool", "value": false },
@@ -3438,15 +3438,15 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": []
 				},
-				"m_aRoles": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe237fb9ce3d65"],
-					"postInit": true
-				},
 				"m_nPriority": { "type": "int32", "value": 10 },
 				"m_aEnableConditions": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafed558e9c011af"]
+				},
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe237fb9ce3d65"],
+					"postInit": true
 				}
 			}
 		},
@@ -3461,10 +3461,7 @@
 					"value": "cafe0d916d6131d8"
 				}
 			},
-			"events": {
-				"OnDone": {},
-				"OnStart": { "Start": ["cafe192fe78883d3"] }
-			}
+			"events": { "OnStart": { "Start": ["cafe192fe78883d3"] } }
 		},
 		"cafe237fb9ce3d65": {
 			"parent": "cafe0d916d6131d8",
@@ -3641,14 +3638,14 @@
 				},
 				"m_nOutfitVariation": { "type": "int32", "value": 3 },
 				"m_nOutfitCharset": { "type": "int32", "value": 3 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVFEM01"
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
-				},
-				"m_eRequiredVoiceVariation": {
-					"type": "EActorVoiceVariation",
-					"value": "eAVV_CIVFEM01"
 				}
 			},
 			"subsets": {
@@ -3764,8 +3761,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": 93.74586423244097
 						},
 						"position": {
@@ -3830,8 +3827,7 @@
 					"value": "cafe05b821378e59",
 					"postInit": true
 				}
-			},
-			"events": { "OnStart": { "Start": [] } }
+			}
 		},
 		"cafe05b821378e59": {
 			"parent": "cafe98a5dfca88e5",
@@ -3961,7 +3957,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 93.1944607813124
+							"z": 93.19446078131242
 						},
 						"position": {
 							"x": 65.90970611572266,
@@ -4146,11 +4142,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 106.78695 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 106.78694976218192
+						},
 						"position": {
-							"x": 81.297935,
-							"y": -82.842964,
-							"z": 49.697178
+							"x": 81.29793548583984,
+							"y": -82.84296417236328,
+							"z": 49.69717788696289
 						}
 					}
 				},
@@ -4278,11 +4278,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 106.78695 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 106.78694976218192
+						},
 						"position": {
-							"x": 81.297935,
-							"y": -82.842964,
-							"z": 49.697178
+							"x": 81.29793548583984,
+							"y": -82.84296417236328,
+							"z": 49.69717788696289
 						}
 					}
 				},
@@ -4317,15 +4321,19 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 175.52267 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 175.522670029135
+						},
 						"position": {
-							"x": 100.22363,
-							"y": -78.08355,
-							"z": 49.696503
+							"x": 100.2236328125,
+							"y": -78.08354949951172,
+							"z": 49.696502685546875
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": 21.0 },
+				"m_fActTimeout": { "type": "float32", "value": 21 },
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
@@ -4351,11 +4359,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -91.05895 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -91.058949932287
+						},
 						"position": {
-							"x": 101.37501,
-							"y": -80.18926,
-							"z": 49.696495
+							"x": 101.37500762939452,
+							"y": -80.18926239013672,
+							"z": 49.696495056152344
 						}
 					}
 				},
@@ -4388,11 +4400,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 84.852646 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 84.85264607280922
+						},
 						"position": {
-							"x": 82.343056,
-							"y": -66.527916,
-							"z": 54.91499
+							"x": 82.34305572509766,
+							"y": -66.52791595458984,
+							"z": 54.91498947143555
 						}
 					}
 				},
@@ -4516,11 +4532,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 84.852646 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 84.85264607280922
+						},
 						"position": {
-							"x": 82.343056,
-							"y": -66.527916,
-							"z": 54.91499
+							"x": 82.34305572509766,
+							"y": -66.52791595458984,
+							"z": 54.91498947143555
 						}
 					}
 				},
@@ -4628,12 +4648,12 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 85.19107121554728
+							"z": 85.19107104329457
 						},
 						"position": {
-							"x": 122.067024,
-							"y": 0.6026419,
-							"z": 65.2916
+							"x": 122.06702423095705,
+							"y": 0.6026418805122375,
+							"z": 65.2916030883789
 						}
 					}
 				},
@@ -4689,7 +4709,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 84.62150581576644
+							"z": 84.62150613587905
 						},
 						"position": {
 							"x": 121.26024627685548,
@@ -4758,7 +4778,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 84.73407163094852
+							"z": 84.73407174260154
 						},
 						"position": {
 							"x": 85.6349105834961,
@@ -4780,14 +4800,14 @@
 					"type": "ZString",
 					"value": "Udaya Thaker"
 				},
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
-				},
-				"m_aEnforcedOutfits": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
 				}
 			},
 			"subsets": {
@@ -4911,7 +4931,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -87.2653800637108
+							"z": -87.26538022664496
 						},
 						"position": {
 							"x": 123.33114624023438,
@@ -4959,7 +4979,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 95.78731514195212
+							"z": 95.78731548631674
 						},
 						"position": {
 							"x": -10.652392387390137,
@@ -5041,10 +5061,7 @@
 					"postInit": true
 				}
 			},
-			"events": {
-				"OnActTimeout": { "Start": ["cafe77383a8c7dc8"] }
-			},
-			"subsets": {}
+			"events": { "OnActTimeout": { "Start": ["cafe77383a8c7dc8"] } }
 		},
 		"cafe5860bd6c8e11": {
 			"parent": "cafe96597c4b0bbe",
@@ -5058,12 +5075,12 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 85.19107121554728
+							"z": 85.19107104329457
 						},
 						"position": {
-							"x": 122.067024,
-							"y": 0.6026419,
-							"z": 65.2916
+							"x": 122.06702423095705,
+							"y": 0.6026418805122375,
+							"z": 65.2916030883789
 						}
 					}
 				},
@@ -5080,14 +5097,14 @@
 					"value": "eb15e523-713f-41ba-ad67-d33b02de43c6"
 				},
 				"m_nOutfitVariation": { "type": "int32", "value": 3 },
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
-				},
-				"m_aEnforcedOutfits": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
 				}
 			},
 			"subsets": {
@@ -5243,12 +5260,12 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 2.950880778066459
+							"z": 2.9508807953132523
 						},
 						"position": {
-							"x": 81.067055,
-							"y": 1.0963153,
-							"z": 65.29159
+							"x": 81.06705474853516,
+							"y": 1.0963152647018433,
+							"z": 65.29158782958984
 						}
 					}
 				},
@@ -5313,7 +5330,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 93.32277515476932
+							"z": 93.3227751396266
 						},
 						"position": {
 							"x": 77.12883758544922,
@@ -5348,7 +5365,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -91.02437808241818
+							"z": -91.02437802136376
 						},
 						"position": {
 							"x": 83.18306732177734,
@@ -5457,12 +5474,12 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 170.34831933432469
+							"z": 170.34831925667547
 						},
 						"position": {
-							"x": 109.161896,
-							"y": -6.6596828,
-							"z": 65.324
+							"x": 109.16189575195312,
+							"y": -6.659682750701904,
+							"z": 65.3239974975586
 						}
 					}
 				},
@@ -5501,8 +5518,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -96.95798257547756
 						},
 						"position": {
@@ -5581,7 +5598,11 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90.00000000000001
+						},
 						"position": {
 							"x": 63.85218811035156,
 							"y": -39.091434478759766,
@@ -5673,7 +5694,7 @@
 				},
 				"m_vGlobalSize": {
 					"type": "SVector3",
-					"value": { "x": 5, "y": 7.3, "z": 3.5 }
+					"value": { "x": 5, "y": 7.300000190734863, "z": 3.5 }
 				}
 			}
 		},
@@ -5708,6 +5729,10 @@
 					"value": ["cafe97c3ceb226c6"]
 				},
 				"m_fLookAtRange": { "type": "float32", "value": 10 },
+				"m_rRequiredItemKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe816594590a4c"
+				},
 				"m_aDisguisesAllowed": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe352042be440d", "cafec102b9f5eab1"],
@@ -5717,10 +5742,6 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe62bb22b46163", "cafecc98cda597db"],
 					"postInit": true
-				},
-				"m_rRequiredItemKeywords": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe816594590a4c"
 				}
 			}
 		},
@@ -5736,7 +5757,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 88.63984849260326
+							"z": 88.63984851823115
 						},
 						"position": {
 							"x": 64.66351318359375,
@@ -5909,7 +5930,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -89.22506411507625
+							"z": -89.22506406888789
 						},
 						"position": {
 							"x": 71.64248657226562,
@@ -5945,7 +5966,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -89.22506411507625
+							"z": -89.22506406888789
 						},
 						"position": {
 							"x": 72.32904052734375,
@@ -5981,7 +6002,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -89.32697522586548
+							"z": -89.32697526597995
 						},
 						"position": {
 							"x": 65.39171600341797,
@@ -6041,7 +6062,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 64.54296245274674
+							"z": 64.54296245274672
 						},
 						"position": {
 							"x": 70.60714721679688,
@@ -6350,7 +6371,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -88.99813099796465
+							"z": -88.99813093825165
 						},
 						"position": {
 							"x": 63.97197723388672,
@@ -6882,8 +6903,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": 17.358817528583533
 						},
 						"position": {
@@ -7094,6 +7115,10 @@
 					"value": ["cafe35afec7f14f8"]
 				},
 				"m_fLookAtRange": { "type": "float32", "value": 10 },
+				"m_rRequiredItemKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe816594590a4c"
+				},
 				"m_aDisguisesAllowed": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe352042be440d", "cafec102b9f5eab1"],
@@ -7103,10 +7128,6 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe62bb22b46163", "cafecc98cda597db"],
 					"postInit": true
-				},
-				"m_rRequiredItemKeywords": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe816594590a4c"
 				}
 			}
 		},
@@ -7285,7 +7306,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -172.18502991365727
+							"z": -172.18503021224888
 						},
 						"position": {
 							"x": 91.33795928955078,
@@ -7386,6 +7407,10 @@
 					"value": ["cafe09e7a4942335"]
 				},
 				"m_fLookAtRange": { "type": "float32", "value": 10 },
+				"m_rRequiredItemKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe816594590a4c"
+				},
 				"m_aDisguisesAllowed": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe352042be440d", "cafec102b9f5eab1"],
@@ -7395,10 +7420,6 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe62bb22b46163", "cafecc98cda597db"],
 					"postInit": true
-				},
-				"m_rRequiredItemKeywords": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe816594590a4c"
 				}
 			}
 		},
@@ -7581,7 +7602,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 179.18195071479326
+							"z": 179.18195070559818
 						},
 						"position": {
 							"x": 85.14756774902344,
@@ -7682,6 +7703,10 @@
 					"value": ["cafe5c59958076f3"]
 				},
 				"m_fLookAtRange": { "type": "float32", "value": 10 },
+				"m_rRequiredItemKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe816594590a4c"
+				},
 				"m_aDisguisesAllowed": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe352042be440d", "cafec102b9f5eab1"],
@@ -7691,10 +7716,6 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe62bb22b46163", "cafecc98cda597db"],
 					"postInit": true
-				},
-				"m_rRequiredItemKeywords": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe816594590a4c"
 				}
 			}
 		},
@@ -7899,7 +7920,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 89.30931799881952
+							"z": 89.30931801100964
 						},
 						"position": {
 							"x": 74.96611785888672,
@@ -7935,7 +7956,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 89.42989855789531
+							"z": 89.42989853851724
 						},
 						"position": {
 							"x": 72.88456726074219,
@@ -7971,7 +7992,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 89.12589661113854
+							"z": 89.12589661239458
 						},
 						"position": {
 							"x": 78.10871887207031,
@@ -8196,7 +8217,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 89.9999965849052
+							"z": 89.99999658490542
 						},
 						"position": {
 							"x": 73.32250213623047,
@@ -8205,6 +8226,7 @@
 						}
 					}
 				},
+				"m_fActTimeout": { "type": "float32", "value": 35 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafed5ada52d68ab",
@@ -8219,8 +8241,7 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
-				},
-				"m_fActTimeout": { "type": "float32", "value": 35 }
+				}
 			},
 			"events": {
 				"OnActTimeout": { "Start": ["cafe63804468d7f9"] }
@@ -8366,7 +8387,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 89.9999965849052
+							"z": 89.99999658490542
 						},
 						"position": {
 							"x": 69.23030090332031,
@@ -8400,7 +8421,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 86.04000658738747
+							"z": 86.04000682323358
 						},
 						"position": {
 							"x": 67.24833679199219,
@@ -8417,10 +8438,7 @@
 					"postInit": true
 				}
 			},
-			"events": {
-				"OnActTimeout": { "Start": ["cafe565ca03eb422"] }
-			},
-			"subsets": {}
+			"events": { "OnActTimeout": { "Start": ["cafe565ca03eb422"] } }
 		},
 		"cafe86a66cca3ded": {
 			"parent": "cafed5a0c7393630",
@@ -8528,8 +8546,7 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafe86a66cca3ded"
 				}
-			},
-			"events": { "Completed": {} }
+			}
 		},
 		"cafe6417282d4879": {
 			"parent": "cafe11fb9ed86ec0",
@@ -8585,8 +8602,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -64.96655296547428
 						},
 						"position": {
@@ -8596,7 +8613,7 @@
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": 45.0 },
+				"m_fActTimeout": { "type": "float32", "value": 45 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafed083b744365f",
@@ -8623,9 +8640,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -94.43367115568324
+							"x": 0,
+							"y": 0,
+							"z": -94.43367097806068
 						},
 						"position": {
 							"x": 96.61003112792967,
@@ -8634,7 +8651,7 @@
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": 20.0 },
+				"m_fActTimeout": { "type": "float32", "value": 20 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafed083b744365f",
@@ -8699,7 +8716,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"rotation": { "x": 0, "y": 0, "z": 0 },
 						"position": {
 							"x": 98.29408264160156,
 							"y": -79.5099868774414,
@@ -8742,8 +8759,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": 1.3001055251871745
 						},
 						"position": {
@@ -8753,7 +8770,7 @@
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": 65.0 },
+				"m_fActTimeout": { "type": "float32", "value": 65 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafed083b744365f",
@@ -8793,8 +8810,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -99.11984153272776
 						},
 						"position": {
@@ -8839,8 +8856,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -170.40719076836984
 						},
 						"position": {
@@ -8850,7 +8867,7 @@
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": 12.0 },
+				"m_fActTimeout": { "type": "float32", "value": 12 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafec538a4bc799c",
@@ -8913,9 +8930,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -108.01434206005209
+							"x": 0,
+							"y": 0,
+							"z": -108.0143431954653
 						},
 						"position": {
 							"x": 84.77754974365234,
@@ -9026,9 +9043,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 89.74434536944682
+							"x": 0,
+							"y": 0,
+							"z": 89.74434535800481
 						},
 						"position": {
 							"x": 85.23121643066406,
@@ -9037,7 +9054,7 @@
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": -1.0 },
+				"m_fActTimeout": { "type": "float32", "value": -1 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafeb2b921838ab8",
@@ -9068,8 +9085,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -0.1153364798823264
 						},
 						"position": {
@@ -9079,7 +9096,7 @@
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": -1.0 },
+				"m_fActTimeout": { "type": "float32", "value": -1 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafed69482614e26",
@@ -9135,8 +9152,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": 1.075046477745036
 						},
 						"position": {
@@ -9146,7 +9163,7 @@
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": 12.0 },
+				"m_fActTimeout": { "type": "float32", "value": 12 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe6d621f093216",
@@ -9228,9 +9245,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 80.35251192116529
+							"x": 0,
+							"y": 0,
+							"z": 80.35251182046461
 						},
 						"position": {
 							"x": 84.86804962158203,
@@ -9274,9 +9291,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 71.45708283405217
+							"x": 0,
+							"y": 0,
+							"z": 71.45708226050084
 						},
 						"position": {
 							"x": 84.424560546875,
@@ -9339,8 +9356,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": 55.44148395879907
 						},
 						"position": {
@@ -9382,9 +9399,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -67.62993240121777
+							"x": 0,
+							"y": 0,
+							"z": -67.62993268052188
 						},
 						"position": {
 							"x": 67.88123321533203,
@@ -9420,8 +9437,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -162.43928118219793
 						},
 						"position": {
@@ -9471,8 +9488,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -1.1818399335959384
 						},
 						"position": {
@@ -9511,8 +9528,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -0.9960293117155972
 						},
 						"position": {
@@ -9577,8 +9594,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -102.69554243018942
 						},
 						"position": {
@@ -9618,8 +9635,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": 162.57055788038542
 						},
 						"position": {
@@ -9699,7 +9716,7 @@
 						"rotation": {
 							"x": -0.014207736181821211,
 							"y": 0.013765220041925564,
-							"z": 91.81262803924402
+							"z": 91.81262804195352
 						},
 						"position": {
 							"x": 79.89791870117188,
@@ -9708,6 +9725,7 @@
 						}
 					}
 				},
+				"m_fActTimeout": { "type": "float32", "value": 20 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafed2e7ee94038d",
@@ -9722,8 +9740,7 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
-				},
-				"m_fActTimeout": { "type": "float32", "value": 20 }
+				}
 			},
 			"events": { "OnActTimeout": { "Start": ["cafe72b7e3b26d26"] } }
 		},
@@ -9759,6 +9776,10 @@
 					"value": []
 				},
 				"m_nWeaponIndex": { "type": "int32", "value": 0 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_THUGHI01"
+				},
 				"m_aEnforcedOutfits": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [],
@@ -9768,10 +9789,6 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafe2d27e2ef9d7a",
 					"postInit": true
-				},
-				"m_eRequiredVoiceVariation": {
-					"type": "EActorVoiceVariation",
-					"value": "eAVV_THUGHI01"
 				}
 			},
 			"subsets": {
@@ -9814,9 +9831,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -59.8539597046612
+							"x": 0,
+							"y": 0,
+							"z": -59.853957989580955
 						},
 						"position": {
 							"x": 67.14393615722656,
@@ -9891,7 +9908,7 @@
 						"rotation": {
 							"x": -0.02682584100978999,
 							"y": 0.007940799465571862,
-							"z": 147.02111761975743
+							"z": 147.02111761975755
 						},
 						"position": {
 							"x": 76.66837310791016,
@@ -9937,8 +9954,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -172.78751390407115
 						},
 						"position": {
@@ -9972,9 +9989,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -61.21797645621151
+							"x": 0,
+							"y": 0,
+							"z": -61.21797660391372
 						},
 						"position": {
 							"x": 71.96318817138672,
@@ -10041,14 +10058,14 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": []
 				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_THUGHI02"
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe823f5bffe134",
 					"postInit": true
-				},
-				"m_eRequiredVoiceVariation": {
-					"type": "EActorVoiceVariation",
-					"value": "eAVV_THUGHI02"
 				}
 			},
 			"subsets": {
@@ -10066,9 +10083,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 89.9999965849052
+							"x": 0,
+							"y": 0,
+							"z": 89.99999658490542
 						},
 						"position": {
 							"x": 80.07533264160156,
@@ -10102,9 +10119,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 88.1680907813762
+							"x": 0,
+							"y": 0,
+							"z": 88.1680906722045
 						},
 						"position": {
 							"x": 78.42345428466797,
@@ -10138,8 +10155,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": 81.30066832352047
 						},
 						"position": {
@@ -10198,14 +10215,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.014216329,
-							"y": 0.013756344,
-							"z": -88.115814
+							"x": -0.014216328946646753,
+							"y": 0.01375634379729672,
+							"z": -88.1158139800057
 						},
 						"position": {
-							"x": 81.18393,
-							"y": -80.9536,
-							"z": 71.29455
+							"x": 81.18392944335938,
+							"y": -80.95359802246094,
+							"z": 71.29454803466797
 						}
 					}
 				},
@@ -10311,8 +10328,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": 87.27434477427718
 						},
 						"position": {
@@ -10347,8 +10364,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": 175.75969908954733
 						},
 						"position": {
@@ -10358,7 +10375,7 @@
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": 45.0 },
+				"m_fActTimeout": { "type": "float32", "value": 45 },
 				"m_rTarget": {
 					"type": "SEntityTemplateReference",
 					"value": {
@@ -10817,8 +10834,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": 91.91078542113316
 						},
 						"position": {
@@ -10864,9 +10881,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -87.9550342153967
+							"x": 0,
+							"y": 0,
+							"z": -87.95503430684059
 						},
 						"position": {
 							"x": 54.91254425048828,
@@ -10894,9 +10911,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 89.9999965849052
+							"x": 0,
+							"y": 0,
+							"z": 89.99999658490542
 						},
 						"position": {
 							"x": 73.82479858398438,
@@ -11089,7 +11106,11 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90.00000000000001
+						},
 						"position": {
 							"x": 1.75,
 							"y": -0.30000001192092896,
@@ -11163,8 +11184,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": 177.7657675127844
 						},
 						"position": {
@@ -11219,8 +11240,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -179.526873875946
 						},
 						"position": {
@@ -11243,13 +11264,13 @@
 			},
 			"events": {
 				"Push_Button": {
+					"SetFalse": ["cafea09ef71741ff"],
 					"TurnOff": [
 						{
 							"ref": "306d9791c17bf916",
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 						}
-					],
-					"SetFalse": ["cafea09ef71741ff"]
+					]
 				},
 				"OnActDone": { "Start": ["cafee1d78bc167ee"] }
 			}
@@ -11257,13 +11278,13 @@
 		"cafe4be81cda5683": {
 			"parent": "cafeb9dc4df8b4c4",
 			"name": "SetPiece_Activator_LightSwitch Bedroom",
-			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/SetPiece_Activator_LightSwitch.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/SetPiece_Activator_LightSwitch.entitytemplate].pc_entityblueprint",
+			"factory": "0079ABAFB12DF31E",
+			"blueprint": "00B0A66EF39DC572",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": 180.0 },
+						"rotation": { "x": 0, "y": 0, "z": 180 },
 						"position": {
 							"x": 72.05274200439453,
 							"y": -65.38658905029297,
@@ -11301,6 +11322,7 @@
 			},
 			"events": {
 				"OnTrue": {
+					"Disable": ["cafe364eb9ba9e0d", "cafe352aaf2070d2"],
 					"TurnOn": [
 						{
 							"ref": "703241b64ff53eb7",
@@ -11310,10 +11332,10 @@
 							"ref": "fbccc775e6d4a689",
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 						}
-					],
-					"Disable": ["cafe364eb9ba9e0d", "cafe352aaf2070d2"]
+					]
 				},
 				"OnFalse": {
+					"Enable": ["cafe364eb9ba9e0d", "cafe352aaf2070d2"],
 					"TurnOff": [
 						{
 							"ref": "703241b64ff53eb7",
@@ -11323,8 +11345,7 @@
 							"ref": "fbccc775e6d4a689",
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 						}
-					],
-					"Enable": ["cafe364eb9ba9e0d", "cafe352aaf2070d2"]
+					]
 				}
 			}
 		},
@@ -11338,9 +11359,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -90.27860452504244
+							"x": 0,
+							"y": 0,
+							"z": -90.2786045084364
 						},
 						"position": {
 							"x": 72.20938873291016,
@@ -11354,7 +11375,7 @@
 					"value": {
 						"x": 5.900000095367432,
 						"y": 0.30000001192092896,
-						"z": 4.0
+						"z": 4
 					}
 				},
 				"m_bVisible": { "type": "bool", "value": true },
@@ -11376,9 +11397,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -90.27860452504244
+							"x": 0,
+							"y": 0,
+							"z": -90.2786045084364
 						},
 						"position": {
 							"x": 69.16236877441406,
@@ -11392,7 +11413,7 @@
 					"value": {
 						"x": 5.900000095367432,
 						"y": 0.30000001192092896,
-						"z": 4.0
+						"z": 4
 					}
 				},
 				"m_bVisible": { "type": "bool", "value": true },
@@ -11413,11 +11434,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0, "z": 1.7972208 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 1.797220784933243
+						},
 						"position": {
-							"x": 78.555534,
-							"y": -68.05703,
-							"z": 60.119335
+							"x": 78.55553436279297,
+							"y": -68.0570297241211,
+							"z": 60.11933517456055
 						}
 					}
 				},
@@ -11436,7 +11461,11 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": 90 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90.00000000000001
+						},
 						"position": {
 							"x": 76.5077133178711,
 							"y": -68.9716796875,
@@ -11470,8 +11499,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -0.18238424807558265
 						},
 						"position": {
@@ -11484,10 +11513,10 @@
 				"ImpactPosition": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"rotation": { "x": 0, "y": 0, "z": 0 },
 						"position": {
-							"x": 0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -2.5999999046325684
 						}
 					}
@@ -11500,20 +11529,20 @@
 				"ParticleEmittorOffset": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
-						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
 					}
 				},
 				"m_fEmissionCameraProximity": {
 					"type": "float32",
-					"value": 15.0
+					"value": 15
 				},
+				"Enabled": { "type": "bool", "value": false },
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe718178ad9c24",
 					"postInit": true
-				},
-				"Enabled": { "type": "bool", "value": false }
+				}
 			}
 		},
 		"cafeb7d2b7368a1c": {
@@ -11534,31 +11563,31 @@
 				},
 				"m_vGravity": {
 					"type": "SVector3",
-					"value": { "x": 0.0, "y": 0.0, "z": -15.0 }
+					"value": { "x": 0, "y": 0, "z": -15 }
 				},
 				"m_fMotionStretchFactor": {
 					"type": "float32",
-					"value": 6.0
+					"value": 6
 				},
 				"AlphaCurve": {
 					"type": "ZCurve",
 					"value": {
 						"data": [
-							[0.0, 0.0, 0.0, 0.0, -0.21460182964801788, 0.7146018147468567, 4.8090179775077144e-17, 0.0],
+							[0, 0, 0, 0, -0.21460182964801788, 0.7146018147468567, 4.8090179775077144e-17, 0],
 							[
-								0.006674294359982014, 0.5, 0.0, 0.0, -0.21460182964801788, -0.07079632580280304,
+								0.006674294359982014, 0.5, 0, 0, -0.21460182964801788, -0.07079632580280304,
 								0.7853981852531433, 0.5
 							],
-							[0.013348588719964027, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0],
+							[0.013348588719964027, 1, 0, 0, 0, 0, 0, 1],
 							[
-								0.6995614171028137, 1.0, 0.0, 0.0, 0.21460182964801788, -0.7146018147468567,
-								-4.8090179775077144e-17, 1.0
+								0.6995614171028137, 1, 0, 0, 0.21460182964801788, -0.7146018147468567,
+								-4.8090179775077144e-17, 1
 							],
 							[
-								0.8497806787490845, 0.5, 0.0, 0.0, 0.21460182964801788, 0.07079632580280304,
-								-0.7853981852531433, 0.5
+								0.8497806787490845, 0.5, 0, 0, 0.21460182964801788, 0.07079632580280304, -0.7853981852531433,
+								0.5
 							],
-							[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+							[1, 0, 0, 0, 0, 0, 0, 0]
 						]
 					}
 				},
@@ -11570,20 +11599,20 @@
 					"type": "float32",
 					"value": 0.3499999940395355
 				},
-				"m_fParticleSizeMin": { "type": "float32", "value": 10.0 },
-				"m_fParticleSizeMax": { "type": "float32", "value": 10.0 },
-				"SizeAddMin": { "type": "float32", "value": 250.0 },
-				"m_fFriction": { "type": "float32", "value": 200.0 },
+				"m_fParticleSizeMin": { "type": "float32", "value": 10 },
+				"m_fParticleSizeMax": { "type": "float32", "value": 10 },
+				"SizeAddMin": { "type": "float32", "value": 250 },
+				"m_fFriction": { "type": "float32", "value": 200 },
 				"m_fCameraFadeFarDistance": {
 					"type": "float32",
-					"value": 4.0
+					"value": 4
 				},
 				"m_fCameraFadeSizeFactor": {
 					"type": "float32",
-					"value": 10.0
+					"value": 10
 				},
-				"SizeAddMax": { "type": "float32", "value": 0.0 },
-				"m_fWindMultiplier": { "type": "float32", "value": 1.0 },
+				"SizeAddMax": { "type": "float32", "value": 0 },
+				"m_fWindMultiplier": { "type": "float32", "value": 1 },
 				"m_ePivotLocation": {
 					"type": "EParticleSpritePivotLocation",
 					"value": "CENTER_PIVOT"
@@ -11596,16 +11625,13 @@
 			"factory": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_wispy_generic_4t_8x4.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_wispy_generic_4t_8x4.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"FlowTurbulenceStart": {
-					"type": "float32",
-					"value": 10.0
-				},
-				"FlowTurbulenceEnd": { "type": "float32", "value": 5.0 },
-				"BumpScale": { "type": "float32", "value": 0.0 },
+				"FlowTurbulenceStart": { "type": "float32", "value": 10 },
+				"FlowTurbulenceEnd": { "type": "float32", "value": 5 },
+				"BumpScale": { "type": "float32", "value": 0 },
 				"Reflectance": { "type": "float32", "value": 0.5 },
-				"Detail": { "type": "float32", "value": 1.0 },
-				"SphericalNormals": { "type": "float32", "value": 0.0 },
-				"Diffusion": { "type": "float32", "value": 0.0 },
+				"Detail": { "type": "float32", "value": 1 },
+				"SphericalNormals": { "type": "float32", "value": 0 },
+				"Diffusion": { "type": "float32", "value": 0 },
 				"Translucency": { "type": "float32", "value": 0.5 },
 				"SortParticles": { "type": "bool", "value": true }
 			}
@@ -11616,16 +11642,13 @@
 			"factory": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_wispy_generic_4t_8x4.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_wispy_generic_4t_8x4.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"FlowTurbulenceStart": {
-					"type": "float32",
-					"value": 10.0
-				},
-				"FlowTurbulenceEnd": { "type": "float32", "value": 5.0 },
-				"BumpScale": { "type": "float32", "value": 0.0 },
+				"FlowTurbulenceStart": { "type": "float32", "value": 10 },
+				"FlowTurbulenceEnd": { "type": "float32", "value": 5 },
+				"BumpScale": { "type": "float32", "value": 0 },
 				"Reflectance": { "type": "float32", "value": 0.5 },
-				"Detail": { "type": "float32", "value": 1.0 },
-				"SphericalNormals": { "type": "float32", "value": 0.0 },
-				"Diffusion": { "type": "float32", "value": 0.0 },
+				"Detail": { "type": "float32", "value": 1 },
+				"SphericalNormals": { "type": "float32", "value": 0 },
+				"Diffusion": { "type": "float32", "value": 0 },
 				"Translucency": { "type": "float32", "value": 0.5 },
 				"SortParticles": { "type": "bool", "value": true }
 			}
@@ -11636,7 +11659,7 @@
 			"factory": "[modules:/zparticleemitterboxentity.class].pc_entitytype",
 			"blueprint": "[modules:/zparticleemitterboxentity.class].pc_entityblueprint",
 			"properties": {
-				"m_fSpeedMin": { "type": "float32", "value": 5.0 },
+				"m_fSpeedMin": { "type": "float32", "value": 5 },
 				"m_ParticleController": {
 					"type": "SEntityTemplateReference",
 					"value": "cafeb7d2b7368a1c"
@@ -11653,16 +11676,16 @@
 						"exposedEntity": "FX_PSP_Smoke_Generic"
 					}
 				},
-				"m_fSpeedMax": { "type": "float32", "value": 5.0 },
+				"m_fSpeedMax": { "type": "float32", "value": 5 },
 				"m_fEmissionTimeSeconds": {
 					"type": "float32",
-					"value": 0.0
+					"value": 0
 				},
 				"m_bEnabled": { "type": "bool", "value": false },
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -180.0, "y": 0.0, "z": -0.0 },
+						"rotation": { "x": -180, "y": 0, "z": 0 },
 						"position": {
 							"x": 0.7471309900283813,
 							"y": -2.2067110538482666,
@@ -11672,13 +11695,13 @@
 				},
 				"m_vGlobalSize": {
 					"type": "SVector3",
-					"value": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					"value": { "x": 0, "y": 0, "z": 0 }
 				},
 				"m_fParticlesPerSecond": {
 					"type": "float32",
-					"value": 15.0
+					"value": 15
 				},
-				"m_fOuterConeAngle": { "type": "float32", "value": 0.0 },
+				"m_fOuterConeAngle": { "type": "float32", "value": 0 },
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe718178ad9c24",
@@ -11695,7 +11718,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -180.0 },
+						"rotation": { "x": 0, "y": 0, "z": -180 },
 						"position": {
 							"x": 0.7612339854240417,
 							"y": -2.117645025253296,
@@ -11711,8 +11734,8 @@
 						"z": 0.029999999329447743
 					}
 				},
-				"DecalMinSize": { "type": "float32", "value": 100.0 },
-				"DecalMaxSize": { "type": "float32", "value": 150.0 },
+				"DecalMinSize": { "type": "float32", "value": 100 },
+				"DecalMaxSize": { "type": "float32", "value": 150 },
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe718178ad9c24",
@@ -11741,62 +11764,56 @@
 				},
 				"m_vGravity": {
 					"type": "SVector3",
-					"value": { "x": 0.0, "y": 0.0, "z": 2.0 }
+					"value": { "x": 0, "y": 0, "z": 2 }
 				},
 				"m_fMotionStretchFactor": {
 					"type": "float32",
-					"value": 10.0
+					"value": 10
 				},
 				"AlphaCurve": {
 					"type": "ZCurve",
 					"value": {
 						"data": [
-							[0.0, 0.0, 0.0, 0.0, -0.21460182964801788, 0.7146018147468567, 4.8090179775077144e-17, 0.0],
+							[0, 0, 0, 0, -0.21460182964801788, 0.7146018147468567, 4.8090179775077144e-17, 0],
 							[
-								0.13277079164981842, 0.5, 0.0, 0.0, -0.21460182964801788, -0.07079632580280304,
+								0.13277079164981842, 0.5, 0, 0, -0.21460182964801788, -0.07079632580280304,
 								0.7853981852531433, 0.5
 							],
-							[0.26554158329963684, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0],
+							[0.26554158329963684, 1, 0, 0, 0, 0, 0, 1],
 							[
-								0.6995614171028137, 1.0, 0.0, 0.0, 0.21460182964801788, -0.7146018147468567,
-								-4.8090179775077144e-17, 1.0
+								0.6995614171028137, 1, 0, 0, 0.21460182964801788, -0.7146018147468567,
+								-4.8090179775077144e-17, 1
 							],
 							[
-								0.8497806787490845, 0.5, 0.0, 0.0, 0.21460182964801788, 0.07079632580280304,
-								-0.7853981852531433, 0.5
+								0.8497806787490845, 0.5, 0, 0, 0.21460182964801788, 0.07079632580280304, -0.7853981852531433,
+								0.5
 							],
-							[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+							[1, 0, 0, 0, 0, 0, 0, 0]
 						]
 					}
 				},
 				"m_fTimeToLiveSecondsMax": {
 					"type": "float32",
-					"value": 2.0
+					"value": 2
 				},
 				"m_fTimeToLiveSecondsMin": {
 					"type": "float32",
-					"value": 2.0
+					"value": 2
 				},
-				"m_fParticleSizeMin": {
-					"type": "float32",
-					"value": 100.0
-				},
-				"m_fParticleSizeMax": {
-					"type": "float32",
-					"value": 100.0
-				},
-				"SizeAddMin": { "type": "float32", "value": 50.0 },
-				"m_fFriction": { "type": "float32", "value": 200.0 },
+				"m_fParticleSizeMin": { "type": "float32", "value": 100 },
+				"m_fParticleSizeMax": { "type": "float32", "value": 100 },
+				"SizeAddMin": { "type": "float32", "value": 50 },
+				"m_fFriction": { "type": "float32", "value": 200 },
 				"m_fCameraFadeFarDistance": {
 					"type": "float32",
-					"value": 4.0
+					"value": 4
 				},
 				"m_fCameraFadeSizeFactor": {
 					"type": "float32",
-					"value": 10.0
+					"value": 10
 				},
-				"SizeAddMax": { "type": "float32", "value": 0.0 },
-				"m_fWindMultiplier": { "type": "float32", "value": 0.0 },
+				"SizeAddMax": { "type": "float32", "value": 0 },
+				"m_fWindMultiplier": { "type": "float32", "value": 0 },
 				"m_ePivotLocation": {
 					"type": "EParticleSpritePivotLocation",
 					"value": "CENTER_PIVOT"
@@ -11809,7 +11826,7 @@
 			"factory": "[modules:/zparticleemitterboxentity.class].pc_entitytype",
 			"blueprint": "[modules:/zparticleemitterboxentity.class].pc_entityblueprint",
 			"properties": {
-				"m_fSpeedMin": { "type": "float32", "value": 0.0 },
+				"m_fSpeedMin": { "type": "float32", "value": 0 },
 				"m_ParticleController": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe797cf26f9a37"
@@ -11826,16 +11843,16 @@
 						"exposedEntity": "FX_PSP_Smoke_Generic"
 					}
 				},
-				"m_fSpeedMax": { "type": "float32", "value": 0.0 },
+				"m_fSpeedMax": { "type": "float32", "value": 0 },
 				"m_fEmissionTimeSeconds": {
 					"type": "float32",
-					"value": 0.0
+					"value": 0
 				},
 				"m_bEnabled": { "type": "bool", "value": false },
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -180.0 },
+						"rotation": { "x": 0, "y": 0, "z": -180 },
 						"position": {
 							"x": 0.7538300156593323,
 							"y": -2.080687999725342,
@@ -11845,17 +11862,10 @@
 				},
 				"m_vGlobalSize": {
 					"type": "SVector3",
-					"value": {
-						"x": 1.5479999780654907,
-						"y": 1.0,
-						"z": 0.0
-					}
+					"value": { "x": 1.5479999780654907, "y": 1, "z": 0 }
 				},
-				"m_fParticlesPerSecond": {
-					"type": "float32",
-					"value": 2.0
-				},
-				"m_fOuterConeAngle": { "type": "float32", "value": 0.0 },
+				"m_fParticlesPerSecond": { "type": "float32", "value": 2 },
+				"m_fOuterConeAngle": { "type": "float32", "value": 0 },
 				"m_eSpawnMode": {
 					"type": "eParticleEmitterBoxEntity_SpawnModes",
 					"value": "BOX_SPAWNMODE_ELLIPSOID_INSIDE"
@@ -11876,7 +11886,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"rotation": { "x": 0, "y": 0, "z": 0 },
 						"position": {
 							"x": 0.7846490144729614,
 							"y": -1.8694000244140625,
@@ -11901,9 +11911,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 93.2943008802552
+							"x": 0,
+							"y": 0,
+							"z": 93.29430089709842
 						},
 						"position": {
 							"x": 78.3429183959961,
@@ -11957,7 +11967,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"rotation": { "x": 0, "y": 0, "z": 0 },
 						"position": {
 							"x": -2.724323987960815,
 							"y": 0.5508880019187927,
@@ -11990,8 +12000,7 @@
 					"value": null,
 					"postInit": true
 				}
-			},
-			"subsets": { "AudioEmitters": [] }
+			}
 		},
 		"cafeca1e3c1b76cc": {
 			"parent": "cafe7e6f4528c24d",
@@ -12002,7 +12011,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"rotation": { "x": 0, "y": 0, "z": 0 },
 						"position": {
 							"x": -0.2978630065917969,
 							"y": 0.060472000390291214,
@@ -12051,11 +12060,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90.00000000000001
+						},
 						"position": {
-							"x": 76.5655,
-							"y": -68.97168,
-							"z": 60.099106
+							"x": 76.56549835205078,
+							"y": -68.9716796875,
+							"z": 60.09910583496094
 						}
 					}
 				},
@@ -12071,8 +12084,7 @@
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
 				}
-			},
-			"subsets": { "AudioEmitters": [] }
+			}
 		},
 		"cafe66a0f782929b": {
 			"parent": "cafed12a00a19209",
@@ -12122,11 +12134,7 @@
 			"parent": "cafe4ab005c29448",
 			"name": "bShowerOn",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"events": {
-				"OnTrue": { "Activate": [], "In": [] },
-				"OnFalse": { "Deactivate": [], "In": [] }
-			}
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
 		},
 		"cafe955a83ee109f": {
 			"parent": "cafe4ab005c29448",
@@ -12153,9 +12161,9 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -112.23150820328758
+							"x": 0,
+							"y": 0,
+							"z": -112.23150949538824
 						},
 						"position": {
 							"x": 76.08379364013672,
@@ -12203,8 +12211,7 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafe819117f81199"
 				}
-			},
-			"events": {}
+			}
 		},
 		"cafe2e0649a84b06": {
 			"parent": "cafe832b10011dd5",
@@ -12261,8 +12268,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -3.5151331957766545
 						},
 						"position": {
@@ -12469,8 +12476,7 @@
 				},
 				"m_nOutfitVariation": { "type": "int32", "value": 1 },
 				"m_bUpdateOnSet": { "type": "bool", "value": false }
-			},
-			"events": { "OnChangedOutfit": { "Start": [] } }
+			}
 		},
 		"cafec56e3ca83959": {
 			"parent": "cafe832b10011dd5",
@@ -12608,8 +12614,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -3.5151331957766545
 						},
 						"position": {
@@ -12627,7 +12633,7 @@
 					"type": "ZActBehaviorEntity.EMovementType",
 					"value": "MT_IGNORE_POSITION"
 				},
-				"m_fActTimeout": { "type": "float32", "value": 4.0 },
+				"m_fActTimeout": { "type": "float32", "value": 4 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe3caeb6553463",
@@ -12669,7 +12675,7 @@
 				},
 				"m_aActors": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": []
+					"value": ["cafe832b10011dd5"]
 				},
 				"m_nPriority": { "type": "int32", "value": 110 },
 				"m_ConditionList": {
@@ -12710,8 +12716,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
+							"x": 0,
+							"y": 0,
 							"z": -28.883330667313498
 						},
 						"position": {
@@ -12757,6 +12763,48 @@
 					"value": ["cafe13a8e9d0b0fa", "cafec56e3ca83959"],
 					"postInit": true
 				}
+			}
+		},
+		"feed85cddbe4dac2": {
+			"parent": "cafedc535e812e19",
+			"name": "AIModifierActor",
+			"factory": "[modules:/zaimodifieractor.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifieractor.class].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe832b10011dd5"
+				},
+				"m_bIgnoreLowNoise": { "type": "bool", "value": true },
+				"m_bIgnoreSillyHitman": { "type": "bool", "value": true },
+				"m_bIgnoreDistractions": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIgnoreAccidents": { "type": "bool", "value": true },
+				"m_bIgnoreWeapons": { "type": "bool", "value": true },
+				"m_bIgnoreTrespassing": { "type": "bool", "value": true },
+				"m_bBlockMelee": { "type": "bool", "value": false },
+				"m_bIgnoreLockdown": { "type": "bool", "value": false },
+				"m_bDisableHelpCivilian": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bSuppressSocialGreeting": {
+					"type": "bool",
+					"value": true
+				},
+				"m_nScope": {
+					"type": "EAIModifierScope",
+					"value": "AIMS_Override"
+				},
+				"m_bNeverSpectate": { "type": "bool", "value": true },
+				"m_bIgnoreAnnoyingHitman": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bIgnoreDeadBodies": { "type": "bool", "value": true },
+				"m_bOneHitpoint": { "type": "bool", "value": false }
 			}
 		}
 	},

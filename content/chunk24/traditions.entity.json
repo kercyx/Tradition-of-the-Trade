@@ -28147,9 +28147,9 @@
 		},
 		"feedb24e76eb5351": {
 			"parent": "feedd2d510dce1b1",
-			"name": "Door_Penthouse_Single_A_00_06",
-			"factory": "[assembly:/_pro/environment/templates/architecture/doors/doors_italy_a.template?/door_singledoor_a_normal.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/architecture/doors/doors_italy_a.template?/door_singledoor_a_normal.entitytemplate].pc_entityblueprint",
+			"name": "Door_Freezer_Single_A_Reinforced_00",
+			"factory": "[assembly:/_pro/environment/templates/architecture/doors/doors.template?/door_freezer_single_a_reinforced_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/architecture/doors/doors.template?/door_freezer_single_a_reinforced_00.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -28172,7 +28172,10 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					},
 					"postInit": true
-				}
+				},
+				"m_bIsLocked": { "type": "bool", "value": false },
+				"Reinforced": { "type": "bool", "value": false },
+				"m_OpenDir": { "type": "IHM5Door.EOpenDir", "value": "OD_OUT" }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -82887,23 +82890,23 @@
 		},
 		"feedf6bcfbda1170": {
 			"parent": "feed90950ef087cb",
-			"name": "Lamp_Wall_Bathroom_A_00_05",
+			"name": "Lamp_Wall_Bathroom_A_00_03",
 			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_italy_a.template?/lamp_wall_bathroom_a_00.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_italy_a.template?/lamp_wall_bathroom_a_00.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0.20792691687323991, "y": 0.03151269512812062, "z": 90.00022918336506 },
-						"position": { "x": 2.030061960220337, "y": -2.415395975112915, "z": 2.9971210956573486 }
+						"rotation": { "x": 0.20930312637216572, "y": 0.03459002105916512, "z": -90.00006488680961 },
+						"position": { "x": -2.5663604736328125, "y": -1.354290008544922, "z": 2.997119903564453 }
 					}
 				},
-				"DiffusePower": { "type": "float32", "value": 70 },
+				"DiffusePower": { "type": "float32", "value": 29.299999237060547 },
 				"GlowPower": { "type": "float32", "value": 80 },
-				"m_bCastShadows2": { "type": "bool", "value": false },
+				"m_bCastShadows2": { "type": "bool", "value": true },
 				"IgnoreTimeOfDay": { "type": "bool", "value": true },
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 0.35607099533081055, "y": 6.550000190734863 } },
-				"On": { "type": "bool", "value": false },
+				"On": { "type": "bool", "value": true },
 				"m_bVisible": { "type": "bool", "value": true },
 				"LightTransform": {
 					"type": "SMatrix43",
@@ -82912,8 +82915,9 @@
 						"position": { "x": 0.007000000216066837, "y": -0.1346299946308136, "z": 0.0006900000153109431 }
 					}
 				},
-				"m_diffuseColor": { "type": "SColorRGB", "value": "#fce2ca" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed86be392169e1", "postInit": true }
+				"m_diffuseColor": { "type": "SColorRGB", "value": "#fce3ca" },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed86be392169e1", "postInit": true },
+				"m_bCastOmniShadows": { "type": "bool", "value": true }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -82926,11 +82930,11 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.000057296124295033984, "y": 0.19881676018328345, "z": -179.96573692088168 },
-						"position": { "x": -0.940716028213501, "y": -8.323380470275879, "z": 3.013740062713623 }
+						"rotation": { "x": -0.00006864296239207449, "y": 0.19881015689691744, "z": -179.96043513987647 },
+						"position": { "x": -0.9407196044921876, "y": -8.006656646728516, "z": 3.7456283569335938 }
 					}
 				},
-				"DiffusePower": { "type": "float32", "value": 100 },
+				"DiffusePower": { "type": "float32", "value": 60.29999923706055 },
 				"GlowPower": { "type": "float32", "value": 80 },
 				"m_bCastShadows2": { "type": "bool", "value": false },
 				"IgnoreTimeOfDay": { "type": "bool", "value": true },
@@ -82945,7 +82949,9 @@
 					}
 				},
 				"m_diffuseColor": { "type": "SColorRGB", "value": "#fce2ca" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed86be392169e1", "postInit": true }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed86be392169e1", "postInit": true },
+				"m_bCastOmniShadows": { "type": "bool", "value": false },
+				"m_fLightFadeLength": { "type": "float32", "value": 12.399999618530272 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -82958,8 +82964,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -180 },
-						"position": { "x": -3.1173858642578125, "y": -8.321342468261719, "z": 2.0510001182556152 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.9999965849052 },
+						"position": { "x": -3.57501220703125, "y": -4.9848785400390625, "z": 2.0509986877441406 }
 					}
 				},
 				"GlowPower": { "type": "float32", "value": 100 },
@@ -83004,8 +83010,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -180 },
-						"position": { "x": 1.2499618530273438, "y": -8.321208953857422, "z": 2.0510001182556152 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.9999965849052 },
+						"position": { "x": -3.57501220703125, "y": -7.654430389404297, "z": 2.0509986877441406 }
 					}
 				},
 				"GlowPower": { "type": "float32", "value": 100 },
@@ -300593,12 +300599,12 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -1.5987538965579866 },
-						"position": { "x": 68.109130859375, "y": -0.1485799103975296, "z": 65.31339263916016 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -1.5987538965579864 },
+						"position": { "x": 68.10201263427734, "y": -0.1485799103975296, "z": 65.31339263916016 }
 					}
 				},
 				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
-				"m_bForceVisible": { "type": "bool", "value": true },
+				"m_bForceVisible": { "type": "bool", "value": false },
 				"m_PrimitiveScale": {
 					"type": "SVector3",
 					"value": { "x": 0.5504000186920166, "y": 1.5, "z": 0.8999999761581421 }
@@ -382912,8 +382918,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -92.3192983252629, "y": -0.46202629220844194, "z": 89.1417592156772 },
-						"position": { "x": 71.74017333984375, "y": 2.933133363723755, "z": 65.31488037109375 }
+						"rotation": { "x": 0, "y": -0.0, "z": 90 },
+						"position": { "x": 71.74017333984375, "y": 2.933133363723755, "z": 65.42727661132812 }
 					}
 				},
 				"m_rMainItemKey": { "type": "SEntityTemplateReference", "value": "cafec7575b99b846" },
@@ -571247,8 +571253,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 89.9999965849052 },
-						"position": { "x": 1.868560791015625, "y": -0.6157684326171875, "z": 0.00008392333984375 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.9999965849052 },
+						"position": { "x": 1.868560791015625, "y": -0.4051589965820313, "z": 0.00008392333984375 }
 					}
 				},
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed86be392169e1", "postInit": true }
@@ -571263,8 +571269,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 89.9999965849052 },
-						"position": { "x": 1.868568420410156, "y": -6.597019195556641, "z": 0 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.9999965849052 },
+						"position": { "x": 1.8685684204101565, "y": -6.266391754150391, "z": 0.0 }
 					}
 				},
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed86be392169e1", "postInit": true }
@@ -571279,8 +571285,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 89.9999965849052 },
-						"position": { "x": 1.8686599731445312, "y": -3.616031646728515, "z": 0 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.9999965849052 },
+						"position": { "x": 1.8686599731445312, "y": -3.33487319946289, "z": 0.0 }
 					}
 				},
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed86be392169e1", "postInit": true }
@@ -571304,403 +571310,6 @@
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
-		"feede58b1ccfbbd2": {
-			"parent": "feed86be392169e1",
-			"name": "storage_rack_c_00_02",
-			"factory": "[assembly:/_pro/environment/templates/props/furniture/storage_furniture_a.template?/storage_rack_c_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/storage_furniture_a.template?/storage_rack_c_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -180 },
-						"position": { "x": -0.9621734619140624, "y": -8.33425521850586, "z": 0.000209808349609375 }
-					}
-				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed86be392169e1", "postInit": true }
-			}
-		},
-		"feed4fd69ee80e15": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_14",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": -0.2858310043811798, "y": -0.1459359973669052, "z": 1.4427260160446167 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2", "postInit": true }
-			}
-		},
-		"feed64b107873434": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_19",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 4.999842000704352 },
-						"position": { "x": 0.5755230188369751, "y": -0.19902199506759644, "z": 2.136986017227173 },
-						"scale": { "x": 1.000000160334386, "y": 1.000000160334386, "z": 1 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2", "postInit": true }
-			}
-		},
-		"feeda39345a21991": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_15",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": -0.7994800209999084, "y": -0.1980299949645996, "z": 1.4427260160446167 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2", "postInit": true }
-			}
-		},
-		"feed8ab407d80753": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_09",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 0.24468199908733368, "y": -0.15242299437522888, "z": 0.7837830185890198 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2", "postInit": true }
-			}
-		},
-		"feed265d7b646fea": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_11",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 1.2974549531936646, "y": -0.20549100637435913, "z": 0.7898899912834167 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2", "postInit": true }
-			}
-		},
-		"feeda60bb7a2a9f7": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_01",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": -0.7787209153175354, "y": -0.2310332953929901, "z": 0.15950779616832733 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2", "postInit": true }
-			}
-		},
-		"feedec89fe02b405": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_12",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 0.24722300469875336, "y": -0.2461100071668625, "z": 1.4427260160446167 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2", "postInit": true }
-			}
-		},
-		"feed488599651fd7": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_16",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": -1.288470983505249, "y": -0.20195099711418152, "z": 1.4427260160446167 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2", "postInit": true }
-			}
-		},
-		"feeda9164cb1f66a": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_13",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_small_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_small_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": 0.754692018032074, "y": -0.19902199506759644, "z": 1.4427260160446167 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2", "postInit": true }
-			}
-		},
-		"feed60f4b650fc94": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_10",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": 0.7521740198135376, "y": -0.19466599822044373, "z": 0.7784579992294312 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2", "postInit": true }
-			}
-		},
-		"feed67d4c1040767": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_06",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_small_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_small_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": -1.2981489896774292, "y": -0.16131700575351715, "z": 0.7784579992294312 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2" }
-			}
-		},
-		"feed107d93cf643d": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_05",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": 1.264457941055298, "y": -0.2280731052160263, "z": 0.15950779616832733 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2" }
-			}
-		},
-		"feedaca7644b57f8": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_07",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": -0.8015589714050293, "y": -0.21336500346660617, "z": 0.7784579992294312 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2" }
-			}
-		},
-		"feed8284ecadca02": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_04",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 0.7754592895507812, "y": -0.2319945991039276, "z": 0.15950779616832733 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2" }
-			}
-		},
-		"feedfbe2024cd027": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_08",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": -0.2954980134963989, "y": -0.17221400141716003, "z": 0.7898899912834167 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2" }
-			}
-		},
-		"feed47bf1db08583": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_17",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 1.2999800443649292, "y": -0.24607999622821808, "z": 1.4427260160446167 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2" }
-			}
-		},
-		"feed5dd279fe87c7": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_03",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 0.2618255913257599, "y": -0.1769562065601349, "z": 0.15950779616832733 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2" }
-			}
-		},
-		"feed63b2d884ef0d": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": -1.3240389823913574, "y": -0.1839600056409836, "z": 0.15950779616832733 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2" }
-			}
-		},
-		"feedff759cca9441": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_18",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 1.2318569421768188, "y": -0.24607999622821808, "z": 2.136986017227173 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2" }
-			}
-		},
-		"feed0badbc191840": {
-			"parent": "feede58b1ccfbbd2",
-			"name": "Fabric_Stack_Marrakesh_B_00_02",
-			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_small_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_small_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": -0.2712821960449219, "y": -0.1839600056409836, "z": 0.15950779616832733 }
-					}
-				},
-				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
-				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#ebebeb" },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#f5f5f5" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede58b1ccfbbd2" }
-			}
-		},
 		"feedfc3cbf97acd8": {
 			"parent": "feede54d638dfd44",
 			"name": "storage_rack_c_00_02",
@@ -571710,8 +571319,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 89.9999965849052 },
-						"position": { "x": 10.749393463134766, "y": -9.924822807312012, "z": -0.002193450927734375 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.9999965849052 },
+						"position": { "x": 10.144542694091797, "y": -10.272509574890137, "z": -0.002193450927734375 }
 					}
 				},
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9997504aea0b", "postInit": true }
@@ -571726,8 +571335,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": -0.2858310043811798, "y": -0.1459359973669052, "z": 1.4427260160446167 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.99998975471624 },
+						"position": { "x": -0.28582763671875, "y": -0.14593505859375, "z": 1.3394279479980469 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571745,9 +571354,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 4.999842000704352 },
-						"position": { "x": 0.5755230188369751, "y": -0.19902199506759644, "z": 2.136986017227173 },
-						"scale": { "x": 1.000000160334386, "y": 1.000000160334386, "z": 1 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 4.99975027163274 },
+						"position": { "x": 0.575531005859375, "y": -0.19902420043945312, "z": 2.047454833984375 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571765,8 +571373,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": -0.7994800209999084, "y": -0.1980299949645996, "z": 1.4427260160446167 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.99998975471624 },
+						"position": { "x": -0.7994842529296875, "y": -0.19803237915039065, "z": 1.362934112548828 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571784,8 +571392,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 0.24468199908733368, "y": -0.15242299437522888, "z": 0.7837830185890198 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.99998975471624 },
+						"position": { "x": 0.24468994140625, "y": -0.15242385864257812, "z": 0.5910186767578125 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571822,8 +571430,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": -0.7787209153175354, "y": -0.2310332953929901, "z": 0.15950779616832733 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.99998975471624 },
+						"position": { "x": -0.778717041015625, "y": -0.2310333251953125, "z": 2.057086944580078 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571841,8 +571449,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 0.24722300469875336, "y": -0.2461100071668625, "z": 1.4427260160446167 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.99998975471624 },
+						"position": { "x": 0.247222900390625, "y": -0.11090850830078124, "z": 1.350189208984375 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571860,8 +571468,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": -1.288470983505249, "y": -0.20195099711418152, "z": 1.4427260160446167 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.99998975471624 },
+						"position": { "x": -1.410552978515625, "y": -0.049892425537109375, "z": 1.3521232604980469 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571879,8 +571487,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": 0.754692018032074, "y": -0.19902199506759644, "z": 1.4427260160446167 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.99998975471624 },
+						"position": { "x": 0.75469970703125, "y": -0.19902420043945312, "z": 1.3651771545410156 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571898,8 +571506,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": 0.7521740198135376, "y": -0.19466599822044373, "z": 0.7784579992294312 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.99998975471624 },
+						"position": { "x": 0.80694580078125, "y": -0.19466781616210935, "z": 0.6156997680664062 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571917,8 +571525,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": -1.2981489896774292, "y": -0.16131700575351715, "z": 0.7784579992294312 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.99998975471624 },
+						"position": { "x": -1.513671875, "y": -0.08095550537109375, "z": 0.6091270446777344 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571936,8 +571544,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": 1.264457941055298, "y": -0.2280731052160263, "z": 0.15950779616832733 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.99998975471624 },
+						"position": { "x": 1.26446533203125, "y": -0.2280731201171875, "z": -0.03232574462890625 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571955,8 +571563,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": -0.8015589714050293, "y": -0.21336500346660617, "z": 0.7784579992294312 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.99998975471624 },
+						"position": { "x": -0.8015594482421875, "y": -0.12154006958007812, "z": 0.6045417785644531 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571974,8 +571582,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 0.7754592895507812, "y": -0.2319945991039276, "z": 0.15950779616832733 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.99998975471624 },
+						"position": { "x": 0.7754669189453125, "y": -0.23199462890625, "z": 2.716381072998047 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -571993,8 +571601,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": -0.2954980134963989, "y": -0.17221400141716003, "z": 0.7898899912834167 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.99998975471624 },
+						"position": { "x": -0.295501708984375, "y": -0.13344955444335938, "z": 0.59417724609375 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -572012,8 +571620,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 1.2999800443649292, "y": -0.24607999622821808, "z": 1.4427260160446167 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.99998975471624 },
+						"position": { "x": 1.490234375, "y": -0.0802001953125, "z": 1.3710708618164065 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -572031,8 +571639,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 0.2618255913257599, "y": -0.1769562065601349, "z": 0.15950779616832733 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.99998975471624 },
+						"position": { "x": 0.1878814697265625, "y": -0.0096282958984375, "z": 2.7005882263183594 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -572050,8 +571658,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": -1.3240389823913574, "y": -0.1839600056409836, "z": 0.15950779616832733 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.99998975471624 },
+						"position": { "x": -1.3937835693359375, "y": 0.00457000732421875, "z": 2.0510292053222656 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -572069,8 +571677,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 90 },
-						"position": { "x": 1.2318569421768188, "y": -0.24607999622821808, "z": 2.136986017227173 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": 89.99998975471624 },
+						"position": { "x": 1.2318572998046875, "y": -0.24608230590820312, "z": 2.0357131958007812 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -572088,8 +571696,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -90 },
-						"position": { "x": -0.2712821960449219, "y": -0.1839600056409836, "z": 0.15950779616832733 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.99998975471624 },
+						"position": { "x": -0.271270751953125, "y": -0.1839599609375, "z": -0.02126312255859375 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -572107,8 +571715,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -0.055952911904113965 },
-						"position": { "x": -3.152870178222656, "y": 11.629512786865234, "z": 0.002651214599609375 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.055952911904113965 },
+						"position": { "x": -2.606536865234375, "y": 11.115131378173828, "z": 0.002651214599609375 }
 					}
 				},
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed9997504aea0b", "postInit": true }
@@ -572200,7 +571808,7 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": { "x": -0.0, "y": 0.0, "z": 90.00002049056873 },
-						"position": { "x": 1.823326110839844, "y": -0.20638802647590637, "z": 0.6159477233886719 }
+						"position": { "x": 1.6450920104980469, "y": -0.20621350407600403, "z": 0.6159477233886719 }
 					}
 				},
 				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#e6e6e6" },
@@ -574505,6 +574113,597 @@
 			"name": "Right wing rooms",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafeffaa7ba20392": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_21",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": -0.6259350180625916, "y": 0.014910000376403332, "z": 1.6291539669036863 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d", "postInit": true }
+			}
+		},
+		"cafe37d16564b80d": {
+			"parent": "feed86be392169e1",
+			"name": "Storage_Rack_F_Small_00_03",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/storage_furniture_a.template?/storage_rack_f_small_color.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/storage_furniture_a.template?/storage_rack_f_small_color.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -180.0 },
+						"position": { "x": -1.93115234375, "y": -8.007633209228516, "z": 0.000209808349609375 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed86be392169e1", "postInit": true }
+			}
+		},
+		"cafec3fc2bc7a83c": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_22",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -90.0 },
+						"position": { "x": 0.6520349979400635, "y": -0.06814400106668472, "z": 2.7503321170806885 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafe4160fac14bd1": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_16",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": -0.6259350180625916, "y": 0.014910000376403332, "z": 1.3642719984054563 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafed34cb7266e7d": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_20",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -179.98023295641363 },
+						"position": { "x": 0.5925869941711426, "y": -0.12427300214767456, "z": 0.8841509819030762 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafe9dae597b8ac0": {
+			"parent": "cafe37d16564b80d",
+			"name": "Blanket_A_Folded_B_00",
+			"factory": "[assembly:/_pro/environment/templates/props/bedroom/bedding_a.template?/blanket_a_folded_b_clean_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/bedroom/bedding_a.template?/blanket_a_folded_b_clean_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.02797641926647459, "y": 0.000044788544562158854, "z": 179.81654604813548 },
+						"position": { "x": -0.3993072509765625, "y": 0.05397796630859375, "z": 2.058433532714844 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafe1f111f7d4cc6": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_24",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 90.84124701821914 },
+						"position": { "x": -0.5094379782676697, "y": -0.0864029973745346, "z": 2.7503321170806885 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafec379b0bebbb4": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_02",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.019782338627427325, "z": 89.99999658490542 },
+						"position": { "x": 0.63848876953125, "y": 0.0216522216796875, "z": 2.0496788024902344 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafee858bfcf1326": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_13",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 179.97203966235674 },
+						"position": { "x": 0.5942620038986206, "y": 0.0225869994610548, "z": 0.6029120087623596 }
+					}
+				},
+				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#476294" },
+				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#627aa6" },
+				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#738099" },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafef4902987ef6f": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_12",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_small_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_small_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.016184000298380852, "y": -0.02904699929058552, "z": 0.6029120087623596 }
+					}
+				},
+				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#476294" },
+				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#62718c" },
+				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#5f7cb2" },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafeba1c0b81973f": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_11",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 179.97203966235674 },
+						"position": { "x": -0.6004989743232727, "y": 0.01773899979889393, "z": 0.6029120087623596 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafe008682cc236d": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_19",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": -0.002707999898120761, "y": -0.13176000118255615, "z": 0.7929610013961792 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafea52167f1d8b9": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_23",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -90.0 },
+						"position": { "x": 0.08301900327205658, "y": -0.06814400106668472, "z": 2.7503321170806885 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafedd3155ec6bb8": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_17",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -174.99952525206794 },
+						"position": { "x": -0.026618000119924545, "y": 0.01117200031876564, "z": 1.364696025848389 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafe594f0bc80eb0": {
+			"parent": "cafe37d16564b80d",
+			"name": "Fabric_Stack_Marrakesh_A_00_18",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.6247249841690063, "y": 0.003969000186771154, "z": 1.364696979522705 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe37d16564b80d" }
+			}
+		},
+		"cafe28f8d5ea6d06": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_21",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": -0.6259350180625916, "y": 0.014910000376403332, "z": 1.6291539669036863 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c", "postInit": true }
+			}
+		},
+		"cafe5f652b1b729c": {
+			"parent": "feed86be392169e1",
+			"name": "Storage_Rack_F_Small_00_04",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/storage_furniture_a.template?/storage_rack_f_small_color.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/storage_furniture_a.template?/storage_rack_f_small_color.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -180.0 },
+						"position": { "x": 0.0993194580078125, "y": -8.007633209228516, "z": 0.000209808349609375 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed86be392169e1", "postInit": true }
+			}
+		},
+		"cafe40a0d35cb2cd": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_22",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -90.0 },
+						"position": { "x": 0.6520349979400635, "y": -0.06814400106668472, "z": 2.7503321170806885 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafe6ec65b0bb6af": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_16",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": -0.6259350180625916, "y": 0.014910000376403332, "z": 1.3642719984054563 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafe1f44bd59a855": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_20",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -179.98023295641363 },
+						"position": { "x": 0.5925869941711426, "y": -0.12427300214767456, "z": 0.8841509819030762 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafe419cc5ad173b": {
+			"parent": "cafe5f652b1b729c",
+			"name": "cardboard_box_b_02_03",
+			"factory": "00E4C673C00728A1",
+			"blueprint": "00F97FC56B4BDE78",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -91.91890825357166 },
+						"position": { "x": 0.6608579754829407, "y": -0.13463999330997467, "z": 0.0 }
+					}
+				},
+				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 1.0, "y": 1.0, "z": 1.0 } },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafe245bad159241": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Blanket_A_Folded_B_00",
+			"factory": "[assembly:/_pro/environment/templates/props/bedroom/bedding_a.template?/blanket_a_folded_b_clean_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/bedroom/bedding_a.template?/blanket_a_folded_b_clean_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.14129152226027658 },
+						"position": { "x": -0.12521100044250488, "y": 0.05397799983620643, "z": 2.0584330558776855 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafefc1d89eae2e9": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_24",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 90.84124701821914 },
+						"position": { "x": -0.5094379782676697, "y": -0.0864029973745346, "z": 2.7503321170806885 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafe7802c0b9b865": {
+			"parent": "cafe5f652b1b729c",
+			"name": "cardboard_box_b_02_04",
+			"factory": "00E4C673C00728A1",
+			"blueprint": "00F97FC56B4BDE78",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -91.91890825357166 },
+						"position": { "x": -0.6943659782409668, "y": -0.1371539980173111, "z": 0.0 }
+					}
+				},
+				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 1.0, "y": 1.0, "z": 1.0 } },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafefe1d07caa2a0": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_02",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": -0.4943220019340515, "y": 0.02165200002491474, "z": 2.049678087234497 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafe27e50c1f33cf": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_13",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 179.97203966235674 },
+						"position": { "x": 0.5942620038986206, "y": 0.0225869994610548, "z": 0.6029120087623596 }
+					}
+				},
+				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#476294" },
+				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#627aa6" },
+				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#738099" },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafe43f262105d97": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_12",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_small_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_b_small_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.016184000298380852, "y": -0.02904699929058552, "z": 0.6029120087623596 }
+					}
+				},
+				"ConstantColorRGB_04_Value": { "type": "SColorRGB", "value": "#476294" },
+				"ConstantColorRGB_03_Value": { "type": "SColorRGB", "value": "#62718c" },
+				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#5f7cb2" },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafe0fd52896a874": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_11",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 179.97203966235674 },
+						"position": { "x": -0.6004989743232727, "y": 0.01773899979889393, "z": 0.6029120087623596 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafe7b430fd1f312": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_19",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_small_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": -0.002707999898120761, "y": -0.13176000118255615, "z": 0.7929610013961792 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafedfda075a8740": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_23",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -90.0 },
+						"position": { "x": 0.08301900327205658, "y": -0.06814400106668472, "z": 2.7503321170806885 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafe0f65bdcf66e1": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_17",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -174.99952525206794 },
+						"position": { "x": -0.026618000119924545, "y": 0.01117200031876564, "z": 1.364696025848389 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafe9b833181aaf2": {
+			"parent": "cafe5f652b1b729c",
+			"name": "Fabric_Stack_Marrakesh_A_00_18",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/fabrics_marrakesh_a.template?/fabric_stack_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.6247249841690063, "y": 0.003969000186771154, "z": 1.364696979522705 }
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe5f652b1b729c" }
+			}
+		},
+		"cafe00ee1877d0ad": {
+			"parent": "feed90950ef087cb",
+			"name": "Lamp_Wall_Bathroom_A_00_05",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_italy_a.template?/lamp_wall_bathroom_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_italy_a.template?/lamp_wall_bathroom_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0.2079848434931118, "y": 0.03104660638129478, "z": 90.0002185660906 },
+						"position": { "x": 1.8577880859375, "y": -3.3472938537597656, "z": 2.997119903564453 }
+					}
+				},
+				"DiffusePower": { "type": "float32", "value": 60 },
+				"GlowPower": { "type": "float32", "value": 80 },
+				"m_bCastShadows2": { "type": "bool", "value": false },
+				"IgnoreTimeOfDay": { "type": "bool", "value": true },
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 0.35607099533081055, "y": 6.550000190734863 } },
+				"On": { "type": "bool", "value": true },
+				"m_bVisible": { "type": "bool", "value": true },
+				"LightTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -9.725171048707589, "y": 4.936974356214382e-6, "z": 5.85507893068382e-6 },
+						"position": { "x": 0.007000000216066837, "y": -0.1346299946308136, "z": 0.0006900000153109431 }
+					}
+				},
+				"m_diffuseColor": { "type": "SColorRGB", "value": "#fce2ca" },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed86be392169e1", "postInit": true }
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"cafeb2ca21deefc7": {
+			"parent": "feed90950ef087cb",
+			"name": "Lamp_Wall_Bathroom_A_00_04",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_italy_a.template?/lamp_wall_bathroom_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_italy_a.template?/lamp_wall_bathroom_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0.208428401796143, "y": 0.034213079926323116, "z": -0.02803873307361316 },
+						"position": { "x": -0.2950439453125, "y": 1.1859970092773438, "z": 2.997119903564453 }
+					}
+				},
+				"DiffusePower": { "type": "float32", "value": 54.70000076293945 },
+				"GlowPower": { "type": "float32", "value": 80 },
+				"m_bCastShadows2": { "type": "bool", "value": true },
+				"IgnoreTimeOfDay": { "type": "bool", "value": true },
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 0.35607099533081055, "y": 6.550000190734863 } },
+				"On": { "type": "bool", "value": true },
+				"m_bVisible": { "type": "bool", "value": true },
+				"LightTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -9.725171048707589, "y": 4.936974356214382e-6, "z": 5.85507893068382e-6 },
+						"position": { "x": 0.007000000216066837, "y": -0.1346299946308136, "z": 0.0006900000153109431 }
+					}
+				},
+				"m_diffuseColor": { "type": "SColorRGB", "value": "#fce2ca" },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed86be392169e1", "postInit": true },
+				"m_bCastOmniShadows": { "type": "bool", "value": true }
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		}
 	},
 	"propertyOverrides": [

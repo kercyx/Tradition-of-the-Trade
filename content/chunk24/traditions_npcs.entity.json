@@ -12433,7 +12433,7 @@
 				},
 				"m_aActors": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": []
+					"value": ["cafe832b10011dd5"]
 				},
 				"m_eReentryBehavior": {
 					"type": "ZDramaSituationEntity.EReentryBehavior",
@@ -12584,7 +12584,10 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnStart": { "Start": ["cafec766f86a86c5"] } }
+			"events": {
+				"OnStart": { "Start": ["cafec766f86a86c5"] },
+				"OnDone": { "Done": ["cafe28026aea05ce"] }
+			}
 		},
 		"cafee6f6cbf85339": {
 			"parent": "cafe28026aea05ce",
@@ -12689,7 +12692,8 @@
 				"m_eReentryBehavior": {
 					"type": "ZDramaSituationEntity.EReentryBehavior",
 					"value": "RB_TERMINATE"
-				}
+				},
+				"m_bTerminateOnDone": { "type": "bool", "value": true }
 			},
 			"propertyAliases": {
 				"m_aActors": [
@@ -12708,9 +12712,9 @@
 		},
 		"cafee9177b2ef7e7": {
 			"parent": "cafe28026aea05ce",
-			"name": "Act_MR_Stand_Neutral",
-			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entityblueprint",
+			"name": "Act_MR_Stand_Sweating 2",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_sweating.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_sweating.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -12736,6 +12740,13 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
+				},
+				"m_fActTimeout": { "type": "float32", "value": 4 }
+			},
+			"events": {
+				"OnActTimeout": {
+					"SetTrue": ["cafec56e3ca83959"],
+					"Done": ["cafef59c611199ac"]
 				}
 			}
 		},

@@ -8640,12 +8640,12 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -94.43367097806068
+							"x": -0.0,
+							"y": 0.0,
+							"z": -94.43366432991684
 						},
 						"position": {
-							"x": 96.61003112792967,
+							"x": 97.25638580322266,
 							"y": -78.6974868774414,
 							"z": 54.896820068359375
 						}
@@ -12279,7 +12279,7 @@
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": 90 },
+				"m_fActTimeout": { "type": "float32", "value": 10 },
 				"m_ePerceptionSensitivity": {
 					"type": "EActorPerceptionSensitivity",
 					"value": "APS_AMBIENT_PREOCCUPIED"
@@ -12417,7 +12417,8 @@
 				"Clothes_ON": { "ChangeOutfit": ["cafe758582e001ad"] },
 				"OnActDone": {
 					"Start": ["cafeded5be969b57"],
-					"ChangeOutfit": ["cafe758582e001ad"]
+					"ChangeOutfit": ["cafe758582e001ad"],
+					"SetTrue": ["cafed937ad6f91bf"]
 				}
 			}
 		},
@@ -12816,6 +12817,162 @@
 				},
 				"m_bIgnoreDeadBodies": { "type": "bool", "value": true },
 				"m_bOneHitpoint": { "type": "bool", "value": false }
+			}
+		},
+		"cafeac98178f4e82": {
+			"parent": "cafe832b10011dd5",
+			"name": "Bar",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafede3be795dde7"]
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_nPriority": { "type": "int32", "value": 13 },
+				"m_aEnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe65b208cf996e"]
+				}
+			}
+		},
+		"cafe547b5f52f2b0": {
+			"parent": "cafeac98178f4e82",
+			"name": "Act_MR_Stand_ArmsCrossed",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armscrossed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armscrossed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 142.08877039556327
+						},
+						"position": {
+							"x": 98.5377197265625,
+							"y": -80.62211608886719,
+							"z": 54.90682220458984
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 10 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafede3be795dde7",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafeeaf1aa11a6ce"] } }
+		},
+		"cafeeaf1aa11a6ce": {
+			"parent": "cafeac98178f4e82",
+			"name": "Act_MR_Stand_Drink_Glass_100cm_Fallback",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_iteminteraction_fallback.template?/act_mr_stand_drink_glass_100cm_fallback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_iteminteraction_fallback.template?/act_mr_stand_drink_glass_100cm_fallback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 172.80892556847127
+						},
+						"position": {
+							"x": 96.03474426269533,
+							"y": -78.7181167602539,
+							"z": 54.89681243896485
+						}
+					}
+				},
+				"m_Color": { "type": "SColorRGB", "value": "#0000ff" },
+				"m_fActTimeout": { "type": "float32", "value": 40 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafede3be795dde7",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": { "Start": ["cafe547b5f52f2b0"] }
+			},
+			"subsets": {}
+		},
+		"cafede3be795dde7": {
+			"parent": "cafeac98178f4e82",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe832b10011dd5",
+					"postInit": true
+				}
+			}
+		},
+		"cafe78aad415f6ca": {
+			"parent": "cafeac98178f4e82",
+			"name": "DramaSituationProxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeac98178f4e82",
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe547b5f52f2b0"] } }
+		},
+		"cafeb1b4879bf559": {
+			"parent": "cafeeaf1aa11a6ce",
+			"name": "ItemSpawner 4",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": null,
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafeeaf1aa11a6ce",
+						"externalScene": null,
+						"exposedEntity": "GlassTransform"
+					},
+					"postInit": true
+				}
+			}
+		},
+		"cafe65b208cf996e": {
+			"parent": "cafeac98178f4e82",
+			"name": "EC_Bar",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafed937ad6f91bf"],
+					"postInit": true
+				}
+			}
+		},
+		"cafed937ad6f91bf": {
+			"parent": "cafe56dbfd9469cd",
+			"name": "Back in Dentist clothes",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
 			}
 		}
 	},

@@ -8642,10 +8642,10 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -94.43366432991684
+							"z": -94.43367115568324
 						},
 						"position": {
-							"x": 97.25638580322266,
+							"x": 96.61003112792967,
 							"y": -78.6974868774414,
 							"z": 54.896820068359375
 						}
@@ -12819,142 +12819,8 @@
 				"m_bOneHitpoint": { "type": "bool", "value": false }
 			}
 		},
-		"cafeac98178f4e82": {
-			"parent": "cafe832b10011dd5",
-			"name": "Bar",
-			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aRoles": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafede3be795dde7"]
-				},
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				},
-				"m_nPriority": { "type": "int32", "value": 13 },
-				"m_aEnableConditions": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe65b208cf996e"]
-				}
-			}
-		},
-		"cafe547b5f52f2b0": {
-			"parent": "cafeac98178f4e82",
-			"name": "Act_MR_Stand_ArmsCrossed",
-			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armscrossed.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armscrossed.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 142.08877039556327
-						},
-						"position": {
-							"x": 98.5377197265625,
-							"y": -80.62211608886719,
-							"z": 54.90682220458984
-						}
-					}
-				},
-				"m_fActTimeout": { "type": "float32", "value": 10 },
-				"m_pActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafede3be795dde7",
-					"postInit": true
-				}
-			},
-			"events": { "OnActTimeout": { "Start": ["cafeeaf1aa11a6ce"] } }
-		},
-		"cafeeaf1aa11a6ce": {
-			"parent": "cafeac98178f4e82",
-			"name": "Act_MR_Stand_Drink_Glass_100cm_Fallback",
-			"factory": "[assembly:/_pro/design/actor/acts/mr_iteminteraction_fallback.template?/act_mr_stand_drink_glass_100cm_fallback.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/acts/mr_iteminteraction_fallback.template?/act_mr_stand_drink_glass_100cm_fallback.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 172.80892556847127
-						},
-						"position": {
-							"x": 96.03474426269533,
-							"y": -78.7181167602539,
-							"z": 54.89681243896485
-						}
-					}
-				},
-				"m_Color": { "type": "SColorRGB", "value": "#0000ff" },
-				"m_fActTimeout": { "type": "float32", "value": 40 },
-				"m_pActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafede3be795dde7",
-					"postInit": true
-				}
-			},
-			"events": {
-				"OnActTimeout": { "Start": ["cafe547b5f52f2b0"] }
-			},
-			"subsets": {}
-		},
-		"cafede3be795dde7": {
-			"parent": "cafeac98178f4e82",
-			"name": "Role",
-			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rActorProvider": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe832b10011dd5",
-					"postInit": true
-				}
-			}
-		},
-		"cafe78aad415f6ca": {
-			"parent": "cafeac98178f4e82",
-			"name": "DramaSituationProxy",
-			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rOriginalDrama": {
-					"type": "SEntityTemplateReference",
-					"value": "cafeac98178f4e82",
-					"postInit": true
-				}
-			},
-			"events": { "OnStart": { "Start": ["cafe547b5f52f2b0"] } }
-		},
-		"cafeb1b4879bf559": {
-			"parent": "cafeeaf1aa11a6ce",
-			"name": "ItemSpawner 4",
-			"factory": "[modules:/zitemspawner.class].pc_entitytype",
-			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
-			"properties": {
-				"m_rMainItemKey": {
-					"type": "SEntityTemplateReference",
-					"value": "cafef3feee55b652",
-					"postInit": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "cafeeaf1aa11a6ce",
-						"externalScene": null,
-						"exposedEntity": "Spatial_GlassPosition"
-					},
-					"postInit": true
-				}
-			}
-		},
 		"cafe65b208cf996e": {
-			"parent": "cafeac98178f4e82",
+			"parent": "cafe9ddbcaf518ac",
 			"name": "EC_Bar",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
@@ -12971,19 +12837,656 @@
 			"name": "Back in Dentist clothes",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": { "m_bValue": { "type": "bool", "value": true } }
+		},
+		"cafebcd0d766d04f": {
+			"parent": "cafe832b10011dd5",
+			"name": "Bar",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe84f59978dabc": {
+			"parent": "cafe46ec33359eec",
+			"name": "Asked for drink",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafeea0cc2e2c17b",
+						"externalScene": null,
+						"exposedEntity": "Line_bc5ccd1a1d2a4e59bbe0bc4fcc0abe81"
+					},
+					"postInit": true
+				}
+			}
+		},
+		"cafe3ff39b9978c2": {
+			"parent": "cafeacb66448c9c5",
+			"name": "Marcus havent had drink",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb6dafb8b64ab",
+					"postInit": true
+				}
+			}
+		},
+		"cafee5ebeac0b6d6": {
+			"parent": "cafebcd0d766d04f",
+			"name": "Marcus  exposition acts (Fritz Drinks)",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bTerminateOnDone": { "type": "bool", "value": true },
+				"m_bAllowPausedDramesToBeActive": {
+					"type": "bool",
+					"value": true
+				},
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe8307466e3ee3"],
+					"postInit": true
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				},
+				"m_aEnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe010abc237e64"],
+					"postInit": true
+				},
+				"m_nPriority": { "type": "int32", "value": 17 }
+			},
+			"events": { "OnDone": { "SetTrue": [] } }
+		},
+		"cafe6a415e8256bd": {
+			"parent": "cafecee602829ffd",
+			"name": "DramaSituation2Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafecee602829ffd",
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafed94e90654722"] } }
+		},
+		"cafe7d17ce7a0281": {
+			"parent": "cafe9ddbcaf518ac",
+			"name": "Act_MR_Stand_ArmsSide_Basic",
+			"factory": "00A43B1FF431D08F",
+			"blueprint": "004FC9F107F0172B",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 162.95385793540805
+						},
+						"position": {
+							"x": 98.2999496459961,
+							"y": -79.43321228027344,
+							"z": 54.89681243896485
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 25.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2a627d18f2e4",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": { "Done": ["cafe63921e805b7e"] },
+				"OnReached": { "Start": ["cafeea0cc2e2c17b"] }
+			}
+		},
+		"cafe46ec33359eec": {
+			"parent": "cafe9ddbcaf518ac",
+			"name": "Marcus asks for drink",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bTerminateOnDone": { "type": "bool", "value": true },
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe015364df8e7c"],
+					"postInit": true
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			}
+		},
+		"cafeef8cec76991f": {
+			"parent": "cafeacb66448c9c5",
+			"name": "Naking a drink done",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe010abc237e64"],
+					"postInit": true
+				}
+			},
+			"events": { "OnTrue": { "SetFalse": ["cafe85584e9d8d99"] } }
+		},
+		"cafed94e90654722": {
+			"parent": "cafecee602829ffd",
+			"name": "Act_MR_Bartender Makes Drink",
+			"factory": "[assembly:/_pro/design/actor/acts/levels/paris.template?/act_mr_novikovs_bartender_stand_make_cocktail.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/levels/paris.template?/act_mr_novikovs_bartender_stand_make_cocktail.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 98.05570220947266,
+							"y": -77.01263427734375,
+							"z": 54.907230377197266
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 12.0 },
+				"m_Color": { "type": "SColorRGB", "value": "#9a9a9a" },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8beffd64f161",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActDone": { "Done": ["cafe6a415e8256bd"] } },
+			"outputCopying": {
+				"Drink_Ready": { "Drink_Ready": ["cafecee602829ffd"] }
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafe015364df8e7c": {
+			"parent": "cafe46ec33359eec",
+			"name": "Marcus",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe77d33d54c748",
+					"postInit": true
+				}
+			}
+		},
+		"cafedea0ed26558a": {
+			"parent": "cafee5ebeac0b6d6",
+			"name": "Act_MR_Stand_Drink_Glass_100cm_Fallback",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_iteminteraction_fallback.template?/act_mr_stand_drink_glass_100cm_fallback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_iteminteraction_fallback.template?/act_mr_stand_drink_glass_100cm_fallback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -180.0 },
+						"position": {
+							"x": 98.18659973144533,
+							"y": -78.84263610839844,
+							"z": 54.89681243896485
+						}
+					}
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_WALK"
+				},
+				"m_fActTimeout": { "type": "float32", "value": 12.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8307466e3ee3",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_rRepositoryKeyToFind": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee5782d863fd6"
+				}
+			},
+			"events": {
+				"OnActTimeout": { "SetTrue": ["cafeb6dafb8b64ab"] }
+			}
+		},
+		"cafeacb66448c9c5": {
+			"parent": "cafecee602829ffd",
+			"name": "Marcus asks for a drink and havent drunk",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe85584e9d8d99", "cafe3ff39b9978c2", "cafea7d032c142a3"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe9ddbcaf518ac": {
+			"parent": "cafebcd0d766d04f",
+			"name": "Marcus in front of bar",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe46ec33359eec"]
+				},
+				"m_bTerminateOnDone": { "type": "bool", "value": true },
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe2a627d18f2e4"],
+					"postInit": true
+				},
+				"m_aEnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe65b208cf996e"],
+					"postInit": true
+				},
+				"m_aStartConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				},
+				"m_nPriority": { "type": "int32", "value": 15 }
+			},
+			"events": { "OnDone": { "Done": [] } }
+		},
+		"cafe63921e805b7e": {
+			"parent": "cafe9ddbcaf518ac",
+			"name": "DramaSituation2Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe9ddbcaf518ac"
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe7d17ce7a0281"] } }
+		},
+		"cafe85584e9d8d99": {
+			"parent": "cafeacb66448c9c5",
+			"name": "ValueBool_Basic Drink Not Yet Made",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": { "m_bValue": { "type": "bool", "value": true } }
+		},
+		"cafeea0cc2e2c17b": {
+			"parent": "cafe46ec33359eec",
+			"name": "dr40389_oppstyvsntneeddrink",
+			"factory": "[assembly:/localization/hitman6/conversations/golden/gecko/40000_story/dr40389_oppstyvsntneeddrink.sweetdialog].pc_entitytype",
+			"blueprint": "[assembly:/localization/hitman6/conversations/golden/gecko/40000_story/dr40389_oppstyvsntneeddrink.sweetdialog].pc_entityblueprint",
+			"properties": {
+				"GECKO_MARCUSSTUYVESANT_M": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe015364df8e7c"
+				}
+			},
+			"events": {
+				"OnDone": {
+					"Done": ["cafefdb2b0ab424d"],
+					"SetTrue": ["cafea7d032c142a3"]
+				}
+			}
+		},
+		"cafe77d33d54c748": {
+			"parent": "cafe9ddbcaf518ac",
+			"name": "ActorProviderWaypoint",
+			"factory": "[modules:/zactorproviderapproach.class].pc_entitytype",
+			"blueprint": "[modules:/zactorproviderapproach.class].pc_entityblueprint",
+			"properties": {
+				"m_aWaypoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe7d17ce7a0281"]
+				},
+				"m_fMaxApproachDistance": {
+					"type": "float32",
+					"value": 10.0
+				}
+			},
+			"events": {}
+		},
+		"cafef3b9d7da81f6": {
+			"parent": "cafee5ebeac0b6d6",
+			"name": "DramaSituation2Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee5ebeac0b6d6"
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafedea0ed26558a"] } }
+		},
+		"cafe7c3593374cd8": {
+			"parent": "cafe46ec33359eec",
+			"name": "ActorProviderCollection",
+			"factory": "[modules:/zactorprovidercollection.class].pc_entitytype",
+			"blueprint": "[modules:/zactorprovidercollection.class].pc_entityblueprint",
+			"properties": {
+				"m_aProviders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe77d33d54c748"]
+				}
+			}
+		},
+		"cafe8beffd64f161": {
+			"parent": "cafecee602829ffd",
+			"name": "Male NPC",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe27c8c841e9c8"
+				}
+			}
+		},
+		"cafe2a627d18f2e4": {
+			"parent": "cafe9ddbcaf518ac",
+			"name": "Marcus",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe832b10011dd5"
+				}
+			}
+		},
+		"cafecee602829ffd": {
+			"parent": "cafe27c8c841e9c8",
+			"name": "Making a drink 2",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe8beffd64f161"]
+				},
+				"m_bTerminateOnDone": { "type": "bool", "value": false },
+				"m_aStartConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeacb66448c9c5"]
+				},
+				"m_nCooldown": { "type": "float32", "value": 40.0 },
+				"m_nPriority": { "type": "int32", "value": 10 }
+			},
+			"events": {
+				"Drink_Ready": { "SetTrue": ["cafe010abc237e64"] }
+			}
+		},
+		"cafe010abc237e64": {
+			"parent": "cafeacb66448c9c5",
+			"name": "Marcus Drink available",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafefdb2b0ab424d": {
+			"parent": "cafe46ec33359eec",
+			"name": "DramaSituation2Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe46ec33359eec"
+				}
+			},
+			"events": {}
+		},
+		"cafe5780b023171b": {
+			"parent": "cafe7b81cb81bccb",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafebca7cfa78e5f"],
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe31319b5ef394"] } }
+		},
+		"cafe252e73111e5d": {
+			"parent": "cafe7b81cb81bccb",
+			"name": "Act_MR_Bartender_Stand_Pour_Wine_x12_100cm",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_bartender_stand_pour_wine_x12_100cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_bartender_stand_pour_wine_x12_100cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.4436456585579148
+						},
+						"position": {
+							"x": 96.39820098876952,
+							"y": -76.8424072265625,
+							"z": 54.907230377197266
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 14.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafebca7cfa78e5f",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActDone": { "Start": ["cafe31319b5ef394"] } },
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafe27c8c841e9c8": {
+			"parent": "cafebcd0d766d04f",
+			"name": "Char Waiter 02",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.85464048643266
+						},
+						"position": {
+							"x": 98.189697265625,
+							"y": -75.71769714355469,
+							"z": 54.896820068359375
+						}
+					}
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Yingyai Chaiprasit"
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "00347fa1-060e-4b92-a153-8e19a64c497d"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "c96f9796-0194-47c6-836c-102473cc6c3c"
+				},
+				"m_nOutfitVariation": { "type": "int32", "value": 1 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_Undefined"
+				},
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafe31319b5ef394": {
+			"parent": "cafe7b81cb81bccb",
+			"name": "Act_MR_Bartender_Stand_Slice_Lime_100cm",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_bartender_stand_slice_lime_100cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_bartender_stand_slice_lime_100cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.85464048643266
+						},
+						"position": {
+							"x": 98.189697265625,
+							"y": -75.71769714355469,
+							"z": 54.896820068359375
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 18.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafebca7cfa78e5f",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": { "Start": ["cafe252e73111e5d"] }
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafebca7cfa78e5f": {
+			"parent": "cafe7b81cb81bccb",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe27c8c841e9c8"]
+				}
+			}
+		},
+		"cafe7b81cb81bccb": {
+			"parent": "cafe27c8c841e9c8",
+			"name": "DR Kitchen Lounge Floor 2 Lounge loop01",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5780b023171b"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe27c8c841e9c8"]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "cafebca7cfa78e5f"
+					}
+				]
+			}
+		},
+		"cafe8307466e3ee3": {
+			"parent": "cafee5ebeac0b6d6",
+			"name": "Marcus",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe832b10011dd5"
+				}
+			}
+		},
+		"cafeb6dafb8b64ab": {
+			"parent": "cafe3ff39b9978c2",
+			"name": "Marcus has had drink at Private Lounge bar",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_bValue": { "type": "bool", "value": false }
 			}
 		},
-		"cafef3feee55b652": {
-			"parent": "cafeeaf1aa11a6ce",
-			"name": "ItemKey_Poisonable_RedwineGlass",
+		"cafea7d032c142a3": {
+			"parent": "cafeacb66448c9c5",
+			"name": "Marcus Has asked for drink",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafee5782d863fd6": {
+			"parent": "cafedea0ed26558a",
+			"name": "ItemKey_Poisonable_CocktailGlass",
 			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
 			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
 			"properties": {
 				"m_RepositoryId": {
 					"type": "ZGuid",
-					"value": "1374a658-91d2-4abd-b339-28c7835467e8"
+					"value": "8afd1f29-6a94-4b45-a3a0-e36185b41b23"
 				}
 			}
 		}

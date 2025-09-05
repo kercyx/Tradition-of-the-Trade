@@ -14269,7 +14269,7 @@
 			"properties": {
 				"m_rActorProvider": {
 					"type": "SEntityTemplateReference",
-					"value": "cafe832b10011dd5",
+					"value": "cafe690a52e5f981",
 					"postInit": true
 				}
 			}
@@ -14580,14 +14580,15 @@
 				},
 				"m_aEnableConditions": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe5c7f6c940a50"]
+					"value": ["cafe5c7f6c940a50", "cafeb06b3f32891e"]
 				},
-				"m_nPriority": { "type": "int32", "value": 20 }
+				"m_nPriority": { "type": "int32", "value": 22 }
 			},
 			"events": {
 				"BetPlacedOn22": { "SetBetOn22": ["cafe705b8ee2196d"] },
 				"BetPlacedOnRed": { "SetBetOnRed": ["cafe705b8ee2196d"] },
-				"BettingCompleted": { "SpinWheel": ["cafe705b8ee2196d"] }
+				"BettingCompleted": { "SpinWheel": ["cafe705b8ee2196d"] },
+				"OnStart": { "In": ["cafe7be2d10e1af1"] }
 			},
 			"inputCopying": {
 				"PlaceBet": {
@@ -14935,6 +14936,202 @@
 			"factory": "[assembly:/_pro/design/logic.template?/state.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic.template?/state.entitytemplate].pc_entityblueprint",
 			"events": { "OnTrue": { "UseInventory": [] } }
+		},
+		"cafe0e1b6d32136b": {
+			"parent": "cafec0e8033815c5",
+			"name": "Casino General",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bAllowPausedDramesToBeActive": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bTerminateOnDone": { "type": "bool", "value": false },
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafead8171e528cc"],
+					"postInit": true
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafef19e6ef05d25"],
+					"postInit": true
+				},
+				"m_nPriority": { "type": "int32", "value": 20 },
+				"m_aEnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeb06b3f32891e"]
+				}
+			}
+		},
+		"cafe3c958fd55b49": {
+			"parent": "cafe0e1b6d32136b",
+			"name": "DramaSituationProxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe0e1b6d32136b"
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafeaa9d7319d0b7"] } }
+		},
+		"cafeaa9d7319d0b7": {
+			"parent": "cafe0e1b6d32136b",
+			"name": "act_mr_stand_armsside_basic",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_armsside_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_armsside_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 86.5509770744324
+						},
+						"position": {
+							"x": 85.55877685546875,
+							"y": -11.589862823486328,
+							"z": 65.2916030883789
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 18 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafead8171e528cc",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafeb3911d18cc18"] } }
+		},
+		"cafead8171e528cc": {
+			"parent": "cafe0e1b6d32136b",
+			"name": "Fritz Casino",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe832b10011dd5",
+					"postInit": true
+				}
+			}
+		},
+		"cafe3a9a2b501f6c": {
+			"parent": "cafe0e1b6d32136b",
+			"name": "act_mr_stand_lookatcar_wave",
+			"factory": "007A5C545250D320",
+			"blueprint": "003C07C8B31AF9E7",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -162.9921585085477
+						},
+						"position": {
+							"x": 91.9923858642578,
+							"y": 7.111711025238037,
+							"z": 65.29158782958984
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 20 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafead8171e528cc",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Done": ["cafe3c958fd55b49"] } }
+		},
+		"cafeb3911d18cc18": {
+			"parent": "cafe0e1b6d32136b",
+			"name": "act_mr_stand_examine_focused_120cm",
+			"factory": "[assembly:/_pro/design/actor/world/levels/s02_l06_magpie.template?/act_mr_stand_examine_focused_120cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/levels/s02_l06_magpie.template?/act_mr_stand_examine_focused_120cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.15225191477258
+						},
+						"position": {
+							"x": 96.0459213256836,
+							"y": -6.009000301361084,
+							"z": 65.29159545898438
+						}
+					}
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_WALK"
+				},
+				"m_fActTimeout": { "type": "float32", "value": 15 },
+				"PerceptionSensitivity": {
+					"type": "EActorPerceptionSensitivity",
+					"value": "APS_AMBIENT"
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafead8171e528cc",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": { "Start": ["cafe3a9a2b501f6c"] }
+			},
+			"subsets": { "Replicable": [] }
+		},
+		"cafe7be2d10e1af1": {
+			"parent": "cafef19e6ef05d25",
+			"name": "TimerSimple",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": { "type": "int32", "value": 90000 }
+			},
+			"events": { "Out": { "SetTrue": ["cafe20ae829ac6c8"] } }
+		},
+		"cafe20ae829ac6c8": {
+			"parent": "cafe832b10011dd5",
+			"name": "Finished with Casino",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			}
+		},
+		"cafeb06b3f32891e": {
+			"parent": "cafe20ae829ac6c8",
+			"name": "Has NOT Finished With Casino",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe20ae829ac6c8"
+				}
+			}
 		}
 	},
 	"propertyOverrides": [],

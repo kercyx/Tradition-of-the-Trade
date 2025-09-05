@@ -304,7 +304,8 @@
 				},
 				"OnActDone": {
 					"Start": ["cafeded5be969b57"],
-					"ChangeOutfit": ["cafed83e4b6e0f2b"]
+					"ChangeOutfit": ["cafed83e4b6e0f2b"],
+					"SetFalse": ["cafe20ae829ac6c8"]
 				}
 			}
 		},
@@ -13848,7 +13849,10 @@
 				"m_fActTimeout": { "type": "float32", "value": 10.0 }
 			},
 			"events": {
-				"OnActTimeout": { "Done": ["cafe1496add0c8a4"] },
+				"OnActDone": {
+					"SetTrue": ["cafe056ef041bfb0"],
+					"Done": ["cafe1496add0c8a4"]
+				},
 				"Push_Button": {
 					"LockDoor": [
 						{
@@ -14013,7 +14017,7 @@
 				}
 			},
 			"events": {
-				"PollFalse": { "Start": ["cafefc45897edcd7"] },
+				"PollFalse": { "Start": ["cafe0aac1e656be1"] },
 				"PollTrue": { "Start": ["cafecf8c3053b0e5"] }
 			}
 		},
@@ -14961,7 +14965,7 @@
 				"m_nPriority": { "type": "int32", "value": 20 },
 				"m_aEnableConditions": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafeb06b3f32891e"]
+					"value": ["cafeb06b3f32891e", "cafe056ef041bfb0", "cafe17673f4b6dab"]
 				}
 			}
 		},
@@ -15076,7 +15080,7 @@
 							"z": -90.15225191477258
 						},
 						"position": {
-							"x": 96.0459213256836,
+							"x": 96.31510162353516,
 							"y": -6.009000301361084,
 							"z": 65.29159545898438
 						}
@@ -15108,9 +15112,14 @@
 			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"Delay time (ms)": { "type": "int32", "value": 90000 }
+				"Delay time (ms)": { "type": "int32", "value": 92500 }
 			},
-			"events": { "Out": { "SetTrue": ["cafe20ae829ac6c8"] } }
+			"events": {
+				"Out": {
+					"SetTrue": ["cafe20ae829ac6c8"],
+					"SetFalse": ["cafe13a8e9d0b0fa", "cafec56e3ca83959", "cafe056ef041bfb0", "cafe17673f4b6dab"]
+				}
+			}
 		},
 		"cafe20ae829ac6c8": {
 			"parent": "cafe832b10011dd5",

@@ -92346,10 +92346,12 @@
 						"position": { "x": 95.69828033447266, "y": -11.5995454788208, "z": 60.082061767578125 }
 					}
 				},
-				"m_bValueUnlockIfOpened": { "type": "bool", "value": true },
+				"m_bValueUnlockIfOpened": { "type": "bool", "value": false },
 				"m_bValueOpenFromInside": { "type": "bool", "value": true },
 				"Visible_Sign_dnd_hotel": { "type": "bool", "value": false },
-				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"RequireActivation": { "type": "bool", "value": true },
+				"m_bIsLocked": { "type": "bool", "value": true }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -202827,10 +202829,12 @@
 				},
 				"m_InitialState": { "type": "IHM5Door.EInitialState", "value": "IS_CLOSED" },
 				"m_bAutoClose": { "type": "bool", "value": false },
-				"m_bValueUnlockIfOpened": { "type": "bool", "value": true },
+				"m_bValueUnlockIfOpened": { "type": "bool", "value": false },
 				"m_bValueOpenFromInside": { "type": "bool", "value": true },
 				"Visible_Sign_dnd_hotel": { "type": "bool", "value": false },
-				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"RequireActivation": { "type": "bool", "value": true },
+				"m_bIsLocked": { "type": "bool", "value": true }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -203036,11 +203040,11 @@
 				},
 				"m_InitialState": { "type": "IHM5Door.EInitialState", "value": "IS_CLOSED" },
 				"m_bAutoClose": { "type": "bool", "value": true },
+				"m_OpenDir": { "type": "IHM5Door.EOpenDir", "value": "OD_IN" },
 				"m_bValueUnlockIfOpened": { "type": "bool", "value": false },
 				"m_bValueOpenFromInside": { "type": "bool", "value": true },
 				"Visible_Sign_dnd_hotel": { "type": "bool", "value": false },
 				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
-				"m_OpenDir": { "type": "IHM5Door.EOpenDir", "value": "OD_IN" },
 				"RequireActivation": { "type": "bool", "value": true },
 				"m_bIsLocked": { "type": "bool", "value": true }
 			},
@@ -596617,6 +596621,102 @@
 				},
 				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
 				"m_rMainItemKey": { "type": "SEntityTemplateReference", "value": "feed1f6980cd8557", "postInit": true }
+			}
+		},
+		"feed34ea92119015": {
+			"parent": "cafedce543285020",
+			"name": "Keyword_KEYCARD_BUDAPEST_LEFTWING 105",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordkeys.template?/keyword_keycard_budapest_room105_leftwing.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordkeys.template?/keyword_keycard_budapest_room105_leftwing.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["cafedce543285020"] } }
+		},
+		"feedb7c689d48568": {
+			"parent": "cafeb7b051201272",
+			"name": "Keyword_KEYCARD_BUDAPEST_LEFTWING 106",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordkeys.template?/keyword_keycard_budapest_room106_leftwing.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordkeys.template?/keyword_keycard_budapest_room106_leftwing.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["cafeb7b051201272"] } }
+		},
+		"feed3aebef2e12ed": {
+			"parent": "cafea5e857bdeb03",
+			"name": "Keyword_KEYCARD_BUDAPEST_LEFTWING 206",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordkeys.template?/keyword_keycard_budapest_room206_leftwing.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordkeys.template?/keyword_keycard_budapest_room206_leftwing.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["cafea5e857bdeb03"] } }
+		},
+		"feedfccb8a18ab28": {
+			"parent": "cafedce543285020",
+			"name": "Key card 105",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": { "m_RepositoryId": { "type": "ZGuid", "value": "2daae3a0-2d01-432a-b03a-3148ad99a8eb" } }
+		},
+		"feedc56e60489e36": {
+			"parent": "feedfccb8a18ab28",
+			"name": "ItemSpawner room 105",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 79.76562 },
+						"position": { "x": 94.03673, "y": -5.2232146, "z": 54.906487 },
+						"scale": { "x": 1.0000001, "y": 1.0000001, "z": 1 }
+					}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_rMainItemKey": { "type": "SEntityTemplateReference", "value": "feedfccb8a18ab28", "postInit": true }
+			}
+		},
+		"feedc0e59fa720bd": {
+			"parent": "cafeb7b051201272",
+			"name": "Key card 106",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": { "m_RepositoryId": { "type": "ZGuid", "value": "580d5d87-2d51-4618-8bd2-5a2c63e897c7" } }
+		},
+		"feedd4a284dc20b3": {
+			"parent": "feedc0e59fa720bd",
+			"name": "ItemSpawner room 106",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 79.76561 },
+						"position": { "x": 108.6578, "y": -12.914163, "z": 54.906708 },
+						"scale": { "x": 0.9999999, "y": 0.9999999, "z": 1 }
+					}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_rMainItemKey": { "type": "SEntityTemplateReference", "value": "feedc0e59fa720bd", "postInit": true }
+			}
+		},
+		"feeda521fc2f8889": {
+			"parent": "cafea5e857bdeb03",
+			"name": "Key card 206",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": { "m_RepositoryId": { "type": "ZGuid", "value": "9b22b208-a49b-41bc-abbf-649c6d80eb2d" } }
+		},
+		"feedb22ecee84448": {
+			"parent": "feeda521fc2f8889",
+			"name": "ItemSpawner room 206",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 89.81405 },
+						"position": { "x": 96.18, "y": -10.3365755, "z": 60.09309 },
+						"scale": { "x": 0.99999994, "y": 0.99999994, "z": 1 }
+					}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_rMainItemKey": { "type": "SEntityTemplateReference", "value": "feeda521fc2f8889", "postInit": true }
 			}
 		}
 	},

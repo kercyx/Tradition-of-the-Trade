@@ -5,9 +5,9 @@
 	"entities": {
 		"8fe2471d2280ff40": {
 			"parent": "d60fef459f457ba9",
-			"name": "Prof_Trapped_Worker_Office",
-			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_trapped_worker_office.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_trapped_worker_office.entitytemplate].pc_entityblueprint"
+			"name": "Prof_Hero_HotelRobes",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_hero_hotelrobes.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_hero_hotelrobes.entitytemplate].pc_entityblueprint"
 		},
 		"14b89569eea33b16": {
 			"parent": "d60fef459f457ba9",
@@ -17,8 +17,9 @@
 			"events": {
 				"OnTrue": {
 					"GiveOutfit": ["afca4477a0c18a64"],
-					"MakeInvisible": ["76160f02f577c012"],
-					"MakeVisible": ["b60f35954442d7f5"]
+					"MakeInvisible": ["76160f02f577c012", "cafe1d41e530b2c6"],
+					"MakeVisible": ["cafe15dcbe8b9909"],
+					"Send": ["cafe43eea829a455"]
 				}
 			}
 		},
@@ -47,26 +48,18 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -180
-						},
+						"rotation": { "x": 0, "y": 0, "z": -180 },
 						"position": {
-							"x": -0.07180099934339523,
-							"y": -0.8102419972419739,
-							"z": 0
+							"x": 0.022,
+							"y": -0.738,
+							"z": -2.148
 						}
 					}
 				},
 				"InteractionPoint": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
+						"rotation": { "x": 0, "y": 0, "z": 0 },
 						"position": {
 							"x": 0,
 							"y": -0.6000000238418579,
@@ -90,34 +83,17 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
 					}
 				},
 				"m_sId": {
 					"type": "ZGuid",
-					"value": "d932e53d-6fb8-4f0b-84ff-8372f4a2674e"
+					"value": "58cf8988-a072-4abd-85dd-853ca6ad2929"
 				},
-				"m_bUseOnlyOnce": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bIsToggleAction": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bIsIllegal": {
-					"type": "bool",
-					"value": true
-				},
+				"m_bUseOnlyOnce": { "type": "bool", "value": true },
+				"m_bIsToggleAction": { "type": "bool", "value": false },
+				"m_bIsIllegal": { "type": "bool", "value": false },
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "387ec28a316703fa"
@@ -177,7 +153,7 @@
 				"Onm_rPromptDescriptionTextResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_trapped.sweetmenutext?/outfits_trapped_worker_office_m_name_81fc37ca-e20b-495f-961f-d5be311a6e6d.sweetline].pc_sweetline",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_hero.sweetmenutext?/23deaaaf-d0af-41a5-98a3-e2708670083f_hitman6_hero_hotelrobes_m_name_.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -195,14 +171,8 @@
 						"flag": "5F"
 					}
 				},
-				"m_bVRNoAlignmentON": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bVRHideAnimationON": {
-					"type": "bool",
-					"value": true
-				},
+				"m_bVRNoAlignmentON": { "type": "bool", "value": true },
+				"m_bVRHideAnimationON": { "type": "bool", "value": true },
 				"m_rContextObjectSpatial": {
 					"type": "SEntityTemplateReference",
 					"value": {
@@ -234,12 +204,8 @@
 				}
 			},
 			"events": {
-				"OnTurnOn": {
-					"SetTrue": ["14b89569eea33b16"]
-				},
-				"Started": {
-					"Trigger": ["cdd35691308ddcb2"]
-				}
+				"OnTurnOn": { "SetTrue": ["14b89569eea33b16"] },
+				"Started": { "Trigger": ["cdd35691308ddcb2"] }
 			}
 		},
 		"cdd35691308ddcb2": {
@@ -252,91 +218,52 @@
 					"type": "eVRFadeType",
 					"value": "FadeToBlack"
 				},
-				"m_fSpeedMultiplier": {
-					"type": "float32",
-					"value": 10
-				}
+				"m_fSpeedMultiplier": { "type": "float32", "value": 10 }
 			}
 		},
 		"76160f02f577c012": {
-			"parent": "d60fef459f457ba9",
-			"name": "suit_hanging_A",
-			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/props/clothing/cloth_on_hangers_a.template?/suit_hanging_a.entitytemplate].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
-			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/props/clothing/cloth_on_hangers_a.template?/suit_hanging_a.entitytemplate].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entityblueprint",
+			"parent": "b60f35954442d7f5",
+			"name": "bathroom_robe_hotel_a_00",
+			"factory": "[assembly:/_pro/environment/geometry/props/toilets/bathroom_robe_hotel_a.wl2?/bathroom_robe_hotel_a_00.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -74.72958927596426
-						},
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
 						"position": {
-							"x": -0.026652999222278595,
-							"y": 0.03399699926376343,
-							"z": 1.5954480171203613
-						},
-						"scale": {
-							"x": 1.0000009563018617,
-							"y": 1.0000009563018617,
-							"z": 1
+							"x": -1.907349087559851e-6,
+							"y": -0.058672431856393814,
+							"z": 0.021363969892263412
 						}
 					}
 				},
-				"m_bVisible": {
-					"type": "bool",
-					"value": true
-				},
+				"m_bVisible": { "type": "bool", "value": true },
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "d60fef459f457ba9",
+					"value": "b60f35954442d7f5",
 					"postInit": true
 				}
 			}
 		},
 		"b60f35954442d7f5": {
 			"parent": "d60fef459f457ba9",
-			"name": "Hanger_Cloth_A_00_14",
-			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/wardrobe_furniture_a.wl2?/hanger_cloth_a_00.prim].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
-			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entityblueprint",
+			"name": "Bathroom_Rack_Hotel_A_00",
+			"factory": "[assembly:/_pro/environment/geometry/props/toilets/bathroom_robe_hotel_a.wl2?/bathroom_rack_hotel_a_00.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 1.399999976158142,
-						"y": 1.399999976158142,
-						"z": 1.399999976158142
-					}
-				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -163.02748226632684
-						},
-						"position": {
-							"x": -0.019007999449968338,
-							"y": 0.04134000092744827,
-							"z": 1.6215540170669556
-						},
-						"scale": {
-							"x": 1.0000001984697073,
-							"y": 1.0000001984697073,
-							"z": 1
-						}
+						"rotation": { "x": 0.0, "y": 0.0, "z": 0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
 					}
 				},
-				"m_bVisible": {
-					"type": "bool",
-					"value": false
-				},
+				"m_bVisible": { "type": "bool", "value": true },
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
@@ -350,18 +277,14 @@
 		},
 		"d60fef459f457ba9": {
 			"parent": null,
-			"name": "SetPiece_Wolverine_Suit",
+			"name": "SetPiece_Traditions_Robe",
 			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
 			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
+						"rotation": { "x": 0, "y": 0, "z": 0 },
 						"position": {
 							"x": -2.441261053085327,
 							"y": -9.884183883666992,
@@ -371,7 +294,7 @@
 				},
 				"m_sId": {
 					"type": "ZGuid",
-					"value": "d932e53d-6fb8-4f0b-84ff-8372f4a2674e"
+					"value": "58cf8988-a072-4abd-85dd-853ca6ad2929"
 				}
 			},
 			"propertyAliases": {
@@ -407,7 +330,89 @@
 				},
 				"m_RepositoryId": {
 					"type": "ZGuid",
-					"value": "81fc37ca-e20b-495f-961f-d5be311a6e6d"
+					"value": "23deaaaf-d0af-41a5-98a3-e2708670083f"
+				}
+			}
+		},
+		"cafe1d41e530b2c6": {
+			"parent": "76160f02f577c012",
+			"name": "robe_hotel_logo01",
+			"factory": "[assembly:/_pro/environment/geometry/props/toilets/bathroom_robe_hotel_a.wl2?/robe_hotel_logo.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.027960337643270577
+						},
+						"position": {
+							"x": -0.091094970703125,
+							"y": -0.045565128326416016,
+							"z": -0.3701449930667877
+						}
+					}
+				},
+				"m_bVisible": { "type": "bool", "value": true },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "76160f02f577c012",
+					"postInit": true
+				}
+			}
+		},
+		"cafe15dcbe8b9909": {
+			"parent": "b60f35954442d7f5",
+			"name": "bathroom_hanger",
+			"factory": "[assembly:/_pro/environment/templates/props/toilets/toilet_modern_props_a.template?/bathroom_coat_hanger_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/toilets/toilet_modern_props_a.template?/bathroom_coat_hanger_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0.0, "y": 0.0, "z": -0.138 },
+						"position": {
+							"x": -0.002,
+							"y": -0.057,
+							"z": 0.021
+						}
+					}
+				},
+				"m_bVisible": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "b60f35954442d7f5",
+					"postInit": true
+				}
+			}
+		},
+		"cafe43eea829a455": {
+			"parent": "d60fef459f457ba9",
+			"name": "Level_Setup_Events_Taken_Robe",
+			"factory": "[assembly:/templates/online/contractstemplates.template?/level_setup_events_template.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/online/contractstemplates.template?/level_setup_events_template.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Location_MetricValue": {
+					"type": "ZString",
+					"value": "Budapest"
+				},
+				"Contract_MetricValue": {
+					"type": "ZString",
+					"value": "Traditions"
+				},
+				"EventName_MetricValue": {
+					"type": "ZString",
+					"value": "47_Taken_Robe"
 				}
 			}
 		}

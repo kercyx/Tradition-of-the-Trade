@@ -1,5 +1,6 @@
 const { log, LogLevel } = require("@peacockproject/core/loggingInterop")
 const { loadUserData, writeUserData } = require("@peacockproject/core/databaseHandler")
+const { defaultSuits } = require("@peacockproject/core/utils")
 
 const budapestChallenges = [
 	{
@@ -1132,13 +1133,10 @@ const budapestMastery = {
 	LocationId: "LOCATION_PARENT_BUDAPEST",
 	GameVersions: ["h3"],
 	Drops: [
-		/*
-		*** To be determined
-        {
-            "Id": "AGENCYPICKUP_ANCESTRAL_SMALL_DELIVERIES",
-            "Level": 2
-        }
-		*/
+		{
+			Id: "TOKEN_OUTFIT_REWARD_TRADITIONS",
+			Level: 20
+		}
 	]
 }
 
@@ -1147,6 +1145,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 		log(LogLevel.ERROR, "[Traditions of the Trade] Mod currently not deployed, please deploy it in SMF")
 		return
 	}
+	defaultSuits["LOCATION_PARENT_BUDAPEST"] = "TOKEN_OUTFIT_TRADITIONS_HERO_STARTINGOUTFIT"
 
 	controller.configManager.configs.LocationsData["parents"]["LOCATION_PARENT_BUDAPEST"] = {
 		Id: "LOCATION_PARENT_BUDAPEST",
@@ -1175,7 +1174,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 			ProgressionKey: "LOCATION_BUDAPEST",
 			Season: 1,
 			RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
-			Entitlements: ["H1_LEGACY_STANDARD"]
+			Entitlements: ["LOCATION_BANGKOK"]
 		}
 	}
 

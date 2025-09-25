@@ -243,7 +243,7 @@
 				}
 			},
 			"events": {
-				"OnStart": { "Start": ["cafec4e3d66c7f33"] },
+				"OnStart": { "Poll": ["cafe86eadc2e1c32"] },
 				"OnDone": { "Done": ["cafefeb64b180aaf"] }
 			}
 		},
@@ -298,10 +298,7 @@
 				}
 			},
 			"events": {
-				"Clothes_ON": {
-					"ChangeOutfit": ["cafed83e4b6e0f2b"],
-					"Signal": ["cafed23e9598247e"]
-				},
+				"Clothes_ON": { "ChangeOutfit": ["cafed83e4b6e0f2b"] },
 				"OnActDone": {
 					"Start": ["cafeded5be969b57"],
 					"ChangeOutfit": ["cafed83e4b6e0f2b"],
@@ -13817,7 +13814,7 @@
 			}
 		},
 		"cafe91832b55cf33": {
-			"parent": "cafe2e8c94c00cf9",
+			"parent": "cafebcd6b366fa6a",
 			"name": "Key Left",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entityblueprint",
@@ -13857,6 +13854,9 @@
 					"value": "cafe5d4ab6d62f0b"
 				},
 				"m_bSpawnOnStart": { "type": "bool", "value": false }
+			},
+			"events": {
+				"ItemSpawned": { "SetItem": ["cafe5ad43228c161"] }
 			}
 		},
 		"cafed23e9598247e": {
@@ -13875,7 +13875,7 @@
 			}
 		},
 		"cafe2e8c94c00cf9": {
-			"parent": "cafec4e3d66c7f33",
+			"parent": "cafebcd6b366fa6a",
 			"name": "ActorItemAction",
 			"factory": "[modules:/zactoritemaction.class].pc_entitytype",
 			"blueprint": "[modules:/zactoritemaction.class].pc_entityblueprint",
@@ -14012,7 +14012,7 @@
 			}
 		},
 		"cafe0aac1e656be1": {
-			"parent": "cafe50a809f0d7e2",
+			"parent": "cafefaa091250a35",
 			"name": "Act_mr_stand_grab keys",
 			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_mid_140cm.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_mid_140cm.entitytemplate].pc_entityblueprint",
@@ -14049,8 +14049,9 @@
 					"SetTrue": ["cafed937ad6f91bf"]
 				},
 				"Push_Button": {
-					"In": ["cafec34568c270b1"],
-					"MakeInvisible": ["cafe600409062f55"]
+					"AddToInventory": ["cafe2e8c94c00cf9"],
+					"DestroyAndRemoveItem": ["cafe5ad43228c161"],
+					"SetFalse": ["cafe08a6dc865263"]
 				}
 			}
 		},
@@ -15171,43 +15172,6 @@
 			},
 			"events": { "OnActTimeout": { "Start": ["cafe8bd73527b4c6"] } }
 		},
-		"cafec34568c270b1": {
-			"parent": "cafe6a974ff9e62e",
-			"name": "SignalFork_Void",
-			"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
-			"events": {
-				"Out01": { "UseInventory": ["cafe6a974ff9e62e"] },
-				"Out03": {
-					"AddToInventory": ["cafe6a974ff9e62e"],
-					"MakeInvisible": ["cafe600409062f55"]
-				}
-			}
-		},
-		"cafe6a974ff9e62e": {
-			"parent": "cafe0aac1e656be1",
-			"name": "ActorItemAction",
-			"factory": "[modules:/zactoritemaction.class].pc_entitytype",
-			"blueprint": "[modules:/zactoritemaction.class].pc_entityblueprint",
-			"properties": {
-				"m_pActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe832b10011dd5"
-				},
-				"m_pItem": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe5d4ab6d62f0b"
-				},
-				"m_rKeywordsToFind": {
-					"type": "SEntityTemplateReference",
-					"value": "cafecbe29621945c"
-				},
-				"m_pDetachPoint": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe600409062f55"
-				}
-			}
-		},
 		"cafede3ba37bde57": {
 			"parent": "cafe2e8c94c00cf9",
 			"name": "Spatial Hide The Key",
@@ -15233,6 +15197,65 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe"
 				}
+			}
+		},
+		"cafe5ad43228c161": {
+			"parent": "cafe600409062f55",
+			"name": "HM5ItemProxy",
+			"factory": "[modules:/zhm5itemproxy.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5itemproxy.class].pc_entityblueprint"
+		},
+		"cafe86eadc2e1c32": {
+			"parent": "cafefeb64b180aaf",
+			"name": "ValueBool_Poll Did 47 take key",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe7e1db94757fd"
+				}
+			},
+			"events": {
+				"PollFalse": { "Start": ["cafebcd6b366fa6a"] },
+				"PollTrue": { "Start": ["cafecf8c3053b0e5"] }
+			}
+		},
+		"cafebcd6b366fa6a": {
+			"parent": "cafe86eadc2e1c32",
+			"name": "Act_mr_stand_grab keys",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_mid_140cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_mid_140cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 89.72448618205607
+						},
+						"position": {
+							"x": 136.12106323242188,
+							"y": -21.73063850402832,
+							"z": 49.71907424926758
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec1d36364a2d7",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActDone": { "Start": ["cafec4e3d66c7f33"] },
+				"Push_Button": { "Signal": ["cafed23e9598247e"] }
 			}
 		}
 	},

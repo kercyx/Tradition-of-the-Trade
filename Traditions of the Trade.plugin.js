@@ -1267,6 +1267,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 	})
 
 	controller.masteryService.registerMasteryData(budapestMastery)
+	controller.masteryService.rebuildDropIndexes("h3")
 
 	log(LogLevel.INFO, "[Traditions of the Trade] Plugin active.")
 }

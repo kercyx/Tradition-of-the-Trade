@@ -69,7 +69,7 @@
 		},
 		"cafe702a453b3c42": {
 			"parent": "cafef9b46c22b28b",
-			"name": "ItemSpawner",
+			"name": "ItemSpawner Keycard",
 			"factory": "[modules:/zitemspawner.class].pc_entitytype",
 			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
 			"properties": {
@@ -565,7 +565,7 @@
 			"events": {
 				"OnPlay": {
 					"SetTrue": ["cafe631d13d58268"],
-					"SpawnItem": ["cafe702a453b3c42"],
+					"SpawnItem": ["cafe702a453b3c42", "cafed0d07bdfd943"],
 					"Unlock": ["cafe63258066760f"]
 				}
 			},
@@ -604,6 +604,79 @@
 						"flag": "5F"
 					}
 				}
+			}
+		},
+		"cafeb704b0e0448a": {
+			"parent": {
+				"ref": "266fda4f5dc8c273",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+			},
+			"name": "Tiger_AgencyPickup_Case_0cm_Flower_Shop",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_agencypickups.template?/setpiece_agencypickup_briefcase.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_agencypickups.template?/setpiece_agencypickup_briefcase.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -90.09611, "y": -0.45809203, "z": 90.01186 },
+						"position": { "x": 101.829254, "y": -29.413263, "z": 49.892044 }
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "42ba447d-8616-4b9d-baaa-1ac48c15cee1"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe584581d06ae9": {
+			"parent": "cafef9b46c22b28b",
+			"name": "ItemKey_Traditions_Invite",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "be24c8e1-492c-4f2c-887c-d9c084e2db41"
+				}
+			}
+		},
+		"cafed0d07bdfd943": {
+			"parent": "cafef9b46c22b28b",
+			"name": "ItemSpawner Invite",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 67.85758,
+							"y": 8.381384,
+							"z": 54.896656
+						}
+					}
+				},
+				"m_bSpawnOnStart": { "type": "bool", "value": false },
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe584581d06ae9",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"Item": { "SetItem": ["cafe86c306cd5b68"] },
+				"ItemReady": { "PickupIntoPocket": ["cafe86c306cd5b68"] }
 			}
 		}
 	},

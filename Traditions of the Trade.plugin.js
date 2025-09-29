@@ -1235,7 +1235,11 @@ module.exports = function TraditionsOfTheTrade(controller) {
 
 	controller.configManager.configs["Entrances"][
 		"assembly:/_pro/scenes/missions/bangkok/scene_traditions_contracts.entity"
-	] = ["f1a49231-137a-4f18-8b77-989e041f7142"]
+	] = ["f1a49231-137a-4f18-8b77-989e041f7142", "840e1843-6aad-4890-81c0-a1f1d0cfa3d2"]
+
+	controller.configManager.configs["AgencyPickups"][
+		"assembly:/_pro/scenes/missions/bangkok/scene_traditions_contracts.entity"
+	] = ["42ba447d-8616-4b9d-baaa-1ac48c15cee1"]
 
 	for (const group of budapestChallenges) {
 		controller.challengeService.registerGroup(group, "LOCATION_PARENT_BUDAPEST", "h3")

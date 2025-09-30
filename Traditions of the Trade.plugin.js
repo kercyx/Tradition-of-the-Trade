@@ -1,5 +1,5 @@
 const { log, LogLevel } = require("@peacockproject/core/loggingInterop")
-const { loadUserData, writeUserData } = require("@peacockproject/core/databaseHandler")
+const { getUserData, writeUserData } = require("@peacockproject/core/databaseHandler")
 const { defaultSuits } = require("@peacockproject/core/utils")
 
 const budapestChallenges = [
@@ -1145,7 +1145,6 @@ module.exports = function TraditionsOfTheTrade(controller) {
 		log(LogLevel.ERROR, "[Traditions of the Trade] Mod currently not deployed, please deploy it in SMF")
 		return
 	}
-	defaultSuits["LOCATION_PARENT_BUDAPEST"] = "TOKEN_OUTFIT_TRADITIONS_HERO_STARTINGOUTFIT"
 
 	controller.configManager.configs.LocationsData["parents"]["LOCATION_PARENT_BUDAPEST"] = {
 		Id: "LOCATION_PARENT_BUDAPEST",
@@ -1236,7 +1235,11 @@ module.exports = function TraditionsOfTheTrade(controller) {
 
 	controller.configManager.configs["Entrances"][
 		"assembly:/_pro/scenes/missions/bangkok/scene_traditions_contracts.entity"
-	] = ["f1a49231-137a-4f18-8b77-989e041f7142"]
+	] = ["f1a49231-137a-4f18-8b77-989e041f7142", "840e1843-6aad-4890-81c0-a1f1d0cfa3d2"]
+
+	controller.configManager.configs["AgencyPickups"][
+		"assembly:/_pro/scenes/missions/bangkok/scene_traditions_contracts.entity"
+	] = ["42ba447d-8616-4b9d-baaa-1ac48c15cee1"]
 
 	for (const group of budapestChallenges) {
 		controller.challengeService.registerGroup(group, "LOCATION_PARENT_BUDAPEST", "h3")
@@ -1250,24 +1253,21 @@ module.exports = function TraditionsOfTheTrade(controller) {
 	}
 
 	controller.hooks.onUserLogin.tap("Traditions of the Trade", async (version, userId) => {
-		await loadUserData(userId, version).then((userData) => {
-			if (!userData.Extensions.progression.Locations["LOCATION_PARENT_BUDAPEST"]) {
-				log(
-					LogLevel.INFO,
-					"[Traditions of the Trade] LOCATION_PARENT_BUDAPEST not found in userdata. Creating entry..."
-				)
-				userData.Extensions.progression.Locations["LOCATION_PARENT_BUDAPEST"] = {
-					Xp: 0,
-					Level: 1,
-					PreviouslySeenXp: 0
-				}
-				writeUserData(userId, version)
+		const userData = getUserData(userId, version)
+		if (!userData.Extensions.progression.Locations["LOCATION_PARENT_BUDAPEST"]) {
+			log(LogLevel.INFO, "[Traditions of the Trade] LOCATION_PARENT_BUDAPEST not found in userdata. Creating entry...")
+			userData.Extensions.progression.Locations["LOCATION_PARENT_BUDAPEST"] = {
+				Xp: 0,
+				Level: 1,
+				PreviouslySeenXp: 0
 			}
-		})
+			writeUserData(userId, version)
+		}
 	})
 
 	controller.masteryService.registerMasteryData(budapestMastery)
 	controller.masteryService.rebuildDropIndexes("h3")
+	defaultSuits["LOCATION_PARENT_BUDAPEST"] = "TOKEN_OUTFIT_TRADITIONS_HERO_STARTINGOUTFIT"
 
 	log(LogLevel.INFO, "[Traditions of the Trade] Plugin active.")
 }

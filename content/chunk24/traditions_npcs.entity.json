@@ -13511,9 +13511,9 @@
 		},
 		"cafe53ae972e9f4e": {
 			"parent": "cafecd69d611c340",
-			"name": "Act_MR_Stand_Push_Button_100cm UNLOCK",
-			"factory": "0043AF9161413DAD",
-			"blueprint": "00DD1989AFFF28DD",
+			"name": "ACT_MR_Stand_Lock_Car UNLOCK",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_lock_car.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_lock_car.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -13542,8 +13542,8 @@
 				}
 			},
 			"events": {
-				"OnActDone": { "Start": ["cafe77e88e22d8ea"] },
-				"Push_Button": {
+				"OnActDone": {
+					"Start": ["cafe77e88e22d8ea"],
 					"UnlockDoor": [
 						{
 							"ref": "feedb24e76eb5351",
@@ -13754,7 +13754,7 @@
 		},
 		"cafe6da743ed02a6": {
 			"parent": "cafecd69d611c340",
-			"name": "ACT_MR_Stand_Lock_Car",
+			"name": "ACT_MR_Stand_Lock_Car LOCK",
 			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_lock_car.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_lock_car.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -13865,7 +13865,7 @@
 			"factory": "[modules:/zvoidsignalonceentity.class].pc_entitytype",
 			"blueprint": "[modules:/zvoidsignalonceentity.class].pc_entityblueprint",
 			"properties": {
-				"m_fExpireInterval": { "type": "float32", "value": -1.0 },
+				"m_fExpireInterval": { "type": "float32", "value": 5.0 },
 				"m_bSignaling": { "type": "bool", "value": true }
 			},
 			"events": {
@@ -15207,7 +15207,7 @@
 		},
 		"cafe86eadc2e1c32": {
 			"parent": "cafefeb64b180aaf",
-			"name": "ValueBool_Poll Did 47 take key",
+			"name": "ValueBool_Poll Does 47 have the key",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
 			"properties": {

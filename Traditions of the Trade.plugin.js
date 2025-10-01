@@ -309,7 +309,7 @@ const budapestChallenges = [
 				Id: "9e0734df-61f0-4baa-b7db-143bc92cd8f0",
 				Name: "UI_CHALLENGES_TRADITIONS_HOTEL_ROBE_NAME",
 				ImageName: "images/challenges/traditions/free_hotel_stuff.jpg",
-				Description: "UI_UNLOCKABLE_REDACTED_DESC",
+				Description: "UI_CHALLENGES_TRADITIONS_HOTEL_ROBE_DESC",
 				Rewards: {
 					MasteryXP: 1000
 				},
@@ -334,6 +334,46 @@ const budapestChallenges = [
 							Level_Setup_Events: {
 								Condition: {
 									$eq: ["$Value.Event_metricvalue", "47_Taken_Robe"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "feats"],
+				InclusionData: {
+					ContractIds: ["8ca492f0-f5c0-4d8f-8f3d-414604464428", "124b6964-b3bb-4457-b085-08f9a7dc7fb7"]
+				}
+			},
+			{
+				Id: "527adf00-af5e-42cd-a579-057e31acaae0",
+				Name: "UI_CHALLENGES_TRADITIONS_DENTIST_DOOR_NAME",
+				ImageName: "images/challenges/traditions/dentist_door.jpg",
+				Description: "UI_UNLOCKABLE_REDACTED_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "contract",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: ["$Value.Event_metricvalue", "Door_FuckyWucky"]
 								},
 								Transition: "Success"
 							}

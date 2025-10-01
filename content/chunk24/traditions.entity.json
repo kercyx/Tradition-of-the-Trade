@@ -27435,7 +27435,9 @@
 					},
 					"postInit": true
 				},
-				"m_bVisible": { "type": "bool", "value": true }
+				"m_bVisible": { "type": "bool", "value": true },
+				"m_InitialState": { "type": "IHM5Door.EInitialState", "value": "IS_OPEN" },
+				"m_bAutoClose": { "type": "bool", "value": false }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -27723,7 +27725,8 @@
 				"m_bAutoClose": { "type": "bool", "value": true },
 				"m_bValueUnlockIfOpened": { "type": "bool", "value": true },
 				"m_bValueOpenFromInside": { "type": "bool", "value": true },
-				"m_OpenDir": { "type": "IHM5Door.EOpenDir", "value": "OD_OUT" }
+				"m_OpenDir": { "type": "IHM5Door.EOpenDir", "value": "OD_OUT" },
+				"m_bPathfindingObstacleEnabled": { "type": "bool", "value": false }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -280127,7 +280130,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00005209774826653302, "y": -0.021306149661540985, "z": 0.05853845924139023 }
 					}
 				},
@@ -280143,7 +280146,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.000034090619010385126, "y": -0.013911079615354538, "z": 0.03822071850299835 }
 					}
 				},
@@ -280159,7 +280162,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00001691587021923624, "y": -0.00685783801600337, "z": 0.018842149525880817 }
 					}
 				},
@@ -280175,7 +280178,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00007012394053163007, "y": -0.0287090502679348, "z": 0.07887770980596542 }
 					}
 				},
@@ -511477,8 +511480,8 @@
 					"value": {
 						"data": [
 							[
-								0, -1.5376640558242798, 0, 0, -0.2443430870771408, 0.8136370778083801, 5.475490301059245e-17,
-								-1.5376640558242798
+								0, -1.5376640558242798, 0, 0, -0.2443430870771408, 0.8136370778083801,
+								5.4754903010592447e-17, -1.5376640558242798
 							],
 							[
 								0.5, -0.9683700203895568, 0, 0, -0.2443430870771408, -0.08060785382986069,
@@ -600986,7 +600989,7 @@
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
 		"cafe578cb3b0e59f": {
-			"parent": "cafef1689757c4ee",
+			"parent": "cafe9f5c5b2f5ef1",
 			"name": "3DAE_Block_Cybercafe_ArcadeMachine_03",
 			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
@@ -601011,7 +601014,7 @@
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
 		"cafe9f152ca3c58a": {
-			"parent": "cafef1689757c4ee",
+			"parent": "cafe9f5c5b2f5ef1",
 			"name": "3DAE_Block_Cybercafe_ArcadeMachine",
 			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
@@ -601083,7 +601086,7 @@
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
 		"cafed83c34f815f3": {
-			"parent": "cafef1689757c4ee",
+			"parent": "cafe0b12c1ec3337",
 			"name": "3DAE_Block_Cybercafe_ArcadeMachine_01",
 			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
@@ -601231,6 +601234,63 @@
 			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordkeys.template?/keyword_keycard_bangkok_skeleton.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordkeys.template?/keyword_keycard_bangkok_skeleton.entitytemplate].pc_entityblueprint",
 			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true } }
+		},
+		"cafe0b12c1ec3337": {
+			"parent": "cafef1689757c4ee",
+			"name": "play_sfx_pos_rat_arcade_mlt_lp",
+			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/loc_rat/mission_rat/rat_block/rat_block_pos/play_sfx_pos_rat_arcade_mlt_lp.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_aEmitters": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafed83c34f815f3", "cafeec6121065259", "cafe0649799a7e79"]
+				},
+				"m_eCullingBehavior": { "type": "AudioEventCullingBehavior", "value": "AutoSendStop" },
+				"m_bUseOcclusionForCulling": { "type": "bool", "value": true },
+				"m_bIsEnabled": { "type": "bool", "value": true }
+			}
+		},
+		"cafef74d394ca061": {
+			"parent": "feedb24e76eb5351",
+			"name": "PFObstacle",
+			"factory": "[modules:/zpfobstacleentity.class].pc_entitytype",
+			"blueprint": "[modules:/zpfobstacleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -90.86738516884354 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.33631134033203125 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 1.0679999589920044, "y": 1.6519999504089355, "z": 2.6303000450134277 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedb24e76eb5351" },
+				"m_bEnabled": { "type": "bool", "value": true }
+			}
+		},
+		"cafe4c8ece6d9fcc": {
+			"parent": "feedb24e76eb5351",
+			"name": "is door locked",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [{ "ref": "feedb24e76eb5351", "externalScene": null, "exposedEntity": "IsDoorLocked" }],
+					"postInit": true
+				}
+			},
+			"events": { "OnTrue": { "Enable": ["cafef74d394ca061"] }, "OnFalse": { "Disable": ["cafef74d394ca061"] } }
 		}
 	},
 	"propertyOverrides": [

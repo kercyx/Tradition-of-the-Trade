@@ -2302,7 +2302,13 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe08f765d2560d"],
 					"postInit": true
-				}
+				},
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				},
+				"m_nPriority": { "type": "int32", "value": 1 }
 			}
 		},
 		"cafe530d8a7e59c7": {
@@ -15792,7 +15798,11 @@
 					"value": ["cafe57a8cb6be14c", "cafe72d14a2a1711"],
 					"postInit": true
 				},
-				"m_bFrisk": { "type": "bool", "value": false }
+				"m_bFrisk": { "type": "bool", "value": false },
+				"m_rEnableCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe0694ef631a00"
+				}
 			}
 		},
 		"cafef1893e859216": {
@@ -15824,9 +15834,12 @@
 		},
 		"cafe46256df68a4c": {
 			"parent": "cafed0bb13ac85df",
-			"name": "b_HMGravesConvComplete",
+			"name": "b_HMSentryConvComplete",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			}
 		},
 		"cafed0bb13ac85df": {
 			"parent": "cafe3610273ea7f2",
@@ -15837,19 +15850,10 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 179.99999499104388
-						},
-						"position": {
-							"x": 0.0,
-							"y": -0.20000000298023224,
-							"z": 0.0
-						}
+						"rotation": { "x": -0.0, "y": 0.0, "z": 0 },
+						"position": { "x": 0.0, "y": 0, "z": 0.0 }
 					}
 				},
-				"m_bVisible": { "type": "bool", "value": true },
 				"m_rOrientToTransform": {
 					"type": "SEntityTemplateReference",
 					"value": {
@@ -15857,11 +15861,6 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					}
 				},
-				"m_eRoomBehaviour": {
-					"type": "ZSpatialEntity.ERoomBehaviour",
-					"value": "ROOM_DYNAMIC"
-				},
-				"m_bForceVisible": { "type": "bool", "value": false },
 				"m_rPromptTextResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
@@ -15883,10 +15882,6 @@
 				"m_sPromptDescriptionText": {
 					"type": "ZString",
 					"value": "Door Guard"
-				},
-				"m_bValueintegratedDrama": {
-					"type": "bool",
-					"value": false
 				},
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -15995,59 +15990,15 @@
 			"events": {
 				"Out": {
 					"SetTrue": ["cafe46256df68a4c"],
-					"In": [],
-					"SetFalsedisabledrama": ["cafed0bb13ac85df"]
-				}
-			}
-		},
-		"cafe89b7418fc27b": {
-			"parent": "cafe08f765d2560d",
-			"name": "Act_MR_Guard_Stand_ArmsCrossed",
-			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -107.39786699390642
-						},
-						"position": {
-							"x": 82.1515121459961,
-							"y": -57.60690689086914,
-							"z": 60.10746765136719
+					"SetFalse": [],
+					"SetFalsedisabledrama": ["cafed0bb13ac85df"],
+					"Done": ["cafeae5b23aaac7b"],
+					"OpenDoorIn": [
+						{
+							"ref": "feedd324a4171c21",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 						}
-					}
-				},
-				"m_AlignRotation": {
-					"type": "ZActBehaviorEntity.ERotationAlignment",
-					"value": "RA_EXACT"
-				},
-				"m_MovementType": {
-					"type": "ZActBehaviorEntity.EMovementType",
-					"value": "MT_IGNORE_POSITION"
-				},
-				"m_rOrientToTransform": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "d6ed3028a877d200",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-					}
-				},
-				"m_Color": { "type": "SColorRGB", "value": "#006fe6" },
-				"m_bAlignPosition": { "type": "bool", "value": false },
-				"m_fActTimeout": { "type": "float32", "value": -1.0 },
-				"m_pActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe5452a412e418",
-					"postInit": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
+					]
 				}
 			}
 		},
@@ -16060,7 +16011,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/ai/janus/gen_stndrsp_janus.sweetdialog].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/towels_guard_002.sweetdialogitem].pc_dialogevent",
 						"flag": "5F"
 					}
 				},
@@ -16073,21 +16024,23 @@
 		},
 		"cafe5452a412e418": {
 			"parent": "cafe08f765d2560d",
-			"name": "Target Role",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"name": "ActorProviderWaypoint",
+			"factory": "[modules:/zactorproviderapproach.class].pc_entitytype",
+			"blueprint": "[modules:/zactorproviderapproach.class].pc_entityblueprint",
 			"properties": {
-				"m_bStopSpeakOnLeave": { "type": "bool", "value": true },
-				"m_aActors": {
+				"m_aWaypoints": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe3610273ea7f2"],
-					"postInit": true
+					"value": ["cafe530d8a7e59c7"]
+				},
+				"m_fMaxApproachDistance": {
+					"type": "float32",
+					"value": 10.0
 				}
 			}
 		},
 		"cafe08f765d2560d": {
 			"parent": "cafed0bb13ac85df",
-			"name": "DR8232_HMTalkToGraves",
+			"name": "DR8232_HMTalkToSentry",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -16095,7 +16048,7 @@
 					"type": "ZDramaSituationEntity.EReentryBehavior",
 					"value": "RB_TERMINATE"
 				},
-				"m_nPriority": { "type": "int32", "value": 999 },
+				"m_nPriority": { "type": "int32", "value": 100 },
 				"m_eExclusionLayer": {
 					"type": "EExclusionLayer",
 					"value": "EL_STORY"
@@ -16136,7 +16089,7 @@
 			}
 		},
 		"cafe8a37ca0abf0e": {
-			"parent": "cafed0bb13ac85df",
+			"parent": "cafe08f765d2560d",
 			"name": "HMNearFuchSentry",
 			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
@@ -16162,7 +16115,7 @@
 		},
 		"cafea08c538a50a0": {
 			"parent": "cafeb8ca2626c071",
-			"name": "VBO_GravesNotInDramaAndNotDone",
+			"name": "VBO_SentryNotInDramaAndNotDone",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -16184,7 +16137,7 @@
 		},
 		"cafe14346182aee6": {
 			"parent": "cafe08f765d2560d",
-			"name": "dr8232_47talkstoSentry",
+			"name": "Screenplay",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -16198,11 +16151,7 @@
 					"postInit": true
 				}
 			},
-			"events": {
-				"OnStart": {
-					"Start": ["cafe7ae94548c7a0", "cafe89b7418fc27b"]
-				}
-			}
+			"events": { "OnStart": { "Start": ["cafe7ae94548c7a0"] } }
 		},
 		"cafeebfe7b3969c0": {
 			"parent": "cafe08f765d2560d",
@@ -16225,14 +16174,15 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/golden/gecko/40000_story/dr40356_loopartexbtcognacfound.sweetdialog?/dr40356_loopartexbtcognacfound_47_001.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/towels_47_001.sweetdialogitem].pc_dialogevent",
 						"flag": "5F"
 					}
 				},
 				"m_rCharacter": {
 					"type": "SEntityTemplateReference",
 					"value": "cafeebfe7b3969c0"
-				}
+				},
+				"m_nEndWait": { "type": "int32", "value": 700 }
 			},
 			"events": { "Completed": { "Start": ["cafecb236908002a"] } }
 		},
@@ -16267,6 +16217,272 @@
 					"value": "cafede4ec6e0b205"
 				}
 			}
+		},
+		"cafe667dddba789a": {
+			"parent": "cafe3610273ea7f2",
+			"name": "Open Door",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bTerminateOnDone": { "type": "bool", "value": true },
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafebbb8b61a2e8f"],
+					"postInit": true
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				},
+				"m_nPriority": { "type": "int32", "value": 99999 },
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe46256df68a4c"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe7dd9644233a7": {
+			"parent": "cafe667dddba789a",
+			"name": "act_mr_stand_push_button_100cm",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_push_button_100cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_push_button_100cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 82.34349060058594,
+							"y": -57.60690689086914,
+							"z": 60.10746765136719
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafebbb8b61a2e8f",
+					"postInit": true
+				},
+				"m_aApproachPath": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActDone": {
+					"Done": ["cafec36452806de1"],
+					"SetTrue": ["cafe0694ef631a00"]
+				},
+				"Push_Button": {
+					"OpenDoorIn": [
+						{
+							"ref": "feedd324a4171c21",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		"cafebbb8b61a2e8f": {
+			"parent": "cafe667dddba789a",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3610273ea7f2"
+				}
+			}
+		},
+		"cafec36452806de1": {
+			"parent": "cafe667dddba789a",
+			"name": "DramaSituationProxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe667dddba789a"
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe7dd9644233a7"] } }
+		},
+		"cafe280df05ea777": {
+			"parent": "cafec584eee3601b",
+			"name": "Towel Stuff",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafee2a013b11341": {
+			"parent": "cafeb37b8bf60137",
+			"name": "Coffe_Table_Hotel_Round_A_00",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/hotel_suite_furniture_a.template?/coffe_table_hotel_round_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/hotel_suite_furniture_a.template?/coffe_table_hotel_round_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -180.0 },
+						"position": {
+							"x": 3.3534164428710938,
+							"y": 3.181987762451172,
+							"z": -1.1450042724609375
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "92178d5355b3a5c5",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				}
+			}
+		},
+		"cafeb37b8bf60137": {
+			"parent": "cafe280df05ea777",
+			"name": "Setpiece_General_Place_QuestItem",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_general.template?/setpiece_general_place_questitem.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_general.template?/setpiece_general_place_questitem.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -98.4933753965846
+						},
+						"position": {
+							"x": -0.9343719482421876,
+							"y": -0.14192962646484375,
+							"z": -0.053295135498046875
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "eb7f23ea-8186-4045-8ebb-ec7c971298cc"
+				},
+				"m_RequiredItem": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef897354c0797"
+				},
+				"m_rToolKeywordRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe39209bb0213d"
+				},
+				"m_aUIHighlightGeom": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafee2a013b11341"]
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee2a013b11341"
+				}
+			},
+			"events": {
+				"OnDocumentsPlaced": {
+					"SetVisible": [
+						{
+							"ref": "cafecfb2ae198d9a",
+							"value": { "type": "bool", "value": true }
+						}
+					]
+				}
+			}
+		},
+		"cafe39209bb0213d": {
+			"parent": "cafeb37b8bf60137",
+			"name": "Keyword_QUESTITEM_RACCOON_FILES",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_files.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_files.entitytemplate].pc_entityblueprint"
+		},
+		"cafef897354c0797": {
+			"parent": "cafeb37b8bf60137",
+			"name": "ItemKey_RaccoonFiles",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "a10ff3bb-d4eb-44b4-8a95-62b7f08430a9"
+				}
+			}
+		},
+		"cafef26a05b98c0b": {
+			"parent": "cafef897354c0797",
+			"name": "Towel Spawn DEBUG",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -107 },
+						"position": {
+							"x": 82.1515121459961,
+							"y": -57.60690689086914,
+							"z": 60.10746765136719
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef897354c0797"
+				},
+				"m_bSpawnOnStart": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			},
+			"events": { "Item": { "SetItem": [] } }
+		},
+		"cafecfb2ae198d9a": {
+			"parent": "cafee2a013b11341",
+			"name": "Bathroom_Towel_Folded_C_white",
+			"factory": "[assembly:/_pro/environment/templates/props/toilets/toilet_modern_props_a.template?/bathroom_towel_c_white.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/toilets/toilet_modern_props_a.template?/bathroom_towel_c_white.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.7530250549316406
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee2a013b11341",
+					"postInit": true
+				},
+				"m_bVisible": { "type": "bool", "value": false }
+			}
+		},
+		"cafe0694ef631a00": {
+			"parent": "cafe3f2b497864bd",
+			"name": "Should be sentry",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": { "m_bValue": { "type": "bool", "value": true } }
 		}
 	},
 	"propertyOverrides": [],

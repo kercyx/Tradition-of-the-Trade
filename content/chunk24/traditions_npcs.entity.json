@@ -16751,7 +16751,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/golden/gecko/40000_story/dr40288_oppdstrbstudyintro.sweetdialog?/dr40288_oppdstrbstudyintro_gecko_penthouseguards_m01_002.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/missionstory_towels_m_002.sweetdialogitem].pc_dialogevent",
 						"flag": "5F"
 					}
 				},
@@ -16850,7 +16850,11 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnReached": { "Start": ["cafe555c35b184e5"] } }
+			"events": {
+				"OnReached": {
+					"Start": ["cafe555c35b184e5", "cafeeef90f63ae7e"]
+				}
+			}
 		},
 		"cafe4cc50becace5": {
 			"parent": "cafe2fb7397b1c58",
@@ -16915,7 +16919,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/golden/gecko/40000_story/dr40288_oppdstrbstudyintro.sweetdialog?/dr40288_oppdstrbstudyintro_gecko_staff_f06_001.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/missionstory_towels_f_001.sweetdialogitem].pc_dialogevent",
 						"flag": "5F"
 					}
 				},
@@ -17087,7 +17091,7 @@
 		},
 		"cafed5fbd1deedd3": {
 			"parent": "cafe1983381b2956",
-			"name": "Woman 2",
+			"name": "Man",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -17107,7 +17111,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/golden/gecko/40000_story/dr40288_oppdstrbstudyintro.sweetdialog?/dr40288_oppdstrbstudyintro_gecko_staff_f06_003.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/missionstory_towels_f_003.sweetdialogitem].pc_dialogevent",
 						"flag": "5F"
 					}
 				},
@@ -17116,12 +17120,7 @@
 					"value": "cafea2cdcf5514fe"
 				}
 			},
-			"events": {
-				"WaitDone": {
-					"Done": ["cafe347b55fa36e1"],
-					"SetTrue": ["cafe21ee160f39ea"]
-				}
-			}
+			"events": { "WaitDone": { "Start": ["cafee5f1874fe300"] } }
 		},
 		"cafe5bd42519fb83": {
 			"parent": "cafe1983381b2956",
@@ -17190,11 +17189,11 @@
 		},
 		"cafe4f3ba77643d6": {
 			"parent": "cafec16ecb508ff1",
-			"name": "15m radial distance to HM",
+			"name": "Radial distance to HM",
 			"factory": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_fRadius": { "type": "float32", "value": 15.0 },
+				"m_fRadius": { "type": "float32", "value": 8.5 },
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cafea98ebb25da5d",
@@ -17383,6 +17382,61 @@
 				"OnActTimeout": { "Start": ["cafe2831e282f8b2"] }
 			},
 			"subsets": { "Replicable": ["fffffffffffffffe"] }
+		},
+		"cafeeef90f63ae7e": {
+			"parent": "cafe1983381b2956",
+			"name": "Act_MR_Stand_ArmsInSide",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsinside.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsinside.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 155.60544 },
+						"position": {
+							"x": 95.91247,
+							"y": -23.717262,
+							"z": 49.700924
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed5fbd1deedd3",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafee5f1874fe300": {
+			"parent": "cafe1983381b2956",
+			"name": "AOL_da44034_partybantere04",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/missionstory_towels_m_004.sweetdialogitem].pc_dialogevent",
+						"flag": "5F"
+					}
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed5fbd1deedd3",
+					"postInit": true
+				}
+			},
+			"events": {
+				"WaitDone": {
+					"Done": ["cafe347b55fa36e1"],
+					"SetTrue": ["cafe21ee160f39ea"]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [],

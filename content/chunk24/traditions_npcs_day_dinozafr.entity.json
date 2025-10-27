@@ -1780,13 +1780,14 @@
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": -1 },
+				"m_fActTimeout": { "type": "float32", "value": 45 },
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe512e39f61089",
 					"postInit": true
 				}
-			}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe342fb9f0f591"] } }
 		},
 		"cafe440d402ef16b": {
 			"parent": "cafe512e39f61089",
@@ -7821,6 +7822,156 @@
 			"name": "Zones",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafed9ad1050ba0f": {
+			"parent": "cafea0ad715b7321",
+			"name": "Cock's Zone",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafecd415556ba9b": {
+			"parent": "cafed9ad1050ba0f",
+			"name": "TressZone",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": { "type": "bool", "value": false },
+				"m_Zones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5bbceb686657"],
+					"postInit": true
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe53f30a11b304"],
+					"postInit": true
+				},
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe53f30a11b304"],
+					"postInit": true
+				},
+				"m_ExcludedFromDeepTrespassingProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe53f30a11b304"],
+					"postInit": true
+				}
+			}
+		},
+		"cafeb9ce807267f8": {
+			"parent": "cafe5bbceb686657",
+			"name": "DisguiseZoneVolume",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -87.6388 },
+						"position": {
+							"x": 33.725697,
+							"y": -116.46441,
+							"z": 45.99342
+						},
+						"scale": {
+							"x": 0.99999994,
+							"y": 0.99999994,
+							"z": 1
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 5, "y": 5, "z": 3 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe5bbceb686657": {
+			"parent": "cafecd415556ba9b",
+			"name": "ZoneBoxes",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeb9ce807267f8"]
+				}
+			}
+		},
+		"cafe342fb9f0f591": {
+			"parent": "cafe810886f98777",
+			"name": "act_mr_stand_lookatpaper",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_lookatpaper.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_lookatpaper.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe0ce546589c7d",
+					"postInit": true
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0,
+							"z": -175.29997425615213
+						},
+						"position": {
+							"x": 32.656384,
+							"y": -116.01549,
+							"z": 44.48849
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 20 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			},
+			"events": { "OnActDone": { "Start": ["cafed2798126eaf6"] } }
+		},
+		"cafed2798126eaf6": {
+			"parent": "cafe810886f98777",
+			"name": "act_mr_stand_smoke_armscrossed",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_smoke_armscrossed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_smoke_armscrossed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe0ce546589c7d",
+					"postInit": true
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0,
+							"z": 80.30081286416907
+						},
+						"position": {
+							"x": 24.518803,
+							"y": -122.68961,
+							"z": 44.48849
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 35 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe3a03c4e36907"] } }
 		}
 	},
 	"propertyOverrides": [

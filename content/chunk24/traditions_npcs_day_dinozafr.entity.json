@@ -2816,7 +2816,7 @@
 			}
 		},
 		"cafea464d6d6e33e": {
-			"parent": "cafebbeb794ab777",
+			"parent": "cafe08af41e8997c",
 			"name": "ItemKey_Poisonable_CoffeCup",
 			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
 			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
@@ -10077,7 +10077,8 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafe9db1e95267d4"
 				}
-			}
+			},
+			"events": { "OnStart": { "Start": ["cafe8a89ca705def"] } }
 		},
 		"cafe1e8d4fc2b186": {
 			"parent": "cafe8ce7e9355c92",
@@ -10114,6 +10115,9 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafe1e8d4fc2b186"
 				}
+			},
+			"events": {
+				"OnStart": { "Start_ArmsCrossed": ["cafef9ee46ce79b9"] }
 			}
 		},
 		"cafefe5b131cd6bc": {
@@ -10127,32 +10131,6 @@
 					"value": ["cafe3adc83af4b08"]
 				}
 			}
-		},
-		"cafeabfd759101f8": {
-			"parent": "cafefe5b131cd6bc",
-			"name": "Act_MR_Stand_Basic",
-			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe3adc83af4b08"
-				},
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 0, "y": 0, "z": 0 }
-					}
-				},
-				"m_fActTimeout": { "type": "float32", "value": -1 },
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe512e39f61089",
-					"postInit": true
-				}
-			},
-			"events": { "OnActTimeout": { "Start": [] } }
 		},
 		"cafe3adc83af4b08": {
 			"parent": "cafefe5b131cd6bc",
@@ -10191,32 +10169,6 @@
 					"value": ["cafe6a894225420a"]
 				}
 			}
-		},
-		"cafecc6dea60f2bb": {
-			"parent": "cafed7586c07fc94",
-			"name": "Act_MR_Stand_Basic",
-			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe6a894225420a"
-				},
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 0, "y": 0, "z": 0 }
-					}
-				},
-				"m_fActTimeout": { "type": "float32", "value": -1 },
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe512e39f61089",
-					"postInit": true
-				}
-			},
-			"events": { "OnActTimeout": { "Start": [] } }
 		},
 		"cafe6a894225420a": {
 			"parent": "cafed7586c07fc94",
@@ -12115,6 +12067,222 @@
 			"name": "acts",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafeb555722565ee": {
+			"parent": "cafeabeced3af50f",
+			"name": "ItemSpawner_Cup",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_ePhysicsMode": {
+					"type": "ZItemSpawner.EPhysicsMode",
+					"value": "EPM_KINEMATIC"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafebed480752cd4",
+						"externalScene": null,
+						"exposedEntity": "Spatial_Cup"
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea464d6d6e33e"
+				},
+				"m_bUsePlacementAttach": { "type": "bool", "value": false }
+			}
+		},
+		"cafef0198c4275dc": {
+			"parent": "cafe7a2887443f98",
+			"name": "ItemSpawner_Cup",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_ePhysicsMode": {
+					"type": "ZItemSpawner.EPhysicsMode",
+					"value": "EPM_KINEMATIC"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafe9e3dc9185b69",
+						"externalScene": null,
+						"exposedEntity": "Spatial_Cup"
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea464d6d6e33e"
+				},
+				"m_bUsePlacementAttach": { "type": "bool", "value": false }
+			}
+		},
+		"cafecd5b8b175f5a": {
+			"parent": "cafe84328bd95734",
+			"name": "ItemSpawner_Cup",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_ePhysicsMode": {
+					"type": "ZItemSpawner.EPhysicsMode",
+					"value": "EPM_KINEMATIC"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafe91844467b4de",
+						"externalScene": null,
+						"exposedEntity": "Spatial_Cup"
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea464d6d6e33e"
+				},
+				"m_bUsePlacementAttach": { "type": "bool", "value": false }
+			}
+		},
+		"cafe0b0ddb3145b4": {
+			"parent": "cafe6bda0792117e",
+			"name": "ItemSpawner_Cup",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_ePhysicsMode": {
+					"type": "ZItemSpawner.EPhysicsMode",
+					"value": "EPM_KINEMATIC"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafe7885e0144456",
+						"externalScene": null,
+						"exposedEntity": "Spatial_Cup"
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea464d6d6e33e"
+				},
+				"m_bUsePlacementAttach": { "type": "bool", "value": false }
+			}
+		},
+		"cafe4c96e72e7e21": {
+			"parent": "cafe9db1e95267d4",
+			"name": "ItemSpawner_Cup",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_ePhysicsMode": {
+					"type": "ZItemSpawner.EPhysicsMode",
+					"value": "EPM_KINEMATIC"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafe8a89ca705def",
+						"externalScene": null,
+						"exposedEntity": "Spatial_Cup"
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea464d6d6e33e"
+				},
+				"m_bUsePlacementAttach": { "type": "bool", "value": false }
+			}
+		},
+		"cafec51cac4bf36b": {
+			"parent": "cafefe5b131cd6bc",
+			"name": "ItemSpawner_Cup",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_ePhysicsMode": {
+					"type": "ZItemSpawner.EPhysicsMode",
+					"value": "EPM_KINEMATIC"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafeaa9efed89515",
+						"externalScene": null,
+						"exposedEntity": "Spatial_Cup"
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea464d6d6e33e"
+				},
+				"m_bUsePlacementAttach": { "type": "bool", "value": false }
+			}
 		}
 	},
 	"propertyOverrides": [

@@ -9,71 +9,31 @@
 			"factory": "[modules:/zspatialentity.class].pc_entitytype",
 			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint"
 		},
-		    "a46db224472b8113": {
-            "parent": "fffffffffffffffe",
-            "name": "Wind_Global",
-            "factory": "[modules:/zwindentity.class].pc_entitytype",
-            "blueprint": "[modules:/zwindentity.class].pc_entityblueprint",
-            "properties": {
-                "m_mTransform": {
-                    "type": "SMatrix43",
-                    "value": {
-                        "rotation": {
-                            "x": 0,
-                            "y": 0,
-                            "z": -69.94817551050842
-                        },
-                        "position": {
-                            "x": 115.69920349121094,
-                            "y": -98.44922637939453,
-                            "z": 51.24686050415039
-                        },
-                        "scale": {
-                            "x": 1.000000199811442,
-                            "y": 1.000000199811442,
-                            "z": 1
-                        }
-                    }
-                },
-                "m_fStrength": {
-                    "type": "float32",
-                    "value": 3
-                },
-                "m_fStrengthAmplitude": {
-                    "type": "float32",
-                    "value": 2
-                },
-                "m_bGlobal": {
-                    "type": "bool",
-                    "value": true
-                },
-                "m_fAngularDeviationY": {
-                    "type": "float32",
-                    "value": 90
-                },
-                "m_fAngularDeviationZ": {
-                    "type": "float32",
-                    "value": 30
-                },
-                "m_fStrengthFrequency": {
-                    "type": "float32",
-                    "value": 3
-                },
-                "m_fDirectionFrequency": {
-                    "type": "float32",
-                    "value": 3
-                },
-                "m_fSpeedTreeStrength": {
-                    "type": "float32",
-                    "value": 0.05000000074505806
-                },
-                "m_eidParent": {
-                    "type": "SEntityTemplateReference",
-                    "value": "fffffffffffffffe",
-                    "postInit": true
-                }
-            }
-        },
+		"a46db224472b8113": {
+			"parent": "fffffffffffffffe",
+			"name": "Wind_Global",
+			"factory": "[modules:/zwindentity.class].pc_entitytype",
+			"blueprint": "[modules:/zwindentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -69.94817551050842 },
+						"position": { "x": 115.69920349121094, "y": -98.44922637939452, "z": 51.24686050415039 },
+						"scale": { "x": 1.000000199811442, "y": 1.000000199811442, "z": 1 }
+					}
+				},
+				"m_fStrength": { "type": "float32", "value": 3 },
+				"m_fStrengthAmplitude": { "type": "float32", "value": 2 },
+				"m_bGlobal": { "type": "bool", "value": true },
+				"m_fAngularDeviationY": { "type": "float32", "value": 90 },
+				"m_fAngularDeviationZ": { "type": "float32", "value": 30 },
+				"m_fStrengthFrequency": { "type": "float32", "value": 3 },
+				"m_fDirectionFrequency": { "type": "float32", "value": 3 },
+				"m_fSpeedTreeStrength": { "type": "float32", "value": 0.05000000074505806 },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe", "postInit": true }
+			}
+		},
 		"cafe2a7132bfba1c": {
 			"parent": "cafe5e7ed3190492",
 			"name": "Light_CSM",
@@ -52060,6 +52020,22 @@
 				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"cafe667f9393ee82": {
+			"parent": "cafe5e7ed3190492",
+			"name": "BoxReflection",
+			"factory": "[modules:/zboxreflectionentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxreflectionentity.class].pc_entityblueprint",
+			"properties": {
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 900, "y": 900, "z": 400 } },
+				"m_vSampleOffset": { "type": "SVector3", "value": { "x": 0, "y": 0, "z": 5 } },
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 0 }, "position": { "x": 0, "y": 0, "z": 0 } }
+				},
+				"m_eType": { "type": "ZBoxReflectionEntity.EType", "value": "eFallback" },
+				"m_eBoundsType": { "type": "ZBoxReflectionEntity.EBoundsType", "value": "eBox" }
+			}
 		}
 	},
 	"propertyOverrides": [
@@ -54048,6 +54024,10 @@
 	],
 	"overrideDeletes": [
 		{
+			"ref": "1ed405718e014496",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_summer_evening_clear.brick].pc_entitytype"
+		},
+		{
 			"ref": "feed0f864cdb4dab",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 		},
@@ -54717,7 +54697,8 @@
 	"externalScenes": [
 		"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/bangkok/tod_zika_night.brick].pc_entitytype",
-		"[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+		"[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/tod_summer_evening_clear.brick].pc_entitytype"
 	],
 	"subType": "brick",
 	"quickEntityVersion": 3.1,

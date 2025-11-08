@@ -16002,7 +16002,13 @@
 					"SetTrue": ["cafe46256df68a4c", "cafef74ca06008e0"],
 					"SetFalsedisabledrama": ["cafed0bb13ac85df"],
 					"Done": ["cafeae5b23aaac7b"],
-					"OpenDoorIn": []
+					"Disable": [
+						{
+							"ref": "7013a6e6910e9a37",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					],
+					"Enable": ["cafec6c6c1ab2b4b"]
 				}
 			}
 		},
@@ -16500,7 +16506,18 @@
 			"properties": {
 				"Delay time (ms)": { "type": "int32", "value": 11000 }
 			},
-			"events": { "Out": { "SetTrue": ["cafe43dc0d416e6e"] } }
+			"events": {
+				"Out": {
+					"SetTrue": ["cafe43dc0d416e6e"],
+					"Enable": [
+						{
+							"ref": "7013a6e6910e9a37",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					],
+					"Disable": ["cafec6c6c1ab2b4b"]
+				}
+			}
 		},
 		"cafe1a138d40606f": {
 			"parent": "cafe3610273ea7f2",
@@ -16570,7 +16587,8 @@
 			"events": {
 				"OnActDone": {
 					"Start": ["cafe21d7c75f2850", "cafebb64aa93fd35"]
-				}
+				},
+				"OnReached": { "Renew": [] }
 			}
 		},
 		"cafe27b2a4cb82f8": {
@@ -18254,9 +18272,149 @@
 			"name": "Keyword_QUESTITEM_RACCOON_FILES",
 			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_files.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_files.entitytemplate].pc_entityblueprint"
+		},
+		"cafe1cc308d56376": {
+			"parent": "cafe1a138d40606f",
+			"name": "AIDynamicEnforcerEvent",
+			"factory": "[modules:/zaidynamicenforcerevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaidynamicenforcerevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3610273ea7f2"
+				},
+				"m_eventType": {
+					"type": "EAISharedEventType",
+					"value": "AISET_DynamicEnforcer_PrivateArea"
+				}
+			}
+		},
+		"cafeea9b9b84b898": {
+			"parent": "cafe67142dea58d2",
+			"name": "Bellhop Allowed in 212",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_Zones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafec6c6c1ab2b4b"]
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe323a123ec1f9", "cafe57a8cb6be14c"]
+				},
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe323a123ec1f9", "cafe57a8cb6be14c", "cafe72d14a2a1711"]
+				},
+				"m_bDeepTrespassing": { "type": "bool", "value": false }
+			}
+		},
+		"cafe323a123ec1f9": {
+			"parent": "cafebb7187de93e8",
+			"name": "Prof_Bangkok_Unique_Lawyer FUCHS BROTHERS",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_unique_lawyer.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_unique_lawyer.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			}
+		},
+		"cafec6c6c1ab2b4b": {
+			"parent": "cafeea9b9b84b898",
+			"name": "DZ Suite 212",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe138baea55d98"],
+					"postInit": true
+				},
+				"m_aExitPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5aa8007490ad"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe5aa8007490ad": {
+			"parent": "cafec6c6c1ab2b4b",
+			"name": "Spatial_ExitPoint08",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 83.08805847167969,
+							"y": -56.62232971191406,
+							"z": 60.11354064941406
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe138baea55d98": {
+			"parent": "cafec6c6c1ab2b4b",
+			"name": "DisguiseZoneVolume24",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -180.0 },
+						"position": {
+							"x": 72.81481170654297,
+							"y": -61.83985137939453,
+							"z": 61.99427032470703
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 17.602800369262695,
+						"y": 17.3218994140625,
+						"z": 3.983819961547851
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_LOW"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "cafec1c6b54fbd49",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeb9dc4df8b4c4"]
+				}
+			}
+		},
 		{
 			"entities": [
 				{
@@ -18328,7 +18486,8 @@
 		"[assembly:/_pro/scenes/missions/bangkok/dressing_restaurant_main.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/golden/mission_gecko/outfits_gecko.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/bangkok/agencypickup_traditions.brick].pc_entitytype",
-		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype"
+		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
 	],
 	"subType": "brick",
 	"quickEntityVersion": 3.1,

@@ -602943,12 +602943,12 @@
 				"m_ExcludedFromDeepTrespassingProfessions": { "type": "TArray<SEntityTemplateReference>", "value": [] },
 				"m_KeeperProfessions": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafed3ee47f01a84"],
+					"value": ["cafed3ee47f01a84", "cafe403b02147161"],
 					"postInit": true
 				},
 				"m_AllowedProfessions": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafed3ee47f01a84"],
+					"value": ["cafed3ee47f01a84", "cafe403b02147161"],
 					"postInit": true
 				}
 			}
@@ -612219,15 +612219,7 @@
 			"blueprint": "[modules:/zprivateareaentity.class].pc_entityblueprint",
 			"properties": {
 				"m_aZones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafeb42c3f544cfc"] },
-				"m_aActors": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						{
-							"ref": "c99fc8e5a3035b15",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_guests_tiger.brick].pc_entitytype"
-						}
-					]
-				}
+				"m_aActors": { "type": "TArray<SEntityTemplateReference>", "value": [] }
 			}
 		},
 		"cafeb5bcd4bfbf47": {
@@ -612426,9 +612418,70 @@
 			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
 			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
 			"properties": { "m_RepositoryId": { "type": "ZGuid", "value": "e1f1be10-ace7-43d6-a673-2314e3403a2e" } }
+		},
+		"cafe403b02147161": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Bangkok_Unique_Lawyer FUCHS BROTHERS",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_unique_lawyer.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_unique_lawyer.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [] } }
 		}
 	},
 	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "d8a61b9f93bb11c1",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafed3ee47f01a84", "cafe403b02147161"]
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafed3ee47f01a84", "cafe403b02147161"]
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "4b7eb6763d563f8b",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "158be035048cd4e5",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "38625bdf224042c4",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "38625bdf224042c4",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "571079c754998e89",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
 		{
 			"entities": [
 				{
@@ -634941,10 +634994,9 @@
 		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_lounge.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/bangkok/agencypickup_traditions.brick].pc_entitytype",
-		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_leftwing_cleaners.brick].pc_entitytype",
-		"[assembly:/_pro/scenes/missions/bangkok/npc_guests_tiger.brick].pc_entitytype"
+		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_leftwing_cleaners.brick].pc_entitytype"
 	],
-	"subType": "scene",
+	"subType": "brick",
 	"quickEntityVersion": 3.1,
 	"extraFactoryDependencies": [],
 	"extraBlueprintDependencies": [],

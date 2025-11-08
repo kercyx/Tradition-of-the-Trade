@@ -15967,7 +15967,13 @@
 			"properties": {
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe981062beba8c", "cafea08c538a50a0", "cafe324e8865603c", "cafede4ec6e0b205"],
+					"value": [
+						"cafe981062beba8c",
+						"cafea08c538a50a0",
+						"cafe324e8865603c",
+						"cafede4ec6e0b205",
+						"cafe52919744ac16"
+					],
 					"postInit": true
 				}
 			}
@@ -16426,11 +16432,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -107 },
+						"rotation": {
+							"x": -21.08298942975813,
+							"y": -33.48788518963419,
+							"z": -124.94323306076348
+						},
 						"position": {
-							"x": 82.1515121459961,
-							"y": -57.60690689086914,
-							"z": 60.10746765136719
+							"x": 86.69732666015625,
+							"y": -60.91823959350586,
+							"z": 61.32234954833984
 						}
 					}
 				},
@@ -18218,6 +18228,32 @@
 			"name": "Shower Effects",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe52919744ac16": {
+			"parent": "cafeb8ca2626c071",
+			"name": "47 Has Towels HeroKeywordCondition",
+			"factory": "[modules:/zherokeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zherokeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_bCheckRightHand": { "type": "bool", "value": true },
+				"m_bCheckLeftHand": { "type": "bool", "value": true },
+				"m_bIncludeItemHiddenInInventory": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bUseInventory": { "type": "bool", "value": true },
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb9d3e1456ccf",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb9d3e1456ccf": {
+			"parent": "cafe52919744ac16",
+			"name": "Keyword_QUESTITEM_RACCOON_FILES",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_files.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_files.entitytemplate].pc_entityblueprint"
 		}
 	},
 	"propertyOverrides": [

@@ -216544,10 +216544,16 @@
 					}
 				},
 				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 1, "y": 1.2000000476837158, "z": 1 } },
-				"m_fLODScale": { "type": "float32", "value": 1 },
-				"m_fLODOffset": { "type": "float32", "value": 1 },
+				"m_fLODScale": { "type": "float32", "value": 4.199999809265137 },
+				"m_fLODOffset": { "type": "float32", "value": 1.5 },
 				"m_fFrustumFarDistanceProperty": { "type": "float32", "value": 50 },
-				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bSimulationEnabled": { "type": "bool", "value": true },
+				"m_nIterations": { "type": "uint32", "value": 4 },
+				"m_bGlobalCollidersEnabled": { "type": "bool", "value": true },
+				"m_bCalculateRestPose": { "type": "bool", "value": true },
+				"m_bUseSkinningSphereConstrains": { "type": "bool", "value": true },
+				"DarkLightVisible": { "type": "bool", "value": true }
 			}
 		},
 		"feed556ed7fb36d8": {
@@ -230291,7 +230297,7 @@
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
 		"feedcb3a1c930c54": {
-			"parent": "feedb71d19c68aa7",
+			"parent": "cafea8d145392c53",
 			"name": "lamp_ceiling_penthouse_a_00_04",
 			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_bangkok.template?/lamp_ceiling_penthouse_a_00.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_bangkok.template?/lamp_ceiling_penthouse_a_00.entitytemplate].pc_entityblueprint",
@@ -230305,38 +230311,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feed0fa527634605": {
-			"parent": "feedcb3a1c930c54",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feedcb3a1c930c54", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedcb3a1c930c54" }
-			}
 		},
 		"feeddbb529da8cec": {
 			"parent": "feedc05b1dfa5f0e",
@@ -230353,38 +230332,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feedb8acd239868a": {
-			"parent": "feeddbb529da8cec",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feeddbb529da8cec", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feeddbb529da8cec" }
-			}
 		},
 		"feed8a84a27b0b8d": {
 			"parent": "feedc05b1dfa5f0e",
@@ -230399,40 +230351,13 @@
 						"position": { "x": 106.75205993652344, "y": 2.1470000743865967, "z": 70.81355285644531 }
 					}
 				},
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7.0 } },
 				"On": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feed01048ef13bfd": {
-			"parent": "feed8a84a27b0b8d",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feed8a84a27b0b8d", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed8a84a27b0b8d" }
-			}
 		},
 		"feedefe8b70fabb8": {
 			"parent": "feedc05b1dfa5f0e",
@@ -230449,38 +230374,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feed9b84857cedcf": {
-			"parent": "feedefe8b70fabb8",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feedefe8b70fabb8", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedefe8b70fabb8" }
-			}
 		},
 		"feedb71d19c68aa7": {
 			"parent": "cafea8d145392c53",
@@ -230497,38 +230395,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feed7872423f3c3e": {
-			"parent": "feedb71d19c68aa7",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feedb71d19c68aa7", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedb71d19c68aa7" }
-			}
 		},
 		"feedd06f57d16473": {
 			"parent": "feedc05b1dfa5f0e",
@@ -230545,38 +230416,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feedf9293503cfdc": {
-			"parent": "feedd06f57d16473",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feedd06f57d16473", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedd06f57d16473" }
-			}
 		},
 		"feede3aa15a0f8ac": {
 			"parent": "feedc05b1dfa5f0e",
@@ -230593,38 +230437,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feed9c8fa14f0811": {
-			"parent": "feede3aa15a0f8ac",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feede3aa15a0f8ac", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feede3aa15a0f8ac" }
-			}
 		},
 		"feedf478be7d3f55": {
 			"parent": "feedc05b1dfa5f0e",
@@ -230641,41 +230458,14 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
-		"feed1f2b70c8c5f5": {
-			"parent": "feedf478be7d3f55",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feedf478be7d3f55", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedf478be7d3f55" }
-			}
-		},
 		"feedcb1009793fd3": {
-			"parent": "feedcb3a1c930c54",
+			"parent": "cafea8d145392c53",
 			"name": "lamp_ceiling_penthouse_a_00_05",
 			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_bangkok.template?/lamp_ceiling_penthouse_a_00.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_bangkok.template?/lamp_ceiling_penthouse_a_00.entitytemplate].pc_entityblueprint",
@@ -230689,38 +230479,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feed9278ab5110fa": {
-			"parent": "feedcb1009793fd3",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feedcb1009793fd3", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedcb1009793fd3" }
-			}
 		},
 		"feed701068504aa7": {
 			"parent": "feedc05b1dfa5f0e",
@@ -230737,38 +230500,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feede0eb70e08324": {
-			"parent": "feed701068504aa7",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feed701068504aa7", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed701068504aa7" }
-			}
 		},
 		"feed48731fd2ad6b": {
 			"parent": "feede2b695f941fe",
@@ -235060,38 +234796,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feedb654e4e6ae25": {
-			"parent": "feed8a8f37d4bfd0",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feed8a8f37d4bfd0", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed8a8f37d4bfd0" }
-			}
 		},
 		"feed0851b096b2dd": {
 			"parent": "feedc05b1dfa5f0e",
@@ -235108,38 +234817,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feed6b68a52327f6": {
-			"parent": "feed0851b096b2dd",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feed0851b096b2dd", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed0851b096b2dd" }
-			}
 		},
 		"feed3e8777937ea3": {
 			"parent": "feedc05b1dfa5f0e",
@@ -235156,38 +234838,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feed1ce29d160610": {
-			"parent": "feed3e8777937ea3",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feed3e8777937ea3", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed3e8777937ea3" }
-			}
 		},
 		"feed31e55f4aed29": {
 			"parent": "feedc05b1dfa5f0e",
@@ -235204,38 +234859,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feede807f1af25d1": {
-			"parent": "feed31e55f4aed29",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feed31e55f4aed29", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed31e55f4aed29" }
-			}
 		},
 		"feed4fde757d0d8e": {
 			"parent": "feedc05b1dfa5f0e",
@@ -235252,38 +234880,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe48813856207c" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feedd32b94731956": {
-			"parent": "feed4fde757d0d8e",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feed4fde757d0d8e", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed4fde757d0d8e" }
-			}
 		},
 		"feede99abfdd55c4": {
 			"parent": "feed22d2850b6e7c",
@@ -278234,7 +277835,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00005209774826653302, "y": -0.021306149661540985, "z": 0.05853845924139023 }
 					}
 				},
@@ -278250,7 +277851,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.000034090619010385126, "y": -0.013911079615354538, "z": 0.03822071850299835 }
 					}
 				},
@@ -278266,7 +277867,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00001691587021923624, "y": -0.00685783801600337, "z": 0.018842149525880817 }
 					}
 				},
@@ -278282,7 +277883,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00007012394053163007, "y": -0.0287090502679348, "z": 0.07887770980596542 }
 					}
 				},
@@ -374968,8 +374569,8 @@
 					}
 				},
 				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 1, "y": 0.8185999989509583, "z": 1 } },
-				"ConstantVector1D_07_Value": { "type": "float32", "value": 20 },
-				"ConstantColorRGB_01_Value": { "type": "SColorRGB", "value": "#ff9470" },
+				"ConstantVector1D_07_Value": { "type": "float32", "value": 20.700000762939453 },
+				"ConstantColorRGB_01_Value": { "type": "SColorRGB", "value": "#faff70" },
 				"extralightvisible": { "type": "bool", "value": false },
 				"GlowPower": { "type": "float32", "value": 100 },
 				"DiffusePower": { "type": "float32", "value": 20 },
@@ -374979,7 +374580,7 @@
 					"value": { "x": 0.5781199932098389, "y": 1.1311819553375244 }
 				},
 				"LightsCastShadow": { "type": "bool", "value": true },
-				"DiffuseColor": { "type": "SColorRGB", "value": "#2652ff" },
+				"DiffuseColor": { "type": "SColorRGB", "value": "#ffad26" },
 				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
 			}
 		},
@@ -415832,7 +415433,7 @@
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
 		"feedeb7bf31f21e9": {
-			"parent": "feedcb3a1c930c54",
+			"parent": "cafea8d145392c53",
 			"name": "lamp_ceiling_penthouse_a_00_05",
 			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_bangkok.template?/lamp_ceiling_penthouse_a_00.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_bangkok.template?/lamp_ceiling_penthouse_a_00.entitytemplate].pc_entityblueprint",
@@ -415846,38 +415447,11 @@
 				},
 				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 2.2699999809265137, "y": 7 } },
 				"On": { "type": "bool", "value": true },
-				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"DiffusePower": { "type": "float32", "value": 25.0 }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"feedb95f5be9cc06": {
-			"parent": "feedeb7bf31f21e9",
-			"name": "Light",
-			"factory": "[modules:/zlightentity.class].pc_entitytype",
-			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 9.999862653015487, "y": 75.00006276064332, "z": -0.00022137297880923297 },
-						"position": { "x": 0.3365899920463562, "y": -0.21850399672985077, "z": -2.549005031585694 },
-						"scale": { "x": 0.9999991321374536, "y": 0.9999995787336096, "z": 0.9999988285465908 }
-					}
-				},
-				"m_eLightType": { "type": "ILightEntity.ELightType", "value": "LT_SQUARESPOT" },
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": { "x": 0.08405999839305878, "y": 0.34173598885536194 }
-				},
-				"m_fAspectXByY": { "type": "float32", "value": 4.579999923706055 },
-				"m_MasterLight": {
-					"type": "SEntityTemplateReference",
-					"value": { "ref": "feedeb7bf31f21e9", "externalScene": null, "exposedEntity": "Light_Master" }
-				},
-				"m_fDiffusePower": { "type": "float32", "value": 0.20000000298023224 },
-				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 6.377495765686035, "y": 10.94552993774414 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedeb7bf31f21e9" }
-			}
 		},
 		"cafea08dac7b0a42": {
 			"parent": "feed36c9843317c5",
@@ -509249,8 +508823,8 @@
 					"value": {
 						"data": [
 							[
-								0, -1.5376640558242798, 0, 0, -0.2443430870771408, 0.8136370778083801, 5.475490301059245e-17,
-								-1.5376640558242798
+								0, -1.5376640558242798, 0, 0, -0.2443430870771408, 0.8136370778083801,
+								5.4754903010592447e-17, -1.5376640558242798
 							],
 							[
 								0.5, -0.9683700203895568, 0, 0, -0.2443430870771408, -0.08060785382986069,
@@ -563446,7 +563020,7 @@
 			"blueprint": "[modules:/zillegalactionentity.class].pc_entityblueprint",
 			"properties": {
 				"m_bIsSevere": { "type": "bool", "value": false },
-				"m_bIsIllegal": { "type": "bool", "value": false },
+				"m_bIsIllegal": { "type": "bool", "value": true },
 				"m_pEnabledCondition": { "type": "SEntityTemplateReference", "value": null }
 			}
 		},
@@ -563482,8 +563056,8 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 105.01860809326172, "y": -5.962837219238281, "z": 66.27845764160156 }
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 96.90916442871094, "y": -14.664610862731934, "z": 66.3222885131836 }
 					}
 				},
 				"m_rMainItemKey": { "type": "SEntityTemplateReference", "value": "cafe3d4c9c9d0d73" },
@@ -564673,7 +564247,8 @@
 				"m_bIsIllegal": { "type": "bool", "value": false },
 				"m_bVisibleInBoxReflection": { "type": "bool", "value": false },
 				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe", "postInit": true }
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe", "postInit": true },
+				"NPCDispatchKeyword": { "type": "SEntityTemplateReference", "value": "cafe896b696bc0b2" }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		},
@@ -610570,6 +610145,88 @@
 		}
 	},
 	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "6e7cff39f86673a8",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "53d8a7740ede8cbf",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "3a409a8ed9f1f3da",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "7cddf759b8b75a14",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "047728a1e5e34c80",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "e7c3ff4adf81722f",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "9ccf385593a29832",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "2638ceb140ca4298",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "487c90e669399516",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "711f0a2347246e73",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "44c37d13eb3422b1",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "078cc80f9fc3dcce",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "a4811201630000c5",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "ede047c2211535e7",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "0a48493d96cb18bd",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "66bc42b1c6130ab9",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "18819a3a6dbeb1ed",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "1caaf77bb9dd488f",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"DiffusePower": { "type": "float32", "value": 20 },
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"m_fShadowFadeDistance": { "type": "float32", "value": 15 },
+				"m_vFarAttenuation": { "type": "SVector2", "value": { "x": 0.71, "y": 14 } }
+			}
+		},
 		{
 			"entities": [
 				{

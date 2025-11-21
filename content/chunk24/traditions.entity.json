@@ -316916,7 +316916,8 @@
 				},
 				"m_ePerceptionSensitivity": { "type": "EActorPerceptionSensitivity", "value": "APS_AMBIENT_DEAFBLIND" },
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafeda7fa1e6ee73", "postInit": true },
-				"m_pActor": { "type": "SEntityTemplateReference", "value": "cafe85d2ef927075", "postInit": true }
+				"m_pActor": { "type": "SEntityTemplateReference", "value": "cafe85d2ef927075", "postInit": true },
+				"m_bFastTransition": { "type": "bool", "value": true }
 			}
 		},
 		"cafe9b8015a35a48": {
@@ -317261,7 +317262,12 @@
 				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafef2cf38d0cacd"], "postInit": true },
 				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
 				"m_bIsIllegal": { "type": "bool", "value": false },
-				"m_bInitialStateOn": { "type": "bool", "value": false }
+				"m_bInitialStateOn": { "type": "bool", "value": false },
+				"AllowDistraction": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe609a0c057163"],
+					"postInit": true
+				}
 			},
 			"events": {
 				"OnTurnedOn": { "Poll": ["cafecebfcd607a8d"] },
@@ -317282,7 +317288,7 @@
 			"name": "VBB_LIGHTS ON",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": { "m_bValue": { "type": "bool", "value": true } },
+			"properties": { "m_bValue": { "type": "bool", "value": false } },
 			"events": {
 				"OnTrue": {
 					"TurnOn": [

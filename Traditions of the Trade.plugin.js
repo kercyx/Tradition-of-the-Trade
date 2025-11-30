@@ -1174,6 +1174,14 @@ const budapestMastery = {
 	GameVersions: ["h3"],
 	Drops: [
 		{
+			Id: "TOKEN_OUTFIT_REWARD_FEKETE",
+			Level: 5
+		},
+		{
+			Id: "TOKEN_OUTFIT_REWARD_SZURKE",
+			Level: 9
+		},
+		{
 			Id: "TOKEN_OUTFIT_REWARD_TRADITIONS",
 			Level: 20
 		}

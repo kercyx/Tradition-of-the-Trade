@@ -2706,9 +2706,15 @@
 		},
 		"cafe8e65d492cc59": {
 			"parent": "cafe30da56932405",
-			"name": "EventTransmitter_void_",
-			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint"
+			"name": "EventChannelTransmitter_void",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_void.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_void.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rEventChannel": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe835f8a06a023"
+				}
+			}
 		},
 		"cafe8b0c1c388b50": {
 			"parent": "cafe30da56932405",
@@ -3125,7 +3131,10 @@
 			},
 			"events": {
 				"PollFalse": { "Start": ["cafefc45897edcd7"] },
-				"PollTrue": { "Start": ["cafe90a18771a19e"] }
+				"PollTrue": {
+					"Start": ["cafe90a18771a19e"],
+					"TransmitEvent": ["cafe8e65d492cc59"]
+				}
 			}
 		},
 		"cafefb5ef4d4894c": {
@@ -18714,6 +18723,18 @@
 						"originalEntity": "cafece306e5101c1"
 					}
 				]
+			}
+		},
+		"cafe835f8a06a023": {
+			"parent": "cafe30da56932405",
+			"name": "ShoweringToken",
+			"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+			"properties": {
+				"m_sName": {
+					"type": "ZString",
+					"value": "FrantzShowering"
+				}
 			}
 		}
 	},

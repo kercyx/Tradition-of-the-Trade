@@ -377,14 +377,6 @@
 					"type": "float32",
 					"value": 0.5
 				},
-				"ConstantVector1D_04_Value": {
-					"type": "float32",
-					"value": 0.0
-				},
-				"ConstantVector1D_05_Value": {
-					"type": "float32",
-					"value": 0.800000011920929
-				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["677566eabfc7b243", "9e7e4417dd275276"],
@@ -573,34 +565,37 @@
 				}
 			}
 		},
-		"cafef391b98818cf": {
-			"parent": "c9ea05c282272d29",
-			"name": "Lerp",
-			"factory": "[modules:/zmathlerp.class].pc_entitytype",
-			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
-			"properties": {
-				"m_A": { "type": "float32", "value": 0.0 },
-				"m_B": { "type": "float32", "value": 0.30000001192092896 },
-				"m_fT": { "type": "float32", "value": 0.0 }
-			},
-			"events": {
-				"Lerp": {
-					"ConstantVector1D_04_Value": ["422c623a329bc5b9", "3cfd294a45256fa7"]
-				}
-			}
-		},
 		"cafeeb05fdf12623": {
 			"parent": "c9ea05c282272d29",
-			"name": "EventChannelReceiver_void",
-			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entityblueprint",
+			"name": "EventChannelReceiver_bool",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_bool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_bool.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
 				"m_rChannelToken": {
 					"type": "SEntityTemplateReference",
-					"value": "cafe3f01c4277284"
+					"value": "cafe3f01c4277284",
+					"postInit": true
 				}
 			},
-			"events": { "EventReceived": { "T": ["cafef391b98818cf"] } }
+			"events": {
+				"OnFalse": {
+					"Input": [
+						{
+							"ref": "cafe1f814b235149",
+							"value": { "type": "float32", "value": 0.0 }
+						}
+					]
+				},
+				"OnTrue": {
+					"Input": [
+						{
+							"ref": "cafe1f814b235149",
+							"value": { "type": "float32", "value": 1.0 }
+						}
+					]
+				}
+			}
 		},
 		"cafe3f01c4277284": {
 			"parent": "c9ea05c282272d29",
@@ -611,6 +606,21 @@
 				"m_sName": {
 					"type": "ZString",
 					"value": "FrantzShowering"
+				}
+			}
+		},
+		"cafe1f814b235149": {
+			"parent": "c9ea05c282272d29",
+			"name": "SmoothOperator",
+			"factory": "[modules:/zsmoothoperator.class].pc_entitytype",
+			"blueprint": "[modules:/zsmoothoperator.class].pc_entityblueprint",
+			"properties": {
+				"m_bHasInitialValue": { "type": "bool", "value": true },
+				"m_fTransitionTime": { "type": "float32", "value": 5 }
+			},
+			"events": {
+				"Output": {
+					"ConstantVector1D_04_Value": ["422c623a329bc5b9", "3cfd294a45256fa7"]
 				}
 			}
 		}

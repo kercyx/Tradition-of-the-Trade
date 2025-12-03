@@ -2706,11 +2706,11 @@
 		},
 		"cafe8e65d492cc59": {
 			"parent": "cafe30da56932405",
-			"name": "EventChannelTransmitter_void",
-			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_void.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_void.entitytemplate].pc_entityblueprint",
+			"name": "EventChannelTransmitter_bool",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_bool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_bool.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_rEventChannel": {
+				"m_rChannelToken": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe835f8a06a023"
 				}
@@ -2832,7 +2832,8 @@
 			"events": {
 				"TowelGrab": {
 					"TransmitEvent": ["cafe6155c80bb71f"],
-					"Start": ["cafe4a293ffd4ecd"]
+					"Start": ["cafe4a293ffd4ecd"],
+					"TransmitFalse": ["cafe8e65d492cc59"]
 				},
 				"OnActTimeout": { "Done": ["cafe430ffadce711"] }
 			},
@@ -3069,7 +3070,8 @@
 				"OnReached": {
 					"Activate": ["cafe718178ad9c24"],
 					"SetTrue": ["cafe47730b7915b5"],
-					"TurnWaterOn": ["cafe06247eb02134"]
+					"TurnWaterOn": ["cafe06247eb02134"],
+					"TransmitTrue": ["cafe8e65d492cc59"]
 				}
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
@@ -3131,10 +3133,7 @@
 			},
 			"events": {
 				"PollFalse": { "Start": ["cafefc45897edcd7"] },
-				"PollTrue": {
-					"Start": ["cafe90a18771a19e"],
-					"TransmitEvent": ["cafe8e65d492cc59"]
-				}
+				"PollTrue": { "Start": ["cafe90a18771a19e"] }
 			}
 		},
 		"cafefb5ef4d4894c": {

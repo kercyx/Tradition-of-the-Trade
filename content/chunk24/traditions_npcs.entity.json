@@ -2901,7 +2901,7 @@
 				"m_nCooldown": { "type": "float32", "value": 3 },
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe0d916d6131d8"],
+					"value": [],
 					"postInit": true
 				},
 				"m_aEnableConditions": {
@@ -3211,363 +3211,6 @@
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
-				}
-			}
-		},
-		"cafe55d19927947a": {
-			"parent": "cafeb9dc4df8b4c4",
-			"name": "SetPiece_Activator_LightSwitch Bathroom",
-			"factory": "0079ABAFB12DF31E",
-			"blueprint": "00B0A66EF39DC572",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 180 },
-						"position": {
-							"x": 78.74861145019531,
-							"y": -60.00010681152344,
-							"z": 60.09336853027344
-						}
-					}
-				},
-				"BlindsAreOpen": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe1ab49cd86879"]
-				},
-				"AnyBlindsMoving": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe50b8c4601ad1"]
-				},
-				"m_eRoomBehaviour": {
-					"type": "ZSpatialEntity.ERoomBehaviour",
-					"value": "ROOM_DYNAMIC"
-				}
-			},
-			"events": {
-				"OnTurnOn": { "SetTrue": ["cafe1ab49cd86879"] },
-				"OnTurnOff": { "SetFalse": ["cafe1ab49cd86879"] }
-			},
-			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"cafe1ab49cd86879": {
-			"parent": "cafe55d19927947a",
-			"name": "VBB_LIGHTS ON",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": { "type": "bool", "value": true }
-			},
-			"events": {
-				"OnTrue": {
-					"Disable": ["cafee3145d0222a7", "cafed6fdca319e46"],
-					"TurnOn": [
-						{
-							"ref": "311b9366c36db5ff",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						},
-						{
-							"ref": "635985ee366067f8",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						},
-						{
-							"ref": "288b954f786be0e6",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						},
-						{
-							"ref": "54b249abca35bb11",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						},
-						{
-							"ref": "cafe2ffffdbda438",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-						},
-						{
-							"ref": "cafe714cefcffa2f",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-						}
-					]
-				},
-				"OnFalse": {
-					"Enable": ["cafee3145d0222a7", "cafed6fdca319e46"],
-					"TurnOff": [
-						{
-							"ref": "311b9366c36db5ff",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						},
-						{
-							"ref": "635985ee366067f8",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						},
-						{
-							"ref": "288b954f786be0e6",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						},
-						{
-							"ref": "54b249abca35bb11",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						},
-						{
-							"ref": "cafe2ffffdbda438",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-						},
-						{
-							"ref": "cafe714cefcffa2f",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-						}
-					]
-				}
-			}
-		},
-		"cafee3145d0222a7": {
-			"parent": "cafe55d19927947a",
-			"name": "AIVisionBlockerPlane Dark Test 1",
-			"factory": "[modules:/zaivisionblockerplane.class].pc_entitytype",
-			"blueprint": "[modules:/zaivisionblockerplane.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 2.9602858832518804
-						},
-						"position": {
-							"x": 77.85543823242188,
-							"y": -65.31710815429688,
-							"z": 61.60380935668945
-						}
-					}
-				},
-				"m_vPortalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 5.400000095367432,
-						"y": 0.30000001192092896,
-						"z": 4
-					}
-				},
-				"m_bVisible": { "type": "bool", "value": true },
-				"m_bEnabled": { "type": "bool", "value": false },
-				"m_bAmbientOnly": { "type": "bool", "value": false },
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				}
-			}
-		},
-		"cafed6fdca319e46": {
-			"parent": "cafe55d19927947a",
-			"name": "AIVisionBlockerPlane Dark Test 2",
-			"factory": "[modules:/zaivisionblockerplane.class].pc_entitytype",
-			"blueprint": "[modules:/zaivisionblockerplane.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -1.4490192218239948
-						},
-						"position": {
-							"x": 77.70690155029297,
-							"y": -61.18287658691406,
-							"z": 61.85345458984375
-						}
-					}
-				},
-				"m_vPortalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 5.400000095367432,
-						"y": 0.30000001192092896,
-						"z": 4
-					}
-				},
-				"m_bVisible": { "type": "bool", "value": true },
-				"m_bEnabled": { "type": "bool", "value": false },
-				"m_bAmbientOnly": { "type": "bool", "value": false },
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				}
-			}
-		},
-		"cafe0d916d6131d8": {
-			"parent": "cafeb9dc4df8b4c4",
-			"name": "Turn Bathroom Light On",
-			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bTerminateOnDone": { "type": "bool", "value": false },
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				},
-				"m_nPriority": { "type": "int32", "value": 10 },
-				"m_aEnableConditions": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafed558e9c011af"]
-				},
-				"m_aRoles": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe237fb9ce3d65"],
-					"postInit": true
-				}
-			}
-		},
-		"cafe5e1406bf5cea": {
-			"parent": "cafe0d916d6131d8",
-			"name": "DramaSituationProxy",
-			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rOriginalDrama": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe0d916d6131d8"
-				}
-			},
-			"events": { "OnStart": { "Start": ["cafe192fe78883d3"] } }
-		},
-		"cafe237fb9ce3d65": {
-			"parent": "cafe0d916d6131d8",
-			"name": "Fat Fuch",
-			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rActorProvider": {
-					"type": "SEntityTemplateReference",
-					"value": "cafeb9dc4df8b4c4",
-					"postInit": true
-				}
-			}
-		},
-		"cafe192fe78883d3": {
-			"parent": "cafe0d916d6131d8",
-			"name": "Act_MR_Stand_Press_Button_RHand_100CM",
-			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_rhand_100cm.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_rhand_100cm.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 180 },
-						"position": {
-							"x": 78.74861145019531,
-							"y": -60.00010681152344,
-							"z": 60.09336853027344
-						}
-					}
-				},
-				"m_pActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe237fb9ce3d65",
-					"postInit": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			},
-			"events": {
-				"Push_Button": { "SetTrue": ["cafe1ab49cd86879"] },
-				"OnStart": { "Start": ["cafe53e435ab6f08"] }
-			}
-		},
-		"cafed558e9c011af": {
-			"parent": "cafefccb9e575b7a",
-			"name": "InvertedCondition LIGHTS ON",
-			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_rCondition": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe1ab49cd86879"
-				}
-			}
-		},
-		"cafea04c79335fa9": {
-			"parent": "cafe4f04febe8632",
-			"name": "VolumeBox",
-			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
-			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -0.1251145308128512
-						},
-						"position": {
-							"x": 77.99703216552734,
-							"y": -64.65750885009766,
-							"z": 61.46065139770508
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 4.4120001792907715,
-						"y": 10.789999961853027,
-						"z": 2.9937899112701416
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafe4f04febe8632": {
-			"parent": "cafefccb9e575b7a",
-			"name": "VolumeTriggerCharacter",
-			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_Boxes": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafea04c79335fa9"]
-				},
-				"m_TriggerEntities": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafeb9dc4df8b4c4"]
-				}
-			},
-			"events": { "OnFalse": { "Clear": ["cafe56cf40205b1a"] } }
-		},
-		"cafefccb9e575b7a": {
-			"parent": "cafe0d916d6131d8",
-			"name": "EC_In Bathroom and lights off",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafed558e9c011af", "cafe4f04febe8632"],
-					"postInit": true
-				}
-			}
-		},
-		"cafe53e435ab6f08": {
-			"parent": "cafe0d916d6131d8",
-			"name": "ActorSpeak_SoundDef",
-			"factory": "[modules:/zspeakentity_sounddef.class].pc_entitytype",
-			"blueprint": "[modules:/zspeakentity_sounddef.class].pc_entityblueprint",
-			"properties": {
-				"m_rActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafeb9dc4df8b4c4"
-				},
-				"m_eSoundDef": {
-					"type": "EActorSoundDefs",
-					"value": "Gen_CurseLow"
 				}
 			}
 		},
@@ -11210,7 +10853,6 @@
 			},
 			"events": {
 				"Push_Button": {
-					"SetFalse": ["cafea09ef71741ff"],
 					"TurnOff": [
 						{
 							"ref": "306d9791c17bf916",
@@ -11219,156 +10861,6 @@
 					]
 				},
 				"OnActDone": { "Start": ["cafee1d78bc167ee"] }
-			}
-		},
-		"cafe4be81cda5683": {
-			"parent": "cafeb9dc4df8b4c4",
-			"name": "SetPiece_Activator_LightSwitch Bedroom",
-			"factory": "0079ABAFB12DF31E",
-			"blueprint": "00B0A66EF39DC572",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 180 },
-						"position": {
-							"x": 72.05274200439453,
-							"y": -65.38658905029297,
-							"z": 60.102176666259766
-						}
-					}
-				},
-				"BlindsAreOpen": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafea09ef71741ff"]
-				},
-				"AnyBlindsMoving": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe50b8c4601ad1"]
-				},
-				"m_eRoomBehaviour": {
-					"type": "ZSpatialEntity.ERoomBehaviour",
-					"value": "ROOM_DYNAMIC"
-				},
-				"m_bIsIllegal": { "type": "bool", "value": false }
-			},
-			"events": {
-				"OnTurnOn": { "SetTrue": ["cafea09ef71741ff"] },
-				"OnTurnOff": { "SetFalse": ["cafea09ef71741ff"] }
-			},
-			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"cafea09ef71741ff": {
-			"parent": "cafe4be81cda5683",
-			"name": "VBB_LIGHTS ON",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": { "type": "bool", "value": true }
-			},
-			"events": {
-				"OnTrue": {
-					"Disable": ["cafe364eb9ba9e0d", "cafe352aaf2070d2"],
-					"TurnOn": [
-						{
-							"ref": "703241b64ff53eb7",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						},
-						{
-							"ref": "fbccc775e6d4a689",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						}
-					]
-				},
-				"OnFalse": {
-					"Enable": ["cafe364eb9ba9e0d", "cafe352aaf2070d2"],
-					"TurnOff": [
-						{
-							"ref": "703241b64ff53eb7",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						},
-						{
-							"ref": "fbccc775e6d4a689",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						}
-					]
-				}
-			}
-		},
-		"cafe364eb9ba9e0d": {
-			"parent": "cafe4be81cda5683",
-			"name": "AIVisionBlockerPlane Dark Test 1",
-			"factory": "[modules:/zaivisionblockerplane.class].pc_entitytype",
-			"blueprint": "[modules:/zaivisionblockerplane.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -90.2786045084364
-						},
-						"position": {
-							"x": 72.20938873291016,
-							"y": -67.29029846191406,
-							"z": 61.7507438659668
-						}
-					}
-				},
-				"m_vPortalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 5.900000095367432,
-						"y": 0.30000001192092896,
-						"z": 4
-					}
-				},
-				"m_bVisible": { "type": "bool", "value": true },
-				"m_bEnabled": { "type": "bool", "value": false },
-				"m_bAmbientOnly": { "type": "bool", "value": false },
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				}
-			}
-		},
-		"cafe352aaf2070d2": {
-			"parent": "cafe4be81cda5683",
-			"name": "AIVisionBlockerPlane Dark Test 2",
-			"factory": "[modules:/zaivisionblockerplane.class].pc_entitytype",
-			"blueprint": "[modules:/zaivisionblockerplane.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -90.2786045084364
-						},
-						"position": {
-							"x": 69.16236877441406,
-							"y": -67.29029846191406,
-							"z": 61.53371047973633
-						}
-					}
-				},
-				"m_vPortalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 5.900000095367432,
-						"y": 0.30000001192092896,
-						"z": 4
-					}
-				},
-				"m_bVisible": { "type": "bool", "value": true },
-				"m_bEnabled": { "type": "bool", "value": false },
-				"m_bAmbientOnly": { "type": "bool", "value": false },
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				}
 			}
 		},
 		"cafeb46038e9baaa": {
@@ -18736,6 +18228,693 @@
 					"value": "FrantzShowering"
 				}
 			}
+		},
+		"cafe6010574b5fe4": {
+			"parent": "cafeb9dc4df8b4c4",
+			"name": "SetPiece_Activator_LightSwitch Bathroom",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/SetPiece_Activator_LightSwitch.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/SetPiece_Activator_LightSwitch.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 78.62877655029297,
+							"y": -59.35374450683594,
+							"z": 60.09336853027344
+						}
+					}
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe582584d4c13b"],
+					"postInit": true
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bIsIllegal": { "type": "bool", "value": false },
+				"m_bInitialStateOn": { "type": "bool", "value": true },
+				"AllowDistraction": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe03e2634ab9f1"],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTurnedOn": { "Poll": ["cafededb4707ae97"] },
+				"OnTurnedOff": { "SetFalse": ["cafe07be3b430fbf"] }
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"cafe07be3b430fbf": {
+			"parent": "cafe6010574b5fe4",
+			"name": "VBB_LIGHTS ON",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": true }
+			},
+			"events": {
+				"OnTrue": {
+					"TurnOn": [
+						{
+							"ref": "311b9366c36db5ff",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "635985ee366067f8",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "288b954f786be0e6",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "54b249abca35bb11",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafe2ffffdbda438",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafe714cefcffa2f",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					],
+					"Disable": ["cafe9997c46788b6", "cafecdf7f990110b", "cafe5701ca7d418a"]
+				},
+				"OnFalse": {
+					"Enable": ["cafe9997c46788b6", "cafecdf7f990110b", "cafe5701ca7d418a"],
+					"TurnOff": [
+						{
+							"ref": "311b9366c36db5ff",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "635985ee366067f8",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "288b954f786be0e6",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "54b249abca35bb11",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafe2ffffdbda438",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafe714cefcffa2f",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		"cafededb4707ae97": {
+			"parent": "cafe6010574b5fe4",
+			"name": "ValueBool_Poll Are lights destroyed?",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe7b70e17331f9"
+				}
+			},
+			"events": { "PollTrue": { "SetTrue": ["cafe07be3b430fbf"] } }
+		},
+		"cafe91aa5e0de1b7": {
+			"parent": "cafe6010574b5fe4",
+			"name": "Spatial",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": {
+							"x": 1.9696145057678225,
+							"y": -6.313525676727295,
+							"z": 1.282573699951172
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6010574b5fe4",
+					"postInit": true
+				}
+			}
+		},
+		"cafe582584d4c13b": {
+			"parent": "cafe6010574b5fe4",
+			"name": "Lightswitch Distraction Zone",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": -0.7197036743164062,
+							"y": -5.330482482910156,
+							"z": 1.3268928527832031
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 10.5,
+						"y": 4.900000095367432,
+						"z": 3.0
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6010574b5fe4",
+					"postInit": true
+				}
+			}
+		},
+		"cafe7b70e17331f9": {
+			"parent": "cafededb4707ae97",
+			"name": "Lights are not destroyed",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe7a1dae993b5b",
+					"postInit": true
+				}
+			}
+		},
+		"cafe7a1dae993b5b": {
+			"parent": "cafededb4707ae97",
+			"name": "ValueBool_Operation Destroyed Lights",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ALL"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafed95656e36849", "cafe25781b2a21d7", "cafea5ef9e82fe22", "cafef350cef8198a"],
+					"postInit": true
+				}
+			},
+			"events": { "OnTrue": { "SetFalse": ["cafe07be3b430fbf"] } }
+		},
+		"cafed95656e36849": {
+			"parent": "cafededb4707ae97",
+			"name": "ValueBool_Basic Lamp 1",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			},
+			"events": { "OnTrue": { "SetFalse": [] } }
+		},
+		"cafea44e08005ba7": {
+			"parent": "cafededb4707ae97",
+			"name": "15 seconds after lights destroyed",
+			"factory": "[assembly:/_pro/design/logic/valuebool2.template?/valuebool_delayed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool2.template?/valuebool_delayed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe7a1dae993b5b"
+				},
+				"m_nDelayOnTrue": { "type": "float32", "value": 15 },
+				"m_bFireOnLevelStart": { "type": "bool", "value": true }
+			},
+			"events": { "OnTrue": { "TurnOnFrostedGlass": [] } }
+		},
+		"cafe03e2634ab9f1": {
+			"parent": "cafea44e08005ba7",
+			"name": "Not been 15 seconds since lights destroyed",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea44e08005ba7",
+					"postInit": true
+				}
+			}
+		},
+		"cafe9997c46788b6": {
+			"parent": "cafe91aa5e0de1b7",
+			"name": "AIVisionBlockerPlane Dark Test 1",
+			"factory": "[modules:/zaivisionblockerplane.class].pc_entitytype",
+			"blueprint": "[modules:/zaivisionblockerplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -2.675140380859375,
+							"y": -0.853668212890625,
+							"z": 0.0
+						}
+					}
+				},
+				"m_vPortalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 4.5,
+						"y": 0.30000001192092896,
+						"z": 4.0
+					}
+				},
+				"m_bVisible": { "type": "bool", "value": true },
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_bAmbientOnly": { "type": "bool", "value": false },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe91aa5e0de1b7"
+				}
+			}
+		},
+		"cafe5701ca7d418a": {
+			"parent": "cafe91aa5e0de1b7",
+			"name": "AIVisionBlockerPlane Dark Test 3",
+			"factory": "[modules:/zaivisionblockerplane.class].pc_entitytype",
+			"blueprint": "[modules:/zaivisionblockerplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 89.37798979872436
+						},
+						"position": {
+							"x": 0,
+							"y": 1.2166366577148438,
+							"z": 0
+						}
+					}
+				},
+				"m_vPortalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 9.800000190734863,
+						"y": 0.30000001192092896,
+						"z": 4
+					}
+				},
+				"m_bVisible": { "type": "bool", "value": true },
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_bAmbientOnly": { "type": "bool", "value": false },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe91aa5e0de1b7"
+				}
+			}
+		},
+		"cafecdf7f990110b": {
+			"parent": "cafe91aa5e0de1b7",
+			"name": "AIVisionBlockerPlane Dark Test 2",
+			"factory": "[modules:/zaivisionblockerplane.class].pc_entitytype",
+			"blueprint": "[modules:/zaivisionblockerplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -2.675140380859375,
+							"y": 4.071475982666016,
+							"z": 0.0
+						}
+					}
+				},
+				"m_vPortalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 4.5,
+						"y": 0.30000001192092896,
+						"z": 4.0
+					}
+				},
+				"m_bVisible": { "type": "bool", "value": true },
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_bAmbientOnly": { "type": "bool", "value": false },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe91aa5e0de1b7"
+				}
+			}
+		},
+		"cafea5ef9e82fe22": {
+			"parent": "cafededb4707ae97",
+			"name": "ValueBool_Basic Lamp 3",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			},
+			"events": { "OnTrue": { "SetFalse": [] } }
+		},
+		"cafe25781b2a21d7": {
+			"parent": "cafededb4707ae97",
+			"name": "ValueBool_Basic Lamp 2",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			},
+			"events": { "OnTrue": { "SetFalse": [] } }
+		},
+		"cafef350cef8198a": {
+			"parent": "cafededb4707ae97",
+			"name": "ValueBool_Basic Lamp 4",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			},
+			"events": { "OnTrue": { "SetFalse": [] } }
+		},
+		"cafe3e862cb29808": {
+			"parent": "cafeb9dc4df8b4c4",
+			"name": "SetPiece_Activator_LightSwitch Bedroom",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/SetPiece_Activator_LightSwitch.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/SetPiece_Activator_LightSwitch.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 72.05274200439453,
+							"y": -64.73078155517578,
+							"z": 60.102176666259766
+						}
+					}
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe9738d35b1720"],
+					"postInit": true
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bIsIllegal": { "type": "bool", "value": false },
+				"m_bInitialStateOn": { "type": "bool", "value": true },
+				"AllowDistraction": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe7d241e839c68"],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTurnedOn": { "Poll": ["cafe594b24b79fac"] },
+				"OnTurnedOff": { "SetFalse": ["cafec9420398452c"] }
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"cafec9420398452c": {
+			"parent": "cafe3e862cb29808",
+			"name": "VBB_LIGHTS ON",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": true }
+			},
+			"events": {
+				"OnTrue": {
+					"TurnOn": [
+						{
+							"ref": "703241b64ff53eb7",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "fbccc775e6d4a689",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					],
+					"Disable": ["cafe022bf4d40bbf", "cafeffc34b257c64"]
+				},
+				"OnFalse": {
+					"Enable": ["cafe022bf4d40bbf", "cafeffc34b257c64"],
+					"TurnOff": [
+						{
+							"ref": "703241b64ff53eb7",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "fbccc775e6d4a689",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		"cafe594b24b79fac": {
+			"parent": "cafe3e862cb29808",
+			"name": "ValueBool_Poll Are lights destroyed?",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6e818250adb6"
+				}
+			},
+			"events": { "PollTrue": { "SetTrue": ["cafec9420398452c"] } }
+		},
+		"cafe5c614e78d2db": {
+			"parent": "cafe3e862cb29808",
+			"name": "Spatial",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": {
+							"x": 1.9696145057678225,
+							"y": -6.313525676727295,
+							"z": 1.282573699951172
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3e862cb29808",
+					"postInit": true
+				}
+			}
+		},
+		"cafe9738d35b1720": {
+			"parent": "cafe3e862cb29808",
+			"name": "Lightswitch Distraction Zone",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -2.6068191528320312,
+							"y": -2.9019699096679688,
+							"z": 1.3268928527832031
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 11.0,
+						"y": 4.900000095367432,
+						"z": 3.0
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3e862cb29808",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6e818250adb6": {
+			"parent": "cafe594b24b79fac",
+			"name": "Lights are not destroyed",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed0e98e27581c",
+					"postInit": true
+				}
+			}
+		},
+		"cafed0e98e27581c": {
+			"parent": "cafe594b24b79fac",
+			"name": "ValueBool_Operation Destroyed Lights",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ALL"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafea259750d7bbb", "cafe46ce4ea2cd19"],
+					"postInit": true
+				}
+			},
+			"events": { "OnTrue": { "SetFalse": ["cafec9420398452c"] } }
+		},
+		"cafea259750d7bbb": {
+			"parent": "cafe594b24b79fac",
+			"name": "ValueBool_Basic Lamp 1",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			},
+			"events": { "OnTrue": { "SetFalse": [] } }
+		},
+		"cafe2d5d4c227321": {
+			"parent": "cafe594b24b79fac",
+			"name": "15 seconds after lights destroyed",
+			"factory": "[assembly:/_pro/design/logic/valuebool2.template?/valuebool_delayed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool2.template?/valuebool_delayed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed0e98e27581c"
+				},
+				"m_nDelayOnTrue": { "type": "float32", "value": 15 }
+			},
+			"events": { "OnTrue": { "TurnOnFrostedGlass": [] } }
+		},
+		"cafe7d241e839c68": {
+			"parent": "cafe2d5d4c227321",
+			"name": "Not been 15 seconds since lights destroyed",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2d5d4c227321",
+					"postInit": true
+				}
+			}
+		},
+		"cafeffc34b257c64": {
+			"parent": "cafe5c614e78d2db",
+			"name": "AIVisionBlockerPlane Dark Test 1",
+			"factory": "[modules:/zaivisionblockerplane.class].pc_entitytype",
+			"blueprint": "[modules:/zaivisionblockerplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 89.37798979872436
+						},
+						"position": {
+							"x": -1.8227615356445312,
+							"y": 3.451698303222656,
+							"z": 0.0
+						}
+					}
+				},
+				"m_vPortalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5.599999904632568,
+						"y": 0.30000001192092896,
+						"z": 4.0
+					}
+				},
+				"m_bVisible": { "type": "bool", "value": true },
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_bAmbientOnly": { "type": "bool", "value": false },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5c614e78d2db"
+				}
+			}
+		},
+		"cafe022bf4d40bbf": {
+			"parent": "cafe5c614e78d2db",
+			"name": "AIVisionBlockerPlane Dark Test 2",
+			"factory": "[modules:/zaivisionblockerplane.class].pc_entitytype",
+			"blueprint": "[modules:/zaivisionblockerplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 89.37798979872436
+						},
+						"position": {
+							"x": -5.787315368652344,
+							"y": 3.451698303222656,
+							"z": 0.0
+						}
+					}
+				},
+				"m_vPortalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5.599999904632568,
+						"y": 0.30000001192092896,
+						"z": 4.0
+					}
+				},
+				"m_bVisible": { "type": "bool", "value": true },
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_bAmbientOnly": { "type": "bool", "value": false },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5c614e78d2db"
+				}
+			}
+		},
+		"cafe46ce4ea2cd19": {
+			"parent": "cafe594b24b79fac",
+			"name": "ValueBool_Basic Lamp 2",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			},
+			"events": { "OnTrue": { "SetFalse": [] } }
 		}
 	},
 	"propertyOverrides": [
@@ -18815,6 +18994,60 @@
 			"fromPin": "Activate_Keycard",
 			"toEntity": "cafe11ab60e1d2ec",
 			"toPin": "Start"
+		},
+		{
+			"fromEntity": {
+				"ref": "311b9366c36db5ff",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+			},
+			"fromPin": "OnBroken",
+			"toEntity": "cafed95656e36849",
+			"toPin": "SetTrue"
+		},
+		{
+			"fromEntity": {
+				"ref": "635985ee366067f8",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+			},
+			"fromPin": "OnBroken",
+			"toEntity": "cafe25781b2a21d7",
+			"toPin": "SetTrue"
+		},
+		{
+			"fromEntity": {
+				"ref": "288b954f786be0e6",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+			},
+			"fromPin": "OnBroken",
+			"toEntity": "cafea5ef9e82fe22",
+			"toPin": "SetTrue"
+		},
+		{
+			"fromEntity": {
+				"ref": "54b249abca35bb11",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+			},
+			"fromPin": "OnBroken",
+			"toEntity": "cafef350cef8198a",
+			"toPin": "SetTrue"
+		},
+		{
+			"fromEntity": {
+				"ref": "703241b64ff53eb7",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+			},
+			"fromPin": "OnBroken",
+			"toEntity": "cafea259750d7bbb",
+			"toPin": "SetTrue"
+		},
+		{
+			"fromEntity": {
+				"ref": "fbccc775e6d4a689",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+			},
+			"fromPin": "OnBroken",
+			"toEntity": "cafe46ce4ea2cd19",
+			"toPin": "SetTrue"
 		}
 	],
 	"pinConnectionOverrideDeletes": [],

@@ -834,7 +834,7 @@
 				"m_nOutfitCharset": { "type": "int32", "value": 0 },
 				"m_eRequiredVoiceVariation": {
 					"type": "EActorVoiceVariation",
-					"value": "eAVV_CIVMALE04"
+					"value": "eAVV_CIVMALECH01"
 				},
 				"m_InventoryItemKeys": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -10108,7 +10108,7 @@
 			}
 		},
 		"cafe7107e2a80089": {
-			"parent": "cafe245bff44291a",
+			"parent": "fffffffffffffffe",
 			"name": "On GameplayStart",
 			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
 			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
@@ -10116,7 +10116,8 @@
 				"EventOccurred": {
 					"Start": ["cafe3a126473c975"],
 					"Send": ["cafe301564b01955"],
-					"Activate": ["cafe4a3dc4576d8f"]
+					"Activate": ["cafe4a3dc4576d8f"],
+					"SetFalse": ["cafec9420398452c"]
 				}
 			}
 		},
@@ -10795,7 +10796,7 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnActTimeout": { "Start": ["cafed3ed48515aa0"] } }
+			"events": { "OnActTimeout": { "Start": ["cafee1d78bc167ee"] } }
 		},
 		"cafefbfeaebff16a": {
 			"parent": "cafeb9dc4df8b4c4",
@@ -10816,50 +10817,6 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafefbfeaebff16a"
 				}
-			}
-		},
-		"cafed3ed48515aa0": {
-			"parent": "cafe6e97c4e22ed7",
-			"name": "Act_MR_Stand_Press_Button_RHand_100CM",
-			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_rhand_100cm.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_rhand_100cm.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -179.526873875946
-						},
-						"position": {
-							"x": 72.02313995361328,
-							"y": -65.2904052734375,
-							"z": 60.102176666259766
-						}
-					}
-				},
-				"m_pActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe98164eae44c2",
-					"postInit": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			},
-			"events": {
-				"Push_Button": {
-					"TurnOff": [
-						{
-							"ref": "306d9791c17bf916",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						}
-					]
-				},
-				"OnActDone": { "Start": ["cafee1d78bc167ee"] }
 			}
 		},
 		"cafeb46038e9baaa": {
@@ -18642,7 +18599,7 @@
 					"value": "ROOM_DYNAMIC"
 				},
 				"m_bIsIllegal": { "type": "bool", "value": false },
-				"m_bInitialStateOn": { "type": "bool", "value": true },
+				"m_bInitialStateOn": { "type": "bool", "value": false },
 				"AllowDistraction": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe7d241e839c68"],

@@ -2385,7 +2385,12 @@
 					"value": "cafe3f2b497864bd"
 				}
 			},
-			"events": { "OnStart": { "Start": ["cafe530d8a7e59c7"] } }
+			"events": {
+				"OnStart": {
+					"Start": ["cafe530d8a7e59c7"],
+					"Set": ["cafee47891c10bea"]
+				}
+			}
 		},
 		"cafe633fc386e5aa": {
 			"parent": "cafea15a7bcb56d9",
@@ -18871,6 +18876,25 @@
 				"m_bValue": { "type": "bool", "value": false }
 			},
 			"events": { "OnTrue": { "SetFalse": [] } }
+		},
+		"cafee47891c10bea": {
+			"parent": "cafe3610273ea7f2",
+			"name": "Sentry not respond to simple lures",
+			"factory": "[modules:/zaimodifieractor.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifieractor.class].pc_entityblueprint",
+			"properties": {
+				"m_bIgnoreLowNoise": { "type": "bool", "value": true },
+				"m_bIgnoreDistractions": { "type": "bool", "value": true },
+				"m_bSuppressSocialGreeting": {
+					"type": "bool",
+					"value": true
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3610273ea7f2",
+					"postInit": true
+				}
+			}
 		}
 	},
 	"propertyOverrides": [

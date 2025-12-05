@@ -834,7 +834,7 @@
 				"m_nOutfitCharset": { "type": "int32", "value": 0 },
 				"m_eRequiredVoiceVariation": {
 					"type": "EActorVoiceVariation",
-					"value": "eAVV_CIVMALE04"
+					"value": "eAVV_CIVMALECH01"
 				},
 				"m_InventoryItemKeys": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -2385,7 +2385,12 @@
 					"value": "cafe3f2b497864bd"
 				}
 			},
-			"events": { "OnStart": { "Start": ["cafe530d8a7e59c7"] } }
+			"events": {
+				"OnStart": {
+					"Start": ["cafe530d8a7e59c7"],
+					"Set": ["cafee47891c10bea"]
+				}
+			}
 		},
 		"cafe633fc386e5aa": {
 			"parent": "cafea15a7bcb56d9",
@@ -2706,11 +2711,11 @@
 		},
 		"cafe8e65d492cc59": {
 			"parent": "cafe30da56932405",
-			"name": "EventChannelTransmitter_void",
-			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_void.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_void.entitytemplate].pc_entityblueprint",
+			"name": "EventChannelTransmitter_bool",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_bool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_bool.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_rEventChannel": {
+				"m_rChannelToken": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe835f8a06a023"
 				}
@@ -2832,7 +2837,8 @@
 			"events": {
 				"TowelGrab": {
 					"TransmitEvent": ["cafe6155c80bb71f"],
-					"Start": ["cafe4a293ffd4ecd"]
+					"Start": ["cafe4a293ffd4ecd"],
+					"TransmitFalse": ["cafe8e65d492cc59"]
 				},
 				"OnActTimeout": { "Done": ["cafe430ffadce711"] }
 			},
@@ -3069,7 +3075,8 @@
 				"OnReached": {
 					"Activate": ["cafe718178ad9c24"],
 					"SetTrue": ["cafe47730b7915b5"],
-					"TurnWaterOn": ["cafe06247eb02134"]
+					"TurnWaterOn": ["cafe06247eb02134"],
+					"TransmitTrue": ["cafe8e65d492cc59"]
 				}
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
@@ -3131,10 +3138,7 @@
 			},
 			"events": {
 				"PollFalse": { "Start": ["cafefc45897edcd7"] },
-				"PollTrue": {
-					"Start": ["cafe90a18771a19e"],
-					"TransmitEvent": ["cafe8e65d492cc59"]
-				}
+				"PollTrue": { "Start": ["cafe90a18771a19e"] }
 			}
 		},
 		"cafefb5ef4d4894c": {
@@ -10109,7 +10113,7 @@
 			}
 		},
 		"cafe7107e2a80089": {
-			"parent": "cafe245bff44291a",
+			"parent": "fffffffffffffffe",
 			"name": "On GameplayStart",
 			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
 			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
@@ -10117,7 +10121,8 @@
 				"EventOccurred": {
 					"Start": ["cafe3a126473c975"],
 					"Send": ["cafe301564b01955"],
-					"Activate": ["cafe4a3dc4576d8f"]
+					"Activate": ["cafe4a3dc4576d8f"],
+					"SetFalse": ["cafec9420398452c"]
 				}
 			}
 		},
@@ -10796,7 +10801,7 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnActTimeout": { "Start": ["cafed3ed48515aa0"] } }
+			"events": { "OnActTimeout": { "Start": ["cafee1d78bc167ee"] } }
 		},
 		"cafefbfeaebff16a": {
 			"parent": "cafeb9dc4df8b4c4",
@@ -10817,50 +10822,6 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafefbfeaebff16a"
 				}
-			}
-		},
-		"cafed3ed48515aa0": {
-			"parent": "cafe6e97c4e22ed7",
-			"name": "Act_MR_Stand_Press_Button_RHand_100CM",
-			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_rhand_100cm.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_rhand_100cm.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -179.526873875946
-						},
-						"position": {
-							"x": 72.02313995361328,
-							"y": -65.2904052734375,
-							"z": 60.102176666259766
-						}
-					}
-				},
-				"m_pActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe98164eae44c2",
-					"postInit": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			},
-			"events": {
-				"Push_Button": {
-					"TurnOff": [
-						{
-							"ref": "306d9791c17bf916",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						}
-					]
-				},
-				"OnActDone": { "Start": ["cafee1d78bc167ee"] }
 			}
 		},
 		"cafeb46038e9baaa": {
@@ -18643,7 +18604,7 @@
 					"value": "ROOM_DYNAMIC"
 				},
 				"m_bIsIllegal": { "type": "bool", "value": false },
-				"m_bInitialStateOn": { "type": "bool", "value": true },
+				"m_bInitialStateOn": { "type": "bool", "value": false },
 				"AllowDistraction": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe7d241e839c68"],
@@ -18915,6 +18876,25 @@
 				"m_bValue": { "type": "bool", "value": false }
 			},
 			"events": { "OnTrue": { "SetFalse": [] } }
+		},
+		"cafee47891c10bea": {
+			"parent": "cafe3610273ea7f2",
+			"name": "Sentry not respond to simple lures",
+			"factory": "[modules:/zaimodifieractor.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifieractor.class].pc_entityblueprint",
+			"properties": {
+				"m_bIgnoreLowNoise": { "type": "bool", "value": true },
+				"m_bIgnoreDistractions": { "type": "bool", "value": true },
+				"m_bSuppressSocialGreeting": {
+					"type": "bool",
+					"value": true
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3610273ea7f2",
+					"postInit": true
+				}
+			}
 		}
 	},
 	"propertyOverrides": [

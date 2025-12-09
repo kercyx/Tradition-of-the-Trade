@@ -9,13 +9,17 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
 			"inputCopying": {
-				"FloorNumber": { "SetValue": ["cafe3ab2dafebf00"] }
+				"FloorNumber": { "SetValue": ["cafe84405cc110f7"] }
 			},
 			"propertyAliases": {
 				"InitialFloor": [
 					{
 						"originalProperty": "m_nStartupIndex",
 						"originalEntity": "cafe933729666044"
+					},
+					{
+						"originalProperty": "m_nValue",
+						"originalEntity": "cafe3ab2dafebf00"
 					}
 				],
 				"ElevatorEntity": [
@@ -96,8 +100,7 @@
 					"value": [],
 					"postInit": true
 				}
-			},
-			"events": { "Index": { "Variant": ["cafe94c94da411bc"] } }
+			}
 		},
 		"cafe94c94da411bc": {
 			"parent": "cafe69fe5657ce66",
@@ -118,13 +121,6 @@
 				"m_bSetValueAlwaysTriggerChangedEvent": {
 					"type": "bool",
 					"value": true
-				},
-				"m_nValue": { "type": "int32", "value": 0 }
-			},
-			"events": {
-				"OnValue": {
-					"SetIndexReparent": ["cafe933729666044"],
-					"Variant": ["cafe94c94da411bc"]
 				}
 			}
 		},
@@ -202,6 +198,62 @@
 			"name": "SaveBlocker",
 			"factory": "[modules:/zsaveblockerentity.class].pc_entitytype",
 			"blueprint": "[modules:/zsaveblockerentity.class].pc_entityblueprint"
+		},
+		"cafe84405cc110f7": {
+			"parent": "cafe69fe5657ce66",
+			"name": "Int_RequestedFloorNumber",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bSetValueAlwaysTriggerChangedEvent": {
+					"type": "bool",
+					"value": true
+				}
+			},
+			"events": { "OnValue": { "Get": ["cafed8163d8cfa21"] } }
+		},
+		"cafed8163d8cfa21": {
+			"parent": "cafe69fe5657ce66",
+			"name": "ValueInt_Comparator_Poll",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueInt_Comparator_Poll.EEvaluationType",
+					"value": "EQUAL"
+				},
+				"m_rFirstValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3ab2dafebf00"
+				},
+				"m_rSecondValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe84405cc110f7"
+				}
+			},
+			"events": { "GetFalse": { "Get": ["cafe41900f5b0660"] } },
+			"outputCopying": {
+				"GetTrue": { "OnFloorReached": ["cafe69fe5657ce66"] }
+			}
+		},
+		"cafe41900f5b0660": {
+			"parent": "cafe69fe5657ce66",
+			"name": "ValueInt_Poll",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe84405cc110f7"
+				}
+			},
+			"events": {
+				"GetValue": {
+					"SetIndexReparent": ["cafe933729666044"],
+					"Variant": ["cafe94c94da411bc"],
+					"SetValue": ["cafe3ab2dafebf00"]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [],

@@ -1,0 +1,379 @@
+{
+	"tempHash": "00F850C1C1D40519",
+	"tbluHash": "00AF817ACA32300A",
+	"rootEntity": "8b048de0eda8ce35",
+	"entities": {
+		"8b623e5029da3ae1": {
+			"parent": "8b048de0eda8ce35",
+			"name": "Vertical",
+			"factory": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_basic.entitytemplate].pc_entityblueprint",
+			"events": { "OnValue": { "Variant": ["c026a9a8682caf48"] } }
+		},
+		"f0cce5411308ba1a": {
+			"parent": "8b048de0eda8ce35",
+			"name": "SignalFork_Void_04",
+			"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+			"events": {
+				"Out01": {
+					"SetValue": [
+						{
+							"ref": "8b623e5029da3ae1",
+							"value": { "type": "float32", "value": -1.0 }
+						}
+					]
+				},
+				"Out02": {
+					"SetValue": [
+						{
+							"ref": "8b623e5029da3ae1",
+							"value": { "type": "float32", "value": 0.0 }
+						}
+					]
+				}
+			}
+		},
+		"a0620c386654d079": {
+			"parent": "8b048de0eda8ce35",
+			"name": "DONTUSE_ValueFloat",
+			"factory": "[modules:/zvaluefloat.class].pc_entitytype",
+			"blueprint": "[modules:/zvaluefloat.class].pc_entityblueprint",
+			"properties": {
+				"m_fValue": { "type": "float32", "value": 4.0 }
+			}
+		},
+		"d82f9768f70f2f10": {
+			"parent": "8b048de0eda8ce35",
+			"name": "InputListenerDpad 2",
+			"factory": "[modules:/zinputlistenerdpadentity.class].pc_entitytype",
+			"blueprint": "[modules:/zinputlistenerdpadentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eDirection": {
+					"type": "ZInputListenerDpadEntity.eInputListenerDpad",
+					"value": "EILDP_UP"
+				},
+				"m_VisibleCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "e61433d312537f0a",
+					"postInit": true
+				},
+				"m_Condition": {
+					"type": "SEntityTemplateReference",
+					"value": "44432e979eb91229",
+					"postInit": true
+				}
+			},
+			"events": { "OnPressed": { "In": ["5a5d075242b73382"] } },
+			"outputCopying": {
+				"OnPressed": { "CursorMove": ["8b048de0eda8ce35"] }
+			}
+		},
+		"6df571393f1e7d15": {
+			"parent": "8b048de0eda8ce35",
+			"name": "AddSubstract",
+			"factory": "[modules:/zmathaddsubstract.class].pc_entitytype",
+			"blueprint": "[modules:/zmathaddsubstract.class].pc_entityblueprint",
+			"properties": {
+				"m_fB": { "type": "float32", "value": 1.0 },
+				"m_bSubstract": { "type": "bool", "value": true }
+			},
+			"events": { "Out": { "LowReplace": ["6e3a1b8a686bfd3b"] } }
+		},
+		"4419808cabc28f74": {
+			"parent": "8b048de0eda8ce35",
+			"name": "InputListenerDpad",
+			"factory": "[modules:/zinputlistenerdpadentity.class].pc_entitytype",
+			"blueprint": "[modules:/zinputlistenerdpadentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eDirection": {
+					"type": "ZInputListenerDpadEntity.eInputListenerDpad",
+					"value": "EILDP_DOWN"
+				},
+				"m_VisibleCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "e61433d312537f0a",
+					"postInit": true
+				},
+				"m_Condition": {
+					"type": "SEntityTemplateReference",
+					"value": "44432e979eb91229",
+					"postInit": true
+				}
+			},
+			"events": { "OnPressed": { "In": ["5e63815a6e44e5f8"] } },
+			"outputCopying": {
+				"OnPressed": { "CursorMove": ["8b048de0eda8ce35"] }
+			}
+		},
+		"3f10fa60e15737da": {
+			"parent": "8b048de0eda8ce35",
+			"name": "Number_Int",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint",
+			"properties": { "m_nValue": { "type": "int32", "value": -1 } }
+		},
+		"1eb06489fe581e8c": {
+			"parent": "8b048de0eda8ce35",
+			"name": "InputListenerAxis 2",
+			"factory": "[modules:/zinputlisteneraxisentity.class].pc_entitytype",
+			"blueprint": "[modules:/zinputlisteneraxisentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eAxis": {
+					"type": "ZInputListenerAxisEntity.eInputListenerAxes",
+					"value": "EILA_VERTICAL"
+				},
+				"m_fDeadZone": {
+					"type": "float32",
+					"value": 0.699999988079071
+				},
+				"m_VisibleCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "e61433d312537f0a",
+					"postInit": true
+				},
+				"m_Condition": {
+					"type": "SEntityTemplateReference",
+					"value": "44432e979eb91229",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnPositive": { "In": ["5a5d075242b73382"] },
+				"OnNegative": { "In": ["5e63815a6e44e5f8"] }
+			},
+			"outputCopying": {
+				"OnPositive": { "CursorMove": ["8b048de0eda8ce35"] },
+				"OnNegative": { "CursorMove": ["8b048de0eda8ce35"] }
+			}
+		},
+		"783518fcbe2d848c": {
+			"parent": "8b048de0eda8ce35",
+			"name": "Vertical 2",
+			"factory": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_basic.entitytemplate].pc_entityblueprint"
+		},
+		"fe0e0fd0b07a86ef": {
+			"parent": "8b048de0eda8ce35",
+			"name": "ValueFloat_Poll",
+			"factory": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "783518fcbe2d848c"
+				}
+			},
+			"events": { "PollValue": { "In": ["6e3a1b8a686bfd3b"] } }
+		},
+		"44432e979eb91229": {
+			"parent": "8b048de0eda8ce35",
+			"name": "Enabled",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValueOnNoOperators": { "type": "bool", "value": true },
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			}
+		},
+		"7c475dd5e62c70f1": {
+			"parent": "8b048de0eda8ce35",
+			"name": "InputListenerList",
+			"factory": "[modules:/zinputlistenerlistentity.class].pc_entitytype",
+			"blueprint": "[modules:/zinputlistenerlistentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aInputListeners": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["d82f9768f70f2f10", "4419808cabc28f74", "1eb06489fe581e8c"]
+				}
+			}
+		},
+		"6e3a1b8a686bfd3b": {
+			"parent": "8b048de0eda8ce35",
+			"name": "Clamp",
+			"factory": "[modules:/zmathclamp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathclamp.class].pc_entityblueprint",
+			"properties": {
+				"m_fHighClampLimit": { "type": "float32", "value": 3.5 },
+				"m_fHighClampReplace": { "type": "float32", "value": 0.0 },
+				"m_bUseHighLimit": { "type": "bool", "value": true },
+				"m_fLowClampLimit": { "type": "float32", "value": -0.5 },
+				"m_fLowClampReplace": { "type": "float32", "value": 3.0 }
+			},
+			"events": { "Out": { "SetValue": ["8b623e5029da3ae1"] } }
+		},
+		"bcd26a03167c5533": {
+			"parent": "8b048de0eda8ce35",
+			"name": "Interacting",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			},
+			"events": {
+				"OnTrue": { "In": ["f0cce5411308ba1a"] },
+				"OnFalse": {
+					"SetValue": [
+						{
+							"ref": "8b623e5029da3ae1",
+							"value": { "type": "float32", "value": -1.0 }
+						}
+					]
+				}
+			}
+		},
+		"8b048de0eda8ce35": {
+			"parent": null,
+			"name": "SetpieceHelper_LIP_SingleRowInteraction_Reversed",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+			"propertyAliases": {
+				"Enabled": [
+					{
+						"originalProperty": "m_aValues",
+						"originalEntity": "44432e979eb91229"
+					}
+				],
+				"NumberOfButtons": [
+					{
+						"originalProperty": "m_fValue",
+						"originalEntity": "a0620c386654d079"
+					}
+				],
+				"m_aValues": [
+					{
+						"originalProperty": "m_aValues",
+						"originalEntity": "bcd26a03167c5533"
+					}
+				]
+			},
+			"exposedEntities": {
+				"Vertical": {
+					"isArray": false,
+					"refersTo": ["8b623e5029da3ae1"]
+				},
+				"Number_Int": {
+					"isArray": false,
+					"refersTo": ["3f10fa60e15737da"]
+				}
+			},
+			"exposedInterfaces": {
+				"ZInputListenerListEntity": "7c475dd5e62c70f1",
+				"ZInputListenerBase": "7c475dd5e62c70f1",
+				"IInputListener": "7c475dd5e62c70f1"
+			}
+		},
+		"e61433d312537f0a": {
+			"parent": "8b048de0eda8ce35",
+			"name": "NotVisible_ButStillUsable",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"9da801955735a504": {
+			"parent": "8b048de0eda8ce35",
+			"name": "Calculator",
+			"factory": "[modules:/zcalculatorentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcalculatorentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rX": {
+					"type": "SEntityTemplateReference",
+					"value": "8b623e5029da3ae1"
+				},
+				"m_sExpression": { "type": "ZString", "value": "x+a" }
+			},
+			"events": { "Result": { "SetValue": ["783518fcbe2d848c"] } }
+		},
+		"5e63815a6e44e5f8": {
+			"parent": "8b048de0eda8ce35",
+			"name": "SignalFork_Void",
+			"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+			"events": {
+				"Out06": { "Poll": ["fe0e0fd0b07a86ef"] },
+				"Out01": {
+					"Set_a": [
+						{
+							"ref": "9da801955735a504",
+							"value": { "type": "float32", "value": -1.0 }
+						}
+					]
+				}
+			}
+		},
+		"c026a9a8682caf48": {
+			"parent": "8b048de0eda8ce35",
+			"name": "VariantConverter_int_",
+			"factory": "[modules:/zhm5variantconverterentity_int.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5variantconverterentity_int.class].pc_entityblueprint",
+			"events": { "Value": { "SetValue": ["3f10fa60e15737da"] } }
+		},
+		"66c25873836ecad6": {
+			"parent": "8b048de0eda8ce35",
+			"name": "AddSubstract 2",
+			"factory": "[modules:/zmathaddsubstract.class].pc_entitytype",
+			"blueprint": "[modules:/zmathaddsubstract.class].pc_entityblueprint",
+			"properties": {
+				"m_fB": { "type": "float32", "value": 0.5 },
+				"m_bSubstract": { "type": "bool", "value": true }
+			},
+			"events": { "Out": { "HighLimit": ["6e3a1b8a686bfd3b"] } }
+		},
+		"5a5d075242b73382": {
+			"parent": "8b048de0eda8ce35",
+			"name": "SignalFork_Void_01",
+			"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+			"events": {
+				"Out06": { "Poll": ["fe0e0fd0b07a86ef"] },
+				"Out01": {
+					"Set_a": [
+						{
+							"ref": "9da801955735a504",
+							"value": { "type": "float32", "value": 1.0 }
+						}
+					]
+				}
+			}
+		},
+		"f64417b2c6b5652a": {
+			"parent": "8b048de0eda8ce35",
+			"name": "GameEventListener",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"events": { "EventOccurred": { "Poll": ["20560fe4526c4cd8"] } }
+		},
+		"20560fe4526c4cd8": {
+			"parent": "8b048de0eda8ce35",
+			"name": "DONTUSE_ValueFloat_Poll",
+			"factory": "[modules:/zvaluefloat_poll.class].pc_entitytype",
+			"blueprint": "[modules:/zvaluefloat_poll.class].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "a0620c386654d079"
+				}
+			},
+			"events": {
+				"PollValue": {
+					"A": ["6df571393f1e7d15", "66c25873836ecad6"]
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.1,
+	"extraFactoryDependencies": [],
+	"extraBlueprintDependencies": [],
+	"comments": []
+}

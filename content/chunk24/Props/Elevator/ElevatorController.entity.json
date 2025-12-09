@@ -1,0 +1,217 @@
+{
+	"tempHash": "00E0C34089A9FCB3",
+	"tbluHash": "0011AE5FB71FB616",
+	"rootEntity": "cafe69fe5657ce66",
+	"entities": {
+		"cafe69fe5657ce66": {
+			"parent": null,
+			"name": "ElevatorController",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+			"inputCopying": {
+				"FloorNumber": { "SetValue": ["cafe3ab2dafebf00"] }
+			},
+			"propertyAliases": {
+				"InitialFloor": [
+					{
+						"originalProperty": "m_nStartupIndex",
+						"originalEntity": "cafe933729666044"
+					}
+				],
+				"ElevatorEntity": [
+					{
+						"originalProperty": "m_Entity",
+						"originalEntity": "cafe8cc115eedf06"
+					},
+					{
+						"originalProperty": "m_Start",
+						"originalEntity": "cafe8cc115eedf06"
+					}
+				],
+				"FloorSpatials": [
+					{
+						"originalProperty": "m_aParents",
+						"originalEntity": "cafe933729666044"
+					}
+				],
+				"VBO_DoorOpenOrMoving": [
+					{
+						"originalProperty": "m_aValues",
+						"originalEntity": "cafe7c9591867bd4"
+					}
+				]
+			},
+			"exposedEntities": {
+				"VB_ElevatorMoving": {
+					"isArray": false,
+					"refersTo": ["cafe22e4d67b7cb3"]
+				},
+				"Int_FloorNumber": {
+					"isArray": false,
+					"refersTo": ["cafe3ab2dafebf00"]
+				}
+			}
+		},
+		"cafe8cc115eedf06": {
+			"parent": "cafe69fe5657ce66",
+			"name": "SpatialMover",
+			"factory": "[modules:/zspatialmoverentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialmoverentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_bLooping": { "type": "bool", "value": false },
+				"m_bOneDirection": { "type": "bool", "value": true },
+				"m_End": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe933729666044",
+					"postInit": true
+				},
+				"m_fSpeed": { "type": "float32", "value": 1 },
+				"m_fWaitBetween": { "type": "float32", "value": 0 },
+				"m_rUpdateCondition": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnPositionReached": {
+					"SetFalse": ["cafe22e4d67b7cb3"],
+					"Deactivate": ["cafe394660a7054c"]
+				}
+			},
+			"outputCopying": {
+				"OnPositionReached": {
+					"OnFloorReached": ["cafe69fe5657ce66"]
+				}
+			}
+		},
+		"cafe933729666044": {
+			"parent": "cafe69fe5657ce66",
+			"name": "MultiParentSpatial",
+			"factory": "[modules:/zmultiparentspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zmultiparentspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aParents": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"events": { "Index": { "Variant": ["cafe94c94da411bc"] } }
+		},
+		"cafe94c94da411bc": {
+			"parent": "cafe69fe5657ce66",
+			"name": "VariantConverterEntity_void",
+			"factory": "[modules:/zhm5variantconverterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5variantconverterentity_void.class].pc_entityblueprint",
+			"events": { "Value": { "In": ["cafeb5191fab1d41"] } },
+			"outputCopying": {
+				"Value": { "ElevatorAboutToMove": ["cafe69fe5657ce66"] }
+			}
+		},
+		"cafe3ab2dafebf00": {
+			"parent": "cafe69fe5657ce66",
+			"name": "Int_FloorNumber",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bSetValueAlwaysTriggerChangedEvent": {
+					"type": "bool",
+					"value": true
+				},
+				"m_nValue": { "type": "int32", "value": 0 }
+			},
+			"events": {
+				"OnValue": {
+					"SetIndexReparent": ["cafe933729666044"],
+					"Variant": ["cafe94c94da411bc"]
+				}
+			}
+		},
+		"cafeb5191fab1d41": {
+			"parent": "cafe69fe5657ce66",
+			"name": "TimerSimple",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": { "type": "int32", "value": 2500 }
+			},
+			"events": { "Out": { "Poll": ["cafef9a71ad0fb7e"] } }
+		},
+		"cafe22e4d67b7cb3": {
+			"parent": "cafe69fe5657ce66",
+			"name": "VB_ElevatorMoving",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			},
+			"events": {
+				"OnTrue": { "Enable": ["cafeed6d96b824c5"] },
+				"OnFalse": { "Disable": ["cafeed6d96b824c5"] }
+			}
+		},
+		"cafe7c9591867bd4": {
+			"parent": "cafe69fe5657ce66",
+			"name": "VBO_Door open or moving",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ANY"
+				}
+			}
+		},
+		"cafef9a71ad0fb7e": {
+			"parent": "cafe69fe5657ce66",
+			"name": "Poll_CheckIfDoorIsClosed",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe7c9591867bd4"
+				}
+			},
+			"events": {
+				"PollFalse": {
+					"Enable": ["cafe8cc115eedf06"],
+					"Activate": ["cafe394660a7054c"],
+					"SetTrue": ["cafe22e4d67b7cb3"]
+				},
+				"PollTrue": {
+					"SetFalse": ["cafe22e4d67b7cb3"],
+					"Deactivate": ["cafe394660a7054c"]
+				}
+			}
+		},
+		"cafe394660a7054c": {
+			"parent": "cafe69fe5657ce66",
+			"name": "CrippleBox",
+			"factory": "[modules:/zhm5cripplebox.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5cripplebox.class].pc_entityblueprint",
+			"properties": {
+				"m_bThrowItem": { "type": "bool", "value": false },
+				"m_bVRThrow": { "type": "bool", "value": false },
+				"m_bActivateOnStart": { "type": "bool", "value": false }
+			}
+		},
+		"cafeed6d96b824c5": {
+			"parent": "cafe69fe5657ce66",
+			"name": "SaveBlocker",
+			"factory": "[modules:/zsaveblockerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsaveblockerentity.class].pc_entityblueprint"
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.1,
+	"extraFactoryDependencies": [],
+	"extraBlueprintDependencies": [],
+	"comments": []
+}

@@ -107,7 +107,12 @@
 			"name": "VariantConverterEntity_void",
 			"factory": "[modules:/zhm5variantconverterentity_void.class].pc_entitytype",
 			"blueprint": "[modules:/zhm5variantconverterentity_void.class].pc_entityblueprint",
-			"events": { "Value": { "In": ["cafeb5191fab1d41"] } },
+			"events": {
+				"Value": {
+					"In": ["cafeb5191fab1d41"],
+					"SetTrue": ["cafe22e4d67b7cb3"]
+				}
+			},
 			"outputCopying": {
 				"Value": { "ElevatorAboutToMove": ["cafe69fe5657ce66"] }
 			}
@@ -237,7 +242,10 @@
 					"value": "cafe84405cc110f7"
 				}
 			},
-			"events": { "GetFalse": { "Get": ["cafe41900f5b0660"] } },
+			"events": {
+				"GetFalse": { "Get": ["cafe41900f5b0660"] },
+				"GetTrue": { "SetFalse": ["cafe22e4d67b7cb3"] }
+			},
 			"outputCopying": {
 				"GetTrue": { "OnFloorReached": ["cafe69fe5657ce66"] }
 			}

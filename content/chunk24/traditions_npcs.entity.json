@@ -7899,7 +7899,7 @@
 		},
 		"cafe87b66f0ff753": {
 			"parent": "cafed9d807b5ef17",
-			"name": "CHAR_FrantzGuard_02",
+			"name": "CHAR_FuchsGuard_02",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -18892,6 +18892,918 @@
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe3610273ea7f2",
+					"postInit": true
+				}
+			}
+		},
+		"cafeae38dd271fcf": {
+			"parent": "cafeb9dc4df8b4c4",
+			"name": "Frantz VIPController",
+			"factory": "[modules:/zvipcontrollerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvipcontrollerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rVIP": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb9dc4df8b4c4"
+				},
+				"m_eFaction": {
+					"type": "EActorFaction",
+					"value": "eActorFaction_VIP_13"
+				},
+				"m_aPreferredEntourage": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafea15a7bcb56d9", "cafe3610273ea7f2"],
+					"postInit": true
+				},
+				"m_bAllowSecondaryGuardsToEvacuate": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"events": {
+				"OnEvacuationStarted": { "SetTrue": [] },
+				"OnEvacuationStandDown": { "SetFalse": [] }
+			}
+		},
+		"cafe55d6c34f22e9": {
+			"parent": "cafe759f22974621",
+			"name": "AgitatedGuardPoint03",
+			"factory": "[modules:/zagitatedguardpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zagitatedguardpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 1.296337068259035
+						},
+						"position": {
+							"x": 68.11758422851562,
+							"y": -5.898331642150879,
+							"z": 65.29159545898438
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6aae6aa39834": {
+			"parent": "cafe759f22974621",
+			"name": "act_mr_stand_anxious_looking_around",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_anxious_looking_around.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_anxious_looking_around.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -28.105663375829096
+						},
+						"position": {
+							"x": 66.71944427490234,
+							"y": -2.377483606338501,
+							"z": 65.2916030883789
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": { "Replicable": [] }
+		},
+		"cafe9ac9b0ae0378": {
+			"parent": "cafe759f22974621",
+			"name": "AgitatedGuardPoint04",
+			"factory": "[modules:/zagitatedguardpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zagitatedguardpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -86.57579126418665
+						},
+						"position": {
+							"x": 73.40953826904297,
+							"y": -22.364328384399418,
+							"z": 65.29159545898438
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe759f22974621": {
+			"parent": "cafeae38dd271fcf",
+			"name": "Evac node Frantz Dentist",
+			"factory": "[modules:/zvipevacuationnodeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvipevacuationnodeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aVolumes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe56787ed9e69c"]
+				},
+				"m_rPoint": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6aae6aa39834"
+				},
+				"m_disguiseZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_bIsSafeRoom": { "type": "bool", "value": true },
+				"m_eActorFaction": {
+					"type": "EActorFaction",
+					"value": "eActorFaction_VIP_13"
+				},
+				"m_bIsEnabled": { "type": "bool", "value": true },
+				"m_aGuardPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafedd98e000a012", "cafe9ac9b0ae0378", "cafe55d6c34f22e9"],
+					"postInit": true
+				}
+			}
+		},
+		"cafedd98e000a012": {
+			"parent": "cafe759f22974621",
+			"name": "AgitatedGuardPoint05",
+			"factory": "[modules:/zagitatedguardpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zagitatedguardpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -22.643632167944283
+						},
+						"position": {
+							"x": 64.45326232910156,
+							"y": -21.909177780151367,
+							"z": 65.33506774902344
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe711f9589d1a8": {
+			"parent": "cafe342cf1e39278",
+			"name": "AgitatedGuardPoint03",
+			"factory": "[modules:/zagitatedguardpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zagitatedguardpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -133.55315147979152
+						},
+						"position": {
+							"x": 68.01034545898438,
+							"y": -66.79283142089844,
+							"z": 60.11770248413086
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe64e4ca93e83a": {
+			"parent": "cafe342cf1e39278",
+			"name": "act_mr_stand_anxious_looking_around",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_anxious_looking_around.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_anxious_looking_around.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 134.95939935080708
+						},
+						"position": {
+							"x": 73.27991485595703,
+							"y": -68.95014190673828,
+							"z": 60.0952033996582
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": { "Replicable": [] }
+		},
+		"cafe4de93082194e": {
+			"parent": "cafe342cf1e39278",
+			"name": "AgitatedGuardPoint04",
+			"factory": "[modules:/zagitatedguardpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zagitatedguardpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 144.10361232783373
+						},
+						"position": {
+							"x": 72.62397766113281,
+							"y": -63.46990966796875,
+							"z": 60.09339904785156
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe342cf1e39278": {
+			"parent": "cafeae38dd271fcf",
+			"name": "Evac node Frantz Suite",
+			"factory": "[modules:/zvipevacuationnodeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvipevacuationnodeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aVolumes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafefcbe61d59670"]
+				},
+				"m_rPoint": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe64e4ca93e83a"
+				},
+				"m_disguiseZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe6ebf8ab82fed"]
+				},
+				"m_bIsSafeRoom": { "type": "bool", "value": true },
+				"m_eActorFaction": {
+					"type": "EActorFaction",
+					"value": "eActorFaction_VIP_13"
+				},
+				"m_bIsEnabled": { "type": "bool", "value": true },
+				"m_aGuardPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeeb50ac91aa22", "cafe4de93082194e", "cafe711f9589d1a8"],
+					"postInit": true
+				}
+			}
+		},
+		"cafeeb50ac91aa22": {
+			"parent": "cafe342cf1e39278",
+			"name": "AgitatedGuardPoint05",
+			"factory": "[modules:/zagitatedguardpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zagitatedguardpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -56.81693062297719
+						},
+						"position": {
+							"x": 74.9397964477539,
+							"y": -54.11606216430664,
+							"z": 60.13274383544922
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe6ebf8ab82fed": {
+			"parent": "cafe342cf1e39278",
+			"name": "Zone",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafebe787a58a142"],
+					"postInit": true
+				}
+			}
+		},
+		"cafebe787a58a142": {
+			"parent": "cafe6ebf8ab82fed",
+			"name": "DisguiseZoneVolume",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 70.23416900634766,
+							"y": -61.834228515625,
+							"z": 61.1936149597168
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 17.3799991607666,
+						"y": 22.700000762939453,
+						"z": 4.9124298095703125
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe569e1f50e9d1": {
+			"parent": "cafe6ebf8ab82fed",
+			"name": "TrespassingRule",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_Zones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe6ebf8ab82fed"]
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe57a8cb6be14c", "cafe323a123ec1f9"],
+					"postInit": true
+				},
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe57a8cb6be14c", "cafe323a123ec1f9"],
+					"postInit": true
+				}
+			}
+		},
+		"cafefcbe61d59670": {
+			"parent": "cafe342cf1e39278",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 70.23416900634766,
+							"y": -61.834228515625,
+							"z": 61.1936149597168
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 17.3799991607666,
+						"y": 22.700000762939453,
+						"z": 4.9124298095703125
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe56787ed9e69c": {
+			"parent": "cafe759f22974621",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 67.36034393310547,
+							"y": -7.709867000579834,
+							"z": 66.07540130615234
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 38.400001525878906,
+						"y": 15.600000381469728,
+						"z": 4.599999904632568
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeaf2c282a49d5": {
+			"parent": "cafe832b10011dd5",
+			"name": "Fritz VIPController",
+			"factory": "[modules:/zvipcontrollerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvipcontrollerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rVIP": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe832b10011dd5"
+				},
+				"m_eFaction": {
+					"type": "EActorFaction",
+					"value": "eActorFaction_VIP_14"
+				},
+				"m_aPreferredEntourage": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafef056b9d53754", "cafe87b66f0ff753", "cafe241c7e93e9ac"],
+					"postInit": true
+				},
+				"m_bAllowSecondaryGuardsToEvacuate": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"events": {
+				"OnEvacuationStarted": { "SetTrue": [] },
+				"OnEvacuationStandDown": { "SetFalse": [] }
+			}
+		},
+		"cafe886c2bfc578f": {
+			"parent": "cafee8750e8ebcdd",
+			"name": "AgitatedGuardPoint03",
+			"factory": "[modules:/zagitatedguardpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zagitatedguardpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -43.844296784715226
+						},
+						"position": {
+							"x": 68.45732116699219,
+							"y": -16.044979095458984,
+							"z": 65.31170654296875
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe95a78a8c11a5": {
+			"parent": "cafee8750e8ebcdd",
+			"name": "act_mr_stand_anxious_looking_around",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_anxious_looking_around.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_anxious_looking_around.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 10.01631808632611
+						},
+						"position": {
+							"x": 68.61504364013672,
+							"y": -1.7038518190383911,
+							"z": 65.2916030883789
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": { "Replicable": [] }
+		},
+		"cafe5e520f615c16": {
+			"parent": "cafee8750e8ebcdd",
+			"name": "AgitatedGuardPoint04",
+			"factory": "[modules:/zagitatedguardpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zagitatedguardpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -100.3610355989335
+						},
+						"position": {
+							"x": 70.78535461425781,
+							"y": -23.49460792541504,
+							"z": 65.31170654296875
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafee8750e8ebcdd": {
+			"parent": "cafeaf2c282a49d5",
+			"name": "Evac node Fritz Dentist",
+			"factory": "[modules:/zvipevacuationnodeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvipevacuationnodeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aVolumes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafebfc3b706a34f"]
+				},
+				"m_rPoint": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe95a78a8c11a5"
+				},
+				"m_disguiseZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_bIsSafeRoom": { "type": "bool", "value": true },
+				"m_eActorFaction": {
+					"type": "EActorFaction",
+					"value": "eActorFaction_VIP_14"
+				},
+				"m_bIsEnabled": { "type": "bool", "value": true },
+				"m_aGuardPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeddff23fa7a09", "cafe5e520f615c16", "cafe886c2bfc578f"],
+					"postInit": true
+				}
+			}
+		},
+		"cafeddff23fa7a09": {
+			"parent": "cafee8750e8ebcdd",
+			"name": "AgitatedGuardPoint05",
+			"factory": "[modules:/zagitatedguardpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zagitatedguardpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 6.612303370840902
+						},
+						"position": {
+							"x": 68.90106964111328,
+							"y": -8.705429077148438,
+							"z": 65.29159545898438
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafec30455f4d08b": {
+			"parent": "cafef80663ac833c",
+			"name": "AgitatedGuardPoint03",
+			"factory": "[modules:/zagitatedguardpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zagitatedguardpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -169.31102039705806
+						},
+						"position": {
+							"x": 76.71491241455078,
+							"y": -63.90983581542969,
+							"z": 60.09336471557617
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb11aedc26aed": {
+			"parent": "cafef80663ac833c",
+			"name": "act_mr_stand_anxious_looking_around",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_anxious_looking_around.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_anxious_looking_around.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 146.05433880909789
+						},
+						"position": {
+							"x": 79.38129425048828,
+							"y": -66.78376007080078,
+							"z": 60.0933723449707
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": { "Replicable": [] }
+		},
+		"cafea80e92d5fd81": {
+			"parent": "cafef80663ac833c",
+			"name": "AgitatedGuardPoint04",
+			"factory": "[modules:/zagitatedguardpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zagitatedguardpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -164.1969015366765
+						},
+						"position": {
+							"x": 77.53729248046875,
+							"y": -58.244903564453125,
+							"z": 60.0933952331543
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafef80663ac833c": {
+			"parent": "cafeaf2c282a49d5",
+			"name": "Evac node Fritz Suite",
+			"factory": "[modules:/zvipevacuationnodeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvipevacuationnodeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aVolumes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe24a2e80110f2"]
+				},
+				"m_rPoint": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb11aedc26aed"
+				},
+				"m_disguiseZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafecba3ee1a01c9"]
+				},
+				"m_bIsSafeRoom": { "type": "bool", "value": true },
+				"m_eActorFaction": {
+					"type": "EActorFaction",
+					"value": "eActorFaction_VIP_14"
+				},
+				"m_bIsEnabled": { "type": "bool", "value": true },
+				"m_aGuardPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafef64ca76bf721", "cafea80e92d5fd81", "cafec30455f4d08b"],
+					"postInit": true
+				}
+			}
+		},
+		"cafef64ca76bf721": {
+			"parent": "cafef80663ac833c",
+			"name": "AgitatedGuardPoint05",
+			"factory": "[modules:/zagitatedguardpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zagitatedguardpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 67.46749136739298
+						},
+						"position": {
+							"x": 65.72943115234375,
+							"y": -55.964847564697266,
+							"z": 60.0933952331543
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafecba3ee1a01c9": {
+			"parent": "cafef80663ac833c",
+			"name": "Zone",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe15040b607cdc"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe15040b607cdc": {
+			"parent": "cafecba3ee1a01c9",
+			"name": "DisguiseZoneVolume",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 70.23416900634766,
+							"y": -61.834228515625,
+							"z": 61.1936149597168
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 17.3799991607666,
+						"y": 22.700000762939453,
+						"z": 4.9124298095703125
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafea3c7b7bed041": {
+			"parent": "cafecba3ee1a01c9",
+			"name": "TrespassingRule",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_Zones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafecba3ee1a01c9"]
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe57a8cb6be14c", "cafe323a123ec1f9"],
+					"postInit": true
+				},
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe57a8cb6be14c", "cafe323a123ec1f9"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe24a2e80110f2": {
+			"parent": "cafef80663ac833c",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 70.23416900634766,
+							"y": -61.834228515625,
+							"z": 61.1936149597168
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 17.3799991607666,
+						"y": 22.700000762939453,
+						"z": 4.9124298095703125
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafebfc3b706a34f": {
+			"parent": "cafee8750e8ebcdd",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 67.36034393310547,
+							"y": -7.709867000579834,
+							"z": 66.07540130615234
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 38.400001525878906,
+						"y": 15.600000381469728,
+						"z": 4.599999904632568
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
 					"postInit": true
 				}
 			}

@@ -277526,7 +277526,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00005209774826653302, "y": -0.021306149661540985, "z": 0.05853845924139023 }
 					}
 				},
@@ -277542,7 +277542,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.000034090619010385126, "y": -0.013911079615354538, "z": 0.03822071850299835 }
 					}
 				},
@@ -277558,7 +277558,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00001691587021923624, "y": -0.00685783801600337, "z": 0.018842149525880817 }
 					}
 				},
@@ -277574,7 +277574,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00007012394053163007, "y": -0.0287090502679348, "z": 0.07887770980596542 }
 					}
 				},
@@ -621513,6 +621513,122 @@
 				"m_eType": { "type": "EPathFinderBoxType", "value": "PFBT_EXCLUDE_MESH_COLLISION" },
 				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 8.0, "y": 3.2, "z": 1 } },
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
+			}
+		},
+		"cafe2daee52a500c": {
+			"parent": "cafe83bf46308ee6",
+			"name": "VolumeBox_ElevatorFloorTracker",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 0 }, "position": { "x": 0, "y": 0, "z": 0 } }
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 3, "y": 3, "z": 3 } },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafecc2305eda8af", "postInit": true }
+			}
+		},
+		"cafe83bf46308ee6": {
+			"parent": "cafecd7c1cb73465",
+			"name": "Floor tracker",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe84ae205ed8a8": {
+			"parent": "cafe83bf46308ee6",
+			"name": "VolumeTriggerSpatial_Level3",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerspatial.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerspatial.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe2daee52a500c"], "postInit": true },
+				"Trigger spatials": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe0bc081569620"],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"FloorIndicator": [
+						{ "ref": "cafe93f65e5b3c6a", "value": { "type": "float32", "value": 3 } },
+						{ "ref": "cafecd41da99ebff", "value": { "type": "float32", "value": 3 } },
+						{ "ref": "cafe46684612363f", "value": { "type": "float32", "value": 3 } },
+						{ "ref": "cafec0c92467342b", "value": { "type": "float32", "value": 3 } }
+					]
+				}
+			}
+		},
+		"cafeca1e424a83d9": {
+			"parent": "cafe83bf46308ee6",
+			"name": "VolumeTriggerSpatial_Ground",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerspatial.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerspatial.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe2daee52a500c"], "postInit": true },
+				"Trigger spatials": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafee50056d72e8a"],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"FloorIndicator": [
+						{ "ref": "cafe93f65e5b3c6a", "value": { "type": "float32", "value": 0 } },
+						{ "ref": "cafecd41da99ebff", "value": { "type": "float32", "value": 0 } },
+						{ "ref": "cafe46684612363f", "value": { "type": "float32", "value": 0 } },
+						{ "ref": "cafec0c92467342b", "value": { "type": "float32", "value": 0 } }
+					]
+				}
+			}
+		},
+		"cafe541d4e37b1b8": {
+			"parent": "cafe83bf46308ee6",
+			"name": "VolumeTriggerSpatial_Level2",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerspatial.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerspatial.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe2daee52a500c"], "postInit": true },
+				"Trigger spatials": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe87c2cea71f8d"],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"FloorIndicator": [
+						{ "ref": "cafe93f65e5b3c6a", "value": { "type": "float32", "value": 2 } },
+						{ "ref": "cafecd41da99ebff", "value": { "type": "float32", "value": 2 } },
+						{ "ref": "cafe46684612363f", "value": { "type": "float32", "value": 2 } },
+						{ "ref": "cafec0c92467342b", "value": { "type": "float32", "value": 2 } }
+					]
+				}
+			}
+		},
+		"cafe0631dcf6cdab": {
+			"parent": "cafe83bf46308ee6",
+			"name": "VolumeTriggerSpatial_Level1",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerspatial.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerspatial.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe2daee52a500c"], "postInit": true },
+				"Trigger spatials": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe435c56730a57"],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"FloorIndicator": [
+						{ "ref": "cafe93f65e5b3c6a", "value": { "type": "float32", "value": 1 } },
+						{ "ref": "cafecd41da99ebff", "value": { "type": "float32", "value": 1 } },
+						{ "ref": "cafe46684612363f", "value": { "type": "float32", "value": 1 } },
+						{ "ref": "cafec0c92467342b", "value": { "type": "float32", "value": 1 } }
+					]
+				}
 			}
 		}
 	},

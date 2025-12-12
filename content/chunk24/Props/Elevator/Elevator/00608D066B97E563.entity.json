@@ -1476,6 +1476,82 @@
 					"value": "92751ae9ae1d087f"
 				}
 			}
+		},
+		"cafe606facb40a49": {
+			"parent": "92751ae9ae1d087f",
+			"name": "Mirror",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafebf0ae20dce80": {
+			"parent": "cafe606facb40a49",
+			"name": "fx_plane_1m",
+			"factory": "[assembly:/_pro/effects/geometry/misc/fx_basic_shapes.wl2?/fx_plane_1m.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 90, "y": 0, "z": 0 },
+						"position": { "x": 0.116, "y": -2.097, "z": 1.742 }
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 3.217, "y": 1.609, "z": 1 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafef1aefcc80095": {
+			"parent": "cafe606facb40a49",
+			"name": "generic_mirror_a",
+			"factory": "[assembly:/_pro/environment/materials/generic/glass/generic_mirror_a.mi].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/materials/generic/glass/generic_mirror_a.mi].pc_entityblueprint",
+			"properties": {
+				"Active": { "type": "bool", "value": true },
+				"Override": { "type": "bool", "value": true },
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafebf0ae20dce80"]
+				},
+				"Mirror": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe93d374fb0852"
+				}
+			}
+		},
+		"cafe93d374fb0852": {
+			"parent": "cafe606facb40a49",
+			"name": "Mirror",
+			"factory": "[modules:/zmirrorentity.class].pc_entitytype",
+			"blueprint": "[modules:/zmirrorentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_fDrawDistance": { "type": "float32", "value": -1 },
+				"m_nGateTraversalDepth": { "type": "int32", "value": -1 },
+				"m_vPortalSize": {
+					"type": "SVector3",
+					"value": { "x": 3.208, "y": 1, "z": 60 }
+				},
+				"m_Quality": {
+					"type": "ZMirrorEntity.EMirrorQuality",
+					"value": "QUALITY_HIGH"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafebf0ae20dce80"
+				}
+			}
 		}
 	},
 	"propertyOverrides": [],

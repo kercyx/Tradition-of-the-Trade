@@ -12,6 +12,30 @@
 				"RingBell": { "Send": ["cafe169fb205f027"] },
 				"FloorIndicator": {
 					"ConstantVector1D_01_Value": ["cafe5f8bbb1565df"]
+				},
+				"GoingDown": {
+					"ConstantVector1D_01_Value": [
+						{
+							"ref": "cafe140d8abe4a5f",
+							"value": { "type": "float32", "value": 1 }
+						}
+					]
+				},
+				"GoingUp": {
+					"ConstantVector1D_01_Value": [
+						{
+							"ref": "cafe140d8abe4a5f",
+							"value": { "type": "float32", "value": 2 }
+						}
+					]
+				},
+				"FloorReached": {
+					"ConstantVector1D_01_Value": [
+						{
+							"ref": "cafe140d8abe4a5f",
+							"value": { "type": "float32", "value": 0 }
+						}
+					]
 				}
 			},
 			"propertyAliases": {
@@ -19,6 +43,10 @@
 					{
 						"originalProperty": "ConstantColorRGB_01_Value",
 						"originalEntity": "cafe5f8bbb1565df"
+					},
+					{
+						"originalProperty": "ConstantColorRGB_01_Value",
+						"originalEntity": "cafe140d8abe4a5f"
 					}
 				],
 				"FloorIndicatorSideColour": [
@@ -491,7 +519,7 @@
 		},
 		"cafe4e5fabc423e2": {
 			"parent": "cafe3918f09b2273",
-			"name": "fx_plane_1m",
+			"name": "fx_plane_1m - floors",
 			"factory": "[assembly:/_pro/effects/geometry/misc/fx_basic_shapes.wl2?/fx_plane_1m.prim].pc_entitytype",
 			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -530,6 +558,87 @@
 				"ConstantColorRGB_01_Value_op": {
 					"type": "IRenderMaterialEntity.EModifierOperation",
 					"value": "eReplace"
+				}
+			}
+		},
+		"cafef3e96de26f5e": {
+			"parent": "cafe3918f09b2273",
+			"name": "fx_plane_1m - arrows",
+			"factory": "[assembly:/_pro/effects/geometry/misc/fx_basic_shapes.wl2?/fx_plane_1m.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -11.303, "y": 0, "z": 90 },
+						"position": { "x": -0.01, "y": -0.07, "z": 0.278 }
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 0.076, "y": 0.114, "z": 1 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3918f09b2273"
+				}
+			}
+		},
+		"cafe140d8abe4a5f": {
+			"parent": "cafe3918f09b2273",
+			"name": "traditions_elevator_floor_indicator_display_arrows_a",
+			"factory": "[assembly:/_pro/environment/materials/props/gameplay/unique/traditions_elevator_floor_indicator_display_arrows_a.mi].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/materials/props/gameplay/unique/traditions_elevator_floor_indicator_display_arrows_a.mi].pc_entityblueprint",
+			"properties": {
+				"Active": { "type": "bool", "value": true },
+				"Override": { "type": "bool", "value": true },
+				"MaterialInstanceOverrideDest": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/effects/materials/basic/fx_basic_white.mi].pc_mi"
+				},
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafef3e96de26f5e"]
+				},
+				"ConstantVector1D_02_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_02_Value": {
+					"type": "float32",
+					"value": 10
+				},
+				"ConstantVector1D_03_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_03_Value": {
+					"type": "float32",
+					"value": 2
+				},
+				"ConstantVector1D_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_01_Value": {
+					"type": "float32",
+					"value": 0
+				},
+				"ConstantVector1D_04_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_04_Value": {
+					"type": "float32",
+					"value": 15
+				},
+				"ConstantColorRGB_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantColorRGB_01_Value": {
+					"type": "SColorRGB",
+					"value": "#D79F08"
 				}
 			}
 		}

@@ -238,7 +238,9 @@
 				}
 			},
 			"events": {
-				"GetFalse": { "Get": ["cafe41900f5b0660"] },
+				"GetFalse": {
+					"Get": ["cafe41900f5b0660", "cafe7049b50ba92d", "cafe2e924a230c3f"]
+				},
 				"GetTrue": { "SetFalse": ["cafe22e4d67b7cb3"] }
 			},
 			"outputCopying": {
@@ -269,6 +271,58 @@
 			"factory": "[modules:/zhm5variantconverterentity_int.class].pc_entitytype",
 			"blueprint": "[modules:/zhm5variantconverterentity_int.class].pc_entityblueprint",
 			"events": { "Value": { "SetValue": ["cafe3ab2dafebf00"] } }
+		},
+		"cafe1608b9a52309": {
+			"parent": "cafe69fe5657ce66",
+			"name": "Direction checker",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe7049b50ba92d": {
+			"parent": "cafe1608b9a52309",
+			"name": "ValueInt_Comparator_Poll_GoingUp",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueInt_Comparator_Poll.EEvaluationType",
+					"value": "HIGHER"
+				},
+				"m_rFirstValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe84405cc110f7"
+				},
+				"m_rSecondValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3ab2dafebf00"
+				}
+			},
+			"outputCopying": {
+				"GetTrue": { "GoingUp": ["cafe69fe5657ce66"] }
+			}
+		},
+		"cafe2e924a230c3f": {
+			"parent": "cafe1608b9a52309",
+			"name": "ValueInt_Comparator_Poll_GoingDown",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueInt_Comparator_Poll.EEvaluationType",
+					"value": "LESS"
+				},
+				"m_rFirstValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe84405cc110f7"
+				},
+				"m_rSecondValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3ab2dafebf00"
+				}
+			},
+			"outputCopying": {
+				"GetTrue": { "GoingDown": ["cafe69fe5657ce66"] }
+			}
 		}
 	},
 	"propertyOverrides": [],

@@ -51,6 +51,10 @@
 					"isArray": false,
 					"refersTo": ["cafe22e4d67b7cb3"]
 				},
+				"VB_ElevatorAboutToMove": {
+					"isArray": false,
+					"refersTo": ["cafec4d39043cecc"]
+				},
 				"Int_FloorNumber": {
 					"isArray": false,
 					"refersTo": ["cafe3ab2dafebf00"]
@@ -110,8 +114,9 @@
 			"blueprint": "[modules:/zhm5variantconverterentity_void.class].pc_entityblueprint",
 			"events": {
 				"Value": {
+					"SetTrue": ["cafec4d39043cecc"],
 					"In": ["cafeb5191fab1d41"],
-					"SetTrue": ["cafe22e4d67b7cb3"]
+					"Enable": ["cafeed6d96b824c5"]
 				}
 			},
 			"outputCopying": {
@@ -149,8 +154,10 @@
 				"m_bValue": { "type": "bool", "value": false }
 			},
 			"events": {
-				"OnTrue": { "Enable": ["cafeed6d96b824c5"] },
-				"OnFalse": { "Disable": ["cafeed6d96b824c5"] }
+				"OnFalse": {
+					"Disable": ["cafeed6d96b824c5"],
+					"SetFalse": ["cafec4d39043cecc"]
+				}
 			}
 		},
 		"cafe7c9591867bd4": {
@@ -322,6 +329,15 @@
 			},
 			"outputCopying": {
 				"GetTrue": { "GoingDown": ["cafe69fe5657ce66"] }
+			}
+		},
+		"cafec4d39043cecc": {
+			"parent": "cafe69fe5657ce66",
+			"name": "VB_ElevatorAboutToMove",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
 			}
 		}
 	},

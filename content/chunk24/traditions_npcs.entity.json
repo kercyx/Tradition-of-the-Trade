@@ -6422,9 +6422,9 @@
 		},
 		"cafe94d75cf0f94d": {
 			"parent": "cafebb7187de93e8",
-			"name": "Prof_Bangkok_Worker_HotelStaff",
-			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_hotelstaff.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_hotelstaff.entitytemplate].pc_entityblueprint",
+			"name": "Prof_Bangkok_Worker_RestaurantWaiter HOTEL STAFF",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_restaurantwaiter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_restaurantwaiter.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_aHolders": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -6448,9 +6448,9 @@
 		},
 		"cafe72d14a2a1711": {
 			"parent": "cafebb7187de93e8",
-			"name": "Prof_Bangkok_Worker_RestaurantWaiter BELLHOP",
-			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_restaurantwaiter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_restaurantwaiter.entitytemplate].pc_entityblueprint",
+			"name": "Prof_Bangkok_Worker_HotelStaff BELLHOP",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_hotelstaff.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_hotelstaff.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_aHolders": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -12092,7 +12092,7 @@
 					"type": "ZDramaSituationEntity.EReentryBehavior",
 					"value": "RB_TERMINATE"
 				},
-				"m_bTerminateOnDone": { "type": "bool", "value": true }
+				"m_bTerminateOnDone": { "type": "bool", "value": false }
 			},
 			"propertyAliases": {
 				"m_aActors": [
@@ -12281,7 +12281,7 @@
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_bTerminateOnDone": { "type": "bool", "value": true },
+				"m_bTerminateOnDone": { "type": "bool", "value": false },
 				"m_bAllowPausedDramesToBeActive": {
 					"type": "bool",
 					"value": true
@@ -13017,7 +13017,7 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": []
 				},
-				"m_bTerminateOnDone": { "type": "bool", "value": true },
+				"m_bTerminateOnDone": { "type": "bool", "value": false },
 				"m_aRoles": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafee3851916c695"],
@@ -16456,7 +16456,7 @@
 			"properties": {
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe4f3ba77643d6"],
+					"value": ["cafef7b3e9e0b745"],
 					"postInit": true
 				}
 			}
@@ -16671,20 +16671,6 @@
 			"subsets": {
 				"AudioEmitters": ["fffffffffffffffe"],
 				"Replicable": ["fffffffffffffffe"]
-			}
-		},
-		"cafe4f3ba77643d6": {
-			"parent": "cafec16ecb508ff1",
-			"name": "Radial distance to HM",
-			"factory": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_fRadius": { "type": "float32", "value": 8.5 },
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafea98ebb25da5d",
-					"postInit": true
-				}
 			}
 		},
 		"cafe09698e77bb3d": {
@@ -17969,22 +17955,19 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 62.35205580821362
-						},
+						"rotation": { "x": 0, "y": 0, "z": 59 },
 						"position": {
-							"x": 123.52527618408205,
-							"y": -63.70818328857422,
-							"z": 49.7
+							"x": 123.44514465332033,
+							"y": -63.69532775878906,
+							"z": 49.723541259765625
 						}
 					}
 				},
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
-				}
+				},
+				"m_bIgnoreCharacters": { "type": "bool", "value": true }
 			}
 		},
 		"cafe18d96c7b1284": {
@@ -21395,6 +21378,94 @@
 						"originalEntity": "cafe76fcf49563ba"
 					}
 				]
+			}
+		},
+		"cafe68c75c831683": {
+			"parent": "cafef7b3e9e0b745",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 0.242283380094908
+						},
+						"position": {
+							"x": 116.7892837524414,
+							"y": -56.855194091796875,
+							"z": 52.298622131347656
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 4.611999988555908,
+						"y": 8.1899995803833,
+						"z": 2.9937899112701416
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafef7b3e9e0b745": {
+			"parent": "cafec16ecb508ff1",
+			"name": "VolumeTriggerCharacter",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe68c75c831683", "cafe5a2f4947febd"]
+				}
+			},
+			"events": {
+				"OnFalse": { "Clear": [] },
+				"OnTrue": { "FrantzWetness": [] }
+			}
+		},
+		"cafe5a2f4947febd": {
+			"parent": "cafef7b3e9e0b745",
+			"name": "VolumeBox Main",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.62856757483236
+						},
+						"position": {
+							"x": 120.3796615600586,
+							"y": -67.2304458618164,
+							"z": 50.44134140014648
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 21.711999893188477,
+						"y": 11.6899995803833,
+						"z": 2.9937899112701416
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
 			}
 		}
 	},

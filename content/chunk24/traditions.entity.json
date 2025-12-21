@@ -80737,7 +80737,7 @@
 					"SetFalse": ["feed81443dea118e", "feed8e343765e77b"],
 					"SetTrue": ["feedcbbfdfc07338"],
 					"Disable": ["feedff8130fa2f90"],
-					"Poll": ["feed7d85129c2294", "cafe71c0d0a3fb8c"]
+					"Poll": ["feed7d85129c2294"]
 				}
 			}
 		},
@@ -80905,7 +80905,7 @@
 			"events": {
 				"Out03": { "In": ["feedc7a4f71db3d4"] },
 				"Out01": { "Poll": ["feed4d81d39cbf20"] },
-				"Out02": { "KillByAccident": ["feedae496a9d25b8"], "Poll": ["cafe71c0d0a3fb8c"] }
+				"Out02": { "KillByAccident": ["feedae496a9d25b8"] }
 			}
 		},
 		"feed21b77b957a99": {
@@ -621346,13 +621346,17 @@
 		"cafebf0847100cf0": {
 			"parent": "feede581710ae871",
 			"name": "Fritz Sauna Trigger",
-			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerkeyword.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerkeyword.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_rKeywords": { "type": "SEntityTemplateReference", "value": "cafec3f2c9ebd8df" },
-				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["feedd747ab7f68e9"] }
+				"m_TriggerOnHitman": { "type": "bool", "value": false },
+				"m_TriggerOnActorPacified": { "type": "bool", "value": true },
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["feedd747ab7f68e9"], "postInit": true },
+				"m_rKeywords": { "type": "SEntityTemplateReference", "value": "cafec3f2c9ebd8df", "postInit": true },
+				"m_TriggerOnActorAlive": { "type": "bool", "value": true },
+				"m_TriggerOnActorDead": { "type": "bool", "value": false }
 			},
-			"events": { "OnTrue": { "SetTrue": ["cafe223b570c079f"] }, "OnFalse": { "SetFalse": ["cafe223b570c079f"] } }
+			"events": { "OnTrue": { "Trigger": ["cafe1f1f7ff01a84"] }, "OnFalse": { "Trigger": ["cafe2137f93d75d7"] } }
 		},
 		"cafec3f2c9ebd8df": {
 			"parent": "cafebf0847100cf0",
@@ -621360,26 +621364,19 @@
 			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_traditions_fritz.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_traditions_fritz.entitytemplate].pc_entityblueprint"
 		},
-		"cafe223b570c079f": {
-			"parent": "cafebf0847100cf0",
-			"name": "VB_FritzIsIn",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
-		},
 		"cafe1f1f7ff01a84": {
 			"parent": "cafebf0847100cf0",
-			"name": "Fritz_Sauna_Killed",
+			"name": "Fritz_In_Sauna",
 			"factory": "[modules:/zcontractsevententity.class].pc_entitytype",
 			"blueprint": "[modules:/zcontractsevententity.class].pc_entityblueprint",
-			"properties": { "m_sName": { "type": "ZString", "value": "FRITZSAUNAKILLED" } }
+			"properties": { "m_sName": { "type": "ZString", "value": "FRITZINSAUNA" } }
 		},
-		"cafe71c0d0a3fb8c": {
+		"cafe2137f93d75d7": {
 			"parent": "cafebf0847100cf0",
-			"name": "Poll Fritz Sauna Challenge",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
-			"properties": { "m_rValueEntity": { "type": "SEntityTemplateReference", "value": "cafe223b570c079f" } },
-			"events": { "PollTrue": { "Send": ["cafe1f1f7ff01a84"] } }
+			"name": "Fritz_Out_Of_Sauna",
+			"factory": "[modules:/zcontractsevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zcontractsevententity.class].pc_entityblueprint",
+			"properties": { "m_sName": { "type": "ZString", "value": "FRITZOUTOFSAUNA" } }
 		}
 	},
 	"propertyOverrides": [

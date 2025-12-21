@@ -36,7 +36,61 @@ const budapestChallenges = [
 					Scope: "session",
 					States: {
 						Start: {
-							FRITZSAUNAKILLED: {
+							FRITZINSAUNA: {
+								Transition: "ConfirmKill"
+							}
+						},
+						ConfirmKill: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.RepositoryId", "4678f98b-8bb9-483c-882d-338349a94123"]
+										},
+										{
+											$eq: ["$Value.Accident", true]
+										}
+									]
+								},
+								Transition: "Success"
+							},
+							FRITZOUTOFSAUNA: {
+								Transition: "Start"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "assassination"]
+			},
+			{
+				Id: "e24fc008-6783-4eca-a3a0-92fd34468552",
+				Name: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRITZ_POOL_NAME",
+				ImageName: "images/challenges/traditions/fritz_pool.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRITZ_POOL_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: ["$Value.Event_metricvalue", "Fritz_Drowned_In_Pool"]
+								},
 								Transition: "Success"
 							}
 						}

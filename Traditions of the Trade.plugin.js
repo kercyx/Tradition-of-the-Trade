@@ -12,6 +12,39 @@ const budapestChallenges = [
 		OrderIndex: 0,
 		Challenges: [
 			{
+				Id: "dc75d6ba-2f3c-4a90-b552-d7c1ff055448",
+				Name: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRITZ_SAUNA_NAME",
+				ImageName: "images/challenges/traditions/fritz_sauna.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRITZ_SAUNA_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							FRITZSAUNAKILLED: {
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "assassination"]
+			},
+			{
 				Id: "e827c221-37b0-4e27-865b-d2e771a3a27c",
 				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_FIBER_NAME",
 				ImageName: "images/challenges/profile_challenges/generic_location_47_fiberwire.jpg",

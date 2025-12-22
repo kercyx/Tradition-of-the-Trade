@@ -10591,8 +10591,14 @@
 			"events": {
 				"LeftOnStart": { "TransmitTrue": ["cafe730068b97e57"] },
 				"RightOnStart": { "TransmitTrue": ["cafe730068b97e57"] },
-				"LeftStopped": { "TransmitFalse": ["cafe730068b97e57"] },
-				"RightStopped": { "TransmitFalse": ["cafe730068b97e57"] },
+				"LeftStopped": {
+					"TransmitFalse": ["cafe730068b97e57"],
+					"Send": ["cafe25e93f62af70"]
+				},
+				"RightStopped": {
+					"TransmitFalse": ["cafe730068b97e57"],
+					"Send": ["cafe25e93f62af70"]
+				},
 				"Event_Track_Last_Shot_Fired": {
 					"TransmitFalse": ["cafe730068b97e57"]
 				}
@@ -21487,6 +21493,109 @@
 				"EventName_MetricValue": {
 					"type": "ZString",
 					"value": "Fritz_Drowned_In_Pool"
+				}
+			}
+		},
+		"cafe25e93f62af70": {
+			"parent": "cafea27fe343ab59",
+			"name": "Level_Setup_Events_Frantz_Smothered",
+			"factory": "[assembly:/templates/online/contractstemplates.template?/level_setup_events_template.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/online/contractstemplates.template?/level_setup_events_template.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Location_MetricValue": {
+					"type": "ZString",
+					"value": "Budapest"
+				},
+				"Contract_MetricValue": {
+					"type": "ZString",
+					"value": "Traditions"
+				},
+				"EventName_MetricValue": {
+					"type": "ZString",
+					"value": "Frantz_Smothered"
+				}
+			}
+		},
+		"cafe6bcdfc4dc1b3": {
+			"parent": "cafe30da56932405",
+			"name": "Frantz Shower Trigger",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_TriggerOnHitman": { "type": "bool", "value": false },
+				"m_TriggerOnActorPacified": {
+					"type": "bool",
+					"value": true
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe4403512064dd"],
+					"postInit": true
+				},
+				"m_rKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4fc29daebd93",
+					"postInit": true
+				},
+				"m_TriggerOnActorAlive": { "type": "bool", "value": true },
+				"m_TriggerOnActorDead": { "type": "bool", "value": false }
+			},
+			"events": {
+				"OnTrue": { "Trigger": ["cafeebec2877bc7a"] },
+				"OnFalse": { "Trigger": ["cafe073eee09b8f8"] }
+			}
+		},
+		"cafe4fc29daebd93": {
+			"parent": "cafe6bcdfc4dc1b3",
+			"name": "Prof_Frantz",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_traditions_frantz.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_traditions_frantz.entitytemplate].pc_entityblueprint"
+		},
+		"cafeebec2877bc7a": {
+			"parent": "cafe6bcdfc4dc1b3",
+			"name": "Frantz_In_Shower",
+			"factory": "[modules:/zcontractsevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zcontractsevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_sName": { "type": "ZString", "value": "FRANTZINSHOWER" }
+			}
+		},
+		"cafe073eee09b8f8": {
+			"parent": "cafe6bcdfc4dc1b3",
+			"name": "Frantz_Out_Of_Shower",
+			"factory": "[modules:/zcontractsevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zcontractsevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_sName": {
+					"type": "ZString",
+					"value": "FRANTZOUTOFSHOWER"
+				}
+			}
+		},
+		"cafe4403512064dd": {
+			"parent": "cafe30da56932405",
+			"name": "Shower Volumebox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -0.0 },
+						"position": {
+							"x": 77.983604,
+							"y": -69.05961,
+							"z": 61.688187
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 4.5, "y": 2.0, "z": 3.2 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
 				}
 			}
 		}

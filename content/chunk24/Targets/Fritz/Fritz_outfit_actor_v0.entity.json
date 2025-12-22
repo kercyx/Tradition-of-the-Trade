@@ -102,6 +102,10 @@
 						"flag": "5F"
 					}
 				},
+				"ConstantVector1D_04_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["c9ea05c282272d29"],
@@ -171,6 +175,10 @@
 					"value": "eReplace"
 				},
 				"ConstantColorRGB_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_04_Value_op": {
 					"type": "IRenderMaterialEntity.EModifierOperation",
 					"value": "eReplace"
 				},
@@ -252,6 +260,62 @@
 				"Diffuse_Color_01_Value_1": {
 					"type": "SColorRGB",
 					"value": "#a1259b"
+				}
+			}
+		},
+		"cafe621614cf3827": {
+			"parent": "c9ea05c282272d29",
+			"name": "TokenID_FritzWet",
+			"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+			"properties": {
+				"m_sName": { "type": "ZString", "value": "FritzWet" }
+			}
+		},
+		"cafe88258809fd3b": {
+			"parent": "c9ea05c282272d29",
+			"name": "EventChannelReceiver_bool",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_bool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_bool.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_rChannelToken": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe621614cf3827",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Input": [
+						{
+							"ref": "cafecb91ab7ab5a1",
+							"value": { "type": "float32", "value": 0.0 }
+						}
+					]
+				},
+				"OnTrue": {
+					"Input": [
+						{
+							"ref": "cafecb91ab7ab5a1",
+							"value": { "type": "float32", "value": 1.0 }
+						}
+					]
+				}
+			}
+		},
+		"cafecb91ab7ab5a1": {
+			"parent": "c9ea05c282272d29",
+			"name": "SmoothOperator",
+			"factory": "[modules:/zsmoothoperator.class].pc_entitytype",
+			"blueprint": "[modules:/zsmoothoperator.class].pc_entityblueprint",
+			"properties": {
+				"m_bHasInitialValue": { "type": "bool", "value": true },
+				"m_fTransitionTime": { "type": "float32", "value": 5 }
+			},
+			"events": {
+				"Output": {
+					"ConstantVector1D_04_Value": ["cafe6adf69748861", "cafe79cc95cdae31"]
 				}
 			}
 		}

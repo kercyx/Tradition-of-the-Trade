@@ -12,6 +12,86 @@ const budapestChallenges = [
 		OrderIndex: 0,
 		Challenges: [
 			{
+				Id: "7ef1605c-5103-4323-aa28-c5652e88075c",
+				Name: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRANTZ_SHOWER_NAME",
+				ImageName: "images/challenges/traditions/frantz_shower.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRANTZ_SHOWER_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							FRANTZINSHOWER: {
+								Transition: "ConfirmKill"
+							}
+						},
+						ConfirmKill: {
+							Kill: {
+								Condition: {
+									$eq: ["$Value.RepositoryId", "7a43073b-f3cc-42d6-92b7-ad6e1a46ccea"]
+								},
+								Transition: "Success"
+							},
+							FRANTZOUTOFSHOWER: {
+								Transition: "Start"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "assassination"]
+			},
+			{
+				Id: "d6442eda-f3e6-4105-902f-8182ae162ce6",
+				Name: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRANTZ_SMOTHER_NAME",
+				ImageName: "images/challenges/traditions/frantz_smother.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRANTZ_SMOTHER_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: ["$Value.Event_metricvalue", "Frantz_Smothered"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "assassination"]
+			},
+			{
 				Id: "dc75d6ba-2f3c-4a90-b552-d7c1ff055448",
 				Name: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRITZ_SAUNA_NAME",
 				ImageName: "images/challenges/traditions/fritz_sauna.jpg",

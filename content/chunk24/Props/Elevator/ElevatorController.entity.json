@@ -15,12 +15,8 @@
 			"propertyAliases": {
 				"InitialFloor": [
 					{
-						"originalProperty": "m_nStartupIndex",
-						"originalEntity": "cafe933729666044"
-					},
-					{
 						"originalProperty": "m_nValue",
-						"originalEntity": "cafe3ab2dafebf00"
+						"originalEntity": "cafe0e237106f348"
 					}
 				],
 				"ElevatorEntity": [
@@ -341,6 +337,73 @@
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_bValue": { "type": "bool", "value": false }
+			}
+		},
+		"cafe7982bf429e0c": {
+			"parent": "cafe69fe5657ce66",
+			"name": "Initial foor",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe0e237106f348": {
+			"parent": "cafe7982bf429e0c",
+			"name": "Int_InitialFloor",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bSetValueAlwaysTriggerChangedEvent": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafeb65c29855a3b": {
+			"parent": "cafe7982bf429e0c",
+			"name": "GameEventListener",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eEvent": {
+					"type": "EGameEventType",
+					"value": "GET_GameplayStart"
+				}
+			},
+			"events": { "EventOccurred": { "Get": ["cafe2de7b12e14c9"] } }
+		},
+		"cafe2de7b12e14c9": {
+			"parent": "cafe7982bf429e0c",
+			"name": "ValueInt_Comparator_Poll",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueInt_Comparator_Poll.EEvaluationType",
+					"value": "NOT_EQUAL"
+				},
+				"m_rFirstValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3ab2dafebf00"
+				},
+				"m_rSecondValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe0e237106f348"
+				}
+			},
+			"events": { "GetTrue": { "Get": ["cafe3df71f7d6201"] } }
+		},
+		"cafe3df71f7d6201": {
+			"parent": "cafe7982bf429e0c",
+			"name": "ValueInt_Poll",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe0e237106f348"
+				}
+			},
+			"events": {
+				"GetValue": { "FloorNumber": ["cafe69fe5657ce66"] }
 			}
 		}
 	},

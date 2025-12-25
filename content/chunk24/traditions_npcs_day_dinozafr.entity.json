@@ -12375,6 +12375,202 @@
 				},
 				"m_bUsePlacementAttach": { "type": "bool", "value": false }
 			}
+		},
+		"cafe1df439b17254": {
+			"parent": "cafe287fa4c4cf76",
+			"name": "Skunk_Civilian_PublicCivilians_F_PRO108138",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0,
+							"z": 87.9869203598328
+						},
+						"position": {
+							"x": 25.547117,
+							"y": 59.783325,
+							"z": 44.48773
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "edd7fba3-eb8c-44a4-9fdd-958994c433e5"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "6fc200e6-740e-425c-858e-bb9413bf3969"
+				},
+				"m_nOutfitVariation": { "type": "int32", "value": 0 },
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Jaime Bernadette"
+				},
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALEES03"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["cafe512e39f61089"],
+				"Replicable": ["cafe512e39f61089"]
+			}
+		},
+		"cafe287fa4c4cf76": {
+			"parent": "cafe5226a3656b03",
+			"name": "Misc",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafeccd6a03528aa": {
+			"parent": "cafe287fa4c4cf76",
+			"name": "DR_FemaleTourist",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe4e319b5c8532"]
+				}
+			}
+		},
+		"cafe021e9afe82df": {
+			"parent": "cafeccd6a03528aa",
+			"name": "act_fr_stand_eaticecream",
+			"factory": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_stand_eaticecream.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_stand_eaticecream.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4e319b5c8532"
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0,
+							"z": -92.90281241116608
+						},
+						"position": {
+							"x": 32.3684,
+							"y": 60.422977,
+							"z": 44.48773
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 35 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe0bcf1992a78c"] } }
+		},
+		"cafe4e319b5c8532": {
+			"parent": "cafeccd6a03528aa",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1df439b17254",
+					"postInit": true
+				}
+			}
+		},
+		"cafee0afb1415aaa": {
+			"parent": "cafeccd6a03528aa",
+			"name": "DramaSituationProxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeccd6a03528aa"
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafe6dc590f53841"] } }
+		},
+		"cafe6dc590f53841": {
+			"parent": "cafeccd6a03528aa",
+			"name": "act_fr_stand_take_photos_camera",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_take_photos_camera.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_take_photos_camera.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4e319b5c8532"
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0,
+							"z": 87.9869203598328
+						},
+						"position": {
+							"x": 25.547117,
+							"y": 59.783325,
+							"z": 44.48773
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 20 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe021e9afe82df"] } }
+		},
+		"cafe0bcf1992a78c": {
+			"parent": "cafeccd6a03528aa",
+			"name": "act_fh_stand_phone_text",
+			"factory": "[assembly:/_pro/design/actor/acts/fh.template?/act_fh_stand_phone_text.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/fh.template?/act_fh_stand_phone_text.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4e319b5c8532"
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0,
+							"z": -103.0924779357738
+						},
+						"position": {
+							"x": 31.892609,
+							"y": 55.506878,
+							"z": 44.5023
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 30 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe6dc590f53841"] } }
 		}
 	},
 	"propertyOverrides": [

@@ -83824,7 +83824,7 @@
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
 		"feedb041dcf84264": {
-			"parent": "feed078244f6ff94",
+			"parent": "cafe8b9d91725d20",
 			"name": "fx_generic_water_plane_16x16_segments_02",
 			"factory": "006F2821738EEB3A",
 			"blueprint": "00BC6A7522CAF8EF",
@@ -83851,7 +83851,7 @@
 			}
 		},
 		"feed9d21606ee174": {
-			"parent": "feed078244f6ff94",
+			"parent": "cafe8b9d91725d20",
 			"name": "fx_generic_water_plane_16x16_segments_01",
 			"factory": "006F2821738EEB3A",
 			"blueprint": "00BC6A7522CAF8EF",
@@ -83878,7 +83878,7 @@
 			}
 		},
 		"feedf2dffe1a533f": {
-			"parent": "feed078244f6ff94",
+			"parent": "cafe8b9d91725d20",
 			"name": "fx_generic_water_plane_16x16_segments_06",
 			"factory": "006F2821738EEB3A",
 			"blueprint": "00BC6A7522CAF8EF",
@@ -83905,7 +83905,7 @@
 			}
 		},
 		"feed941e9d44fdd4": {
-			"parent": "feed078244f6ff94",
+			"parent": "cafe8b9d91725d20",
 			"name": "fx_generic_water_plane_16x16_segments_04",
 			"factory": "006F2821738EEB3A",
 			"blueprint": "00BC6A7522CAF8EF",
@@ -83932,7 +83932,7 @@
 			}
 		},
 		"feed95c4c2d747b0": {
-			"parent": "feed078244f6ff94",
+			"parent": "cafe8b9d91725d20",
 			"name": "fx_generic_water_plane_16x16_segments_03",
 			"factory": "006F2821738EEB3A",
 			"blueprint": "00BC6A7522CAF8EF",
@@ -83959,7 +83959,7 @@
 			}
 		},
 		"feedec644325b83a": {
-			"parent": "feed078244f6ff94",
+			"parent": "cafe8b9d91725d20",
 			"name": "fx_generic_water_plane_16x16_segments_05",
 			"factory": "006F2821738EEB3A",
 			"blueprint": "00BC6A7522CAF8EF",
@@ -84038,7 +84038,7 @@
 			}
 		},
 		"feed1a5cdd6ccf69": {
-			"parent": "feed078244f6ff94",
+			"parent": "cafebd2c60e9e362",
 			"name": "maldives_ocean_pool_patch_00",
 			"factory": "00005D76A911170E",
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].entitytype,[modules:/zpurewateraspect.class].entitytype).pc_entityblueprint",
@@ -621344,7 +621344,10 @@
 				"m_TriggerOnActorAlive": { "type": "bool", "value": true },
 				"m_TriggerOnActorDead": { "type": "bool", "value": false }
 			},
-			"events": { "OnTrue": { "Trigger": ["cafe3818a2e94b4b"] }, "OnFalse": { "Trigger": ["cafec4fa2c0c6f34"] } }
+			"events": {
+				"OnTrue": { "Trigger": ["cafe3818a2e94b4b"], "TransmitTrue": ["cafee33f5ee22a9b"] },
+				"OnFalse": { "Trigger": ["cafec4fa2c0c6f34"], "TransmitFalse": ["cafee33f5ee22a9b"] }
+			}
 		},
 		"cafe68a4f000f312": {
 			"parent": "cafe9feb7675297a",
@@ -621592,6 +621595,346 @@
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedab037ba76660" }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"cafe4f3081b97efa": {
+			"parent": "cafe624f4eaa1443",
+			"name": "TokenID_HitmanWet",
+			"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+			"properties": { "m_sName": { "type": "ZString", "value": "HitmanWet" } }
+		},
+		"cafe3403bb5fef68": {
+			"parent": "cafe624f4eaa1443",
+			"name": "ValueFloat_Set",
+			"factory": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValueEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe63ca9e1151ac"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe92822ea8c7bc": {
+			"parent": "cafe624f4eaa1443",
+			"name": "GameEventListener 2",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"properties": { "m_eEvent": { "type": "EGameEventType", "value": "GET_SavegameRestored" } },
+			"events": { "EventOccurred": { "Get": ["cafe63ca9e1151ac"], "Poll": ["cafee518da3836b2"] } }
+		},
+		"cafe63ca9e1151ac": {
+			"parent": "cafe624f4eaa1443",
+			"name": "ValueFloat_Get",
+			"factory": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_get.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_get.entitytemplate].pc_entityblueprint",
+			"events": { "Value": { "StartTime": ["cafebbf52028dea8"], "Input": ["cafe02530840a334"] } }
+		},
+		"cafe012f54d124f6": {
+			"parent": "cafe624f4eaa1443",
+			"name": "GoingDry",
+			"factory": "[modules:/zwaveformgeneratorentity.class].pc_entitytype",
+			"blueprint": "[modules:/zwaveformgeneratorentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eCurveType": { "type": "ZWaveformGeneratorEntity.ECurveType", "value": "CURVE_TYPE_REVERSE_SAWTOOTH" },
+				"m_nLoopCount": { "type": "uint32", "value": 1 },
+				"m_bInitiallyActive": { "type": "bool", "value": false },
+				"m_fScale": { "type": "float32", "value": 1.0 },
+				"m_fFrequency": { "type": "float32", "value": 0.029999999329447743 }
+			},
+			"events": {
+				"Value": {
+					"In": ["cafed16c8de359fb"],
+					"SetValue": ["cafe3403bb5fef68", "cafe97199c16d40e"],
+					"TransmitEvent": ["cafe4bf6528bd52a"]
+				}
+			}
+		},
+		"cafe1a9ba8226a55": {
+			"parent": "cafe624f4eaa1443",
+			"name": "ValueBool_Basic_01",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe2532f74d96c2": {
+			"parent": "cafe624f4eaa1443",
+			"name": "EventChannelTransmitter_bool",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_bool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_bool.entitytemplate].pc_entityblueprint",
+			"properties": { "m_rChannelToken": { "type": "SEntityTemplateReference", "value": "cafe4f3081b97efa" } }
+		},
+		"cafed16c8de359fb": {
+			"parent": "cafe624f4eaa1443",
+			"name": "ConvertToVoid_float32_",
+			"factory": "[modules:/zconverttovoidentity_float32.class].pc_entitytype",
+			"blueprint": "[modules:/zconverttovoidentity_float32.class].pc_entityblueprint",
+			"events": { "Out": { "Get": ["cafe63ca9e1151ac"] } }
+		},
+		"cafe02530840a334": {
+			"parent": "cafe624f4eaa1443",
+			"name": "CurveEvaluator",
+			"factory": "[modules:/zcurveevaluator.class].pc_entitytype",
+			"blueprint": "[modules:/zcurveevaluator.class].pc_entityblueprint",
+			"properties": {
+				"m_Curve": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0.0, 1.0, 0.0, 0.0, 0.0, 0.0, -1.0, 1.0],
+							[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+						]
+					}
+				}
+			},
+			"events": { "Output": { "StartTime": ["cafe012f54d124f6"] } }
+		},
+		"cafec9f2e248293b": {
+			"parent": "cafe624f4eaa1443",
+			"name": "AIEventEmitter",
+			"factory": "[modules:/zaieventemitterentity.class].pc_entitytype",
+			"blueprint": "[modules:/zaieventemitterentity.class].pc_entityblueprint",
+			"events": { "ChangedDisguise": { "Poll": ["cafe2b145c87fe31", "cafee518da3836b2"] } }
+		},
+		"cafe3abadcbbb578": {
+			"parent": "cafe624f4eaa1443",
+			"name": "VolumeTriggerCharacter 2",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["feedd747ab7f68e9", "cafe7a917bf518d6"] },
+				"m_bEnabled": { "type": "bool", "value": true }
+			},
+			"events": {
+				"OnTrue": {
+					"Start": ["cafebbf52028dea8"],
+					"Stop": ["cafe012f54d124f6"],
+					"SetTrue": ["cafe29867ccd2c0a"],
+					"TransmitFalse": ["cafe2532f74d96c2"]
+				},
+				"OnFalse": {
+					"Start": ["cafe012f54d124f6"],
+					"Stop": ["cafebbf52028dea8"],
+					"SetFalse": ["cafe29867ccd2c0a"],
+					"TransmitTrue": ["cafe2532f74d96c2"]
+				}
+			}
+		},
+		"cafeb3332899ed6d": {
+			"parent": "cafe624f4eaa1443",
+			"name": "GameEventListener",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"events": { "EventOccurred": { "Get": ["cafe63ca9e1151ac"], "Poll": ["cafee518da3836b2"] } }
+		},
+		"cafe4bf6528bd52a": {
+			"parent": "cafe624f4eaa1443",
+			"name": "EventChannelTransmitter_float32",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_float32.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_float32.entitytemplate].pc_entityblueprint",
+			"properties": { "m_rChannelToken": { "type": "SEntityTemplateReference", "value": "cafe4f3081b97efa" } }
+		},
+		"cafeb4b9217f1939": {
+			"parent": "cafe624f4eaa1443",
+			"name": "TimerConditional",
+			"factory": "[assembly:/_pro/design/logic.template?/timerconditional.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timerconditional.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bRepeatWhileTrue": { "type": "bool", "value": true },
+				"m_pCondition": { "type": "SEntityTemplateReference", "value": "cafef08288781bd2", "postInit": true }
+			},
+			"events": { "TimeOut": { "Poll": ["cafee518da3836b2"] } }
+		},
+		"cafe97199c16d40e": {
+			"parent": "cafe624f4eaa1443",
+			"name": "ValueFloat_Basic",
+			"factory": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_basic.entitytemplate].pc_entityblueprint",
+			"events": { "OnValue": { "TransmitEvent": ["cafe4bf6528bd52a"] } }
+		},
+		"cafebbf52028dea8": {
+			"parent": "cafe624f4eaa1443",
+			"name": "GettingWet",
+			"factory": "[modules:/zwaveformgeneratorentity.class].pc_entitytype",
+			"blueprint": "[modules:/zwaveformgeneratorentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eCurveType": { "type": "ZWaveformGeneratorEntity.ECurveType", "value": "CURVE_TYPE_SAWTOOTH" },
+				"m_nLoopCount": { "type": "uint32", "value": 1 },
+				"m_bInitiallyActive": { "type": "bool", "value": false },
+				"m_fScale": { "type": "float32", "value": 1.0 },
+				"m_fFrequency": { "type": "float32", "value": 0.15000000596046448 }
+			},
+			"events": {
+				"Value": { "In": ["cafed16c8de359fb"], "SetValue": ["cafe3403bb5fef68", "cafe97199c16d40e"] },
+				"OnStopped": { "SetTrue": ["cafe1a9ba8226a55"] },
+				"OnStarted": { "SetFalse": ["cafe1a9ba8226a55"] }
+			}
+		},
+		"cafef08288781bd2": {
+			"parent": "cafe624f4eaa1443",
+			"name": "ValueBool_Operation_03",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bFireOnLevelStart": { "type": "bool", "value": true },
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe29867ccd2c0a", "cafe1a9ba8226a55"],
+					"postInit": true
+				}
+			}
+		},
+		"cafea9c31afe21d6": {
+			"parent": "cafe624f4eaa1443",
+			"name": "ValueBool_Operation_01",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe3abadcbbb578"] },
+				"m_bFireOnLevelStart": { "type": "bool", "value": true }
+			},
+			"events": {
+				"OnTrue": {
+					"Start": ["cafebbf52028dea8"],
+					"Stop": ["cafe012f54d124f6"],
+					"SetTrue": ["cafe29867ccd2c0a"],
+					"TransmitFalse": ["cafe2532f74d96c2"]
+				},
+				"OnFalse": {
+					"Stop": ["cafebbf52028dea8"],
+					"Start": ["cafe012f54d124f6"],
+					"SetFalse": ["cafe29867ccd2c0a"],
+					"TransmitTrue": ["cafe2532f74d96c2"]
+				}
+			}
+		},
+		"cafe2b145c87fe31": {
+			"parent": "cafe624f4eaa1443",
+			"name": "ValueBool_Poll_03",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": { "m_rValueEntity": { "type": "SEntityTemplateReference", "value": "cafea9c31afe21d6" } },
+			"events": {
+				"PollFalse": { "TransmitFalse": ["cafe2532f74d96c2"] },
+				"PollTrue": { "TransmitTrue": ["cafe2532f74d96c2"] }
+			}
+		},
+		"cafe29867ccd2c0a": {
+			"parent": "cafe624f4eaa1443",
+			"name": "IsInRain",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe624f4eaa1443": {
+			"parent": "feed7d312c1a1cf9",
+			"name": "47 pool area wet logic",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafee518da3836b2": {
+			"parent": "cafe624f4eaa1443",
+			"name": "ValueFloat_Poll",
+			"factory": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_poll.entitytemplate].pc_entityblueprint",
+			"properties": { "m_rValueEntity": { "type": "SEntityTemplateReference", "value": "cafe97199c16d40e" } },
+			"events": { "PollValue": { "TransmitEvent": ["cafe4bf6528bd52a"] } }
+		},
+		"cafe766e5cb61681": {
+			"parent": "feed7d312c1a1cf9",
+			"name": "Fritz wet logic",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe9e5d3ac8a271": {
+			"parent": "cafe766e5cb61681",
+			"name": "TokenID_FritzWet",
+			"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+			"properties": { "m_sName": { "type": "ZString", "value": "FritzWet" } }
+		},
+		"cafee33f5ee22a9b": {
+			"parent": "cafe766e5cb61681",
+			"name": "FritzWet_EventChannelTransmitter_bool",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_bool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_bool.entitytemplate].pc_entityblueprint",
+			"properties": { "m_rChannelToken": { "type": "SEntityTemplateReference", "value": "cafe9e5d3ac8a271" } }
+		},
+		"cafe7a917bf518d6": {
+			"parent": "cafebd2c60e9e362",
+			"name": "Pool_Volumebox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": 0, "y": 0, "z": 0 }, "position": { "x": 1.067, "y": 0.289, "z": -3.28 } }
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 10, "y": 16, "z": 2 } },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedfd0e641e6216" }
+			}
+		},
+		"cafeb91d5c354a92": {
+			"parent": "cafebd2c60e9e362",
+			"name": "Fritz pool trigger",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_TriggerOnHitman": { "type": "bool", "value": false },
+				"m_TriggerOnActorPacified": { "type": "bool", "value": true },
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe7a917bf518d6"], "postInit": true },
+				"m_rKeywords": { "type": "SEntityTemplateReference", "value": "cafe68a4f000f312", "postInit": true },
+				"m_TriggerOnActorAlive": { "type": "bool", "value": true },
+				"m_TriggerOnActorDead": { "type": "bool", "value": true }
+			},
+			"events": {
+				"OnTrue": { "TransmitTrue": ["cafee33f5ee22a9b"] },
+				"OnFalse": { "TransmitFalse": ["cafee33f5ee22a9b"] }
+			}
+		},
+		"cafe756fe3c693b7": {
+			"parent": "cafebd2c60e9e362",
+			"name": "FX_Water_DumpBody",
+			"factory": "[assembly:/_pro/effects/templates/water/fx_water_dumpbody_splash.template?/fx_water_dumpbody.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/templates/water/fx_water_dumpbody_splash.template?/fx_water_dumpbody.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": -0.0, "y": 0.0, "z": -0.0 }, "position": { "x": 0, "y": 0, "z": 0 } }
+				},
+				"UseFoam": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feedfd0e641e6216", "postInit": true }
+			}
+		},
+		"cafe4cf290e7944b": {
+			"parent": "cafebd2c60e9e362",
+			"name": "DumpBody_WaterSplash",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/dumpbody_watersplash.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/dumpbody_watersplash.entitytemplate].pc_entityblueprint",
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"cafee0661703f1c3": {
+			"parent": "cafebd2c60e9e362",
+			"name": "WatersplashGenerator",
+			"factory": "[modules:/zwatersplashgenerator.class].pc_entitytype",
+			"blueprint": "[modules:/zwatersplashgenerator.class].pc_entityblueprint",
+			"properties": {
+				"m_aWaterVolumes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe7a917bf518d6"] },
+				"m_WaterSplashEffect": { "type": "SEntityTemplateReference", "value": "cafe756fe3c693b7", "postInit": true },
+				"m_bDrownEvent": { "type": "bool", "value": true }
+			},
+			"events": { "SplashAtPos": { "SetPlaybackPosition": ["cafe4cf290e7944b"] } }
+		},
+		"cafebd2c60e9e362": {
+			"parent": "feed078244f6ff94",
+			"name": "Water",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe8b9d91725d20": {
+			"parent": "cafebd2c60e9e362",
+			"name": "Caustics",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		}
 	},
 	"propertyOverrides": [

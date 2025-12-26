@@ -21598,6 +21598,112 @@
 					"value": "fffffffffffffffe"
 				}
 			}
+		},
+		"cafe8f86e1bd9a94": {
+			"parent": "cafe832b10011dd5",
+			"name": "Doink logic",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe4d365791b482": {
+			"parent": "cafe8f86e1bd9a94",
+			"name": "Timer",
+			"factory": "[modules:/ztimerentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztimerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_nInterval": { "type": "int32", "value": 3000 }
+			},
+			"events": {
+				"TimeOut": {
+					"Stop": ["cafe4d365791b482"],
+					"SetFalse": ["cafe06a309f471b6"]
+				}
+			}
+		},
+		"cafe7bddb72d5bd6": {
+			"parent": "cafe8f86e1bd9a94",
+			"name": "VBO_Doinked",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe06a309f471b6",
+						{
+							"ref": "cafea4b228c223f2",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					]
+				}
+			},
+			"events": { "OnTrue": { "Trigger": ["cafe40e25fd62a5e"] } }
+		},
+		"cafee143075edf8b": {
+			"parent": "cafe8f86e1bd9a94",
+			"name": "Fritz is Pacified",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_bSubscribeToKeywordChanges": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bUseItems": { "type": "bool", "value": true },
+				"m_bUseInventory": { "type": "bool", "value": true },
+				"m_eEvaluation": {
+					"type": "ZActorKeywordCondition.EEvaluationType",
+					"value": "ANY"
+				},
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6eed5dc9272c",
+					"postInit": true
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe832b10011dd5",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Start": ["cafe4d365791b482"],
+					"SetTrue": ["cafe06a309f471b6"]
+				},
+				"OnFalse": { "Reset": ["cafe4d365791b482"] }
+			}
+		},
+		"cafe6eed5dc9272c": {
+			"parent": "cafe8f86e1bd9a94",
+			"name": "Keyword_ACTOR_PACIFIED",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsactor.template?/keyword_actor_pacified.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsactor.template?/keyword_actor_pacified.entitytemplate].pc_entityblueprint"
+		},
+		"cafe06a309f471b6": {
+			"parent": "cafe8f86e1bd9a94",
+			"name": "VB_Doinking",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe40e25fd62a5e": {
+			"parent": "cafe8f86e1bd9a94",
+			"name": "Fritz_Doinked",
+			"factory": "[modules:/zcontractsevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zcontractsevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_sName": { "type": "ZString", "value": "FRITZDOINKED" }
+			}
+		},
+		"cafe37d88cb15a4c": {
+			"parent": "cafe8f86e1bd9a94",
+			"name": "Doink_Timeout",
+			"factory": "[modules:/zcontractsevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zcontractsevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_sName": { "type": "ZString", "value": "DOINKTIMEOUT" }
+			}
 		}
 	},
 	"propertyOverrides": [

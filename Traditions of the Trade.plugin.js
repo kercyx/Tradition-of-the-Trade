@@ -551,6 +551,60 @@ const budapestChallenges = [
 				InclusionData: {
 					ContractIds: ["8ca492f0-f5c0-4d8f-8f3d-414604464428", "124b6964-b3bb-4457-b085-08f9a7dc7fb7"]
 				}
+			},
+			{
+				Id: "f2bdddbc-e59e-4afa-82c5-f43edfb50ebe",
+				Name: "UI_CHALLENGES_TRADITIONS_DOINKED_NAME",
+				ImageName: "images/challenges/traditions/doinked.jpg",
+				Description: "UI_UNLOCKABLE_REDACTED_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "contract",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							FRITZDOINKED: {
+								Transition: "ConfirmKill"
+							}
+						},
+						ConfirmKill: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.RepositoryId", "4678f98b-8bb9-483c-882d-338349a94123"]
+										},
+										{
+											$eq: ["$Value.KillMethodStrict", "accident_drown"]
+										}
+									]
+								},
+								Transition: "Success"
+							},
+							DOINKTIMEOUT: {
+								Transition: "Start"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "feats"],
+				InclusionData: {
+					ContractIds: ["8ca492f0-f5c0-4d8f-8f3d-414604464428", "124b6964-b3bb-4457-b085-08f9a7dc7fb7"]
+				}
 			}
 		]
 	},
@@ -1632,7 +1686,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 		)
 
 	controller.configManager.configs["Entrances"][
-		"assembly:/_pro/scenes/missions/bangkok/scene_traditions_contracts.entity"
+		"assembly:/_pro/scenes/missions/budapest/scene_traditions_contracts.entity"
 	] = [
 		"f1a49231-137a-4f18-8b77-989e041f7142",
 		"840e1843-6aad-4890-81c0-a1f1d0cfa3d2",
@@ -1640,7 +1694,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 	]
 
 	controller.configManager.configs["AgencyPickups"][
-		"assembly:/_pro/scenes/missions/bangkok/scene_traditions_contracts.entity"
+		"assembly:/_pro/scenes/missions/budapest/scene_traditions_contracts.entity"
 	] = [
 		"42ba447d-8616-4b9d-baaa-1ac48c15cee1",
 		"404df0c2-fa0a-4bed-99f2-28fd094bd379",

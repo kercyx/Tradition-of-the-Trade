@@ -14660,16 +14660,15 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0, "z": 174.89868 },
-						"position": {
-							"x": 67.03284,
-							"y": -104.20925,
-							"z": 49.71713
+						"rotation": {
+							"x": -0.0,
+							"y": 0,
+							"z": -177.50001916894826
 						},
-						"scale": {
-							"x": 0.99999976,
-							"y": 0.99999976,
-							"z": 1
+						"position": {
+							"x": 65.099976,
+							"y": -105.28092,
+							"z": 49.71713
 						}
 					}
 				},
@@ -14773,9 +14772,9 @@
 		},
 		"cafe306e1d060f42": {
 			"parent": "cafea6e1d0cf8bcf",
-			"name": "act_mr_stand_drink_coffee_75cm",
-			"factory": "[assembly:/_pro/design/actor/acts/mr_iteminteraction.template?/act_mr_stand_drink_coffee_75cm.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/acts/mr_iteminteraction.template?/act_mr_stand_drink_coffee_75cm.entitytemplate].pc_entityblueprint",
+			"name": "act_mr_stand_drink_coffee_100cm",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_iteminteraction.template?/act_mr_stand_drink_coffee_100cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_iteminteraction.template?/act_mr_stand_drink_coffee_100cm.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
@@ -14808,8 +14807,8 @@
 				}
 			},
 			"events": {
-				"OnActTimeout": { "Poll": ["cafeee8a9599aa92"] },
-				"OnNoItem": { "Poll": ["cafeee8a9599aa92"] }
+				"OnActTimeout": { "In": ["cafecfa5223c0580"] },
+				"OnNoItem": { "In": ["cafecfa5223c0580"] }
 			}
 		},
 		"cafe190e3069e932": {
@@ -14825,11 +14824,11 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0, "z": -0.9417023 },
+						"rotation": { "x": -0.0, "y": 0, "z": -165.7297 },
 						"position": {
-							"x": 1.1034241,
-							"y": -0.10764313,
-							"z": 0.9817467
+							"x": 66.719406,
+							"y": -103.951706,
+							"z": 49.717133
 						},
 						"scale": { "x": 1, "y": 1, "z": 1 }
 					}
@@ -15096,9 +15095,7 @@
 					"postInit": true
 				}
 			},
-			"events": {
-				"OnActTimeout": { "Scared": ["cafe994bbc082478"] }
-			}
+			"events": { "OnActTimeout": { "Start": ["cafe994bbc082478"] } }
 		},
 		"cafeee8a9599aa92": {
 			"parent": "cafe9872b4cc80d1",
@@ -15118,9 +15115,9 @@
 		},
 		"cafe994bbc082478": {
 			"parent": "cafea6e1d0cf8bcf",
-			"name": "act_bellini_mr_sit_headinhands",
-			"factory": "[assembly:/_pro/design/actor/acts/levels/hokkaido.template?/act_bellini_mr_sit_headinhands.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/acts/levels/hokkaido.template?/act_bellini_mr_sit_headinhands.entitytemplate].pc_entityblueprint",
+			"name": "act_mr_sit_headinhands",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_sit_headinhands.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_sit_headinhands.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
@@ -15326,6 +15323,13 @@
 			"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
 			"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
 			"events": { "Out01": { "Poll": ["cafe8c41048a0442"] } }
+		},
+		"cafecfa5223c0580": {
+			"parent": "cafe306e1d060f42",
+			"name": "SignalForKentity_Void",
+			"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+			"events": { "Out01": { "Poll": ["cafeee8a9599aa92"] } }
 		}
 	},
 	"propertyOverrides": [

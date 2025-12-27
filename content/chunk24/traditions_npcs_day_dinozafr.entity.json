@@ -12800,9 +12800,9 @@
 		},
 		"cafe1b2272af7f98": {
 			"parent": "cafe22184bd92370",
-			"name": "act_mr_stand_phone_take_photos",
-			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_phone_take_photos.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_phone_take_photos.entitytemplate].pc_entityblueprint",
+			"name": "act_fr_stand_phone_selfie",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_phone_selfie.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_phone_selfie.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
@@ -14689,7 +14689,10 @@
 					"value": "052f606b-c085-452b-b48b-0efe7468bed1"
 				},
 				"m_nOutfitVariation": { "type": "int32", "value": 2 },
-				"m_sActorName": { "type": "ZString", "value": "Jonh Doe" },
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Pisti Zsiga"
+				},
 				"m_nOutfitCharset": { "type": "int32", "value": 0 },
 				"m_eRequiredVoiceVariation": {
 					"type": "EActorVoiceVariation",
@@ -14907,8 +14910,13 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 0, "y": 0, "z": 0 }
+						"rotation": { "x": -0.0, "y": 0, "z": -105.14049 },
+						"position": {
+							"x": 63.2597,
+							"y": -96.642845,
+							"z": 49.687817
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
 					}
 				},
 				"RepositoryId": {
@@ -14922,7 +14930,7 @@
 				"m_nOutfitVariation": { "type": "int32", "value": 5 },
 				"m_sActorName": {
 					"type": "ZString",
-					"value": "Richard Wilson"
+					"value": "Ernő Zente"
 				},
 				"m_nOutfitCharset": { "type": "int32", "value": 0 },
 				"m_eRequiredVoiceVariation": {
@@ -14954,9 +14962,9 @@
 		},
 		"cafe22b5c7daa16e": {
 			"parent": "cafeabd2b1433376",
-			"name": "Act_MR_Stand_Basic",
-			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_basic.entitytemplate].pc_entityblueprint",
+			"name": "act_mr_sit_read_magazine_045cm",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/002_mr_sit.template?/act_mr_sit_read_magazine_045cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/002_mr_sit.template?/act_mr_sit_read_magazine_045cm.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
@@ -14965,18 +14973,23 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 0, "y": 0, "z": 0 }
+						"rotation": { "x": -0.0, "y": 0, "z": -105.14049 },
+						"position": {
+							"x": 63.2597,
+							"y": -96.642845,
+							"z": 49.687817
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": -1 },
+				"m_fActTimeout": { "type": "float32", "value": 35 },
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe512e39f61089",
 					"postInit": true
 				}
 			},
-			"events": { "OnActTimeout": { "Start": [] } }
+			"events": { "OnActTimeout": { "Start": ["cafed4333c2c858d"] } }
 		},
 		"cafe24f02e0d6a92": {
 			"parent": "cafeabd2b1433376",
@@ -14986,7 +14999,7 @@
 			"properties": {
 				"m_rActorProvider": {
 					"type": "SEntityTemplateReference",
-					"value": null,
+					"value": "cafeac2b3991536b",
 					"postInit": true
 				}
 			}
@@ -15557,6 +15570,170 @@
 				}
 			},
 			"events": { "OnActDone": { "Start": ["cafe5c4b20d6781f"] } }
+		},
+		"cafed4333c2c858d": {
+			"parent": "cafeabd2b1433376",
+			"name": "act_mr_stand_armsinside",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsinside.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsinside.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe24f02e0d6a92"
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 91.08349 },
+						"position": {
+							"x": 62.985733,
+							"y": -98.799355,
+							"z": 49.687817
+						},
+						"scale": { "x": 0.9999999, "y": 0.9999999, "z": 1 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 17 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe4d19d6f16c7b"] } }
+		},
+		"cafe4d19d6f16c7b": {
+			"parent": "cafeabd2b1433376",
+			"name": "act_mr_stand_eaticecream",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_eaticecream.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_eaticecream.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe24f02e0d6a92"
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -34.556477 },
+						"position": {
+							"x": 71.43098,
+							"y": -104.40831,
+							"z": 49.768135
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 20 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe49cb484257d8"] } }
+		},
+		"cafe49fea63b364c": {
+			"parent": "cafeabd2b1433376",
+			"name": "act_mr_stand_think",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_think.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_think.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe24f02e0d6a92"
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 2.5527465 },
+						"position": {
+							"x": 66.64885,
+							"y": -113.20986,
+							"z": 49.717133
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 15 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe22b5c7daa16e"] } }
+		},
+		"cafe49cb484257d8": {
+			"parent": "cafeabd2b1433376",
+			"name": "act_mr_stand_drink_coffee_75cm",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_iteminteraction.template?/act_mr_stand_drink_coffee_75cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_iteminteraction.template?/act_mr_stand_drink_coffee_75cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe24f02e0d6a92"
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 13.621516 },
+						"position": {
+							"x": 65.17468,
+							"y": -112.43519,
+							"z": 49.717133
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 12 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				},
+				"m_rRepositoryKeyToFind": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea464d6d6e33e"
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe49fea63b364c"] } }
+		},
+		"cafe653e49f9357a": {
+			"parent": "cafe49cb484257d8",
+			"name": "ItemSpawner_Cup",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_ePhysicsMode": {
+					"type": "ZItemSpawner.EPhysicsMode",
+					"value": "EPM_KINEMATIC"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafe49cb484257d8",
+						"externalScene": null,
+						"exposedEntity": "Spatial_GlassPosition"
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea464d6d6e33e"
+				},
+				"m_bUsePlacementAttach": { "type": "bool", "value": false }
+			}
 		}
 	},
 	"propertyOverrides": [

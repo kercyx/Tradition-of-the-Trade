@@ -25804,7 +25804,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 180 },
+						"rotation": { "x": 0, "y": 0, "z": 0 },
 						"position": { "x": -2.143798828125, "y": -5.346072673797607, "z": -1.131683349609375 }
 					}
 				},
@@ -25829,7 +25829,7 @@
 				"m_bAutoClose": { "type": "bool", "value": true },
 				"m_bValueUnlockIfOpened": { "type": "bool", "value": true },
 				"m_bValueOpenFromInside": { "type": "bool", "value": true },
-				"m_OpenDir": { "type": "IHM5Door.EOpenDir", "value": "OD_OUT" },
+				"m_OpenDir": { "type": "IHM5Door.EOpenDir", "value": "OD_IN" },
 				"m_bPathfindingObstacleEnabled": { "type": "bool", "value": false }
 			},
 			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
@@ -277321,7 +277321,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00005209774826653302, "y": -0.021306149661540985, "z": 0.05853845924139023 }
 					}
 				},
@@ -277337,7 +277337,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.000034090619010385126, "y": -0.013911079615354538, "z": 0.03822071850299835 }
 					}
 				},
@@ -277353,7 +277353,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00001691587021923624, "y": -0.00685783801600337, "z": 0.018842149525880817 }
 					}
 				},
@@ -277369,7 +277369,7 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -3.143923088197416e-7, "y": 1.980211953186512e-9, "z": -9.273304743142066e-10 },
+						"rotation": { "x": -3.143923088197416e-7, "y": 1.9802119531865122e-9, "z": -9.273304743142066e-10 },
 						"position": { "x": -0.00007012394053163007, "y": -0.0287090502679348, "z": 0.07887770980596542 }
 					}
 				},
@@ -621941,6 +621941,77 @@
 			"name": "Fritz in pool",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe9d6ee8353532": {
+			"parent": "cafebd2c60e9e362",
+			"name": "47 should not be allowed to crouch or run",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": { "type": "TArray<SEntityTemplateReference>", "value": ["cafef5910066d0fc"], "postInit": true }
+			},
+			"events": { "OnTrue": { "Activate": ["cafe1c8c3501ff07"] }, "OnFalse": { "Deactivate": ["cafe1c8c3501ff07"] } }
+		},
+		"cafe1c8c3501ff07": {
+			"parent": "cafe9d6ee8353532",
+			"name": "Pool cripplebox",
+			"factory": "[modules:/zhm5cripplebox.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5cripplebox.class].pc_entityblueprint",
+			"properties": {
+				"m_bRun": { "type": "bool", "value": false },
+				"m_bSneak": { "type": "bool", "value": false },
+				"m_bFastWalk": { "type": "bool", "value": false },
+				"m_bCover": { "type": "bool", "value": false }
+			}
+		},
+		"cafef5910066d0fc": {
+			"parent": "cafe9d6ee8353532",
+			"name": "Pool",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": { "m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe2c596a823932"] } }
+		},
+		"cafe2c596a823932": {
+			"parent": "cafef5910066d0fc",
+			"name": "Pool Cripple volume",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.9999965849052 },
+						"position": { "x": 138.2943572998047, "y": -40.13872146606445, "z": 48.61016845703125 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 11.100000381469728, "y": 17.600000381469727, "z": 1.7999999523162842 }
+				}
+			}
+		},
+		"cafeb1b2dd0cb395": {
+			"parent": "cafebd2c60e9e362",
+			"name": "CollisionBox",
+			"factory": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -89.9999965849052 },
+						"position": { "x": 138.2943572998047, "y": -40.13872146606445, "z": 48.89875793457031 }
+					}
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": { "x": 11.100000381469728, "y": 17.600000381469727, "z": 0.8999999761581421 }
+				},
+				"m_bCollideHitman": { "type": "bool", "value": false },
+				"m_bCollideCamera": { "type": "bool", "value": true },
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bDisableNavmeshExport": { "type": "bool", "value": true }
+			}
 		}
 	},
 	"propertyOverrides": [

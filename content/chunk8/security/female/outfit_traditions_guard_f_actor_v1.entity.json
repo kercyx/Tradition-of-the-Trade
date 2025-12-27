@@ -42,25 +42,16 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 90.0433449008294,
-							"y": 85.22333922599175,
-							"z": 93.31874659660136
+							"x": 91.438,
+							"y": 85.253,
+							"z": 93.34
 						},
-						"position": {
-							"x": 0.0776280015707016,
-							"y": 0.019523000344634056,
-							"z": 9.000000318337698e-6
-						},
-						"scale": {
-							"x": 1.0000005572657928,
-							"y": 1.0000004371464553,
-							"z": 0.9999991374510564
-						}
+						"position": { "x": 0.081, "y": 0.008, "z": 0.0 }
 					}
 				},
 				"m_PrimitiveScale": {
 					"type": "SVector3",
-					"value": { "x": 1.0, "y": 1.0, "z": 1.0 }
+					"value": { "x": 0.99, "y": 0.953, "z": 0.953 }
 				},
 				"Diffuse_Color_01_Value": {
 					"type": "SColorRGB",
@@ -214,7 +205,8 @@
 						"3ebf4bd4e01d983d",
 						"cafe393140ae5faf",
 						"cafea98fddbb9c81",
-						"cafe03b43cb38956"
+						"cafe03b43cb38956",
+						"cafee7a51c39964d"
 					],
 					"postInit": true
 				}
@@ -559,65 +551,18 @@
 				}
 			}
 		},
-		"cafe927500fc5210": {
-			"parent": "cafee7a51c39964d",
-			"name": "Watch_Stone",
-			"factory": "00223BFE91C07EAF",
-			"blueprint": "007DD70C233C978B",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": -0.15830894476402935,
-							"y": 0.147307568790113,
-							"z": -85.88019491348895
-						},
-						"position": {
-							"x": 0.062178000807762146,
-							"y": 0.0005639999872073531,
-							"z": 0.003936000168323517
-						},
-						"scale": {
-							"x": 1.000000534869229,
-							"y": 1.000000552749177,
-							"z": 1.0000002967723185
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafee7a51c39964d",
-					"postInit": true
-				}
-			}
-		},
 		"cafee7a51c39964d": {
 			"parent": "bd931be7bdcd4bda",
-			"name": "L_Wrist",
-			"factory": "[assembly:/templates/aspectdummy.aspect]([modules:/zcompositeentity.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
-			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zcompositeentity.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
+			"name": "CorneliaStuyvesant_Watch",
+			"factory": "[modules:/zbodypartentity.class].pc_entitytype",
+			"blueprint": "[modules:/zbodypartentity.class].pc_entityblueprint",
 			"properties": {
-				"m_BoneName": {
-					"type": "ZString",
-					"value": "L_Foretwist2"
-				},
-				"m_mTransform": {
-					"type": "SMatrix43",
+				"m_pMeshResource": {
+					"type": "ZRuntimeResourceID",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
-						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+						"resource": "[assembly:/_pro/characters/assets/individuals/gecko/geometry/fem_reg_corneliastuyvesant.wl2?/corneliastuyvesant_watch.weightedprim](bodypart).pc_weightedprim",
+						"flag": "5F"
 					}
-				},
-				"m_linkedEntity": {
-					"type": "SEntityTemplateReference",
-					"value": "bd931be7bdcd4bda",
-					"postInit": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "bd931be7bdcd4bda",
-					"postInit": true
 				}
 			}
 		},
@@ -638,6 +583,41 @@
 				"ConstantColorRGB_05_Value": {
 					"type": "SColorRGB",
 					"value": "#ffc7ab"
+				}
+			}
+		},
+		"cafe04079abf32d3": {
+			"parent": "cafee7a51c39964d",
+			"name": "female_reg_mspearson_watch_01",
+			"factory": "[assembly:/_pro/characters/assets/individuals/marrakesh/mspearson/materials/female_reg_mspearson_watch_01.mi].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/assets/individuals/marrakesh/mspearson/materials/female_reg_mspearson_watch_01.mi].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"Texture2D_03": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/characters/assets/individuals/marrakesh/mspearson/textures/female_reg_mspearson_watch_01.texture?/specular_gold.tex](ascolormap).pc_tex",
+						"flag": "5F"
+					}
+				},
+				"Texture2D_03_enab": { "type": "bool", "value": true },
+				"Texture2D_01_enab": { "type": "bool", "value": true },
+				"Texture2D_01": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/characters/assets/individuals/marrakesh/mspearson/textures/female_reg_mspearson_watch_01.texture?/diffuse_whiteface.tex](ascolormap).pc_tex",
+						"flag": "5F"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "bd931be7bdcd4bda"
 				}
 			}
 		}

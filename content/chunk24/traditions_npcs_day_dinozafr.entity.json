@@ -14082,7 +14082,7 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 2.268264851453283e-9
+							"z": 2.2682648514532832e-9
 						},
 						"position": {
 							"x": -5.416370072452992e-7,
@@ -16992,7 +16992,7 @@
 						"rotation": { "x": -0.0, "y": 0, "z": -11.915932 },
 						"position": {
 							"x": 132.4313,
-							"y": 188.6853,
+							"y": 188.26132,
 							"z": 45.574482
 						},
 						"scale": { "x": 1, "y": 1, "z": 1 }
@@ -17012,9 +17012,10 @@
 					"value": "Móric Benett"
 				},
 				"m_nOutfitCharset": { "type": "int32", "value": 1 },
+				"m_nWeaponIndex": { "type": "int32", "value": 2 },
 				"m_eRequiredVoiceVariation": {
 					"type": "EActorVoiceVariation",
-					"value": "eAVV_BDYGRD07"
+					"value": "eAVV_SOFTGRD01"
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -17067,7 +17068,7 @@
 						"rotation": { "x": -0.0, "y": 0, "z": -11.915932 },
 						"position": {
 							"x": 132.4313,
-							"y": 188.6853,
+							"y": 188.26132,
 							"z": 45.574482
 						},
 						"scale": { "x": 1, "y": 1, "z": 1 }
@@ -17211,7 +17212,7 @@
 				"m_nOutfitCharset": { "type": "int32", "value": 0 },
 				"m_eRequiredVoiceVariation": {
 					"type": "EActorVoiceVariation",
-					"value": "eAVV_BDYGRD05"
+					"value": "eAVV_SOFTGRD02"
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -18024,7 +18025,7 @@
 		},
 		"cafef933d8e0b2e6": {
 			"parent": "cafe53ea4085f4b8",
-			"name": "act_fr_stand_vending_machine",
+			"name": "act_fr_stand_vending_machine_01",
 			"factory": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_stand_vending_machine.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_stand_vending_machine.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -18035,16 +18036,13 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": {
-							"x": -0.0,
-							"y": 0,
-							"z": -7.273783489622045
-						},
+						"rotation": { "x": -0.0, "y": 0, "z": -7.2737837 },
 						"position": {
 							"x": 123.813354,
-							"y": 169.2374,
+							"y": 168.5553,
 							"z": 45.608696
-						}
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
 					}
 				},
 				"m_fActTimeout": { "type": "float32", "value": 35 },
@@ -18054,7 +18052,7 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnActTimeout": { "Start": ["cafe7730102f6d97"] } }
+			"events": { "OnActTimeout": { "Start": ["cafeeb1742525387"] } }
 		},
 		"cafe65f4d2e64544": {
 			"parent": "cafe53ea4085f4b8",
@@ -18458,6 +18456,146 @@
 				}
 			},
 			"events": { "OnActTimeout": { "Start": ["cafef933d8e0b2e6"] } }
+		},
+		"cafe47c7e3357868": {
+			"parent": "cafea0ad715b7321",
+			"name": "Underground Garage Guard Zone",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe4f8f812af3ae": {
+			"parent": "cafe47c7e3357868",
+			"name": "UG_Guard_Zone",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": { "type": "bool", "value": false },
+				"m_Zones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe9c1dbc799c13"],
+					"postInit": true
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe17e04f559b05"],
+					"postInit": true
+				},
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe17e04f559b05"],
+					"postInit": true
+				},
+				"m_ExcludedFromDeepTrespassingProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe17e04f559b05"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe5261a531b55d": {
+			"parent": "cafe9c1dbc799c13",
+			"name": "DisguiseZoneVolume01",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -89.879265 },
+						"position": {
+							"x": 135.7566,
+							"y": 192.21353,
+							"z": 46.870766
+						},
+						"scale": {
+							"x": 0.99999994,
+							"y": 0.99999994,
+							"z": 1
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 5, "y": 8.75, "z": 3 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafe9c1dbc799c13": {
+			"parent": "cafe4f8f812af3ae",
+			"name": "ZoneBoxes",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5261a531b55d", "cafec2ec57732451"]
+				}
+			}
+		},
+		"cafec2ec57732451": {
+			"parent": "cafe9c1dbc799c13",
+			"name": "DisguiseZoneVolume02",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -89.57969 },
+						"position": {
+							"x": 146.67682,
+							"y": 195.77065,
+							"z": 46.830006
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 13, "y": 13.5, "z": 3 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			}
+		},
+		"cafeeb1742525387": {
+			"parent": "cafe53ea4085f4b8",
+			"name": "act_fr_stand_vending_machine_02",
+			"factory": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_stand_vending_machine.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_stand_vending_machine.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe65f4d2e64544"
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -7.2737837 },
+						"position": {
+							"x": 122.276436,
+							"y": 168.5553,
+							"z": 45.608696
+						},
+						"scale": { "x": 1, "y": 1, "z": 1 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 20 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe512e39f61089",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe7730102f6d97"] } }
 		}
 	},
 	"propertyOverrides": [
@@ -18757,7 +18895,8 @@
 		"[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/thefacility/outfits_prologue.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/coastaltown/coastaltown_outfits.brick].pc_entitytype",
-		"[assembly:/_pro/scenes/missions/elegant/outfits_llama.brick].pc_entitytype"
+		"[assembly:/_pro/scenes/missions/elegant/outfits_llama.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/bricks/sounddefs/softgrd_sounddefs.brick].pc_entitytype"
 	],
 	"subType": "brick",
 	"quickEntityVersion": 3.1,

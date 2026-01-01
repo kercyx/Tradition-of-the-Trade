@@ -1,0 +1,327 @@
+{
+	"tempHash": "004EBEBE290BF49E",
+	"tbluHash": "00E502BDA60FC50C",
+	"patch": [
+		{ "RemoveEntityByID": "740771db52f347e4" },
+		{
+			"AddEntity": [
+				"cafefa40a6f98e4d",
+				{
+					"parent": "5b8fae88a18b3afa",
+					"name": "WetLogic",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe66a78ecdf0bd",
+				{
+					"parent": "cafefa40a6f98e4d",
+					"name": "FX_Hitman_Wet_Logic_Character",
+					"factory": "[assembly:/_pro/effects/templates/water/fx_water_hitman_wet_logic.template?/fx_hitman_wet_logic_character.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/effects/templates/water/fx_water_hitman_wet_logic.template?/fx_hitman_wet_logic_character.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"HeadMaterialToOverride": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg_heads_unique/materials/male_reg_head_47_s3.mi].pc_mi",
+								"flag": "5F"
+							}
+						},
+						"HeadMaterialOverride": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["5b8fae88a18b3afa"],
+							"postInit": true
+						}
+					},
+					"events": {
+						"HitmanWetness": {
+							"T": ["cafe4220055e14c2", "cafe0adcba2baa52", "cafe94afe94e57e9", "cafe37583425534b"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe9a99ba55f86d",
+				{
+					"parent": "cafefa40a6f98e4d",
+					"name": "male_reg_gardener_01_acc_01",
+					"factory": "[assembly:/_pro/characters/assets/workers/gardeners/materials/male_reg_gardener_01_acc_01.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/characters/assets/workers/gardeners/materials/male_reg_gardener_01_acc_01.mi].pc_entityblueprint",
+					"properties": {
+						"m_eidParent": { "type": "SEntityTemplateReference", "value": "5b8fae88a18b3afa", "postInit": true },
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["5b8fae88a18b3afa"],
+							"postInit": true
+						},
+						"ConstantVector1D_06_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_04_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_01_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafee61a9d7af33d",
+				{
+					"parent": "cafefa40a6f98e4d",
+					"name": "female_reg_heels_gardener_01_boots_01",
+					"factory": "[assembly:/_pro/characters/assets/workers/gardeners/materials/female_reg_heels_gardener_01_boots_01.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/characters/assets/workers/gardeners/materials/female_reg_heels_gardener_01_boots_01.mi].pc_entityblueprint",
+					"properties": {
+						"m_eidParent": { "type": "SEntityTemplateReference", "value": "5b8fae88a18b3afa", "postInit": true },
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["5b8fae88a18b3afa"],
+							"postInit": true
+						},
+						"ConstantVector1D_06_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_04_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_01_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafee21120bd54c0",
+				{
+					"parent": "cafefa40a6f98e4d",
+					"name": "male_reg_gardener_01_hat_01",
+					"factory": "[assembly:/_pro/characters/assets/workers/gardeners/materials/male_reg_gardener_01_hat_01.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/characters/assets/workers/gardeners/materials/male_reg_gardener_01_hat_01.mi].pc_entityblueprint",
+					"properties": {
+						"m_eidParent": { "type": "SEntityTemplateReference", "value": "5b8fae88a18b3afa", "postInit": true },
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["5b8fae88a18b3afa"],
+							"postInit": true
+						},
+						"ConstantVector1D_06_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_04_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_01_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafebe8025e814d5",
+				{
+					"parent": "cafefa40a6f98e4d",
+					"name": "male_reg_gardener_01_trouser_01",
+					"factory": "[assembly:/_pro/characters/assets/workers/gardeners/materials/male_reg_gardener_01_trouser_01.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/characters/assets/workers/gardeners/materials/male_reg_gardener_01_trouser_01.mi].pc_entityblueprint",
+					"properties": {
+						"m_eidParent": { "type": "SEntityTemplateReference", "value": "5b8fae88a18b3afa", "postInit": true },
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["5b8fae88a18b3afa"],
+							"postInit": true
+						},
+						"ConstantVector1D_06_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_04_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_01_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe8a173bd392b2",
+				{
+					"parent": "cafefa40a6f98e4d",
+					"name": "male_reg_gardener_01_shirt_01",
+					"factory": "[assembly:/_pro/characters/assets/workers/gardeners/materials/male_reg_gardener_01_shirt_01.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/characters/assets/workers/gardeners/materials/male_reg_gardener_01_shirt_01.mi].pc_entityblueprint",
+					"properties": {
+						"m_eidParent": { "type": "SEntityTemplateReference", "value": "5b8fae88a18b3afa", "postInit": true },
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["5b8fae88a18b3afa"],
+							"postInit": true
+						},
+						"ConstantVector1D_06_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_04_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_01_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe07174ab5536a",
+				{
+					"parent": "cafefa40a6f98e4d",
+					"name": "male_reg_body",
+					"factory": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/materials/male_reg_body.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/materials/male_reg_body.mi].pc_entityblueprint",
+					"properties": {
+						"m_eidParent": { "type": "SEntityTemplateReference", "value": "5b8fae88a18b3afa", "postInit": true },
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["5b8fae88a18b3afa"],
+							"postInit": true
+						},
+						"Texture2DNormal_01_enab": { "type": "bool", "value": true },
+						"Texture2D_03_enab": { "type": "bool", "value": true },
+						"Texture2D_01_enab": { "type": "bool", "value": true },
+						"Texture2D_01": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/textures/male_reg_body_47.texture?/diffuse_a.tex](ascolormap).pc_tex",
+								"flag": "5F"
+							}
+						},
+						"Texture2DNormal_01": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/textures/male_reg_body_47.texture?/normal_a.tex](asnormalmap).pc_tex",
+								"flag": "5F"
+							}
+						},
+						"Texture2D_03": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/textures/male_reg_body_47.texture?/specular_a.tex](ascolormap).pc_tex",
+								"flag": "5F"
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe0adcba2baa52",
+				{
+					"parent": "cafefa40a6f98e4d",
+					"name": "Lerp Body",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": { "type": "float32", "value": 0 },
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": { "type": "float32", "value": 0.4300000071525574 }
+					},
+					"events": { "Lerp": { "ConstantVector1D_04_Value": ["cafe07174ab5536a"] } }
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe4220055e14c2",
+				{
+					"parent": "cafefa40a6f98e4d",
+					"name": "Lerp Albedo",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": { "type": "float32", "value": 0.5 },
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": { "type": "float32", "value": 0.3 }
+					},
+					"events": {
+						"Lerp": { "ConstantVector1D_01_Value": ["cafee21120bd54c0", "cafe8a173bd392b2", "cafebe8025e814d5"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe37583425534b",
+				{
+					"parent": "cafefa40a6f98e4d",
+					"name": "Lerp Norm",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": { "type": "float32", "value": 1 },
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": { "type": "float32", "value": 1.3 }
+					},
+					"events": { "Lerp": { "ConstantVector1D_06_Value": ["cafe8a173bd392b2", "cafebe8025e814d5"] } }
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe94afe94e57e9",
+				{
+					"parent": "cafefa40a6f98e4d",
+					"name": "Lerp Clothing",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": { "type": "float32", "value": 0 },
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": { "type": "float32", "value": 0.3 }
+					},
+					"events": {
+						"Lerp": {
+							"ConstantVector1D_04_Value": [
+								"cafee61a9d7af33d",
+								"cafe9a99ba55f86d",
+								"cafee21120bd54c0",
+								"cafe8a173bd392b2",
+								"cafebe8025e814d5"
+							]
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

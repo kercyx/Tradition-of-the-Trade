@@ -303,7 +303,7 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnActTimeout": { "Start": ["cafed109905a7b1b"] } }
+			"events": { "OnActTimeout": { "Start": ["cafefe4bbcd8181e"] } }
 		},
 		"cafed109905a7b1b": {
 			"parent": "cafe2f0da09a3a33",
@@ -480,6 +480,419 @@
 				}
 			},
 			"events": { "OnActTimeout": { "Start": ["cafeb84042dda9c7"] } }
+		},
+		"cafefe4bbcd8181e": {
+			"parent": "cafe2f0da09a3a33",
+			"name": "Backroom shelves",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_confused_head_down_thought.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_confused_head_down_thought.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -88.01423 },
+						"position": {
+							"x": 101.41136,
+							"y": -141.16724,
+							"z": 49.706024
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 12.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafefc0a57b9a4d3",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafec2449b7a1c54"] } }
+		},
+		"cafec2449b7a1c54": {
+			"parent": "cafe2f0da09a3a33",
+			"name": "Backroom pinboard",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_inspect_front.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_inspect_front.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -0.0 },
+						"position": {
+							"x": 92.38693,
+							"y": -139.10828,
+							"z": 49.706024
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 15.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafefc0a57b9a4d3",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafed109905a7b1b"] } }
+		},
+		"cafedf636b0bc698": {
+			"parent": "cafe32ef24b150f7",
+			"name": "Cafe",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe4c7c10b10eee": {
+			"parent": "cafedf636b0bc698",
+			"name": "CHAR_Civilian_CafeWaiter0",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 136.32115 },
+						"position": {
+							"x": 70.16638,
+							"y": -110.58674,
+							"z": 49.71713
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "7af86858-df9d-478b-b5d8-803379cd165f"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "430e8743-df1a-4e88-955f-793bff2e3a6a"
+				},
+				"m_nOutfitVariation": { "type": "int32", "value": 1 },
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Gergely Adelbert"
+				},
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_WAITER02"
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafef60e4ebbcfd5": {
+			"parent": "cafe4c7c10b10eee",
+			"name": "Waiter cleaning",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe29ccbcf71068"]
+				},
+				"m_nBasePriority": { "type": "int32", "value": 0 }
+			}
+		},
+		"cafe29ccbcf71068": {
+			"parent": "cafef60e4ebbcfd5",
+			"name": "Waiter",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4c7c10b10eee"
+				}
+			}
+		},
+		"cafea45805d08f0d": {
+			"parent": "cafef60e4ebbcfd5",
+			"name": "Dishes",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_dishwasher.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_dishwasher.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -88.50975 },
+						"position": {
+							"x": 85.26486,
+							"y": -110.02866,
+							"z": 49.706234
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 30.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe29ccbcf71068",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafec97b9ddb1794"] } }
+		},
+		"cafec97b9ddb1794": {
+			"parent": "cafef60e4ebbcfd5",
+			"name": "Hydrate",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_iteminteraction.template?/act_mr_stand_drink_waterbottle_100cm_s03.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_iteminteraction.template?/act_mr_stand_drink_waterbottle_100cm_s03.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 88.79082 },
+						"position": {
+							"x": 82.83955,
+							"y": -108.82796,
+							"z": 49.706238
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 10.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe29ccbcf71068",
+					"postInit": true
+				},
+				"m_rRepositoryKeyToFind": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4ac249f3139e",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe99c0d7b340f4"] } }
+		},
+		"cafe4ac249f3139e": {
+			"parent": "cafec97b9ddb1794",
+			"name": "ItemKey_Poisonable_Water Bottle",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "e1f1be10-ace7-43d6-a673-2314e3403a2e"
+				}
+			}
+		},
+		"cafe99c0d7b340f4": {
+			"parent": "cafef60e4ebbcfd5",
+			"name": "Check your phone",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_phone_read.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_phone_read.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -86.259155 },
+						"position": {
+							"x": 86.983635,
+							"y": -112.79778,
+							"z": 49.712315
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 12.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe29ccbcf71068",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafeb7b211b2674b"] } }
+		},
+		"cafeb7b211b2674b": {
+			"parent": "cafef60e4ebbcfd5",
+			"name": "Clipboard",
+			"factory": "[assembly:/_pro/design/actor/world/levels/s01_goty.template?/act_mr_stand_clipboard.entitytemplate](clipboard_prim+[assembly:/_pro/items/templates/accessories/clipboard_a.template?/accessoryitem_clipboard_bulldog_a.entitytemplate].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/levels/s01_goty.template?/act_mr_stand_clipboard.entitytemplate](clipboard_prim+[assembly:/_pro/items/templates/accessories/clipboard_a.template?/accessoryitem_clipboard_bulldog_a.entitytemplate].entitytype).pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 136.32115 },
+						"position": {
+							"x": 70.16638,
+							"y": -110.58674,
+							"z": 49.71713
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 20.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe29ccbcf71068",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafea1ed46021e4b"] } }
+		},
+		"cafea1ed46021e4b": {
+			"parent": "cafef60e4ebbcfd5",
+			"name": "Look at corkboard",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_inspect_front.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_inspect_front.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -88.45402 },
+						"position": {
+							"x": 110.10407,
+							"y": -107.43954,
+							"z": 49.70906
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 15.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe29ccbcf71068",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe03c968bda2b9"] } }
+		},
+		"cafe03c968bda2b9": {
+			"parent": "cafef60e4ebbcfd5",
+			"name": "Cleaning cart",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_inspect_100cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_inspect_100cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 8.838647 },
+						"position": {
+							"x": 103.488144,
+							"y": -107.89638,
+							"z": 49.709057
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 7.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe29ccbcf71068",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafea8368228e306"] } }
+		},
+		"cafea8368228e306": {
+			"parent": "cafef60e4ebbcfd5",
+			"name": "Clean cafe table",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_clean_surface_75cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_clean_surface_75cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 21.03591 },
+						"position": {
+							"x": 65.26247,
+							"y": -112.46047,
+							"z": 49.717133
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 15.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe29ccbcf71068",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafe41798d115729"] } }
+		},
+		"cafe41798d115729": {
+			"parent": "cafef60e4ebbcfd5",
+			"name": "Clean window bar",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_clean_surface_100cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_clean_surface_100cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 98.682175 },
+						"position": {
+							"x": 64.03685,
+							"y": -105.63858,
+							"z": 49.71713
+						}
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": 15.0 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe29ccbcf71068",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Start": ["cafea45805d08f0d"] } }
+		},
+		"cafe29ab4085732f": {
+			"parent": "cafef60e4ebbcfd5",
+			"name": "DramaSituation2Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe29ccbcf71068",
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafea45805d08f0d"] } }
 		}
 	},
 	"propertyOverrides": [],

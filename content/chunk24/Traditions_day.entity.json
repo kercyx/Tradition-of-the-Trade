@@ -57731,6 +57731,107 @@
 				},
 				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" }
 			}
+		},
+		"cafec2beb24c68fb": {
+			"parent": "fffffffffffffffe",
+			"name": "Gameplay",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe647a2bdbae48": {
+			"parent": "cafec2beb24c68fb",
+			"name": "Disguise Rules",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe1650a88dcdb1": {
+			"parent": "cafe647a2bdbae48",
+			"name": "Professions",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe9468aff22509": {
+			"parent": "cafe1650a88dcdb1",
+			"name": "Prof_Traditions_Swimwear",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_traditions_swimwear.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_traditions_swimwear.entitytemplate].pc_entityblueprint",
+			"properties": { "m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": [], "postInit": true } }
+		},
+		"cafe9dfd2c2b1e5f": {
+			"parent": "cafe647a2bdbae48",
+			"name": "Guards hate you swimming in clothes",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": { "type": "bool", "value": false },
+				"m_Zones": { "type": "TArray<SEntityTemplateReference>", "value": [] },
+				"m_ExcludedFromDeepTrespassingProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe9468aff22509"]
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "158be035048cd4e5",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "6ff991ba1889c4b1",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					],
+					"postInit": true
+				},
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe9468aff22509"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe73ddbf365794": {
+			"parent": "cafe9dfd2c2b1e5f",
+			"name": "Poolzone",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_aExitPoints": { "type": "TArray<SEntityTemplateReference>", "value": ["cafefafb36a78f82"] },
+				"m_Boxes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe8af67231aa17"], "postInit": true }
+			}
+		},
+		"cafe8af67231aa17": {
+			"parent": "cafe73ddbf365794",
+			"name": "Pool box",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 137.658, "y": -39.202, "z": 48.8033 }
+					}
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 20.99, "y": 13.55, "z": 1.45 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_HIGH" }
+			}
+		},
+		"cafefafb36a78f82": {
+			"parent": "cafe73ddbf365794",
+			"name": "Exit point",
+			"factory": "[assembly:/_pro/design/support/markup.template?/escortoutpoint.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/support/markup.template?/escortoutpoint.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 135.997, "y": -31.3526, "z": 50.9021 }
+					}
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
@@ -60007,6 +60108,10 @@
 				{
 					"ref": "feedc9a7cfdf4ace",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feeda5feb8990be7",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 				}
 			],
 			"properties": { "m_bIsLocked": { "type": "bool", "value": false } }
@@ -60035,6 +60140,10 @@
 				},
 				{
 					"ref": "cafe2633a05eb018",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "cafe88370939537a",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 				}
 			],

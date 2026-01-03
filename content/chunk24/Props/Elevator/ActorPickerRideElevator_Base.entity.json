@@ -10,7 +10,9 @@
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
 			"inputCopying": {
 				"SetIActor": {
-					"SetIActor": ["cafe0393f1d78d2d", "cafed6a753d6e7af", "cafe8737423a2616"]
+					"SetIActor": ["cafe0393f1d78d2d", "cafe8737423a2616"],
+					"SetFromIActor": ["cafef6d10a5f638f"],
+					"AddActor": ["cafe243fd81cb52f"]
 				},
 				"Start": {
 					"SetTrue": ["cafe495786927bf5"],
@@ -111,18 +113,6 @@
 			"factory": "[modules:/zactorstandin.class].pc_entitytype",
 			"blueprint": "[modules:/zactorstandin.class].pc_entityblueprint"
 		},
-		"cafed6a753d6e7af": {
-			"parent": "cafeb715ae9af81d",
-			"name": "GetIActorPosition",
-			"factory": "[modules:/zgetiactorpositionentity.class].pc_entitytype",
-			"blueprint": "[modules:/zgetiactorpositionentity.class].pc_entityblueprint",
-			"properties": {
-				"m_bPosPinOnActivate": { "type": "bool", "value": false }
-			},
-			"events": {
-				"PositionOutput": { "Position": ["cafea380e43844a3"] }
-			}
-		},
 		"cafea380e43844a3": {
 			"parent": "cafeb715ae9af81d",
 			"name": "SetPosition Actor",
@@ -202,7 +192,8 @@
 				"OnTrue": { "Poll": ["cafe3778ce56651b"] },
 				"OnFalse": {
 					"Stop": ["cafe879bad332df6"],
-					"Clear": ["cafe8737423a2616"]
+					"Clear": ["cafe8737423a2616"],
+					"Done": ["cafe2f5b25805b23"]
 				}
 			}
 		},
@@ -241,7 +232,8 @@
 			},
 			"events": {
 				"PollTrue": {
-					"GetPosition": ["cafed6a753d6e7af"],
+					"GetPosition": ["cafee335a3c17008"],
+					"GetTransform": ["cafee335a3c17008"],
 					"Start": ["cafe879bad332df6"],
 					"Set": ["cafe8737423a2616"]
 				}
@@ -326,6 +318,116 @@
 				},
 				"m_bBlockMelee": { "type": "bool", "value": true }
 			}
+		},
+		"cafef6d10a5f638f": {
+			"parent": "cafeb715ae9af81d",
+			"name": "PropertyValue_ActorSpatial",
+			"factory": "[modules:/zpropertyvalue_actorspatial.class].pc_entitytype",
+			"blueprint": "[modules:/zpropertyvalue_actorspatial.class].pc_entityblueprint",
+			"events": {
+				"SpatialEntity": { "SetSpatial": ["cafee335a3c17008"] }
+			}
+		},
+		"cafee335a3c17008": {
+			"parent": "cafef6d10a5f638f",
+			"name": "DONTUSE_PropertyValue_Transform",
+			"factory": "[modules:/zpropertyvalue_transform.class].pc_entitytype",
+			"blueprint": "[modules:/zpropertyvalue_transform.class].pc_entityblueprint",
+			"events": {
+				"Position": { "Position": ["cafea380e43844a3"] },
+				"Transform": { "Set": ["cafecd75ed4a7977"] }
+			}
+		},
+		"cafecd75ed4a7977": {
+			"parent": "cafeb715ae9af81d",
+			"name": "SetOrientation",
+			"factory": "[modules:/zsetorientationentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsetorientationentity.class].pc_entityblueprint",
+			"properties": {
+				"m_SpatialEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea24d5a3174ad",
+					"postInit": true
+				}
+			}
+		},
+		"cafedbe5ba8d5a5d": {
+			"parent": "cafe2f5b25805b23",
+			"name": "Act_MR_Stand_ArmsSide_Basic",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_armsside_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_armsside_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": -1 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec9a392138bb3",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea24d5a3174ad",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Done": ["cafe3f7b4988b2d2"] } }
+		},
+		"cafe3f7b4988b2d2": {
+			"parent": "cafe2f5b25805b23",
+			"name": "DramaSituationProxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2f5b25805b23",
+					"postInit": true
+				}
+			},
+			"events": { "OnStart": { "Start": ["cafedbe5ba8d5a5d"] } }
+		},
+		"cafe2f5b25805b23": {
+			"parent": "cafeb715ae9af81d",
+			"name": "Idle",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafec9a392138bb3"],
+					"postInit": true
+				},
+				"m_aEnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe68a69b088042"]
+				},
+				"m_nPriority": { "type": "int32", "value": 9999 }
+			}
+		},
+		"cafec9a392138bb3": {
+			"parent": "cafe2f5b25805b23",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe243fd81cb52f",
+					"postInit": true
+				}
+			}
+		},
+		"cafe243fd81cb52f": {
+			"parent": "cafe2f5b25805b23",
+			"name": "ActorProviderDirect",
+			"factory": "[modules:/zactorproviderdirect.class].pc_entitytype",
+			"blueprint": "[modules:/zactorproviderdirect.class].pc_entityblueprint"
 		}
 	},
 	"propertyOverrides": [],

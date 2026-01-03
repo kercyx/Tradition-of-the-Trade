@@ -43,6 +43,12 @@
 						"originalEntity": "cafe00cdc2f11025"
 					}
 				],
+				"ElevatorDoorVolumes": [
+					{
+						"originalProperty": "m_Boxes",
+						"originalEntity": "cafe4d5185323e95"
+					}
+				],
 				"ActorPickerEffectTemplate": [
 					{
 						"originalProperty": "m_pTemplate",
@@ -124,7 +130,8 @@
 			},
 			"outputCopying": {
 				"OnPositionReached": {
-					"OnFloorReached": ["cafe69fe5657ce66"]
+					"OnFloorReached": ["cafe69fe5657ce66"],
+					"RingBell": ["cafe69fe5657ce66"]
 				}
 			}
 		},
@@ -309,7 +316,7 @@
 			"events": {
 				"GetValue": {
 					"SetIndexReparent": ["cafe933729666044"],
-					"Variant": ["cafe94c94da411bc"]
+					"Poll": ["cafe05fb9c5fbcbf"]
 				}
 			}
 		},
@@ -426,7 +433,11 @@
 			"properties": {
 				"m_bEnabled": { "type": "bool", "value": true },
 				"m_TriggerOnActorAlive": { "type": "bool", "value": true },
-				"m_TriggerOnHitman": { "type": "bool", "value": false }
+				"m_TriggerOnHitman": { "type": "bool", "value": false },
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
 			},
 			"events": {
 				"OnTrue": { "SetTrue": ["cafef2f79147b346"] },
@@ -435,7 +446,7 @@
 		},
 		"cafef2f79147b346": {
 			"parent": "cafe4d5185323e95",
-			"name": "VB_AnyActorsInside",
+			"name": "VB_AnyActorsInDoorway",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -557,6 +568,22 @@
 			},
 			"events": {
 				"OnValue": { "TransmitEvent": ["cafeace868574153"] }
+			}
+		},
+		"cafe05fb9c5fbcbf": {
+			"parent": "cafe69fe5657ce66",
+			"name": "ValueBool_Poll_CheckIfActorsAreBlockingDoor",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef2f79147b346"
+				}
+			},
+			"events": { "PollFalse": { "Variant": ["cafe94c94da411bc"] } },
+			"outputCopying": {
+				"PollTrue": { "OnFloorReached": ["cafe69fe5657ce66"] }
 			}
 		}
 	},

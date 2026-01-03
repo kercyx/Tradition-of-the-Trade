@@ -607653,6 +607653,7 @@
 				},
 				"ElevatorEntity": { "type": "SEntityTemplateReference", "value": "cafecc2305eda8af" },
 				"ElevatorVolumes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe6a8e1b51bf10"] },
+				"ElevatorDoorVolumes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe0b316e8ca8a6"] },
 				"ActorPickerEffectTemplate": {
 					"type": "ZRuntimeResourceID",
 					"value": {
@@ -607698,6 +607699,7 @@
 					"Disable": ["cafe759f79108063"],
 					"Enable": ["cafe14b277be8196"]
 				},
+				"RingBell": { "Get": ["cafe64139ef10cd9"] },
 				"ElevatorAboutToMove": {
 					"CloseDoor": [
 						"cafe39b6f096d2d0",
@@ -608170,10 +608172,10 @@
 			"factory": "[modules:/zsignalbranchentity.class].pc_entitytype",
 			"blueprint": "[modules:/zsignalbranchentity.class].pc_entityblueprint",
 			"events": {
-				"Out00": { "OpenDoorOut": ["cafef89c1060debb"], "RingBell": ["cafe93f65e5b3c6a"] },
-				"Out01": { "OpenDoorOut": ["cafe00c2d9417ef7"], "RingBell": ["cafecd41da99ebff"] },
-				"Out02": { "OpenDoorOut": ["cafe0fa5414003bb"], "RingBell": ["cafe46684612363f"] },
-				"Out03": { "OpenDoorOut": ["cafe28eef30a07a0"], "RingBell": ["cafec0c92467342b"] }
+				"Out00": { "OpenDoorOut": ["cafef89c1060debb"] },
+				"Out01": { "OpenDoorOut": ["cafe00c2d9417ef7"] },
+				"Out02": { "OpenDoorOut": ["cafe0fa5414003bb"] },
+				"Out03": { "OpenDoorOut": ["cafe28eef30a07a0"] }
 			}
 		},
 		"cafe7cc865e889e5": {
@@ -609223,28 +609225,6 @@
 				"Out03": { "CloseDoor": ["cafe28eef30a07a0"] }
 			}
 		},
-		"cafe832d89047a7f": {
-			"parent": "cafecd7c1cb73465",
-			"name": "Island mapping",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe3a15c527f68a": {
-			"parent": "cafe832d89047a7f",
-			"name": "Ground",
-			"factory": "[modules:/zislandmappingentity.class].pc_entitytype",
-			"blueprint": "[modules:/zislandmappingentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aZones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe35e4f0153c93"] },
-				"m_aCombatPosition": { "type": "SEntityTemplateReference", "value": "cafe373591677606" },
-				"m_aLinkedIslands": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe4fb9adadcd1c"] },
-				"m_aEntrances": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe373591677606"],
-					"postInit": true
-				}
-			}
-		},
 		"cafe35e4f0153c93": {
 			"parent": "cafe3f56df7ebd61",
 			"name": "Ground",
@@ -609257,41 +609237,6 @@
 				},
 				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 4, "y": 3, "z": 5 } },
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
-			}
-		},
-		"cafe373591677606": {
-			"parent": "cafe3a15c527f68a",
-			"name": "Entrance",
-			"factory": "[modules:/zspatialentity.class].pc_entitytype",
-			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 117.301, "y": -9.884, "z": 49.699 }
-					}
-				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
-			}
-		},
-		"cafe4fb9adadcd1c": {
-			"parent": "cafe832d89047a7f",
-			"name": "Level 1",
-			"factory": "[modules:/zislandmappingentity.class].pc_entitytype",
-			"blueprint": "[modules:/zislandmappingentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aZones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafecb01ba2c94fb"] },
-				"m_aCombatPosition": { "type": "SEntityTemplateReference", "value": "cafede47fca6eb6f" },
-				"m_aLinkedIslands": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe3a15c527f68a", "cafe26f640bb72c6"]
-				},
-				"m_aEntrances": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafede47fca6eb6f"],
-					"postInit": true
-				}
 			}
 		},
 		"cafecb01ba2c94fb": {
@@ -609308,41 +609253,6 @@
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
 			}
 		},
-		"cafede47fca6eb6f": {
-			"parent": "cafe4fb9adadcd1c",
-			"name": "Entrance",
-			"factory": "[modules:/zspatialentity.class].pc_entitytype",
-			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 117.301, "y": -9.884, "z": 54.901 }
-					}
-				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
-			}
-		},
-		"cafe26f640bb72c6": {
-			"parent": "cafe832d89047a7f",
-			"name": "Level 2",
-			"factory": "[modules:/zislandmappingentity.class].pc_entitytype",
-			"blueprint": "[modules:/zislandmappingentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aZones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafecf328d48fad0"] },
-				"m_aCombatPosition": { "type": "SEntityTemplateReference", "value": "cafe69fbf6563f7c" },
-				"m_aLinkedIslands": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe4fb9adadcd1c", "cafefa544bf94509"]
-				},
-				"m_aEntrances": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe69fbf6563f7c"],
-					"postInit": true
-				}
-			}
-		},
 		"cafecf328d48fad0": {
 			"parent": "cafe3f56df7ebd61",
 			"name": "Level 2",
@@ -609357,38 +609267,6 @@
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
 			}
 		},
-		"cafe69fbf6563f7c": {
-			"parent": "cafe26f640bb72c6",
-			"name": "Entrance",
-			"factory": "[modules:/zspatialentity.class].pc_entitytype",
-			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 117.301, "y": -9.884, "z": 60.089 }
-					}
-				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
-			}
-		},
-		"cafefa544bf94509": {
-			"parent": "cafe832d89047a7f",
-			"name": "Level 3",
-			"factory": "[modules:/zislandmappingentity.class].pc_entitytype",
-			"blueprint": "[modules:/zislandmappingentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aZones": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe69892c4120e8"] },
-				"m_aCombatPosition": { "type": "SEntityTemplateReference", "value": "cafe3d252245dd2a" },
-				"m_aLinkedIslands": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe26f640bb72c6"] },
-				"m_aEntrances": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe3d252245dd2a"],
-					"postInit": true
-				}
-			}
-		},
 		"cafe69892c4120e8": {
 			"parent": "cafe3f56df7ebd61",
 			"name": "Level 3",
@@ -609400,22 +609278,6 @@
 					"value": { "rotation": { "x": 0, "y": 0, "z": 0 }, "position": { "x": 117.1, "y": -8.3, "z": 65.75 } }
 				},
 				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 4, "y": 3, "z": 5 } },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
-			}
-		},
-		"cafe3d252245dd2a": {
-			"parent": "cafefa544bf94509",
-			"name": "Entrance",
-			"factory": "[modules:/zspatialentity.class].pc_entitytype",
-			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 117.301, "y": -9.884, "z": 65.29 }
-					}
-				},
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
 			}
 		},
@@ -609496,6 +609358,10 @@
 				},
 				"ElevatorEntity": { "type": "SEntityTemplateReference", "value": "cafeb9256a3519a1" },
 				"ElevatorVolumes": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe3a6c363866d9"] },
+				"ElevatorDoorVolumes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe535664a20436", "cafea10e4679b4fc"]
+				},
 				"ActorPickerEffectTemplate": {
 					"type": "ZRuntimeResourceID",
 					"value": {
@@ -609541,6 +609407,7 @@
 					"FloorReached": ["cafe78f0c8895dea", "cafe7d65883407a1"],
 					"FloorIndicator_Arrows": [{ "ref": "cafe4e3a7bf6bdff", "value": { "type": "float32", "value": 0 } }]
 				},
+				"RingBell": { "Get": ["cafe36c01f4709a5"] },
 				"ElevatorAboutToMove": {
 					"CloseDoor": ["cafe4cae91a12ceb", "cafe1e260f0ddec1", "cafe27cac076a8f5"],
 					"DEBUG_ExitSafeZone": ["cafe65d085172ecf"]
@@ -609918,7 +609785,7 @@
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
 			},
 			"events": {
-				"DoorOpen": { "OpenDoorOut": ["cafe4cae91a12ceb"], "RingBell": ["cafe78f0c8895dea"] },
+				"DoorOpen": { "OpenDoorOut": ["cafe4cae91a12ceb"] },
 				"DoorClose": { "CloseDoor": ["cafe4cae91a12ceb"] }
 			}
 		},
@@ -609940,7 +609807,7 @@
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
 			},
 			"events": {
-				"DoorOpen": { "OpenDoorOut": ["cafe4cae91a12ceb"], "RingBell": ["cafe7d65883407a1"] },
+				"DoorOpen": { "OpenDoorOut": ["cafe4cae91a12ceb"] },
 				"DoorClose": { "CloseDoor": ["cafe4cae91a12ceb"] }
 			}
 		},
@@ -609949,10 +609816,7 @@
 			"name": "SignalBranch_OpenDoor",
 			"factory": "[modules:/zsignalbranchentity.class].pc_entitytype",
 			"blueprint": "[modules:/zsignalbranchentity.class].pc_entityblueprint",
-			"events": {
-				"Out00": { "OpenDoorOut": ["cafe1e260f0ddec1"], "RingBell": ["cafe78f0c8895dea"] },
-				"Out01": { "OpenDoorOut": ["cafe27cac076a8f5"], "RingBell": ["cafe7d65883407a1"] }
-			}
+			"events": { "Out00": { "OpenDoorOut": ["cafe1e260f0ddec1"] }, "Out01": { "OpenDoorOut": ["cafe27cac076a8f5"] } }
 		},
 		"cafef0ddefa8fdfd": {
 			"parent": "cafe50095d386fcd",
@@ -619380,10 +619244,7 @@
 					"value": { "ref": "cafef89c1060debb", "externalScene": null, "exposedEntity": "IsOpen" }
 				}
 			},
-			"events": {
-				"OnTrue": { "OpenDoorOut": ["cafe39b6f096d2d0"], "RingBell": ["cafe93f65e5b3c6a"] },
-				"OnFalse": { "CloseDoor": ["cafe39b6f096d2d0"] }
-			}
+			"events": { "OnTrue": { "OpenDoorOut": ["cafe39b6f096d2d0"] }, "OnFalse": { "CloseDoor": ["cafe39b6f096d2d0"] } }
 		},
 		"cafec06dc1b77eac": {
 			"parent": "cafe00c2d9417ef7",
@@ -619396,10 +619257,7 @@
 					"value": { "ref": "cafe00c2d9417ef7", "externalScene": null, "exposedEntity": "IsOpen" }
 				}
 			},
-			"events": {
-				"OnTrue": { "OpenDoorOut": ["cafe39b6f096d2d0"], "RingBell": ["cafe93f65e5b3c6a"] },
-				"OnFalse": { "CloseDoor": ["cafe39b6f096d2d0"] }
-			}
+			"events": { "OnTrue": { "OpenDoorOut": ["cafe39b6f096d2d0"] }, "OnFalse": { "CloseDoor": ["cafe39b6f096d2d0"] } }
 		},
 		"cafe933c6cb57bf9": {
 			"parent": "cafe0fa5414003bb",
@@ -619412,10 +619270,7 @@
 					"value": { "ref": "cafe0fa5414003bb", "externalScene": null, "exposedEntity": "IsOpen" }
 				}
 			},
-			"events": {
-				"OnTrue": { "OpenDoorOut": ["cafe39b6f096d2d0"], "RingBell": ["cafe93f65e5b3c6a"] },
-				"OnFalse": { "CloseDoor": ["cafe39b6f096d2d0"] }
-			}
+			"events": { "OnTrue": { "OpenDoorOut": ["cafe39b6f096d2d0"] }, "OnFalse": { "CloseDoor": ["cafe39b6f096d2d0"] } }
 		},
 		"cafe832c1070e386": {
 			"parent": "cafe28eef30a07a0",
@@ -619428,10 +619283,7 @@
 					"value": { "ref": "cafe28eef30a07a0", "externalScene": null, "exposedEntity": "IsOpen" }
 				}
 			},
-			"events": {
-				"OnTrue": { "OpenDoorOut": ["cafe39b6f096d2d0"], "RingBell": ["cafe93f65e5b3c6a"] },
-				"OnFalse": { "CloseDoor": ["cafe39b6f096d2d0"] }
-			}
+			"events": { "OnTrue": { "OpenDoorOut": ["cafe39b6f096d2d0"] }, "OnFalse": { "CloseDoor": ["cafe39b6f096d2d0"] } }
 		},
 		"cafe3f56df7ebd61": {
 			"parent": "cafecd7c1cb73465",
@@ -619559,6 +619411,102 @@
 				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 3.3, "y": 2.65, "z": 3.2 } },
 				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe4cae91a12ceb" }
 			}
+		},
+		"cafe0b316e8ca8a6": {
+			"parent": "cafecd7c1cb73465",
+			"name": "Elevator_Door_Volume",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -0.0 },
+						"position": { "x": -0.037002563, "y": 0.098, "z": 1.3009987 }
+					}
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 1.8, "y": 0.4, "z": 2.6 } },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe39b6f096d2d0" }
+			}
+		},
+		"cafe535664a20436": {
+			"parent": "cafe50095d386fcd",
+			"name": "Elevator_Door_Volume",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -0.0 },
+						"position": { "x": -0.037002563, "y": -2.0020003, "z": 1.3009987 }
+					}
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 1.8, "y": 0.4, "z": 2.6 } },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe4cae91a12ceb" }
+			}
+		},
+		"cafea10e4679b4fc": {
+			"parent": "cafe50095d386fcd",
+			"name": "Elevator_Door_Volume_01",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -0.0 },
+						"position": { "x": -0.037002563, "y": 0.89799976, "z": 1.3009987 }
+					}
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 1.8, "y": 0.4, "z": 2.6 } },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "cafe4cae91a12ceb" }
+			}
+		},
+		"cafe2b82b8f59253": {
+			"parent": "cafecd7c1cb73465",
+			"name": "SignalBranch_RingBell",
+			"factory": "[modules:/zsignalbranchentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalbranchentity.class].pc_entityblueprint",
+			"events": {
+				"Out00": { "RingBell": ["cafe93f65e5b3c6a"] },
+				"Out01": { "RingBell": ["cafecd41da99ebff"] },
+				"Out02": { "RingBell": ["cafe46684612363f"] },
+				"Out03": { "RingBell": ["cafec0c92467342b"] }
+			}
+		},
+		"cafe64139ef10cd9": {
+			"parent": "cafecd7c1cb73465",
+			"name": "ValueInt_Poll_RingBell",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": { "ref": "cafe6f248d2d901d", "externalScene": null, "exposedEntity": "Int_FloorNumber" }
+				}
+			},
+			"events": { "GetValue": { "In": ["cafe2b82b8f59253"] } }
+		},
+		"cafec865b5a2d1b7": {
+			"parent": "cafe50095d386fcd",
+			"name": "SignalBranch_RingBell",
+			"factory": "[modules:/zsignalbranchentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalbranchentity.class].pc_entityblueprint",
+			"events": { "Out00": { "RingBell": ["cafe78f0c8895dea"] }, "Out01": { "RingBell": ["cafe7d65883407a1"] } }
+		},
+		"cafe36c01f4709a5": {
+			"parent": "cafe50095d386fcd",
+			"name": "ValueInt_Poll_RingBell",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": { "ref": "cafe339bbf6cce6f", "externalScene": null, "exposedEntity": "Int_FloorNumber" }
+				}
+			},
+			"events": { "GetValue": { "In": ["cafec865b5a2d1b7"] } }
 		}
 	},
 	"propertyOverrides": [
@@ -643925,5 +643873,11 @@
 	"quickEntityVersion": 3.1,
 	"extraFactoryDependencies": [],
 	"extraBlueprintDependencies": [],
-	"comments": []
+	"comments": [
+		{
+			"parent": "cafecd7c1cb73465",
+			"name": "Notes",
+			"text": "Island mapping: {\"rootEntity\":\"cafe832d89047a7f\",\"data\":{\"cafe832d89047a7f\":{\"parent\":\"cafecd7c1cb73465\",\"name\":\"Island mapping\",\"factory\":\"[modules:/zentity.class].pc_entitytype\",\"blueprint\":\"[modules:/zentity.class].pc_entityblueprint\"},\"cafe3a15c527f68a\":{\"parent\":\"cafe832d89047a7f\",\"name\":\"Ground\",\"factory\":\"[modules:/zislandmappingentity.class].pc_entitytype\",\"blueprint\":\"[modules:/zislandmappingentity.class].pc_entityblueprint\",\"properties\":{\"m_aZones\":{\"type\":\"TArray<SEntityTemplateReference>\",\"value\":[\"cafe35e4f0153c93\"]},\"m_aCombatPosition\":{\"type\":\"SEntityTemplateReference\",\"value\":\"cafe373591677606\"},\"m_aLinkedIslands\":{\"type\":\"TArray<SEntityTemplateReference>\",\"value\":[\"cafe4fb9adadcd1c\"]},\"m_aEntrances\":{\"type\":\"TArray<SEntityTemplateReference>\",\"value\":[\"cafe373591677606\"],\"postInit\":true}}},\"cafe373591677606\":{\"parent\":\"cafe3a15c527f68a\",\"name\":\"Entrance\",\"factory\":\"[modules:/zspatialentity.class].pc_entitytype\",\"blueprint\":\"[modules:/zspatialentity.class].pc_entityblueprint\",\"properties\":{\"m_mTransform\":{\"type\":\"SMatrix43\",\"value\":{\"rotation\":{\"x\":0,\"y\":0,\"z\":0},\"position\":{\"x\":117.301,\"y\":-9.884,\"z\":49.699}}},\"m_eidParent\":{\"type\":\"SEntityTemplateReference\",\"value\":\"fffffffffffffffe\"}}},\"cafe4fb9adadcd1c\":{\"parent\":\"cafe832d89047a7f\",\"name\":\"Level 1\",\"factory\":\"[modules:/zislandmappingentity.class].pc_entitytype\",\"blueprint\":\"[modules:/zislandmappingentity.class].pc_entityblueprint\",\"properties\":{\"m_aZones\":{\"type\":\"TArray<SEntityTemplateReference>\",\"value\":[\"cafecb01ba2c94fb\"]},\"m_aCombatPosition\":{\"type\":\"SEntityTemplateReference\",\"value\":\"cafede47fca6eb6f\"},\"m_aLinkedIslands\":{\"type\":\"TArray<SEntityTemplateReference>\",\"value\":[\"cafe3a15c527f68a\",\"cafe26f640bb72c6\"]},\"m_aEntrances\":{\"type\":\"TArray<SEntityTemplateReference>\",\"value\":[\"cafede47fca6eb6f\"],\"postInit\":true}}},\"cafede47fca6eb6f\":{\"parent\":\"cafe4fb9adadcd1c\",\"name\":\"Entrance\",\"factory\":\"[modules:/zspatialentity.class].pc_entitytype\",\"blueprint\":\"[modules:/zspatialentity.class].pc_entityblueprint\",\"properties\":{\"m_mTransform\":{\"type\":\"SMatrix43\",\"value\":{\"rotation\":{\"x\":0,\"y\":0,\"z\":0},\"position\":{\"x\":117.301,\"y\":-9.884,\"z\":54.901}}},\"m_eidParent\":{\"type\":\"SEntityTemplateReference\",\"value\":\"fffffffffffffffe\"}}},\"cafe26f640bb72c6\":{\"parent\":\"cafe832d89047a7f\",\"name\":\"Level 2\",\"factory\":\"[modules:/zislandmappingentity.class].pc_entitytype\",\"blueprint\":\"[modules:/zislandmappingentity.class].pc_entityblueprint\",\"properties\":{\"m_aZones\":{\"type\":\"TArray<SEntityTemplateReference>\",\"value\":[\"cafecf328d48fad0\"]},\"m_aCombatPosition\":{\"type\":\"SEntityTemplateReference\",\"value\":\"cafe69fbf6563f7c\"},\"m_aLinkedIslands\":{\"type\":\"TArray<SEntityTemplateReference>\",\"value\":[\"cafe4fb9adadcd1c\",\"cafefa544bf94509\"]},\"m_aEntrances\":{\"type\":\"TArray<SEntityTemplateReference>\",\"value\":[\"cafe69fbf6563f7c\"],\"postInit\":true}}},\"cafe69fbf6563f7c\":{\"parent\":\"cafe26f640bb72c6\",\"name\":\"Entrance\",\"factory\":\"[modules:/zspatialentity.class].pc_entitytype\",\"blueprint\":\"[modules:/zspatialentity.class].pc_entityblueprint\",\"properties\":{\"m_mTransform\":{\"type\":\"SMatrix43\",\"value\":{\"rotation\":{\"x\":0,\"y\":0,\"z\":0},\"position\":{\"x\":117.301,\"y\":-9.884,\"z\":60.089}}},\"m_eidParent\":{\"type\":\"SEntityTemplateReference\",\"value\":\"fffffffffffffffe\"}}},\"cafefa544bf94509\":{\"parent\":\"cafe832d89047a7f\",\"name\":\"Level 3\",\"factory\":\"[modules:/zislandmappingentity.class].pc_entitytype\",\"blueprint\":\"[modules:/zislandmappingentity.class].pc_entityblueprint\",\"properties\":{\"m_aZones\":{\"type\":\"TArray<SEntityTemplateReference>\",\"value\":[\"cafe69892c4120e8\"]},\"m_aCombatPosition\":{\"type\":\"SEntityTemplateReference\",\"value\":\"cafe3d252245dd2a\"},\"m_aLinkedIslands\":{\"type\":\"TArray<SEntityTemplateReference>\",\"value\":[\"cafe26f640bb72c6\"]},\"m_aEntrances\":{\"type\":\"TArray<SEntityTemplateReference>\",\"value\":[\"cafe3d252245dd2a\"],\"postInit\":true}}},\"cafe3d252245dd2a\":{\"parent\":\"cafefa544bf94509\",\"name\":\"Entrance\",\"factory\":\"[modules:/zspatialentity.class].pc_entitytype\",\"blueprint\":\"[modules:/zspatialentity.class].pc_entityblueprint\",\"properties\":{\"m_mTransform\":{\"type\":\"SMatrix43\",\"value\":{\"rotation\":{\"x\":0,\"y\":0,\"z\":0},\"position\":{\"x\":117.301,\"y\":-9.884,\"z\":65.29}}},\"m_eidParent\":{\"type\":\"SEntityTemplateReference\",\"value\":\"fffffffffffffffe\"}}}}}"
+		}
+	]
 }

@@ -586406,7 +586406,7 @@
 			"properties": {
 				"m_aHolders": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafef66725e93d0c", "cafe4b36bcde4fa4", "cafecfe2ed537934"],
+					"value": ["cafef66725e93d0c", "cafe4b36bcde4fa4", "cafecfe2ed537934", "cafeba6939aefb9f"],
 					"postInit": true
 				}
 			}
@@ -621066,6 +621066,112 @@
 					"postInit": true
 				}
 			}
+		},
+		"cafe45056e411e4e": {
+			"parent": "feedfcba630bb162",
+			"name": "PierDisguiseZone",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 30.0857, "y": 20.4171, "z": 47.1523 }
+					}
+				},
+				"m_vGlobalSize": { "type": "SVector3", "value": { "x": 13.7895, "y": 16.2265, "z": 5.37395 } },
+				"m_order": { "type": "EEntityOrdering", "value": "EO_HIGH" }
+			}
+		},
+		"cafeba6939aefb9f": {
+			"parent": "cafeccf7c4fd0936",
+			"name": "Basement Pier Access",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 90 },
+						"position": { "x": 7.1460533, "y": -17.574753, "z": -7.9743233 }
+					}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_STATIC" },
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "44034954f65bae22",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "44034954f65bae22",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsOpen"
+					},
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "3f140128a48495f5",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					},
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						{
+							"ref": "44034954f65bae22",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorIn": [
+						{
+							"ref": "44034954f65bae22",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"cafe20fafee0276d": {
+			"parent": "cafed7dd1f7cee89",
+			"name": "Surveillance",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe3a186d090492": {
+			"parent": "cafe20fafee0276d",
+			"name": "Setpiece_Surveillance_Camera_Pier",
+			"factory": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 90.02798 },
+						"position": { "x": 36.141895, "y": 13.899754, "z": 48.364697 }
+					}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"RotationOffset": {
+					"type": "SMatrix43",
+					"value": { "rotation": { "x": -30, "y": 0.0, "z": 45.0 }, "position": { "x": 0.0, "y": 0.0, "z": 0.0 } }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe", "postInit": true }
+			},
+			"subsets": { "Activatable_NormalGameplay, IEntity": ["fffffffffffffffe"], "AudioEmitters": ["fffffffffffffffe"] }
 		}
 	},
 	"propertyOverrides": [
@@ -629030,6 +629136,48 @@
 					}
 				},
 				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 1.1, "y": 1, "z": 1 } }
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "e7950d90dd216203",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "42222486cc607d52",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "921edc9b5f639882",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "027ba5f3a56a6e52",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						"cafe45056e411e4e"
+					]
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "44034954f65bae22",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_bValueUnlockIfOpened": { "type": "bool", "value": false },
+				"m_bValueOpenFromInside": { "type": "bool", "value": true },
+				"m_bIsLocked": { "type": "bool", "value": true },
+				"RequireActivation": { "type": "bool", "value": true }
 			}
 		}
 	],

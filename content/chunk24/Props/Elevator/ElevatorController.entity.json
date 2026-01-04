@@ -125,7 +125,8 @@
 			"events": {
 				"OnPositionReached": {
 					"SetFalse": ["cafe22e4d67b7cb3"],
-					"Deactivate": ["cafe394660a7054c"]
+					"Deactivate": ["cafe394660a7054c"],
+					"Stop": ["cafea9224df2e884"]
 				}
 			},
 			"outputCopying": {
@@ -232,6 +233,7 @@
 				"PollFalse": {
 					"Enable": ["cafe8cc115eedf06"],
 					"Activate": ["cafe394660a7054c"],
+					"Send": ["cafea9224df2e884"],
 					"SetTrue": ["cafe22e4d67b7cb3"]
 				},
 				"PollTrue": {
@@ -411,8 +413,8 @@
 			}
 		},
 		"cafec84b133bd2eb": {
-			"parent": "cafe1e60c4432d9f",
-			"name": "Spatial",
+			"parent": "cafe69fe5657ce66",
+			"name": "Elevator Spatial",
 			"factory": "[modules:/zspatialentity.class].pc_entitytype",
 			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
 			"properties": {
@@ -584,6 +586,77 @@
 			"events": { "PollFalse": { "Variant": ["cafe94c94da411bc"] } },
 			"outputCopying": {
 				"PollTrue": { "OnFloorReached": ["cafe69fe5657ce66"] }
+			}
+		},
+		"cafe6064d2b103a5": {
+			"parent": "cafe69fe5657ce66",
+			"name": "Music",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe64df7fb245cb": {
+			"parent": "cafe6064d2b103a5",
+			"name": "3DAE",
+			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -0.0 },
+						"position": {
+							"x": 1.550003,
+							"y": 1.1000004,
+							"z": 2.8999977
+						}
+					}
+				},
+				"m_bUseObstructionRTPC": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bUseRaycastObstruction": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bUseRoomOcclusion": { "type": "bool", "value": false },
+				"m_fAttenuationScaling": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec84b133bd2eb",
+					"postInit": true
+				}
+			},
+			"subsets": { "AudioEmitters": ["cafe69fe5657ce66"] }
+		},
+		"cafea9224df2e884": {
+			"parent": "cafe6064d2b103a5",
+			"name": "play_sfx_env_music_dugong_cat_jam",
+			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_environmentmusic/sfx_environmentmusic_props/dugong_environmentmusic/play_sfx_env_music_dugong_cat_jam.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_pEmitter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe64df7fb245cb"
+				},
+				"m_eCullingBehavior": {
+					"type": "AudioEventCullingBehavior",
+					"value": "NoDistanceCulling"
+				},
+				"m_bUseOcclusionForCulling": {
+					"type": "bool",
+					"value": true
+				}
 			}
 		}
 	},

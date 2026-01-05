@@ -130,7 +130,8 @@
 				"OnPositionReached": {
 					"SetFalse": ["cafe22e4d67b7cb3"],
 					"Deactivate": ["cafe394660a7054c"],
-					"Stop": ["cafea9224df2e884"]
+					"Stop": ["cafea9224df2e884"],
+					"Poll": ["cafe3f39ef564db8"]
 				}
 			},
 			"outputCopying": {
@@ -277,7 +278,7 @@
 					"value": true
 				}
 			},
-			"events": { "OnValue": { "Get": ["cafed8163d8cfa21"] } }
+			"events": { "OnValue": { "Variant": ["cafe1d75645d26ca"] } }
 		},
 		"cafed8163d8cfa21": {
 			"parent": "cafe69fe5657ce66",
@@ -299,13 +300,10 @@
 				}
 			},
 			"events": {
-				"GetFalse": {
-					"Get": ["cafe41900f5b0660", "cafe7049b50ba92d", "cafe2e924a230c3f"]
-				},
-				"GetTrue": { "SetFalse": ["cafe22e4d67b7cb3"] }
-			},
-			"outputCopying": {
-				"GetTrue": { "OnFloorReached": ["cafe69fe5657ce66"] }
+				"GetFalse": { "Poll": ["cafebdb18df1d80d"] },
+				"GetTrue": {
+					"Poll": ["cafe3c44d7ae97ee", "cafebdb18df1d80d"]
+				}
 			}
 		},
 		"cafe41900f5b0660": {
@@ -706,6 +704,147 @@
 				}
 			},
 			"events": { "PollTrue": { "Activate": ["cafe394660a7054c"] } }
+		},
+		"cafebdb18df1d80d": {
+			"parent": "cafe69fe5657ce66",
+			"name": "ValueBool_Poll_ElevatorIsMoving_Queue",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe22e4d67b7cb3"
+				}
+			},
+			"events": {
+				"PollTrue": { "Poll": ["cafe0cad3c44a319"] },
+				"PollFalse": {
+					"Get": ["cafe41900f5b0660", "cafe7049b50ba92d", "cafe2e924a230c3f"]
+				}
+			}
+		},
+		"cafe1d75645d26ca": {
+			"parent": "cafe84405cc110f7",
+			"name": "VariantConverterEntity_void",
+			"factory": "[modules:/zhm5variantconverterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5variantconverterentity_void.class].pc_entityblueprint",
+			"events": { "Value": { "Get": ["cafed8163d8cfa21"] } }
+		},
+		"cafe713a6169ee03": {
+			"parent": "cafe69fe5657ce66",
+			"name": "Very basic queue system",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe9e72b5ae66b3": {
+			"parent": "cafe713a6169ee03",
+			"name": "Int_RequestedFloorNumberQueue",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bSetValueAlwaysTriggerChangedEvent": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe879bbc3d85a8": {
+			"parent": "cafebdb18df1d80d",
+			"name": "ValueInt_Poll_Int_RequestedFloorNumber",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe84405cc110f7"
+				}
+			},
+			"events": { "GetValue": { "SetValue": ["cafe9e72b5ae66b3"] } }
+		},
+		"cafe607b5d95958f": {
+			"parent": "cafe713a6169ee03",
+			"name": "VB_IsQueueActive",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			}
+		},
+		"cafe3f39ef564db8": {
+			"parent": "cafe713a6169ee03",
+			"name": "ValueBool_Poll_IsQueueActive_01",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe607b5d95958f"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"In": ["cafe82d16c828260"],
+					"SetFalse": ["cafe607b5d95958f"]
+				}
+			}
+		},
+		"cafe82d16c828260": {
+			"parent": "cafe713a6169ee03",
+			"name": "TimerSimple",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": { "type": "int32", "value": 8000 }
+			},
+			"events": { "Out": { "Get": ["cafe3911f06f1255"] } }
+		},
+		"cafe3911f06f1255": {
+			"parent": "cafe713a6169ee03",
+			"name": "ValueInt_Poll",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe9e72b5ae66b3"
+				}
+			},
+			"events": {
+				"GetValue": { "FloorNumber": ["cafe69fe5657ce66"] }
+			}
+		},
+		"cafe0cad3c44a319": {
+			"parent": "cafe713a6169ee03",
+			"name": "ValueBool_Poll_IsQueueActive",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe607b5d95958f"
+				}
+			},
+			"events": {
+				"PollFalse": {
+					"Get": ["cafe879bbc3d85a8"],
+					"SetTrue": ["cafe607b5d95958f"]
+				}
+			}
+		},
+		"cafe3c44d7ae97ee": {
+			"parent": "cafe69fe5657ce66",
+			"name": "ValueBool_Poll_ElevatorIsMoving",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe22e4d67b7cb3"
+				}
+			},
+			"outputCopying": {
+				"PollFalse": { "OnFloorReached": ["cafe69fe5657ce66"] }
+			}
 		}
 	},
 	"propertyOverrides": [],

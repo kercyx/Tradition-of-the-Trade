@@ -41,6 +41,10 @@
 					{
 						"originalProperty": "m_aVolumes",
 						"originalEntity": "cafe00cdc2f11025"
+					},
+					{
+						"originalProperty": "m_Boxes",
+						"originalEntity": "cafe44889a2d3249"
 					}
 				],
 				"ElevatorDoorVolumes": [
@@ -232,7 +236,7 @@
 			"events": {
 				"PollFalse": {
 					"Enable": ["cafe8cc115eedf06"],
-					"Activate": ["cafe394660a7054c"],
+					"Poll": ["cafebaa6b4fa4ee0"],
 					"Send": ["cafea9224df2e884"],
 					"SetTrue": ["cafe22e4d67b7cb3"]
 				},
@@ -658,6 +662,50 @@
 					"value": true
 				}
 			}
+		},
+		"cafe44889a2d3249": {
+			"parent": "cafe69fe5657ce66",
+			"name": "VolumeTriggerCharacter_Hitman",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_TriggerOnActorAlive": {
+					"type": "bool",
+					"value": false
+				},
+				"m_TriggerOnHitman": { "type": "bool", "value": true },
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				}
+			},
+			"events": {
+				"OnTrue": { "SetTrue": ["cafe56b95fc17057"] },
+				"OnFalse": { "SetFalse": ["cafe56b95fc17057"] }
+			}
+		},
+		"cafe56b95fc17057": {
+			"parent": "cafe44889a2d3249",
+			"name": "VB_HitmanInElevator",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			}
+		},
+		"cafebaa6b4fa4ee0": {
+			"parent": "cafe69fe5657ce66",
+			"name": "ValueBool_Poll_CheckIfHitmanIsInElevator",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe56b95fc17057"
+				}
+			},
+			"events": { "PollTrue": { "Activate": ["cafe394660a7054c"] } }
 		}
 	},
 	"propertyOverrides": [],

@@ -390,7 +390,7 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnStart": { "Start": ["cafedbe5ba8d5a5d"] } }
+			"events": { "OnStart": { "Get": ["cafe5370f9c22a09"] } }
 		},
 		"cafe2f5b25805b23": {
 			"parent": "cafeb715ae9af81d",
@@ -428,6 +428,243 @@
 			"name": "ActorProviderDirect",
 			"factory": "[modules:/zactorproviderdirect.class].pc_entitytype",
 			"blueprint": "[modules:/zactorproviderdirect.class].pc_entityblueprint"
+		},
+		"cafe5370f9c22a09": {
+			"parent": "cafe2f5b25805b23",
+			"name": "ActorGenderCondition",
+			"factory": "[modules:/zactogendercondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactogendercondition.class].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false },
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec9a392138bb3",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTrue": { "In": ["cafe6104f1510acf"] },
+				"OnFalse": { "In": ["cafeb1660d93dfb9"] }
+			}
+		},
+		"cafe6104f1510acf": {
+			"parent": "cafe2f5b25805b23",
+			"name": "SignalRandomRoute_Void_Male",
+			"factory": "[modules:/zsignalrandomrouteentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalrandomrouteentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_nMaxOutPinNum": { "type": "int32", "value": 4 }
+			},
+			"events": {
+				"Out1": { "Start": ["cafedbe5ba8d5a5d"] },
+				"Out2": { "Start": ["cafe1525ad6e2a73"] },
+				"Out3": { "Start": ["cafef2acbb9c6dfd"] },
+				"Out4": { "Start": ["cafeed96d8bdb1df"] }
+			}
+		},
+		"cafeb1660d93dfb9": {
+			"parent": "cafe2f5b25805b23",
+			"name": "SignalRandomRoute_Void_Female",
+			"factory": "[modules:/zsignalrandomrouteentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalrandomrouteentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_nMaxOutPinNum": { "type": "int32", "value": 4 }
+			},
+			"events": {
+				"Out1": { "Start": ["cafe6d53ad66711f"] },
+				"Out2": { "Start": ["cafebede845a937a"] },
+				"Out3": { "Start": ["cafe74ed9a070463"] },
+				"Out4": { "Start": ["cafed2cb05101857"] }
+			}
+		},
+		"cafe1525ad6e2a73": {
+			"parent": "cafe2f5b25805b23",
+			"name": "Act_MR_Stand_Phone_Read",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_phone_read.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_phone_read.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": -1 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec9a392138bb3",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea24d5a3174ad",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Done": ["cafe3f7b4988b2d2"] } }
+		},
+		"cafef2acbb9c6dfd": {
+			"parent": "cafe2f5b25805b23",
+			"name": "Act_MR_Stand_Powerstance",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_powerstance.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_powerstance.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": -1 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec9a392138bb3",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea24d5a3174ad",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Done": ["cafe3f7b4988b2d2"] } }
+		},
+		"cafeed96d8bdb1df": {
+			"parent": "cafe2f5b25805b23",
+			"name": "Act_MR_Stand_Think",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_think.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_think.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": -1 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec9a392138bb3",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea24d5a3174ad",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Done": ["cafe3f7b4988b2d2"] } }
+		},
+		"cafe6d53ad66711f": {
+			"parent": "cafe2f5b25805b23",
+			"name": "Act_FR_Stand_Armscrossed",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_armscrossed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_armscrossed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": -1 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec9a392138bb3",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea24d5a3174ad",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Done": ["cafe3f7b4988b2d2"] } }
+		},
+		"cafed2cb05101857": {
+			"parent": "cafe2f5b25805b23",
+			"name": "Act_FR_Stand_Phone_Read",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_phone_read.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_phone_read.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": -1 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec9a392138bb3",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea24d5a3174ad",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Done": ["cafe3f7b4988b2d2"] } }
+		},
+		"cafe74ed9a070463": {
+			"parent": "cafe2f5b25805b23",
+			"name": "Act_FR_Stand_Impatient",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_impatient.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_impatient.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": -1 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec9a392138bb3",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea24d5a3174ad",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Done": ["cafe3f7b4988b2d2"] } }
+		},
+		"cafebede845a937a": {
+			"parent": "cafe2f5b25805b23",
+			"name": "Act_FR_Stand_Basic",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_fActTimeout": { "type": "float32", "value": -1 },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec9a392138bb3",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea24d5a3174ad",
+					"postInit": true
+				}
+			},
+			"events": { "OnActTimeout": { "Done": ["cafe3f7b4988b2d2"] } }
 		}
 	},
 	"propertyOverrides": [],

@@ -258,7 +258,7 @@
 		},
 		"12a44ad081344492": {
 			"parent": "cafe3c7c48ed764b",
-			"name": "Access_Helper_DoubleDoor_01",
+			"name": "Access_Helper_DoubleDoor_Ground",
 			"factory": "[assembly:/_pro/design/gamecore/accesshelpers.template?/access_helper_doubledoor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/gamecore/accesshelpers.template?/access_helper_doubledoor.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -494,12 +494,6 @@
 				}
 			},
 			"propertyAliases": {
-				"InitialFloor": [],
-				"AnchorEnabled": [],
-				"CanHang": [],
-				"CanMountBothSides": [],
-				"DeactivateOnWalk": [],
-				"Ledge_Position": [],
 				"Reinforced": [
 					{
 						"originalProperty": "Reinforced",
@@ -510,26 +504,6 @@
 					{
 						"originalProperty": "RequireActivation",
 						"originalEntity": "12a44ad081344492"
-					}
-				],
-				"doorfront": [
-					{
-						"originalProperty": "assembly:/_pro/environment/materials/generic/metal/steel_stainless_clean_a.mi",
-						"originalEntity": "32e2fa03c2d651ec"
-					},
-					{
-						"originalProperty": "assembly:/_pro/environment/materials/generic/metal/steel_stainless_clean_a.mi",
-						"originalEntity": "8de3cd62f821e9ba"
-					}
-				],
-				"doorside": [
-					{
-						"originalProperty": "assembly:/_pro/environment/materials/generic/trim/metal_trims_a.mi",
-						"originalEntity": "32e2fa03c2d651ec"
-					},
-					{
-						"originalProperty": "assembly:/_pro/environment/materials/generic/trim/metal_trims_a.mi",
-						"originalEntity": "8de3cd62f821e9ba"
 					}
 				],
 				"m_InitialState": [
@@ -544,7 +518,6 @@
 						"originalEntity": "12a44ad081344492"
 					}
 				],
-				"m_bAllowDropDown": [],
 				"m_bAutoClose": [
 					{
 						"originalProperty": "m_bAutoClose",
@@ -605,7 +578,6 @@
 						"originalEntity": "12a44ad081344492"
 					}
 				],
-				"tEnabled": [],
 				"VB_ElevatorMoving": [
 					{
 						"originalProperty": "m_rValueEntity",
@@ -620,27 +592,17 @@
 				]
 			},
 			"exposedEntities": {
-				"RequiredKey": {
+				"IsDoorLocked_Basement": {
 					"isArray": false,
 					"refersTo": [
 						{
-							"ref": "12a44ad081344492",
+							"ref": "cafe75742b8b69f1",
 							"externalScene": null,
-							"exposedEntity": "RequiredKey"
+							"exposedEntity": "IsDoorLocked"
 						}
 					]
 				},
-				"ValueBool_Simple_BrokenUp": {
-					"isArray": false,
-					"refersTo": [
-						{
-							"ref": "12a44ad081344492",
-							"externalScene": null,
-							"exposedEntity": "ValueBool_Simple_BrokenUp"
-						}
-					]
-				},
-				"IsDoorLocked": {
+				"IsDoorLocked_Ground": {
 					"isArray": false,
 					"refersTo": [
 						{
@@ -650,7 +612,17 @@
 						}
 					]
 				},
-				"IsOpen": {
+				"IsOpen_Basement": {
+					"isArray": false,
+					"refersTo": [
+						{
+							"ref": "cafe75742b8b69f1",
+							"externalScene": null,
+							"exposedEntity": "IsOpen"
+						}
+					]
+				},
+				"IsOpen_Ground": {
 					"isArray": false,
 					"refersTo": [
 						{
@@ -660,7 +632,17 @@
 						}
 					]
 				},
-				"VB_DoorMoving": {
+				"VB_DoorMoving_Basement": {
+					"isArray": false,
+					"refersTo": [
+						{
+							"ref": "cafe75742b8b69f1",
+							"externalScene": null,
+							"exposedEntity": "VB_DoorMoving"
+						}
+					]
+				},
+				"VB_DoorMoving_Ground": {
 					"isArray": false,
 					"refersTo": [
 						{
@@ -1230,7 +1212,7 @@
 		},
 		"cafe75742b8b69f1": {
 			"parent": "cafe4ca1a67595d5",
-			"name": "Access_Helper_DoubleDoor_01",
+			"name": "Access_Helper_DoubleDoor_Basement",
 			"factory": "[assembly:/_pro/design/gamecore/accesshelpers.template?/access_helper_doubledoor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/gamecore/accesshelpers.template?/access_helper_doubledoor.entitytemplate].pc_entityblueprint",
 			"properties": {

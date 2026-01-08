@@ -154,23 +154,6 @@
 				}
 			}
 		},
-		"cafe94c94da411bc": {
-			"parent": "cafe69fe5657ce66",
-			"name": "VariantConverterEntity_void",
-			"factory": "[modules:/zhm5variantconverterentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zhm5variantconverterentity_void.class].pc_entityblueprint",
-			"events": {
-				"Value": {
-					"SetTrue": ["cafec4d39043cecc"],
-					"In": ["cafeb5191fab1d41"],
-					"Enable": ["cafeed6d96b824c5"],
-					"Pick": ["cafe00cdc2f11025"]
-				}
-			},
-			"outputCopying": {
-				"Value": { "ElevatorAboutToMove": ["cafe69fe5657ce66"] }
-			}
-		},
 		"cafe3ab2dafebf00": {
 			"parent": "cafe69fe5657ce66",
 			"name": "Int_FloorNumber",
@@ -189,7 +172,7 @@
 			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"Delay time (ms)": { "type": "int32", "value": 3000 }
+				"Delay time (ms)": { "type": "int32", "value": 2500 }
 			},
 			"events": { "Out": { "Poll": ["cafef9a71ad0fb7e"] } }
 		},
@@ -586,7 +569,7 @@
 					"value": "cafef2f79147b346"
 				}
 			},
-			"events": { "PollFalse": { "Variant": ["cafe94c94da411bc"] } },
+			"events": { "PollFalse": { "Get": ["cafe21e6ee2138a4"] } },
 			"outputCopying": {
 				"PollTrue": { "OnFloorReached": ["cafe69fe5657ce66"] }
 			}
@@ -848,6 +831,37 @@
 			},
 			"outputCopying": {
 				"PollFalse": { "OnFloorReached": ["cafe69fe5657ce66"] }
+			}
+		},
+		"cafe21e6ee2138a4": {
+			"parent": "cafe69fe5657ce66",
+			"name": "ValueInt_Comparator_Poll_01",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueInt_Comparator_Poll.EEvaluationType",
+					"value": "EQUAL"
+				},
+				"m_rFirstValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3ab2dafebf00"
+				},
+				"m_rSecondValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe84405cc110f7"
+				}
+			},
+			"events": {
+				"GetFalse": {
+					"SetTrue": ["cafec4d39043cecc"],
+					"In": ["cafeb5191fab1d41"],
+					"Enable": ["cafeed6d96b824c5"],
+					"Pick": ["cafe00cdc2f11025"]
+				}
+			},
+			"outputCopying": {
+				"GetFalse": { "ElevatorAboutToMove": ["cafe69fe5657ce66"] }
 			}
 		}
 	},

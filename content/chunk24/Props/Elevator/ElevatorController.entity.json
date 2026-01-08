@@ -88,6 +88,30 @@
 						"originalProperty": "m_aValues",
 						"originalEntity": "cafe7c9591867bd4"
 					}
+				],
+				"Elevator_Song_Enabled": [
+					{
+						"originalProperty": "m_bValue",
+						"originalEntity": "cafee3c536e6e763"
+					}
+				],
+				"Elevator_Song": [
+					{
+						"originalProperty": "m_pMainEvent",
+						"originalEntity": "cafea9224df2e884"
+					}
+				],
+				"GeomBox_Size": [
+					{
+						"originalProperty": "m_vGlobalSize",
+						"originalEntity": "cafe5a0db5d1a953"
+					}
+				],
+				"GeomBox_Position": [
+					{
+						"originalProperty": "m_mTransform",
+						"originalEntity": "cafe5a0db5d1a953"
+					}
 				]
 			},
 			"exposedEntities": {
@@ -130,7 +154,6 @@
 				"OnPositionReached": {
 					"SetFalse": ["cafe22e4d67b7cb3"],
 					"Deactivate": ["cafe394660a7054c"],
-					"Stop": ["cafea9224df2e884"],
 					"Poll": ["cafe3f39ef564db8"]
 				}
 			},
@@ -221,7 +244,6 @@
 				"PollFalse": {
 					"Enable": ["cafe8cc115eedf06"],
 					"Poll": ["cafebaa6b4fa4ee0"],
-					"Send": ["cafea9224df2e884"],
 					"SetTrue": ["cafe22e4d67b7cb3"]
 				},
 				"PollTrue": {
@@ -580,60 +602,15 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
-		"cafe64df7fb245cb": {
-			"parent": "cafe6064d2b103a5",
-			"name": "3DAE",
-			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": -0.0, "y": 0, "z": -0.0 },
-						"position": {
-							"x": 1.550003,
-							"y": 1.1000004,
-							"z": 2.8999977
-						}
-					}
-				},
-				"m_bUseObstructionRTPC": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bUseRaycastObstruction": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bUseRoomOcclusion": { "type": "bool", "value": false },
-				"m_fAttenuationScaling": {
-					"type": "float32",
-					"value": 0.5
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafec84b133bd2eb",
-					"postInit": true
-				}
-			},
-			"subsets": { "AudioEmitters": ["cafe69fe5657ce66"] }
-		},
 		"cafea9224df2e884": {
 			"parent": "cafe6064d2b103a5",
-			"name": "play_sfx_env_music_dugong_cat_jam",
+			"name": "Play_Elevator_EQ",
 			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
 			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
 			"properties": {
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_environmentmusic/sfx_environmentmusic_props/dugong_environmentmusic/play_sfx_env_music_dugong_cat_jam.wwiseevent].pc_wwisebank",
-						"flag": "5F"
-					}
-				},
 				"m_pEmitter": {
 					"type": "SEntityTemplateReference",
-					"value": "cafe64df7fb245cb"
+					"value": "cafecd138afe8c72"
 				},
 				"m_eCullingBehavior": {
 					"type": "AudioEventCullingBehavior",
@@ -833,6 +810,57 @@
 				"PollFalse": { "OnFloorReached": ["cafe69fe5657ce66"] }
 			}
 		},
+		"cafecd138afe8c72": {
+			"parent": "cafe6064d2b103a5",
+			"name": "VolumetricAudioEmitter",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/volumetricaudioemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/volumetricaudioemitter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_aGeoms": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5a0db5d1a953"]
+				},
+				"m_bUseRoomOcclusion": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec84b133bd2eb",
+					"postInit": true
+				}
+			},
+			"subsets": { "AudioEmitters": ["cafe69fe5657ce66"] }
+		},
+		"cafe5a0db5d1a953": {
+			"parent": "cafe6064d2b103a5",
+			"name": "GeomBox",
+			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
+			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 0, "y": 0, "z": 0 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec84b133bd2eb",
+					"postInit": true
+				}
+			},
+			"subsets": { "AudioVolumetricGeom": ["cafe69fe5657ce66"] }
+		},
 		"cafe21e6ee2138a4": {
 			"parent": "cafe69fe5657ce66",
 			"name": "ValueInt_Comparator_Poll_01",
@@ -862,6 +890,21 @@
 			},
 			"outputCopying": {
 				"GetFalse": { "ElevatorAboutToMove": ["cafe69fe5657ce66"] }
+			}
+		},
+		"cafee3c536e6e763": {
+			"parent": "cafe6064d2b103a5",
+			"name": "VB_Enabled",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bFireOnInit": { "type": "bool", "value": true },
+				"m_bFireOnLevelStart": { "type": "bool", "value": true },
+				"m_bAlwaysSignalOnSet": { "type": "bool", "value": true }
+			},
+			"events": {
+				"OnTrue": { "Send": ["cafea9224df2e884"] },
+				"OnFalse": { "Stop": ["cafea9224df2e884"] }
 			}
 		}
 	},

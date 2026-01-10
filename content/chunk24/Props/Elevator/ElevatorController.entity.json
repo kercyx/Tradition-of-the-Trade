@@ -88,30 +88,6 @@
 						"originalProperty": "m_aValues",
 						"originalEntity": "cafe7c9591867bd4"
 					}
-				],
-				"Elevator_Song_Enabled": [
-					{
-						"originalProperty": "m_bValue",
-						"originalEntity": "cafee3c536e6e763"
-					}
-				],
-				"Elevator_Song": [
-					{
-						"originalProperty": "m_pMainEvent",
-						"originalEntity": "cafea9224df2e884"
-					}
-				],
-				"GeomBox_Size": [
-					{
-						"originalProperty": "m_vGlobalSize",
-						"originalEntity": "cafe5a0db5d1a953"
-					}
-				],
-				"GeomBox_Position": [
-					{
-						"originalProperty": "m_mTransform",
-						"originalEntity": "cafe5a0db5d1a953"
-					}
 				]
 			},
 			"exposedEntities": {
@@ -596,32 +572,6 @@
 				"PollTrue": { "OnFloorReached": ["cafe69fe5657ce66"] }
 			}
 		},
-		"cafe6064d2b103a5": {
-			"parent": "cafe69fe5657ce66",
-			"name": "Music",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafea9224df2e884": {
-			"parent": "cafe6064d2b103a5",
-			"name": "Play_Elevator_EQ",
-			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
-			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafecd138afe8c72"
-				},
-				"m_eCullingBehavior": {
-					"type": "AudioEventCullingBehavior",
-					"value": "NoDistanceCulling"
-				},
-				"m_bUseOcclusionForCulling": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
 		"cafe44889a2d3249": {
 			"parent": "cafe69fe5657ce66",
 			"name": "VolumeTriggerCharacter_Hitman",
@@ -810,57 +760,6 @@
 				"PollFalse": { "OnFloorReached": ["cafe69fe5657ce66"] }
 			}
 		},
-		"cafecd138afe8c72": {
-			"parent": "cafe6064d2b103a5",
-			"name": "VolumetricAudioEmitter",
-			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/volumetricaudioemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/volumetricaudioemitter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
-						"position": { "x": 0, "y": 0, "z": 0 }
-					}
-				},
-				"m_aGeoms": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe5a0db5d1a953"]
-				},
-				"m_bUseRoomOcclusion": { "type": "bool", "value": true },
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafec84b133bd2eb",
-					"postInit": true
-				}
-			},
-			"subsets": { "AudioEmitters": ["cafe69fe5657ce66"] }
-		},
-		"cafe5a0db5d1a953": {
-			"parent": "cafe6064d2b103a5",
-			"name": "GeomBox",
-			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
-			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 0, "y": 0, "z": 0 }
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": { "x": 0, "y": 0, "z": 0 }
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafec84b133bd2eb",
-					"postInit": true
-				}
-			},
-			"subsets": { "AudioVolumetricGeom": ["cafe69fe5657ce66"] }
-		},
 		"cafe21e6ee2138a4": {
 			"parent": "cafe69fe5657ce66",
 			"name": "ValueInt_Comparator_Poll_01",
@@ -890,21 +789,6 @@
 			},
 			"outputCopying": {
 				"GetFalse": { "ElevatorAboutToMove": ["cafe69fe5657ce66"] }
-			}
-		},
-		"cafee3c536e6e763": {
-			"parent": "cafe6064d2b103a5",
-			"name": "VB_Enabled",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bFireOnInit": { "type": "bool", "value": true },
-				"m_bFireOnLevelStart": { "type": "bool", "value": true },
-				"m_bAlwaysSignalOnSet": { "type": "bool", "value": true }
-			},
-			"events": {
-				"OnTrue": { "Send": ["cafea9224df2e884"] },
-				"OnFalse": { "Stop": ["cafea9224df2e884"] }
 			}
 		}
 	},

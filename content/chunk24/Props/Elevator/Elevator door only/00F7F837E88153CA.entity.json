@@ -6,8 +6,8 @@
 		"3c62d0bb37f5ad80": {
 			"parent": "92751ae9ae1d087f",
 			"name": "Seq_DoubleDoor_D_Tall_Sliding_A",
-			"factory": "0030FB2D0E9A48FB",
-			"blueprint": "0020F10B27E523EA",
+			"factory": "[modules:/zsequenceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
 			"properties": {
 				"m_duration": {
 					"type": "ZGameTime",
@@ -17,14 +17,18 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["df01adb42bbd2873", "360ea8294c3c8f44"],
 					"postInit": true
+				},
+				"m_rUpdateCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe0e795a69138b"
 				}
 			}
 		},
 		"9e4f6f29f7e8124f": {
 			"parent": "df01adb42bbd2873",
 			"name": "TrajectoryTrack",
-			"factory": "007D762D7D77CBE3",
-			"blueprint": "00A5D54D05389B7E",
+			"factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
+			"blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
 			"properties": {
 				"m_bRestoreValueAfterEnd": {
 					"type": "bool",
@@ -78,8 +82,8 @@
 		"7763597b0ca52c20": {
 			"parent": "9e4f6f29f7e8124f",
 			"name": "CurveTrajectoryItem",
-			"factory": "0062B9D99B768C3A",
-			"blueprint": "000084CFD3D16D2F",
+			"factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
 			"properties": {
 				"m_startTime": {
 					"type": "ZGameTime",
@@ -151,8 +155,8 @@
 		"e5caa286fb2836d2": {
 			"parent": "360ea8294c3c8f44",
 			"name": "TrajectoryTrack",
-			"factory": "007D762D7D77CBE3",
-			"blueprint": "00A5D54D05389B7E",
+			"factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
+			"blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
 			"properties": {
 				"m_bRestoreValueAfterEnd": {
 					"type": "bool",
@@ -173,8 +177,8 @@
 		"360ea8294c3c8f44": {
 			"parent": "3c62d0bb37f5ad80",
 			"name": "EntityTrack_Door_Basic_Sliding_B",
-			"factory": "0048A7622FE76169",
-			"blueprint": "00A78F029B130FF2",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
 			"properties": {
 				"m_aTracksAndGroups": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -187,21 +191,11 @@
 				}
 			}
 		},
-		"e6e91aeed2e8eb59": {
-			"parent": "92751ae9ae1d087f",
-			"name": "TimerSimple",
-			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"Delay time (ms)": { "type": "int32", "value": 2000 }
-			},
-			"events": { "Out": { "Poll": ["f2e5d519ed112a3d"] } }
-		},
 		"dc1d98d1a0ddf6f2": {
 			"parent": "e5caa286fb2836d2",
 			"name": "CurveTrajectoryItem",
-			"factory": "0062B9D99B768C3A",
-			"blueprint": "000084CFD3D16D2F",
+			"factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
 			"properties": {
 				"m_startTime": {
 					"type": "ZGameTime",
@@ -351,7 +345,7 @@
 					"type": "bool",
 					"value": false
 				},
-				"m_bIsLocked": { "type": "bool", "value": false },
+				"m_bIsLocked": { "type": "bool", "value": true },
 				"m_fRotAngle": { "type": "float32", "value": 90 },
 				"m_OpenDir": {
 					"type": "IHM5Door.EOpenDir",
@@ -387,22 +381,6 @@
 			},
 			"subsets": { "AudioEmitters": ["92751ae9ae1d087f"] }
 		},
-		"f2e5d519ed112a3d": {
-			"parent": "92751ae9ae1d087f",
-			"name": "ValueBool_Poll",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rValueEntity": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "12a44ad081344492",
-						"externalScene": null,
-						"exposedEntity": "IsOpen"
-					}
-				}
-			}
-		},
 		"21be9cd9a401eb57": {
 			"parent": "92751ae9ae1d087f",
 			"name": "GameEventListener",
@@ -413,8 +391,7 @@
 					"type": "EGameEventType",
 					"value": "GET_PlayingAfterLoad"
 				}
-			},
-			"events": { "EventOccurred": { "In": ["e6e91aeed2e8eb59"] } }
+			}
 		},
 		"8de3cd62f821e9ba": {
 			"parent": "92751ae9ae1d087f",
@@ -653,7 +630,13 @@
 						"originalEntity": "12a44ad081344492"
 					}
 				],
-				"tEnabled": []
+				"tEnabled": [],
+				"VB_ElevatorMoving": [
+					{
+						"originalProperty": "m_rValueEntity",
+						"originalEntity": "cafe5b6bdf852cbf"
+					}
+				]
 			},
 			"exposedEntities": {
 				"RequiredKey": {
@@ -711,8 +694,8 @@
 		"df01adb42bbd2873": {
 			"parent": "3c62d0bb37f5ad80",
 			"name": "EntityTrack_Door_Basic_Sliding_A",
-			"factory": "0048A7622FE76169",
-			"blueprint": "00A78F029B130FF2",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
 			"properties": {
 				"m_targetEntity": {
 					"type": "SEntityTemplateReference",
@@ -721,6 +704,24 @@
 				"m_aTracksAndGroups": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["9e4f6f29f7e8124f"]
+				}
+			}
+		},
+		"cafe5b6bdf852cbf": {
+			"parent": "92751ae9ae1d087f",
+			"name": "VB_ElevatorMoving",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint"
+		},
+		"cafe0e795a69138b": {
+			"parent": "cafe5b6bdf852cbf",
+			"name": "VB_ElevatorNotMoving",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5b6bdf852cbf"
 				}
 			}
 		}

@@ -102,6 +102,22 @@
 				"Int_FloorNumber": {
 					"isArray": false,
 					"refersTo": ["cafe3ab2dafebf00"]
+				},
+				"Int_RequestedFloorNumber": {
+					"isArray": false,
+					"refersTo": ["cafe84405cc110f7"]
+				},
+				"Int_RequestedFloorNumberQueue": {
+					"isArray": false,
+					"refersTo": ["cafe9e72b5ae66b3"]
+				},
+				"VB_AnyActorsInDoorway": {
+					"isArray": false,
+					"refersTo": ["cafef2f79147b346"]
+				},
+				"VB_IsQueueActive": {
+					"isArray": false,
+					"refersTo": ["cafe37b356bf0944"]
 				}
 			}
 		},
@@ -674,7 +690,7 @@
 		},
 		"cafe607b5d95958f": {
 			"parent": "cafe713a6169ee03",
-			"name": "VB_IsQueueActive",
+			"name": "VB_WasQueueAlreadyActive",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -683,7 +699,7 @@
 		},
 		"cafe3f39ef564db8": {
 			"parent": "cafe713a6169ee03",
-			"name": "ValueBool_Poll_IsQueueActive_01",
+			"name": "ValueBool_Poll_WasQueueAlreadyActive_01",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -707,7 +723,12 @@
 			"properties": {
 				"Delay time (ms)": { "type": "int32", "value": 8000 }
 			},
-			"events": { "Out": { "Get": ["cafe3911f06f1255"] } }
+			"events": {
+				"Out": {
+					"Get": ["cafe3911f06f1255"],
+					"In": ["cafea4de271d3806"]
+				}
+			}
 		},
 		"cafe3911f06f1255": {
 			"parent": "cafe713a6169ee03",
@@ -726,7 +747,7 @@
 		},
 		"cafe0cad3c44a319": {
 			"parent": "cafe713a6169ee03",
-			"name": "ValueBool_Poll_IsQueueActive",
+			"name": "ValueBool_Poll_WasQueueAlreadyActive",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -738,7 +759,7 @@
 			"events": {
 				"PollFalse": {
 					"Get": ["cafe879bbc3d85a8"],
-					"SetTrue": ["cafe607b5d95958f"]
+					"SetTrue": ["cafe607b5d95958f", "cafe37b356bf0944"]
 				}
 			}
 		},
@@ -790,6 +811,25 @@
 			"outputCopying": {
 				"GetFalse": { "ElevatorAboutToMove": ["cafe69fe5657ce66"] }
 			}
+		},
+		"cafe37b356bf0944": {
+			"parent": "cafe713a6169ee03",
+			"name": "VB_IsQueueActive",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			}
+		},
+		"cafea4de271d3806": {
+			"parent": "cafe82d16c828260",
+			"name": "TimerSimple",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": { "type": "int32", "value": 5000 }
+			},
+			"events": { "Out": { "SetFalse": ["cafe37b356bf0944"] } }
 		}
 	},
 	"propertyOverrides": [],

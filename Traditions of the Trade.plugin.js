@@ -486,9 +486,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 				Icon: "challenge_category_feats",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "contract",
+				Type: "location",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -507,10 +507,7 @@ const budapestChallenges = [
 						}
 					}
 				},
-				Tags: ["story", "easy", "feats"],
-				InclusionData: {
-					ContractIds: ["8ca492f0-f5c0-4d8f-8f3d-414604464428", "124b6964-b3bb-4457-b085-08f9a7dc7fb7"]
-				}
+				Tags: ["story", "easy", "feats"]
 			},
 			{
 				Id: "527adf00-af5e-42cd-a579-057e31acaae0",
@@ -526,9 +523,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 				Icon: "challenge_category_feats",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "contract",
+				Type: "location",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -547,10 +544,7 @@ const budapestChallenges = [
 						}
 					}
 				},
-				Tags: ["story", "easy", "feats"],
-				InclusionData: {
-					ContractIds: ["8ca492f0-f5c0-4d8f-8f3d-414604464428", "124b6964-b3bb-4457-b085-08f9a7dc7fb7"]
-				}
+				Tags: ["story", "easy", "feats"]
 			},
 			{
 				Id: "f2bdddbc-e59e-4afa-82c5-f43edfb50ebe",
@@ -566,9 +560,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 				Icon: "challenge_category_feats",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "contract",
+				Type: "location",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -601,10 +595,7 @@ const budapestChallenges = [
 						}
 					}
 				},
-				Tags: ["story", "easy", "feats"],
-				InclusionData: {
-					ContractIds: ["8ca492f0-f5c0-4d8f-8f3d-414604464428", "124b6964-b3bb-4457-b085-08f9a7dc7fb7"]
-				}
+				Tags: ["story", "easy", "feats"]
 			}
 		]
 	},
@@ -630,9 +621,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_PROFESSIONAL",
 				Icon: "challenge_category_targets",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "contract",
+				Type: "location",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -651,10 +642,7 @@ const budapestChallenges = [
 						}
 					}
 				},
-				Tags: ["story", "hard", "targets"],
-				InclusionData: {
-					ContractIds: ["8ca492f0-f5c0-4d8f-8f3d-414604464428", "124b6964-b3bb-4457-b085-08f9a7dc7fb7"]
-				}
+				Tags: ["story", "hard", "targets"]
 			},
 			{
 				Id: "04e0eb8f-7b51-4db6-ad3b-406030161b90",
@@ -670,9 +658,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_PROFESSIONAL",
 				Icon: "challenge_category_targets",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "contract",
+				Type: "location",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -691,10 +679,7 @@ const budapestChallenges = [
 						}
 					}
 				},
-				Tags: ["story", "hard", "targets"],
-				InclusionData: {
-					ContractIds: ["8ca492f0-f5c0-4d8f-8f3d-414604464428", "124b6964-b3bb-4457-b085-08f9a7dc7fb7"]
-				}
+				Tags: ["story", "hard", "targets"]
 			}
 		]
 	},
@@ -720,9 +705,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
 				Icon: "profile",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "contract",
+				Type: "location",
 				DifficultyLevels: ["easy"],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -749,10 +734,7 @@ const budapestChallenges = [
 						}
 					}
 				},
-				Tags: ["story", "hard", "classic", "difficulty_easy"],
-				InclusionData: {
-					ContractIds: ["124b6964-b3bb-4457-b085-08f9a7dc7fb7", "8ca492f0-f5c0-4d8f-8f3d-414604464428"]
-				}
+				Tags: ["story", "hard", "classic", "difficulty_easy"]
 			},
 			{
 				Id: "2811bb7f-936b-496b-b4a7-2f225d46d9a9",
@@ -768,9 +750,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
 				Icon: "profile",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "contract",
+				Type: "location",
 				DifficultyLevels: ["easy"],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -943,10 +925,7 @@ const budapestChallenges = [
 						}
 					}
 				},
-				Tags: ["story", "hard", "sniper", "classic", "difficulty_easy"],
-				InclusionData: {
-					ContractIds: ["124b6964-b3bb-4457-b085-08f9a7dc7fb7", "8ca492f0-f5c0-4d8f-8f3d-414604464428"]
-				}
+				Tags: ["story", "hard", "sniper", "classic", "difficulty_easy"]
 			},
 			{
 				Id: "1bba9f66-9d3d-4621-956c-39038123483f",
@@ -962,9 +941,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
 				Icon: "profile",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "contract",
+				Type: "location",
 				DifficultyLevels: ["easy"],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1121,10 +1100,7 @@ const budapestChallenges = [
 						}
 					}
 				},
-				Tags: ["story", "hard", "classic", "difficulty_easy"],
-				InclusionData: {
-					ContractIds: ["124b6964-b3bb-4457-b085-08f9a7dc7fb7", "8ca492f0-f5c0-4d8f-8f3d-414604464428"]
-				}
+				Tags: ["story", "hard", "classic", "difficulty_easy"]
 			},
 			{
 				Id: "38c3fd4f-d4e4-4b28-a8fa-e623bf54b319",
@@ -1140,9 +1116,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
 				Icon: "profile",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "contract",
+				Type: "location",
 				DifficultyLevels: ["easy"],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1192,10 +1168,7 @@ const budapestChallenges = [
 						}
 					}
 				},
-				Tags: ["story", "hard", "difficulty_easy", "classic"],
-				InclusionData: {
-					ContractIds: ["124b6964-b3bb-4457-b085-08f9a7dc7fb7", "8ca492f0-f5c0-4d8f-8f3d-414604464428"]
-				}
+				Tags: ["story", "hard", "difficulty_easy", "classic"]
 			},
 			{
 				Id: "411b848c-5a71-45bb-a7fb-c4407a08a641",
@@ -1211,9 +1184,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
 				Icon: "profile",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "contract",
+				Type: "location",
 				DifficultyLevels: ["easy"],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1381,10 +1354,7 @@ const budapestChallenges = [
 						}
 					}
 				},
-				Tags: ["story", "hard", "suitonly", "classic", "difficulty_easy"],
-				InclusionData: {
-					ContractIds: ["124b6964-b3bb-4457-b085-08f9a7dc7fb7", "8ca492f0-f5c0-4d8f-8f3d-414604464428"]
-				}
+				Tags: ["story", "hard", "suitonly", "classic", "difficulty_easy"]
 			}
 		]
 	},
@@ -1503,9 +1473,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
 				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "contract",
+				Type: "location",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1524,10 +1494,7 @@ const budapestChallenges = [
 						}
 					}
 				},
-				Tags: ["story", "discovery", "easy"],
-				InclusionData: {
-					ContractIds: ["124b6964-b3bb-4457-b085-08f9a7dc7fb7", "8ca492f0-f5c0-4d8f-8f3d-414604464428"]
-				}
+				Tags: ["story", "discovery", "easy"]
 			},
 			{
 				Id: "6ade59bf-22f8-4f72-af0d-481ac3e0d191",
@@ -1543,9 +1510,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
 				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "contract",
+				Type: "location",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1564,10 +1531,229 @@ const budapestChallenges = [
 						}
 					}
 				},
-				Tags: ["story", "discovery", "easy"],
-				InclusionData: {
-					ContractIds: ["124b6964-b3bb-4457-b085-08f9a7dc7fb7", "8ca492f0-f5c0-4d8f-8f3d-414604464428"]
-				}
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "7242c27c-9e3b-4814-9d67-29c114d42726",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_HOTEL_STAFF_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_hotel_staff.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_HOTEL_STAFF_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "c96f9796-0194-47c6-836c-102473cc6c3c"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "f3ef610a-8ed5-492d-b4d9-0669b452440c",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_SHEIKH_BODYGUARD_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_sheikh_bodyguard.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_SHEIKH_BODYGUARD_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "f0a52fef-608a-4fa8-9fd6-bd5c15506188"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "dbf27cf3-705c-453c-af99-e33904c31a77",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_CASINO_STAFF_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_casino_staff.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_CASINO_STAFF_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "5edcef70-c4bb-4856-9124-de3d39fa814a"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "4ace641d-2fc8-4a09-bd40-d4f79f7ef4bd",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_GUARD_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_guard.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_GUARD_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "07f3479a-29fc-45e0-bb80-e49a41c0c410"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "42c65c59-ca9a-490b-8df2-28550d74ccf8",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_KITCHEN_STAFF_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_kitchen_staff.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_KITCHEN_STAFF_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "85971c2e-34ae-423f-9653-bc32c5f3e4f7"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "8ab159f2-9f0e-4d3b-b39d-e02855c209f7",
+				Name: "UI_CHALLENGES_BUDAPEST_CHEMICAL_BOMB_NAME",
+				ImageName: "images/challenges/traditions/budapest_chemical_bomb.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_CHEMICAL_BOMB_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							ItemPickedUp: {
+								Condition: {
+									$eq: ["$Value.RepositoryId", "7f90421c-fd20-499e-8821-0950cc8995ba"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
 			}
 		]
 	}

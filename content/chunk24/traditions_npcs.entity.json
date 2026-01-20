@@ -173,7 +173,7 @@
 			"events": { "OnActTimeout": { "Start": ["cafe4ff0e51e02e3"] } }
 		},
 		"cafefeb64b180aaf": {
-			"parent": "cafe832b10011dd5",
+			"parent": "cafe3e7e62737c51",
 			"name": "Pool",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -12222,19 +12222,6 @@
 				"m_bOneHitpoint": { "type": "bool", "value": false }
 			}
 		},
-		"cafe65b208cf996e": {
-			"parent": "cafe9ddbcaf518ac",
-			"name": "EC_Bar",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafed937ad6f91bf", "cafe25a9ad807d2e", "cafec56e3ca83959"],
-					"postInit": true
-				}
-			}
-		},
 		"cafed937ad6f91bf": {
 			"parent": "cafe56dbfd9469cd",
 			"name": "Back in Dentist clothes",
@@ -12303,7 +12290,7 @@
 				},
 				"m_aEnableConditions": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe010abc237e64", "cafe25a9ad807d2e"],
+					"value": ["cafed937ad6f91bf", "cafe010abc237e64", "cafe25a9ad807d2e", "cafec56e3ca83959"],
 					"postInit": true
 				},
 				"m_nPriority": { "type": "int32", "value": 16 }
@@ -12363,7 +12350,7 @@
 			}
 		},
 		"cafe46ec33359eec": {
-			"parent": "cafe9ddbcaf518ac",
+			"parent": "cafebcd0d766d04f",
 			"name": "Marcus asks for drink",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -12374,9 +12361,13 @@
 					"value": ["cafe015364df8e7c"],
 					"postInit": true
 				},
+				"m_aEnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafed937ad6f91bf", "cafe25a9ad807d2e", "cafec56e3ca83959"]
+				},
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [],
+					"value": ["cafee5ebeac0b6d6"],
 					"postInit": true
 				}
 			}
@@ -12526,7 +12517,7 @@
 				},
 				"m_aEnableConditions": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe65b208cf996e"],
+					"value": ["cafed937ad6f91bf", "cafe25a9ad807d2e", "cafec56e3ca83959"],
 					"postInit": true
 				},
 				"m_aStartConditions": {
@@ -12949,19 +12940,6 @@
 			},
 			"events": { "Out": { "SetTrue": ["cafe010abc237e64"] } }
 		},
-		"cafee5c9c4cf8063": {
-			"parent": "cafecd69d611c340",
-			"name": "EC_Dentist",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafed937ad6f91bf", "cafe17673f4b6dab", "cafe3d296f64e08b"],
-					"postInit": true
-				}
-			}
-		},
 		"cafe70f3d0154925": {
 			"parent": "cafe832b10011dd5",
 			"name": "Dentist",
@@ -13030,7 +13008,7 @@
 				},
 				"m_aEnableConditions": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafee5c9c4cf8063", "cafe794ed73c1aba"],
+					"value": ["cafed937ad6f91bf", "cafe17673f4b6dab", "cafe794ed73c1aba", "cafe3d296f64e08b"],
 					"postInit": true
 				},
 				"m_aStartConditions": {
@@ -13129,7 +13107,8 @@
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_bValue": { "type": "bool", "value": false }
-			}
+			},
+			"events": { "OnTrue": { "SetFalse": ["cafe794ed73c1aba"] } }
 		},
 		"cafe25a9ad807d2e": {
 			"parent": "cafe17673f4b6dab",
@@ -13992,7 +13971,7 @@
 				},
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": []
+					"value": ["cafe9aa723de13e1"]
 				},
 				"m_bAllowPausedDramesToBeActive": {
 					"type": "bool",
@@ -21705,7 +21684,7 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnStart": { "Poll": ["cafe697bc6b4188e"] } }
+			"events": { "OnStart": { "Start": ["cafe92bf235bbd29"] } }
 		},
 		"cafe18ab35ee3c08": {
 			"parent": "cafe9aa723de13e1",
@@ -21722,7 +21701,7 @@
 		},
 		"cafe92bf235bbd29": {
 			"parent": "cafe9aa723de13e1",
-			"name": "Act_MR_Stand_Press_Button_RHand_100CM_Level1",
+			"name": "Act_MR_Stand_Press_Button_RHand_100CM",
 			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_mid_120cm.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_mid_120cm.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -21740,26 +21719,14 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "cafecd41da99ebff",
-						"exposedEntity": "Spatial_InteractionSpatialsAndGizmos",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-					},
+					"value": "cafe64dfe7d126cd",
 					"postInit": true
 				}
 			},
 			"events": {
 				"Push_Button": {
-					"FloorNumber": [
-						{
-							"ref": {
-								"ref": "cafe6f248d2d901d",
-								"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-							},
-							"value": { "type": "int32", "value": 1 }
-						}
-					],
-					"SetTrue": ["cafe58bd9499283b", "cafecd536c1345a8"],
+					"Get": ["cafed77be850cd0f"],
+					"SetTrue": ["cafe58bd9499283b"],
 					"In": ["cafe0dbbe00b551f"],
 					"Done": ["cafe431c72aa5471"]
 				}
@@ -21810,7 +21777,7 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnStart": { "Poll": ["cafe726d902c5b04"] } }
+			"events": { "OnStart": { "Start": ["cafe5f0f339bbc55"] } }
 		},
 		"cafed8609e610a9c": {
 			"parent": "cafe16fa0380a3ed",
@@ -21834,11 +21801,11 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0, "z": -180 },
+						"rotation": { "x": -0.0, "y": 0, "z": -0.0 },
 						"position": {
-							"x": 117.265,
-							"y": -11.09487,
-							"z": 65.29
+							"x": 1.375,
+							"y": 0.7369633,
+							"z": 0.01058197
 						}
 					}
 				},
@@ -21850,7 +21817,7 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
+					"value": "cafe64dfe7d126cd",
 					"postInit": true
 				}
 			}
@@ -21863,7 +21830,7 @@
 		},
 		"cafe54405e87029f": {
 			"parent": "cafe888fcbfe07d5",
-			"name": "3 Enter elevator",
+			"name": "3 Request elevator inside",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -21877,6 +21844,7 @@
 					"value": ["cafe18f4d27c8bd7"],
 					"postInit": true
 				},
+				"m_nCooldown": { "type": "float32", "value": 1 },
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafedae603a425d3"],
@@ -21900,7 +21868,7 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnStart": { "Start": ["cafee42699b9859a"] } }
+			"events": { "OnStart": { "Poll": ["cafe68491fb8cc00"] } }
 		},
 		"cafe18f4d27c8bd7": {
 			"parent": "cafe54405e87029f",
@@ -21959,7 +21927,9 @@
 			"name": "Int_ActorFloor",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint",
-			"properties": { "m_nValue": { "type": "int32", "value": 1 } }
+			"events": {
+				"OnValue": { "SetIndexReparent": ["cafe64dfe7d126cd"] }
+			}
 		},
 		"cafe1ebe9ba6e388": {
 			"parent": "cafe12369950a901",
@@ -21971,7 +21941,7 @@
 			}
 		},
 		"cafe1072c72cb51e": {
-			"parent": "cafe888fcbfe07d5",
+			"parent": "cafef8661ea87cc3",
 			"name": "Elevator not at floor",
 			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
 			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
@@ -21991,8 +21961,24 @@
 				"m_bValue": { "type": "bool", "value": false }
 			},
 			"events": {
-				"OnFalse": {
-					"SetFalse": ["cafe58bd9499283b", "cafe4a9398b89407", "cafef39675de20fa", "cafefe3bf4099cb0"]
+				"OnTrue": {
+					"SetFalse": [
+						"cafe58bd9499283b",
+						"cafe385a77f0e0d9",
+						"cafe4a9398b89407",
+						"cafef39675de20fa",
+						"cafefe3bf4099cb0"
+					],
+					"SetValue": [
+						{
+							"ref": "cafe18af6546f34d",
+							"value": { "type": "int32", "value": 0 }
+						},
+						{
+							"ref": "cafefe59523683c8",
+							"value": { "type": "int32", "value": 0 }
+						}
+					]
 				}
 			}
 		},
@@ -22036,10 +22022,10 @@
 			},
 			"events": {
 				"Push_Button": {
-					"Poll": ["cafe333dce6824ad"],
-					"SetTrue": ["cafe4a9398b89407"]
-				},
-				"OnActDone": { "Done": ["cafeed7f68c6bf38"] }
+					"Get": ["cafef1457a48bacb"],
+					"SetTrue": ["cafe4a9398b89407"],
+					"In": ["cafebf619dc59a11"]
+				}
 			}
 		},
 		"cafe58bd9499283b": {
@@ -22060,29 +22046,6 @@
 				"m_rCondition": {
 					"type": "SEntityTemplateReference",
 					"value": "cafedb8adc06af23"
-				}
-			}
-		},
-		"cafecd536c1345a8": {
-			"parent": "cafe9aa723de13e1",
-			"name": "ValueBool_Set_VB_SeqEnabled",
-			"factory": "[modules:/zvaluebool_set.class].pc_entitytype",
-			"blueprint": "[modules:/zvaluebool_set.class].pc_entityblueprint",
-			"properties": {
-				"m_aValueEntities": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						{
-							"ref": "cafe39b6f096d2d0",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
-							"exposedEntity": "VB_SeqEnabled"
-						},
-						{
-							"ref": "cafe00c2d9417ef7",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
-							"exposedEntity": "VB_SeqEnabled"
-						}
-					]
 				}
 			}
 		},
@@ -22178,64 +22141,6 @@
 			},
 			"events": { "OnFalse": { "SetTrue": ["cafe385a77f0e0d9"] } }
 		},
-		"cafe7d2889c6b2d7": {
-			"parent": "cafe9ffc1b1cf547",
-			"name": "ValueInt_Comparator_RequestedFloorNumber",
-			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rFirstValueInt": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe132c3f851076"
-				},
-				"m_rSecondValueInt": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "cafe6f248d2d901d",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
-						"exposedEntity": "Int_RequestedFloorNumber"
-					}
-				},
-				"m_bFireOnLevelStart": { "type": "bool", "value": true }
-			}
-		},
-		"cafebeaf87523e7e": {
-			"parent": "cafe9ffc1b1cf547",
-			"name": "ValueInt_Comparator_RequestedFloorNumberQueue",
-			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rFirstValueInt": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe132c3f851076"
-				},
-				"m_rSecondValueInt": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "cafe6f248d2d901d",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
-						"exposedEntity": "Int_RequestedFloorNumberQueue"
-					}
-				},
-				"m_bFireOnLevelStart": { "type": "bool", "value": true }
-			}
-		},
-		"cafe9ffc1b1cf547": {
-			"parent": "cafecbfa5c7ba53e",
-			"name": "VBO_ComingToActorFloor",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe7d2889c6b2d7", "cafebeaf87523e7e"]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				}
-			}
-		},
 		"cafedae603a425d3": {
 			"parent": "cafe888fcbfe07d5",
 			"name": "4 Give up on elevator",
@@ -22277,15 +22182,7 @@
 			},
 			"events": {
 				"OnStart": { "Start": ["cafec0ae2222fa3b"] },
-				"OnDone": {
-					"SetTrue": ["cafe794ed73c1aba"],
-					"SetValue": [
-						{
-							"ref": "cafe18af6546f34d",
-							"value": { "type": "int32", "value": 0 }
-						}
-					]
-				}
+				"OnDone": { "SetTrue": ["cafe794ed73c1aba"] }
 			}
 		},
 		"cafe65a433a4680c": {
@@ -22310,11 +22207,11 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": -0.0, "y": 0, "z": -180 },
+						"rotation": { "x": -0.0, "y": 0, "z": -0.0 },
 						"position": {
-							"x": 117.265,
-							"y": -11.09487,
-							"z": 54.896626
+							"x": 1.375,
+							"y": 0.7369633,
+							"z": 0.01058197
 						}
 					}
 				},
@@ -22326,7 +22223,7 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
+					"value": "cafe64dfe7d126cd",
 					"postInit": true
 				}
 			},
@@ -22595,7 +22492,7 @@
 		},
 		"cafec6a4de1a4d7b": {
 			"parent": "cafe888fcbfe07d5",
-			"name": "VolumeTriggerCharacter_ActorAtCasinoFloor",
+			"name": "VolumeTriggerCharacter_Floor_Level 3",
 			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -22617,19 +22514,6 @@
 				}
 			},
 			"events": {
-				"OnTrue": { "SetTrue": ["cafeea5f1012c807"] },
-				"OnFalse": { "SetFalse": ["cafeea5f1012c807"] }
-			}
-		},
-		"cafeea5f1012c807": {
-			"parent": "cafe888fcbfe07d5",
-			"name": "VB_AtCasinoFloor",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": { "type": "bool", "value": false }
-			},
-			"events": {
 				"OnTrue": {
 					"SetValue": [
 						{
@@ -22637,128 +22521,7 @@
 							"value": { "type": "int32", "value": 3 }
 						}
 					]
-				},
-				"OnFalse": {
-					"SetValue": [
-						{
-							"ref": "cafe132c3f851076",
-							"value": { "type": "int32", "value": 1 }
-						}
-					]
 				}
-			}
-		},
-		"cafe0837362395ad": {
-			"parent": "cafe9aa723de13e1",
-			"name": "Act_MR_Stand_Press_Button_RHand_100CM_Casino",
-			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_mid_120cm.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_press_button_mid_120cm.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 0, "y": 0.05, "z": 0 }
-					}
-				},
-				"m_pActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe18ab35ee3c08",
-					"postInit": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "cafec0c92467342b",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
-						"exposedEntity": "Spatial_InteractionSpatialsAndGizmos"
-					},
-					"postInit": true
-				}
-			},
-			"events": {
-				"Push_Button": {
-					"FloorNumber": [
-						{
-							"ref": {
-								"ref": "cafe6f248d2d901d",
-								"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-							},
-							"value": { "type": "int32", "value": 3 }
-						}
-					],
-					"SetTrue": ["cafe58bd9499283b", "cafecd536c1345a8"],
-					"In": ["cafe0dbbe00b551f"],
-					"Done": ["cafe431c72aa5471"]
-				}
-			}
-		},
-		"cafe697bc6b4188e": {
-			"parent": "cafe9aa723de13e1",
-			"name": "Poll_ActorAtCasinoFloor",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rValueEntity": {
-					"type": "SEntityTemplateReference",
-					"value": "cafeea5f1012c807"
-				}
-			},
-			"events": {
-				"PollTrue": {
-					"Start": ["cafe0837362395ad"],
-					"SetTrue": ["cafe76da5ae13cd2"]
-				},
-				"PollFalse": {
-					"Start": ["cafe92bf235bbd29"],
-					"SetTrue": ["cafe92c0efe42e09"]
-				}
-			}
-		},
-		"cafe9c5771c3a1f2": {
-			"parent": "cafe16fa0380a3ed",
-			"name": "Act_MR_Stand_ArmsSide_Basic_Level1",
-			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_armsside_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_armsside_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": -0.0, "y": 0, "z": -180 },
-						"position": {
-							"x": 117.265,
-							"y": -11.09487,
-							"z": 54.896626
-						}
-					}
-				},
-				"m_fActTimeout": { "type": "float32", "value": -1 },
-				"m_pActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafed8609e610a9c",
-					"postInit": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafe726d902c5b04": {
-			"parent": "cafe16fa0380a3ed",
-			"name": "Poll_ActorAtCasinoFloor",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rValueEntity": {
-					"type": "SEntityTemplateReference",
-					"value": "cafeea5f1012c807"
-				}
-			},
-			"events": {
-				"PollTrue": { "Start": ["cafe5f0f339bbc55"] },
-				"PollFalse": { "Start": ["cafe9c5771c3a1f2"] }
 			}
 		},
 		"cafe0d82040fa2a5": {
@@ -22777,30 +22540,199 @@
 				}
 			}
 		},
-		"cafe333dce6824ad": {
+		"cafe68491fb8cc00": {
 			"parent": "cafe54405e87029f",
-			"name": "Poll_ActorAtCasinoFloor",
+			"name": "Poll_IsElevatorMoving",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_rValueEntity": {
 					"type": "SEntityTemplateReference",
-					"value": "cafeea5f1012c807"
+					"value": "cafedb8adc06af23"
+				}
+			},
+			"events": { "PollFalse": { "Start": ["cafee42699b9859a"] } }
+		},
+		"cafe64dfe7d126cd": {
+			"parent": "cafe888fcbfe07d5",
+			"name": "MultiParentSpatial",
+			"factory": "[modules:/zmultiparentspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zmultiparentspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_nStartupIndex": { "type": "int32", "value": 0 },
+				"m_aParents": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "cafe93f65e5b3c6a",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
+							"exposedEntity": "Spatial_InteractionSpatialsAndGizmos"
+						},
+						{
+							"ref": "cafecd41da99ebff",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
+							"exposedEntity": "Spatial_InteractionSpatialsAndGizmos"
+						},
+						{
+							"ref": "cafe46684612363f",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
+							"exposedEntity": "Spatial_InteractionSpatialsAndGizmos"
+						},
+						{
+							"ref": "cafec0c92467342b",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
+							"exposedEntity": "Spatial_InteractionSpatialsAndGizmos"
+						}
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafec23db6ff75cd": {
+			"parent": "cafe888fcbfe07d5",
+			"name": "VolumeTriggerCharacter_Floor_Level 1",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_TriggerOnHitman": { "type": "bool", "value": false },
+				"m_TriggerOnActorAlive": { "type": "bool", "value": true },
+				"m_TriggerEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe832b10011dd5"]
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "e45f3b0a84f349ea",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mapcontent_bangkok.brick].pc_entitytype"
+						}
+					]
 				}
 			},
 			"events": {
-				"PollTrue": {
-					"FloorNumber": [
+				"OnTrue": {
+					"SetValue": [
 						{
-							"ref": {
-								"ref": "cafe6f248d2d901d",
-								"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-							},
+							"ref": "cafe132c3f851076",
 							"value": { "type": "int32", "value": 1 }
 						}
 					]
+				}
+			}
+		},
+		"cafe7db884bc15c6": {
+			"parent": "cafe888fcbfe07d5",
+			"name": "VolumeTriggerCharacter_Floor_Ground",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_TriggerOnHitman": { "type": "bool", "value": false },
+				"m_TriggerOnActorAlive": { "type": "bool", "value": true },
+				"m_TriggerEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe832b10011dd5"]
 				},
-				"PollFalse": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "09a91c7dc2132122",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mapcontent_bangkok.brick].pc_entitytype"
+						}
+					]
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"SetValue": [
+						{
+							"ref": "cafe132c3f851076",
+							"value": { "type": "int32", "value": 0 }
+						}
+					]
+				}
+			}
+		},
+		"cafe724efa0e7799": {
+			"parent": "cafe888fcbfe07d5",
+			"name": "VolumeTriggerCharacter_Floor_Level 2",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": true },
+				"m_TriggerOnHitman": { "type": "bool", "value": false },
+				"m_TriggerOnActorAlive": { "type": "bool", "value": true },
+				"m_TriggerEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe832b10011dd5"]
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "8ae2123b4d7b7743",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mapcontent_bangkok.brick].pc_entitytype"
+						}
+					]
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"SetValue": [
+						{
+							"ref": "cafe132c3f851076",
+							"value": { "type": "int32", "value": 2 }
+						}
+					]
+				}
+			}
+		},
+		"cafed77be850cd0f": {
+			"parent": "cafe9aa723de13e1",
+			"name": "ValueInt_Poll_ActorFloor",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe132c3f851076"
+				}
+			},
+			"events": {
+				"GetValue": {
+					"FloorNumber": [
+						{
+							"ref": "cafe6f248d2d901d",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		"cafef1457a48bacb": {
+			"parent": "cafe54405e87029f",
+			"name": "ValueInt_Comparator_Poll",
+			"factory": "[modules:/zvalueint_comparator_poll.class].pc_entitytype",
+			"blueprint": "[modules:/zvalueint_comparator_poll.class].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueInt_Comparator_Poll.EEvaluationType",
+					"value": "LESS"
+				},
+				"m_rFirstValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe132c3f851076"
+				},
+				"m_rSecondValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4329a3658113"
+				}
+			},
+			"events": {
+				"GetTrue": {
 					"FloorNumber": [
 						{
 							"ref": {
@@ -22810,26 +22742,103 @@
 							"value": { "type": "int32", "value": 3 }
 						}
 					]
+				},
+				"GetFalse": {
+					"FloorNumber": [
+						{
+							"ref": {
+								"ref": "cafe6f248d2d901d",
+								"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+							},
+							"value": { "type": "int32", "value": 0 }
+						}
+					]
 				}
 			}
 		},
-		"cafe92c0efe42e09": {
-			"parent": "cafe697bc6b4188e",
-			"name": "VB_PolledFalse",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+		"cafe4329a3658113": {
+			"parent": "cafef1457a48bacb",
+			"name": "3",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint",
+			"properties": { "m_nValue": { "type": "int32", "value": 3 } }
+		},
+		"cafe711ef5033ab6": {
+			"parent": "cafe54405e87029f",
+			"name": "ValueInt_StepCount_ElevatorRequestedCount",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_stepcount.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_stepcount.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_bValue": { "type": "bool", "value": false }
+				"m_nStep": { "type": "int32", "value": 1 },
+				"m_rValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafefe59523683c8"
+				}
 			}
 		},
-		"cafe76da5ae13cd2": {
-			"parent": "cafe697bc6b4188e",
-			"name": "VB_PolledTrue",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+		"cafefe59523683c8": {
+			"parent": "cafe711ef5033ab6",
+			"name": "ValueInt_Basic_RequestedElevatorCount",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe8b8e1342c5ed": {
+			"parent": "cafe711ef5033ab6",
+			"name": "ValueInt_Comparator",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_bValue": { "type": "bool", "value": false }
+				"m_rFirstValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee5d569013f4f"
+				},
+				"m_rSecondValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafefe59523683c8"
+				}
+			},
+			"events": { "OnTrue": { "SetTrue": ["cafef39675de20fa"] } }
+		},
+		"cafee5d569013f4f": {
+			"parent": "cafe711ef5033ab6",
+			"name": "ValueInt_Basic_TotalTimesBeforeGivingUp",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint",
+			"properties": { "m_nValue": { "type": "int32", "value": 3 } }
+		},
+		"cafe59b6a3b3af63": {
+			"parent": "cafe711ef5033ab6",
+			"name": "ValueBool_Poll",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe700017eb1431"
+				}
+			},
+			"events": {
+				"PollFalse": {
+					"Increment": ["cafe711ef5033ab6"],
+					"Done": ["cafe54405e87029f"]
+				}
 			}
+		},
+		"cafebf619dc59a11": {
+			"parent": "cafe711ef5033ab6",
+			"name": "TimerSimple",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": { "type": "int32", "value": 3000 }
+			},
+			"events": { "Out": { "Poll": ["cafe59b6a3b3af63"] } }
+		},
+		"cafe3e7e62737c51": {
+			"parent": "cafe832b10011dd5",
+			"name": "Pool",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		}
 	},
 	"propertyOverrides": [

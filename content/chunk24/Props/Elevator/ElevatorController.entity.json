@@ -617,6 +617,10 @@
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_bValue": { "type": "bool", "value": false }
+			},
+			"events": {
+				"OnTrue": { "Activate": ["cafea122583b47da"] },
+				"OnFalse": { "Deactivate": ["cafea122583b47da"] }
 			}
 		},
 		"cafebaa6b4fa4ee0": {
@@ -845,6 +849,16 @@
 					"type": "ZValueBool_Operation_Signal.EEvaluationType",
 					"value": "ANY"
 				}
+			}
+		},
+		"cafea122583b47da": {
+			"parent": "cafe69fe5657ce66",
+			"name": "CrippleBox - clothes",
+			"factory": "[modules:/zhm5cripplebox.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5cripplebox.class].pc_entityblueprint",
+			"properties": {
+				"m_bActivateOnStart": { "type": "bool", "value": false },
+				"m_bTakeClothes": { "type": "bool", "value": false }
 			}
 		}
 	},

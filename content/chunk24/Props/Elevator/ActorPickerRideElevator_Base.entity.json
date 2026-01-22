@@ -390,7 +390,7 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnStart": { "In": ["cafe6104f1510acf"] } }
+			"events": { "OnStart": { "Input": ["cafe25e4ebf39cbd"] } }
 		},
 		"cafe2f5b25805b23": {
 			"parent": "cafeb715ae9af81d",
@@ -428,20 +428,6 @@
 			"name": "ActorProviderDirect",
 			"factory": "[modules:/zactorproviderdirect.class].pc_entitytype",
 			"blueprint": "[modules:/zactorproviderdirect.class].pc_entityblueprint"
-		},
-		"cafe6104f1510acf": {
-			"parent": "cafe2f5b25805b23",
-			"name": "SignalRandomRoute_void",
-			"factory": "[modules:/zsignalrandomrouteentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zsignalrandomrouteentity_void.class].pc_entityblueprint",
-			"properties": {
-				"m_nMaxOutPinNum": { "type": "int32", "value": 3 }
-			},
-			"events": {
-				"Out1": { "Start": ["cafedbe5ba8d5a5d"] },
-				"Out2": { "Start": ["cafe1525ad6e2a73"] },
-				"Out3": { "Start": ["cafeed96d8bdb1df"] }
-			}
 		},
 		"cafe1525ad6e2a73": {
 			"parent": "cafe2f5b25805b23",
@@ -496,6 +482,22 @@
 				}
 			},
 			"events": { "OnActTimeout": { "Done": ["cafe3f7b4988b2d2"] } }
+		},
+		"cafe25e4ebf39cbd": {
+			"parent": "cafe2f5b25805b23",
+			"name": "ProbabilitySwitch",
+			"factory": "[modules:/zprobabilityswitch.class].pc_entitytype",
+			"blueprint": "[modules:/zprobabilityswitch.class].pc_entityblueprint",
+			"properties": {
+				"m_fWeight4": { "type": "float32", "value": 0.0 },
+				"m_fWeight5": { "type": "float32", "value": 0.0 },
+				"m_bUseGlobalRandom": { "type": "bool", "value": false }
+			},
+			"events": {
+				"Output1": { "Start": ["cafedbe5ba8d5a5d"] },
+				"Output2": { "Start": ["cafe1525ad6e2a73"] },
+				"Output3": { "Start": ["cafeed96d8bdb1df"] }
+			}
 		}
 	},
 	"propertyOverrides": [],

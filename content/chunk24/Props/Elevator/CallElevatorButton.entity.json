@@ -62,6 +62,12 @@
 						"originalProperty": "ScreenDisplayTexture_enab",
 						"originalEntity": "cafe3918f09b2273"
 					}
+				],
+				"IsLocked": [
+					{
+						"originalProperty": "m_rValueEntity",
+						"originalEntity": "cafe8de39fccbc00"
+					}
 				]
 			},
 			"exposedEntities": {
@@ -178,6 +184,11 @@
 						"y": 0.2390339970588684,
 						"z": 0.3409520089626312
 					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe378891454af3",
+					"postInit": true
 				}
 			}
 		},
@@ -223,7 +234,8 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafe78188dfa1df5"
+					"value": "cafe78188dfa1df5",
+					"postInit": true
 				}
 			}
 		},
@@ -269,12 +281,6 @@
 				}
 			}
 		},
-		"cafea5a12e2acfa0": {
-			"parent": "cafe89016296ebac",
-			"name": "SetpieceHelper_InteractionDelay",
-			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelper_interactiondelay.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelper_interactiondelay.entitytemplate].pc_entityblueprint"
-		},
 		"cafe5bfeba370105": {
 			"parent": "cafe89016296ebac",
 			"name": "VR trigger box",
@@ -299,6 +305,11 @@
 						"y": 0.08988100290298462,
 						"z": 0.1705549955368042
 					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe378891454af3",
+					"postInit": true
 				}
 			}
 		},
@@ -393,7 +404,7 @@
 				},
 				"VisibilityConditions": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [],
+					"value": ["cafebb3e1fe4bd68"],
 					"postInit": true
 				}
 			},
@@ -472,6 +483,41 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafe89016296ebac"
 				}
+			}
+		},
+		"cafebb3e1fe4bd68": {
+			"parent": "cafe89016296ebac",
+			"name": "ButtonUnlocked",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8de39fccbc00"
+				}
+			}
+		},
+		"cafe8de39fccbc00": {
+			"parent": "cafe89016296ebac",
+			"name": "ButtonLockState",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bFireOnLevelStart": { "type": "bool", "value": true },
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec4f7c196a20e",
+					"postInit": true
+				}
+			}
+		},
+		"cafec4f7c196a20e": {
+			"parent": "cafe89016296ebac",
+			"name": "DefaultLockState",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
 			}
 		}
 	},

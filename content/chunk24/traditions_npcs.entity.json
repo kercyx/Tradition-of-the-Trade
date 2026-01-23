@@ -10115,8 +10115,6 @@
 			"events": {
 				"EventOccurred": {
 					"Start": ["cafe3a126473c975"],
-					"Send": ["cafe301564b01955"],
-					"Activate": ["cafe4a3dc4576d8f"],
 					"SetFalse": ["cafec9420398452c"]
 				}
 			}
@@ -14794,7 +14792,7 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnStart": { "Start": ["cafe5ad1d10560bc"] } }
+			"events": { "OnStart": { "Start": ["cafe9a2eef79c566"] } }
 		},
 		"cafea892904fb3ca": {
 			"parent": "cafee6da07cb8c21",
@@ -14943,7 +14941,10 @@
 					"postInit": true
 				}
 			},
-			"events": { "OnReached": { "SetTrue": ["cafeca9f49a438d0"] } }
+			"events": {
+				"OnActTimeout": { "Start": ["cafe5672200bed3e"] },
+				"OnReached": { "Poll": ["cafeb2871104035f"] }
+			}
 		},
 		"cafeba0594ceb599": {
 			"parent": "cafe6a595062b823",
@@ -15010,7 +15011,7 @@
 			},
 			"events": {
 				"OnReached": { "Start": ["cafe55c030e6e8ec"] },
-				"OnActTimeout": { "Start": ["cafe5ad1d10560bc"] }
+				"OnActTimeout": { "Start": ["cafe9a2eef79c566"] }
 			}
 		},
 		"cafe55c030e6e8ec": {
@@ -16976,715 +16977,6 @@
 		},
 		"cafefbfcdd9509f4": {
 			"parent": "cafe30da56932405",
-			"name": "Shower Effects",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe2dcb37ef1f31": {
-			"parent": "cafe4f45857947d6",
-			"name": "shower",
-			"factory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_electricity_waterpuddle_custom_volume.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_electricity_waterpuddle_custom_volume.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 90.295366027571
-						},
-						"position": {
-							"x": 96.78062438964844,
-							"y": -9.447216987609863,
-							"z": 49.76790618896485
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 2.667419910430908,
-						"y": 1.4240100383758545,
-						"z": 0.2748450040817261
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				},
-				"WaterOn": { "type": "bool", "value": true }
-			},
-			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
-		},
-		"cafe7039dcffe894": {
-			"parent": "cafe4a3dc4576d8f",
-			"name": "FX_E_Liquid_Pipe",
-			"factory": "[assembly:/_pro/effects/templates/liquid/fx_liquid.template?/fx_e_liquid_pipe.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/effects/templates/liquid/fx_liquid.template?/fx_e_liquid_pipe.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -0.18238424807558265
-						},
-						"position": {
-							"x": 0.7623138427734375,
-							"y": -2.2174489498138428,
-							"z": 2.366344451904297
-						}
-					}
-				},
-				"ImpactPosition": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": {
-							"x": 0,
-							"y": 0,
-							"z": -2.5999999046325684
-						}
-					}
-				},
-				"Opacity": {
-					"type": "float32",
-					"value": 0.05000000074505806
-				},
-				"Color": { "type": "SColorRGB", "value": "#ffffff" },
-				"ParticleEmittorOffset": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 0, "y": 0, "z": 0 }
-					}
-				},
-				"m_fEmissionCameraProximity": {
-					"type": "float32",
-					"value": 15
-				},
-				"Enabled": { "type": "bool", "value": false },
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe4a3dc4576d8f",
-					"postInit": true
-				}
-			}
-		},
-		"cafe8f19980a46c8": {
-			"parent": "cafe4a3dc4576d8f",
-			"name": "FX_PB_Smoke",
-			"factory": "[assembly:/_pro/effects/templates/smoke/fx_smoke.template?/fx_pb_smoke.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/effects/templates/smoke/fx_smoke.template?/fx_pb_smoke.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_FixedAlpha": { "type": "float32", "value": 0.5 },
-				"m_nMultiTrackLength": { "type": "int32", "value": 8 },
-				"m_ParticleColorRangeStart": {
-					"type": "SColorRGB",
-					"value": "#ffffff"
-				},
-				"m_ParticleColorRangeEnd": {
-					"type": "SColorRGB",
-					"value": "#ffffff"
-				},
-				"m_vGravity": {
-					"type": "SVector3",
-					"value": { "x": 0, "y": 0, "z": -15 }
-				},
-				"m_fMotionStretchFactor": {
-					"type": "float32",
-					"value": 6
-				},
-				"AlphaCurve": {
-					"type": "ZCurve",
-					"value": {
-						"data": [
-							[0, 0, 0, 0, -0.21460182964801788, 0.7146018147468567, 4.8090179775077144e-17, 0],
-							[
-								0.006674294359982014, 0.5, 0, 0, -0.21460182964801788, -0.07079632580280304,
-								0.7853981852531433, 0.5
-							],
-							[0.013348588719964027, 1, 0, 0, 0, 0, 0, 1],
-							[
-								0.6995614171028137, 1, 0, 0, 0.21460182964801788, -0.7146018147468567,
-								-4.8090179775077144e-17, 1
-							],
-							[
-								0.8497806787490845, 0.5, 0, 0, 0.21460182964801788, 0.07079632580280304, -0.7853981852531433,
-								0.5
-							],
-							[1, 0, 0, 0, 0, 0, 0, 0]
-						]
-					}
-				},
-				"m_fTimeToLiveSecondsMax": {
-					"type": "float32",
-					"value": 0.3499999940395355
-				},
-				"m_fTimeToLiveSecondsMin": {
-					"type": "float32",
-					"value": 0.3499999940395355
-				},
-				"m_fParticleSizeMin": { "type": "float32", "value": 10 },
-				"m_fParticleSizeMax": { "type": "float32", "value": 10 },
-				"SizeAddMin": { "type": "float32", "value": 250 },
-				"m_fFriction": { "type": "float32", "value": 200 },
-				"m_fCameraFadeFarDistance": {
-					"type": "float32",
-					"value": 4
-				},
-				"m_fCameraFadeSizeFactor": {
-					"type": "float32",
-					"value": 10
-				},
-				"SizeAddMax": { "type": "float32", "value": 0 },
-				"m_fWindMultiplier": { "type": "float32", "value": 1 },
-				"m_ePivotLocation": {
-					"type": "EParticleSpritePivotLocation",
-					"value": "CENTER_PIVOT"
-				}
-			}
-		},
-		"cafecdf340cdf0e9": {
-			"parent": "cafe4a3dc4576d8f",
-			"name": "FX_PR_Smoke_Wispy_Generic_4t_8x4_01",
-			"factory": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_wispy_generic_4t_8x4.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_wispy_generic_4t_8x4.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"FlowTurbulenceStart": { "type": "float32", "value": 10 },
-				"FlowTurbulenceEnd": { "type": "float32", "value": 5 },
-				"BumpScale": { "type": "float32", "value": 0 },
-				"Reflectance": { "type": "float32", "value": 0.5 },
-				"Detail": { "type": "float32", "value": 1 },
-				"SphericalNormals": { "type": "float32", "value": 0 },
-				"Diffusion": { "type": "float32", "value": 0 },
-				"Translucency": { "type": "float32", "value": 0.5 },
-				"SortParticles": { "type": "bool", "value": true }
-			}
-		},
-		"cafe402f3eed98a4": {
-			"parent": "cafe4a3dc4576d8f",
-			"name": "FX_PR_Smoke_Wispy_Generic_4t_8x4",
-			"factory": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_wispy_generic_4t_8x4.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_wispy_generic_4t_8x4.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"FlowTurbulenceStart": { "type": "float32", "value": 10 },
-				"FlowTurbulenceEnd": { "type": "float32", "value": 5 },
-				"BumpScale": { "type": "float32", "value": 0 },
-				"Reflectance": { "type": "float32", "value": 0.5 },
-				"Detail": { "type": "float32", "value": 1 },
-				"SphericalNormals": { "type": "float32", "value": 0 },
-				"Diffusion": { "type": "float32", "value": 0 },
-				"Translucency": { "type": "float32", "value": 0.5 },
-				"SortParticles": { "type": "bool", "value": true }
-			}
-		},
-		"cafec5f60361606e": {
-			"parent": "cafe4a3dc4576d8f",
-			"name": "ParticleEmitterBox",
-			"factory": "[modules:/zparticleemitterboxentity.class].pc_entitytype",
-			"blueprint": "[modules:/zparticleemitterboxentity.class].pc_entityblueprint",
-			"properties": {
-				"m_fSpeedMin": { "type": "float32", "value": 5 },
-				"m_ParticleController": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe8f19980a46c8"
-				},
-				"m_ParticleRender": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe402f3eed98a4"
-				},
-				"m_ParticleShaderParameters": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "cafe402f3eed98a4",
-						"externalScene": null,
-						"exposedEntity": "FX_PSP_Smoke_Generic"
-					}
-				},
-				"m_fSpeedMax": { "type": "float32", "value": 5 },
-				"m_fEmissionTimeSeconds": {
-					"type": "float32",
-					"value": 0
-				},
-				"m_bEnabled": { "type": "bool", "value": false },
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": -180, "y": 0, "z": 0 },
-						"position": {
-							"x": 0.7471309900283813,
-							"y": -2.2067110538482666,
-							"z": 2.53418493270874
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": { "x": 0, "y": 0, "z": 0 }
-				},
-				"m_fParticlesPerSecond": {
-					"type": "float32",
-					"value": 15
-				},
-				"m_fOuterConeAngle": { "type": "float32", "value": 0 },
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe4a3dc4576d8f",
-					"postInit": true
-				}
-			}
-		},
-		"cafe1270443f84a5": {
-			"parent": "cafe4a3dc4576d8f",
-			"name": "FX_E_Water_Splashes_Sink_Overflow_02",
-			"factory": "[assembly:/_pro/effects/templates/water/fx_water_spray.template?/fx_e_water_splashes_sink_overflow.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/effects/templates/water/fx_water_spray.template?/fx_e_water_splashes_sink_overflow.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -180 },
-						"position": {
-							"x": 0.7612339854240417,
-							"y": -2.117645025253296,
-							"z": 0.061799999326467514
-						}
-					}
-				},
-				"BoxEmittorSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 0.800000011920929,
-						"y": 0.10000000149011612,
-						"z": 0.029999999329447743
-					}
-				},
-				"DecalMinSize": { "type": "float32", "value": 100 },
-				"DecalMaxSize": { "type": "float32", "value": 150 },
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe4a3dc4576d8f",
-					"postInit": true
-				}
-			}
-		},
-		"cafefff9c71aa704": {
-			"parent": "cafe4a3dc4576d8f",
-			"name": "FX_PB_Smoke_01",
-			"factory": "[assembly:/_pro/effects/templates/smoke/fx_smoke.template?/fx_pb_smoke.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/effects/templates/smoke/fx_smoke.template?/fx_pb_smoke.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_FixedAlpha": {
-					"type": "float32",
-					"value": 0.20000000298023224
-				},
-				"m_nMultiTrackLength": { "type": "int32", "value": 8 },
-				"m_ParticleColorRangeStart": {
-					"type": "SColorRGB",
-					"value": "#ffffff"
-				},
-				"m_ParticleColorRangeEnd": {
-					"type": "SColorRGB",
-					"value": "#ffffff"
-				},
-				"m_vGravity": {
-					"type": "SVector3",
-					"value": { "x": 0, "y": 0, "z": 2 }
-				},
-				"m_fMotionStretchFactor": {
-					"type": "float32",
-					"value": 10
-				},
-				"AlphaCurve": {
-					"type": "ZCurve",
-					"value": {
-						"data": [
-							[0, 0, 0, 0, -0.21460182964801788, 0.7146018147468567, 4.8090179775077144e-17, 0],
-							[
-								0.13277079164981842, 0.5, 0, 0, -0.21460182964801788, -0.07079632580280304,
-								0.7853981852531433, 0.5
-							],
-							[0.26554158329963684, 1, 0, 0, 0, 0, 0, 1],
-							[
-								0.6995614171028137, 1, 0, 0, 0.21460182964801788, -0.7146018147468567,
-								-4.8090179775077144e-17, 1
-							],
-							[
-								0.8497806787490845, 0.5, 0, 0, 0.21460182964801788, 0.07079632580280304, -0.7853981852531433,
-								0.5
-							],
-							[1, 0, 0, 0, 0, 0, 0, 0]
-						]
-					}
-				},
-				"m_fTimeToLiveSecondsMax": {
-					"type": "float32",
-					"value": 2
-				},
-				"m_fTimeToLiveSecondsMin": {
-					"type": "float32",
-					"value": 2
-				},
-				"m_fParticleSizeMin": { "type": "float32", "value": 100 },
-				"m_fParticleSizeMax": { "type": "float32", "value": 100 },
-				"SizeAddMin": { "type": "float32", "value": 50 },
-				"m_fFriction": { "type": "float32", "value": 200 },
-				"m_fCameraFadeFarDistance": {
-					"type": "float32",
-					"value": 4
-				},
-				"m_fCameraFadeSizeFactor": {
-					"type": "float32",
-					"value": 10
-				},
-				"SizeAddMax": { "type": "float32", "value": 0 },
-				"m_fWindMultiplier": { "type": "float32", "value": 0 },
-				"m_ePivotLocation": {
-					"type": "EParticleSpritePivotLocation",
-					"value": "CENTER_PIVOT"
-				}
-			}
-		},
-		"cafed84cdf2be270": {
-			"parent": "cafe4a3dc4576d8f",
-			"name": "ParticleEmitterBox 2",
-			"factory": "[modules:/zparticleemitterboxentity.class].pc_entitytype",
-			"blueprint": "[modules:/zparticleemitterboxentity.class].pc_entityblueprint",
-			"properties": {
-				"m_fSpeedMin": { "type": "float32", "value": 0 },
-				"m_ParticleController": {
-					"type": "SEntityTemplateReference",
-					"value": "cafefff9c71aa704"
-				},
-				"m_ParticleRender": {
-					"type": "SEntityTemplateReference",
-					"value": "cafecdf340cdf0e9"
-				},
-				"m_ParticleShaderParameters": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "cafecdf340cdf0e9",
-						"externalScene": null,
-						"exposedEntity": "FX_PSP_Smoke_Generic"
-					}
-				},
-				"m_fSpeedMax": { "type": "float32", "value": 0 },
-				"m_fEmissionTimeSeconds": {
-					"type": "float32",
-					"value": 0
-				},
-				"m_bEnabled": { "type": "bool", "value": false },
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": -180 },
-						"position": {
-							"x": 0.7538300156593323,
-							"y": -2.080687999725342,
-							"z": -0.028849000111222267
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": { "x": 1.5479999780654907, "y": 1, "z": 0 }
-				},
-				"m_fParticlesPerSecond": { "type": "float32", "value": 2 },
-				"m_fOuterConeAngle": { "type": "float32", "value": 0 },
-				"m_eSpawnMode": {
-					"type": "eParticleEmitterBoxEntity_SpawnModes",
-					"value": "BOX_SPAWNMODE_ELLIPSOID_INSIDE"
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe4a3dc4576d8f",
-					"postInit": true
-				}
-			}
-		},
-		"cafe5c092e1e88f2": {
-			"parent": "cafe4a3dc4576d8f",
-			"name": "FX_Water_Leak_2x2m_A",
-			"factory": "[assembly:/_pro/effects/templates/water/fx_water_leaks.template?/fx_water_leak_2x2m_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/effects/templates/water/fx_water_leaks.template?/fx_water_leak_2x2m_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": {
-							"x": 0.7846490144729614,
-							"y": -1.8694000244140625,
-							"z": 0.0810910016298294
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe4a3dc4576d8f",
-					"postInit": true
-				}
-			}
-		},
-		"cafe4a3dc4576d8f": {
-			"parent": "cafe4f45857947d6",
-			"name": "FX_Shower",
-			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
-			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": {
-							"x": 96.06671905517578,
-							"y": -7.452130794525147,
-							"z": 49.70866394042969
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				}
-			},
-			"inputCopying": {
-				"Activate": {
-					"Activate": [
-						"cafe7039dcffe894",
-						"cafec5f60361606e",
-						"cafed84cdf2be270",
-						"cafe5c092e1e88f2",
-						"cafe1270443f84a5"
-					]
-				},
-				"Deactivate": {
-					"Deactivate": ["cafe7039dcffe894", "cafec5f60361606e", "cafed84cdf2be270", "cafe1270443f84a5"]
-				}
-			}
-		},
-		"cafe157b2ae52bca": {
-			"parent": "cafe4f45857947d6",
-			"name": "Positionals",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafeb831312753c1": {
-			"parent": "cafe157b2ae52bca",
-			"name": "TimerSimple",
-			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"Delay time (ms)": { "type": "int32", "value": 60000 }
-			},
-			"events": { "Out": { "Stop": ["cafecab3cd4d4c42"] } }
-		},
-		"cafe75c519cc9214": {
-			"parent": "cafe157b2ae52bca",
-			"name": "Sound_InteractiveProp_01",
-			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/sound_interactiveprop.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/sound_interactiveprop.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0.3956476149745118
-						},
-						"position": {
-							"x": 97.02540588378906,
-							"y": -9.084258079528809,
-							"z": 49.76790618896485
-						}
-					}
-				},
-				"m_bUseRaycastObstruction": {
-					"type": "bool",
-					"value": false
-				},
-				"Loop_SFX_Event": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "00D73BAC7F4C55C1",
-						"flag": "5F"
-					}
-				},
-				"ActivateDevice_SFX_Event": {
-					"type": "ZRuntimeResourceID",
-					"value": null
-				},
-				"DeviceOn": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe77247c636da6"],
-					"postInit": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": null,
-					"postInit": true
-				}
-			}
-		},
-		"cafe42d487474248": {
-			"parent": "cafe5498921092cf",
-			"name": "GeomBox",
-			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
-			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": {
-							"x": -0.30480942130088806,
-							"y": 0.43787479400634766,
-							"z": 0.7502899169921875
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 1.8350000381469729,
-						"y": 1.9677799940109253,
-						"z": 2.9064700603485107
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe5498921092cf",
-					"postInit": true
-				}
-			},
-			"subsets": { "AudioVolumetricGeom": ["cafe5498921092cf"] }
-		},
-		"cafe77247c636da6": {
-			"parent": "cafe157b2ae52bca",
-			"name": "VBO_Showeron",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafed3e221611736"]
-				}
-			},
-			"events": {
-				"OnTrue": {
-					"Send": ["cafe301564b01955"],
-					"Activate": ["cafe4a3dc4576d8f"]
-				},
-				"OnFalse": { "Stop": ["cafe301564b01955"] }
-			}
-		},
-		"cafe5498921092cf": {
-			"parent": "cafe157b2ae52bca",
-			"name": "VolumetricAudioEmitter",
-			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/volumetricaudioemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/volumetricaudioemitter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 1.054062872523368
-						},
-						"position": {
-							"x": 96.71722412109376,
-							"y": -9.431967735290527,
-							"z": 50.37517929077149
-						}
-					}
-				},
-				"m_aGeoms": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe42d487474248"]
-				},
-				"m_fAttenuationScaling": {
-					"type": "float32",
-					"value": 1.5
-				},
-				"m_eRoomBehaviour": {
-					"type": "ZSpatialEntity.ERoomBehaviour",
-					"value": "ROOM_DYNAMIC"
-				}
-			}
-		},
-		"cafe301564b01955": {
-			"parent": "cafe157b2ae52bca",
-			"name": "play_sfx_shower_lp_louder",
-			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
-			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe5498921092cf"
-				},
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "005A064E14029ED6",
-						"flag": "5F"
-					}
-				}
-			},
-			"events": {
-				"MainEventEnded": {
-					"In": ["cafeb831312753c1"],
-					"Send": ["cafecab3cd4d4c42"]
-				}
-			}
-		},
-		"cafecab3cd4d4c42": {
-			"parent": "cafe157b2ae52bca",
-			"name": "play_loc_pos_mumbai_waterdripping_lp",
-			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
-			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe5498921092cf"
-				},
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "00D397D03183C224",
-						"flag": "5F"
-					}
-				}
-			}
-		},
-		"cafed3e221611736": {
-			"parent": "cafe77247c636da6",
-			"name": "bShowerOn",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": { "m_bValue": { "type": "bool", "value": true } }
-		},
-		"cafe9551e0772b61": {
-			"parent": "cafe77247c636da6",
-			"name": "TimerSimple",
-			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"Delay time (ms)": { "type": "int32", "value": 1600 }
-			},
-			"events": {
-				"Out": {
-					"SetFalse": ["cafed3e221611736"],
-					"Deactivate": ["cafe4a3dc4576d8f"]
-				}
-			}
-		},
-		"cafe4f45857947d6": {
-			"parent": "cafea892904fb3ca",
 			"name": "Shower Effects",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -23067,6 +22359,121 @@
 					"MakeInvisible": ["cafed4e9d8e782fb"]
 				}
 			}
+		},
+		"cafeb0753e4e300e": {
+			"parent": "cafe4e515ad422d2",
+			"name": "ValueBool_Proxy_bShowerOn",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feedeabb4734350b",
+						"exposedEntity": "bShowerOn",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+					}
+				}
+			}
+		},
+		"cafe2a10ed4567e7": {
+			"parent": "cafe4e515ad422d2",
+			"name": "ValueBool_Proxy_bShowerInUseByActor",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feedeabb4734350b",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
+						"exposedEntity": "bShowerInUseByActor"
+					}
+				}
+			}
+		},
+		"cafe9a2eef79c566": {
+			"parent": "cafe4e515ad422d2",
+			"name": "Act_Interact_Sink_100cm_TurnOn",
+			"factory": "[assembly:/_pro/design/actor/world/acts_gameplay/001_acts_setpieces/001_acts_setpieces.template?/act_interact_sink_100cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_gameplay/001_acts_setpieces/001_acts_setpieces.template?/act_interact_sink_100cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 90 },
+						"position": {
+							"x": 97.14693,
+							"y": -9.439399,
+							"z": 49.711872
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea2c77c04287d",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"Push_Button": { "SetTrue": ["cafeb0753e4e300e"] },
+				"OnReached": { "SetTrue": ["cafe2a10ed4567e7"] },
+				"OnActDone": { "Start": ["cafe5ad1d10560bc"] }
+			}
+		},
+		"cafe5672200bed3e": {
+			"parent": "cafe4e515ad422d2",
+			"name": "Act_Interact_Sink_100cm_TurnOff",
+			"factory": "[assembly:/_pro/design/actor/world/acts_gameplay/001_acts_setpieces/001_acts_setpieces.template?/act_interact_sink_100cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_gameplay/001_acts_setpieces/001_acts_setpieces.template?/act_interact_sink_100cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 90 },
+						"position": {
+							"x": 97.14693,
+							"y": -9.439399,
+							"z": 49.711872
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea2c77c04287d",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"Push_Button": { "SetFalse": ["cafeb0753e4e300e"] },
+				"OnActDone": {
+					"Start": ["cafe10cabde85e5b"],
+					"SetFalse": ["cafe2a10ed4567e7"]
+				}
+			}
+		},
+		"cafeb2871104035f": {
+			"parent": "cafe4e515ad422d2",
+			"name": "Poll_IsShowerOn",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb0753e4e300e"
+				}
+			},
+			"events": { "PollFalse": { "Start": ["cafe9a2eef79c566"] } }
 		}
 	},
 	"propertyOverrides": [

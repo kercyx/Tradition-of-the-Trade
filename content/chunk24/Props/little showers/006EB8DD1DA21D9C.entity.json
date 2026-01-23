@@ -198,6 +198,16 @@
 						"originalEntity": "cafe2d17a936cb93"
 					}
 				]
+			},
+			"exposedEntities": {
+				"bShowerOn": {
+					"isArray": false,
+					"refersTo": ["cafeb6fdbe749d74"]
+				},
+				"bShowerInUseByActor": {
+					"isArray": false,
+					"refersTo": ["cafe552f21855db6"]
+				}
 			}
 		},
 		"cafec7fc32bf1d2b": {
@@ -890,7 +900,7 @@
 					"Activate": ["cafefeaf3538370a", "cafe6f4383500201"],
 					"In": ["cafe5c3b73f0d1c8", "cafed2bcd3b0ad6b"],
 					"Send": ["cafebb26e9426c19"],
-					"TurnOn": ["cafe2d17a936cb93"],
+					"Poll": ["cafe1206d082231d"],
 					"Enable": ["cafed32552731862"]
 				},
 				"OnFalse": {
@@ -900,9 +910,10 @@
 					"TurnOff": ["cafe2d17a936cb93"],
 					"Disable": ["cafed32552731862"],
 					"Start": ["cafe5c1e7a9081d8"],
-					"SetFalse": ["cafe9cbfbd3ece9a"],
+					"SetFalse": ["cafe9cbfbd3ece9a", "cafe552f21855db6"],
 					"TransmitTrue": ["cafe45b5a59f4671"]
-				}
+				},
+				"OnValue": { "SetOnOffValue": ["cafe614d1b0a9735"] }
 			}
 		},
 		"cafed2bcd3b0ad6b": {
@@ -2140,6 +2151,69 @@
 			},
 			"events": {
 				"PollValue": { "TransmitEvent": ["cafe6c98ca4f1ef3"] }
+			}
+		},
+		"cafe0a81486bf60d": {
+			"parent": "c202649eb57ee90f",
+			"name": "SetPiece_Trap_Electricity_WaterPuddle_Custom_Volume",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_electricity_waterpuddle_custom_volume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_electricity_waterpuddle_custom_volume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90.00000000000001
+						},
+						"position": {
+							"x": 76.5077133178711,
+							"y": -68.9716796875,
+							"z": 60.09910583496094
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 2.667419910430908,
+						"y": 1.4240100383758545,
+						"z": 0.2748450040817261
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "c202649eb57ee90f",
+					"postInit": true
+				},
+				"WaterOn": { "type": "bool", "value": true }
+			},
+			"subsets": { "AudioEmitters": [] }
+		},
+		"cafe1206d082231d": {
+			"parent": "cafe790bc410ef84",
+			"name": "Poll_ShowerInUseByActor",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe552f21855db6"
+				}
+			},
+			"events": {
+				"PollFalse": { "TurnOn": ["cafe2d17a936cb93"] },
+				"PollTrue": { "TurnOff": ["cafe2d17a936cb93"] }
+			}
+		},
+		"cafe552f21855db6": {
+			"parent": "cafe790bc410ef84",
+			"name": "bShowerInUseByActor",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
 			}
 		}
 	},

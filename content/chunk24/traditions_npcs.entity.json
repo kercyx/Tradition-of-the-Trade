@@ -22854,6 +22854,54 @@
 					"postInit": true
 				}
 			}
+		},
+		"cafeda763b903ad9": {
+			"parent": "cafeaaa5c6f20c24",
+			"name": "dr4295_receptionist47security_civmale05_001",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/receptionist47security_001.sweetdialogitem].pc_dialogevent",
+						"flag": "5F"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "c1db2ffd694907c1",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype"
+					},
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Done": [
+						{
+							"ref": "c86b6e955b8f582a",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		"cafe08a7406600f5": {
+			"parent": "cafeda763b903ad9",
+			"name": "DialogLineCondition",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeda763b903ad9"
+				}
+			},
+			"outputCopying": {
+				"OnTrue": { "OnTrue": ["cafeda763b903ad9"] }
+			}
 		}
 	},
 	"propertyOverrides": [
@@ -22899,7 +22947,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/traditions/receptionist47security_001.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/bangkok/4000_cross/4000_story/dr4295_receptionist47security.sweetdialog?/dr4295_receptionist47security_civmale05_001.sweetdialogitem].pc_dialogevent",
 						"flag": "5F"
 					}
 				}
@@ -22938,6 +22986,15 @@
 		}
 	],
 	"pinConnectionOverrides": [
+		{
+			"fromEntity": {
+				"ref": "f842c21df968d0ff",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype"
+			},
+			"fromPin": "PollTrue",
+			"toEntity": "cafeda763b903ad9",
+			"toPin": "Start"
+		},
 		{
 			"fromEntity": {
 				"ref": "76fb86231f806558",

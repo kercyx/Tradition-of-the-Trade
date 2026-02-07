@@ -16,12 +16,35 @@
 			{
 				"Id": "ac2bd6ba-421a-4f29-9338-c6e7fe769ab5",
 				"IsHidden": false,
-				"Category": "secondary",
+				"Category": "primary",
 				"ExcludeFromScoring": true,
-				"SuccessEvent": {
-					"EventName": "Kill",
-					"EventValues": {
-						"RepositoryId": "4678f98b-8bb9-483c-882d-338349a94123"
+				"Type": "statemachine",
+				"BriefingName": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_NAME",
+				"BriefingText": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_OBJ",
+				"HUDTemplate": {
+					"display": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_OBJ",
+					"iconType": 17
+				},
+				"Definition": {
+					"Scope": "session",
+					"States": {
+						"Start": {
+							"ContractEnd": {
+								"Transition": "Success"
+							},
+							"Kill": [
+								{
+									"Condition": {
+										"$and": [
+											{
+												"$eq": ["$Value.RepositoryId", "4678f98b-8bb9-483c-882d-338349a94123"]
+											}
+										]
+									},
+									"Transition": "Success"
+								}
+							]
+						}
 					}
 				}
 			},
@@ -62,6 +85,7 @@
 					}
 				}
 			},
+
 			{
 				"Id": "6f7e63bc-ac2b-43e4-bc42-4e07e680ae8b",
 				"Category": "secondary",

@@ -395494,7 +395494,7 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": { "x": 0, "y": 0, "z": -180 },
-						"position": { "x": -2.437583923339844, "y": -4.695827007293701, "z": 3.525214910507202 }
+						"position": { "x": -6.255958557128906, "y": -4.695777893066406, "z": 3.624000072479248 }
 					}
 				},
 				"m_eidParent": {
@@ -617229,6 +617229,444 @@
 			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
 			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
 			"properties": { "m_RepositoryId": { "type": "ZGuid", "value": "44bf09ab-b0a5-4dd3-a0be-ad6166d445c0" } }
+		},
+		"feed9c4df4a68932": {
+			"parent": "feed87daad634369",
+			"name": "curtains_roulette_hotel_b_00",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/curtains_hotel_bangkok_a.template?/curtains_roulette_hotel_b_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/curtains_hotel_bangkok_a.template?/curtains_roulette_hotel_b_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 89.03108219395622 },
+						"position": { "x": 9.720483779907227, "y": -0.7473070025444031, "z": 0.29701998829841614 },
+						"scale": { "x": 0.9999999854532687, "y": 0.9999999854532687, "z": 1 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "b962eb622047bfe5",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					},
+					"postInit": true
+				}
+			}
+		},
+		"feed367b170048c4": {
+			"parent": "feed87daad634369",
+			"name": "curtains_roulette_hotel_b_01",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/curtains_hotel_bangkok_a.template?/curtains_roulette_hotel_b_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/curtains_hotel_bangkok_a.template?/curtains_roulette_hotel_b_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 89.03108219395622 },
+						"position": { "x": 9.720483779907227, "y": -0.7473070025444031, "z": 0.29701998829841614 },
+						"scale": { "x": 0.9999999854532687, "y": 0.9999999854532687, "z": 1 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "b962eb622047bfe5",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					},
+					"postInit": true
+				}
+			}
+		},
+		"feedd46e25ad2174": {
+			"parent": "fffffffffffffffe",
+			"name": "Roof Card readers",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"feed2ae6eb4760c5": {
+			"parent": "feedac8a1d68215f",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Suite_01",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": { "x": 19.391529083251953, "y": 0.3345760107040405, "z": 10.396320343017578 }
+					}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bIsIllegal": { "type": "bool", "value": false },
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "999d54e67f35fe95",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "999d54e67f35fe95",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsOpen"
+					},
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						{
+							"ref": "999d54e67f35fe95",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorOut": [
+						{
+							"ref": "999d54e67f35fe95",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"feedac8a1d68215f": {
+			"parent": "feedd46e25ad2174",
+			"name": "Door 3",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"feed96f17ae96ff6": {
+			"parent": "feedac8a1d68215f",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Suite_02",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": { "x": 19.391529083251953, "y": 0.3345760107040405, "z": 10.396320343017578 }
+					}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bIsIllegal": { "type": "bool", "value": false },
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "999d54e67f35fe95",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "999d54e67f35fe95",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsOpen"
+					},
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						{
+							"ref": "999d54e67f35fe95",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorOut": [
+						{
+							"ref": "999d54e67f35fe95",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"feed5be47f5b01c2": {
+			"parent": "feedd46e25ad2174",
+			"name": "Door 2",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"feedd418daab4af9": {
+			"parent": "feed5be47f5b01c2",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Suite_01",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": { "x": 19.391529083251953, "y": 0.3345760107040405, "z": 10.396320343017578 }
+					}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bIsIllegal": { "type": "bool", "value": false },
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f67caa04bdfd099f",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f67caa04bdfd099f",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsOpen"
+					},
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						{
+							"ref": "f67caa04bdfd099f",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorOut": [
+						{
+							"ref": "f67caa04bdfd099f",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"feed6c218ce4200b": {
+			"parent": "feed5be47f5b01c2",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Suite_02",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": { "x": 19.391529083251953, "y": 0.3345760107040405, "z": 10.396320343017578 }
+					}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bIsIllegal": { "type": "bool", "value": false },
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f67caa04bdfd099f",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f67caa04bdfd099f",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsOpen"
+					},
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						{
+							"ref": "f67caa04bdfd099f",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorOut": [
+						{
+							"ref": "f67caa04bdfd099f",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"feed0db43416a431": {
+			"parent": "feedd46e25ad2174",
+			"name": "Door 1",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"feedfb81682310b1": {
+			"parent": "feed0db43416a431",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Suite_01",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": { "x": 19.391529083251953, "y": 0.3345760107040405, "z": 10.396320343017578 }
+					}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bIsIllegal": { "type": "bool", "value": false },
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "29676beba5ad816e",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "29676beba5ad816e",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsOpen"
+					},
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						{
+							"ref": "29676beba5ad816e",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorOut": [
+						{
+							"ref": "29676beba5ad816e",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+		},
+		"feedfc76f7cfac6b": {
+			"parent": "feed0db43416a431",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Suite_02",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": { "x": 19.391529083251953, "y": 0.3345760107040405, "z": 10.396320343017578 }
+					}
+				},
+				"m_eRoomBehaviour": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" },
+				"m_bIsIllegal": { "type": "bool", "value": false },
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "29676beba5ad816e",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "29676beba5ad816e",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "IsOpen"
+					},
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						{
+							"ref": "29676beba5ad816e",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorOut": [
+						{
+							"ref": "29676beba5ad816e",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			},
+			"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
 		}
 	},
 	"propertyOverrides": [

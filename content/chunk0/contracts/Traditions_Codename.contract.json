@@ -1,6 +1,9 @@
 {
 	"Data": {
 		"EnableSaving": true,
+		"EnableExits": {
+			"$eq": ["$cd1a896d-6371-4df1-a61b-b341cd822753", "$c5eb0aa-6b87-4006-a80a-074612c9e782", "Completed"]
+		},
 		"Objectives": [
 			{
 				"Id": "cd1a896d-6371-4df1-a61b-b341cd822753",
@@ -10,6 +13,46 @@
 					"EventName": "Kill",
 					"EventValues": {
 						"RepositoryId": "7a43073b-f3cc-42d6-92b7-ad6e1a46ccea"
+					}
+				}
+			},
+
+			{
+				"_comment": "[OPTIONAL] Eliminate Fritz",
+				"Id": "ac2bd6ba-421a-4f29-9338-c6e7fe769ab5",
+				"Category": "primary",
+				"ExcludeFromScoring": true,
+				"ForceShowOnLoadingScreen": true,
+				"ObjectiveType": "custom",
+				"Type": "statemachine",
+				"Image": "images/actors/traditions/fritz_fuchs.jpg",
+				"BriefingName": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_NAME",
+				"BriefingText": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_OBJ",
+				"LongBriefingText": "$loc 4678f98b-8bb9-483c-882d-338349a94123_char_traditions_fritz_description",
+				"HUDTemplate": {
+					"display": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_NAME",
+					"iconType": 0
+				},
+				"Scope": "hit",
+				"Definition": {
+					"States": {
+						"Start": {
+							"ContractEnd": {
+								"Transition": "Success"
+							},
+							"Kill": [
+								{
+									"Condition": {
+										"$and": [
+											{
+												"$eq": ["$Value.RepositoryId", "4678f98b-8bb9-483c-882d-338349a94123"]
+											}
+										]
+									},
+									"Transition": "Success"
+								}
+							]
+						}
 					}
 				}
 			},
@@ -50,46 +93,6 @@
 					}
 				}
 			},
-			{
-				"_comment": "[OPTIONAL] Eliminate Fritz",
-				"Id": "ac2bd6ba-421a-4f29-9338-c6e7fe769ab5",
-				"Category": "secondary",
-				"ExcludeFromScoring": true,
-				"ForceShowOnLoadingScreen": true,
-				"ObjectiveType": "custom",
-				"Type": "statemachine",
-				"Image": "images/actors/traditions/fritz_fuchs.jpg",
-				"BriefingName": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_NAME",
-				"BriefingText": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_OBJ",
-				"LongBriefingText": "$loc 4678f98b-8bb9-483c-882d-338349a94123_char_traditions_fritz_description",
-				"HUDTemplate": {
-					"display": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_NAME",
-					"iconType": 0
-				},
-				"Scope": "hit",
-				"Definition": {
-					"States": {
-						"Start": {
-							"ContractEnd": {
-								"Transition": "Success"
-							},
-							"Kill": [
-								{
-									"Condition": {
-										"$and": [
-											{
-												"$eq": ["$Value.RepositoryId", "4678f98b-8bb9-483c-882d-338349a94123"]
-											}
-										]
-									},
-									"Transition": "Success"
-								}
-							]
-						}
-					}
-				}
-			},
-
 			{
 				"Id": "6f7e63bc-ac2b-43e4-bc42-4e07e680ae8b",
 				"Category": "secondary",

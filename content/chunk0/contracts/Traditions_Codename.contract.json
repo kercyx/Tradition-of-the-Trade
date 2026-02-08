@@ -14,41 +14,6 @@
 				}
 			},
 			{
-				"Id": "ac2bd6ba-421a-4f29-9338-c6e7fe769ab5",
-				"IsHidden": false,
-				"Category": "primary",
-				"ExcludeFromScoring": true,
-				"Type": "statemachine",
-				"BriefingName": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_NAME",
-				"BriefingText": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_OBJ",
-				"HUDTemplate": {
-					"display": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_OBJ",
-					"iconType": 17
-				},
-				"Definition": {
-					"Scope": "session",
-					"States": {
-						"Start": {
-							"ContractEnd": {
-								"Transition": "Success"
-							},
-							"Kill": [
-								{
-									"Condition": {
-										"$and": [
-											{
-												"$eq": ["$Value.RepositoryId", "4678f98b-8bb9-483c-882d-338349a94123"]
-											}
-										]
-									},
-									"Transition": "Success"
-								}
-							]
-						}
-					}
-				}
-			},
-			{
 				"Id": "0c5eb0aa-6b87-4006-a80a-074612c9e782",
 				"Type": "statemachine",
 				"Category": "primary",
@@ -81,6 +46,45 @@
 							"McGuffinLostEvent": {
 								"Transition": "Start"
 							}
+						}
+					}
+				}
+			},
+			{
+				"_comment": "[OPTIONAL] Eliminate Fritz",
+				"Id": "ac2bd6ba-421a-4f29-9338-c6e7fe769ab5",
+				"Category": "secondary",
+				"ExcludeFromScoring": true,
+				"ForceShowOnLoadingScreen": true,
+				"ObjectiveType": "custom",
+				"Type": "statemachine",
+				"Image": "images/actors/traditions/fritz_fuchs.jpg",
+				"BriefingName": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_NAME",
+				"BriefingText": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_OBJ",
+				"LongBriefingText": "$loc 4678f98b-8bb9-483c-882d-338349a94123_char_traditions_fritz_description",
+				"HUDTemplate": {
+					"display": "$loc UI_CONTRACT_TRADITIONS_CODENAME_FRITZ_NAME",
+					"iconType": 0
+				},
+				"Scope": "hit",
+				"Definition": {
+					"States": {
+						"Start": {
+							"ContractEnd": {
+								"Transition": "Success"
+							},
+							"Kill": [
+								{
+									"Condition": {
+										"$and": [
+											{
+												"$eq": ["$Value.RepositoryId", "4678f98b-8bb9-483c-882d-338349a94123"]
+											}
+										]
+									},
+									"Transition": "Success"
+								}
+							]
 						}
 					}
 				}

@@ -465,19 +465,6 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
-		"cafe583ec7c76565": {
-			"parent": "cafea65ce100c2c6",
-			"name": "Main Target X is Dead",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
-		},
-		"cafe161e0f781f98": {
-			"parent": "cafea65ce100c2c6",
-			"name": "Main Target X is Conscious",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": { "m_bValue": { "type": "bool", "value": true } }
-		},
 		"cafea65ce100c2c6": {
 			"parent": "cafe7dbd52e77d5d",
 			"name": "CHAR_Wet_Civilian_Streets_F_01",
@@ -507,8 +494,8 @@
 					"type": "ZGuid",
 					"value": "f069ad6a-b75e-41a1-ad32-717c81843db6"
 				},
-				"m_nOutfitVariation": { "type": "int32", "value": 4 },
-				"m_sActorName": { "type": "ZString", "value": "Yuan Lin" },
+				"m_nOutfitVariation": { "type": "int32", "value": 0 },
+				"m_sActorName": { "type": "ZString", "value": "Jane Doe" },
 				"m_nOutfitCharset": { "type": "int32", "value": 0 },
 				"m_nWeaponIndex": { "type": "int32", "value": 1 },
 				"m_InventoryItemKeys": {
@@ -525,29 +512,6 @@
 			"subsets": {
 				"AudioEmitters": ["fffffffffffffffe"],
 				"Replicable": ["fffffffffffffffe"]
-			}
-		},
-		"cafe0eb72f4de635": {
-			"parent": "cafea65ce100c2c6",
-			"name": "ActorDeath",
-			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
-			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
-			"properties": {
-				"m_rActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafea65ce100c2c6"
-				}
-			},
-			"events": {
-				"OnDead": {
-					"SetTrue": ["cafe583ec7c76565"],
-					"SetFalse": ["cafe161e0f781f98"]
-				},
-				"OnAlive": {
-					"SetFalse": ["cafe583ec7c76565"],
-					"SetTrue": ["cafe161e0f781f98"]
-				},
-				"OnPacified": { "SetFalse": ["cafe161e0f781f98"] }
 			}
 		},
 		"cafe20d504a871e4": {
@@ -657,12 +621,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 137.05086
+							"z": 57.660568814846705
 						},
 						"position": {
-							"x": 59.663704,
-							"y": -28.22175,
-							"z": 49.68779
+							"x": 62.96000671386719,
+							"y": -23.558847427368164,
+							"z": 49.68781661987305
 						}
 					}
 				},
@@ -753,12 +717,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -102.82473
+							"z": -174.83866570328146
 						},
 						"position": {
-							"x": 37.59356,
-							"y": -1.4918368,
-							"z": 49.687782
+							"x": 121.44337463378906,
+							"y": 82.9888916015625,
+							"z": 54.29825592041016
 						}
 					}
 				},
@@ -830,16 +794,16 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -85.575356
+							"z": -2.820361538054604
 						},
 						"position": {
-							"x": 172.94615,
-							"y": 14.5952215,
-							"z": 49.693077
+							"x": 145.033203125,
+							"y": -153.85304260253906,
+							"z": 49.68885803222656
 						}
 					}
 				},
-				"m_fActTimeout": { "type": "float32", "value": 20.0 },
+				"m_fActTimeout": { "type": "float32", "value": 35.0 },
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe608b13b99ba3",
@@ -917,12 +881,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -85.575356
+							"z": 21.28594957631297
 						},
 						"position": {
-							"x": 172.94615,
-							"y": 14.5952215,
-							"z": 49.693077
+							"x": 145.3446807861328,
+							"y": -153.07655334472656,
+							"z": 49.68885803222656
 						}
 					}
 				},
@@ -971,12 +935,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -89.767365
+							"z": 1.0003421634297025
 						},
 						"position": {
-							"x": 37.175053,
-							"y": -2.032485,
-							"z": 49.687775
+							"x": 120.28001403808594,
+							"y": 88.92848205566406,
+							"z": 54.29825592041016
 						}
 					}
 				},
@@ -1103,12 +1067,9 @@
 					"type": "ZGuid",
 					"value": "998b3a27-9b40-46b4-8d05-7a54493f209c"
 				},
-				"m_nOutfitVariation": { "type": "int32", "value": 4 },
-				"m_sActorName": {
-					"type": "ZString",
-					"value": "Nianzu Shao"
-				},
-				"m_nOutfitCharset": { "type": "int32", "value": 1 },
+				"m_nOutfitVariation": { "type": "int32", "value": 0 },
+				"m_sActorName": { "type": "ZString", "value": "John Doe" },
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
 				"m_eRequiredVoiceVariation": {
 					"type": "EActorVoiceVariation",
 					"value": "eAVV_CIVMALECH02"
@@ -1252,18 +1213,11 @@
 				},
 				"m_OutfitRepositoryID": {
 					"type": "ZGuid",
-					"value": "277e6e42-5629-48dc-801d-62d0863b1845"
+					"value": "998b3a27-9b40-46b4-8d05-7a54493f209c"
 				},
-				"m_nOutfitVariation": { "type": "int32", "value": 6 },
-				"m_sActorName": {
-					"type": "ZString",
-					"value": "Leeland Shariff"
-				},
+				"m_nOutfitVariation": { "type": "int32", "value": 1 },
+				"m_sActorName": { "type": "ZString", "value": "John Doe" },
 				"m_nOutfitCharset": { "type": "int32", "value": 0 },
-				"m_eRequiredVoiceVariation": {
-					"type": "EActorVoiceVariation",
-					"value": "eAVV_CIVMALE07"
-				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
@@ -1860,18 +1814,11 @@
 				},
 				"m_OutfitRepositoryID": {
 					"type": "ZGuid",
-					"value": "277e6e42-5629-48dc-801d-62d0863b1845"
+					"value": "998b3a27-9b40-46b4-8d05-7a54493f209c"
 				},
-				"m_nOutfitVariation": { "type": "int32", "value": 4 },
-				"m_sActorName": {
-					"type": "ZString",
-					"value": "Leeland Shariff"
-				},
+				"m_nOutfitVariation": { "type": "int32", "value": 2 },
+				"m_sActorName": { "type": "ZString", "value": "John Doe" },
 				"m_nOutfitCharset": { "type": "int32", "value": 0 },
-				"m_eRequiredVoiceVariation": {
-					"type": "EActorVoiceVariation",
-					"value": "eAVV_CIVMALE06"
-				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",

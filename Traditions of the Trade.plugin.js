@@ -1754,6 +1754,63 @@ const budapestChallenges = [
 					}
 				},
 				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "32a361a2-df5e-43e4-b009-d417cbabb1ac",
+				Name: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_NAME",
+				ImageName: "images/challenges/traditions/area_discovered.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						Goal: 51
+					},
+					Context: {
+						AreaIDs: []
+					},
+					ContextListeners: {
+						AreaIDs: {
+							type: "challengecounter",
+							count: "($.AreaIDs).Count",
+							total: "$.Goal",
+							text: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_NAME"
+						}
+					},
+					Scope: "profile",
+					States: {
+						Start: {
+							AreaDiscovered: [
+								{
+									Actions: {
+										$pushunique: ["AreaIDs", "$Value.RepositoryId"]
+									}
+								},
+								{
+									Condition: {
+										$eq: ["($.AreaIDs).Count", "$.Goal"]
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: ["story", "easy", "discovery"]
 			}
 		]
 	}

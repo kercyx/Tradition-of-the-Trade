@@ -1829,6 +1829,14 @@ const budapestMastery = {
 			Level: 9
 		},
 		{
+			Id: "FIREARMS_HERO_REVOLVER",
+			Level: 11
+		},
+		{
+			Id: "FIREARMS_HERO_SG220S",
+			Level: 17
+		},
+		{
 			Id: "TOKEN_OUTFIT_REWARD_TRADITIONS",
 			Level: 20
 		}

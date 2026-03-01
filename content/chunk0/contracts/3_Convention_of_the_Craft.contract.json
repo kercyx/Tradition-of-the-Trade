@@ -1,0 +1,187 @@
+{
+	"Data": {
+		"EnableSaving": true,
+		"Objectives": [
+			{
+				"Comment": "--- Retrieve Files ---",
+				"Id": "0c5eb0aa-6b87-4006-a80a-074612c9e782",
+				"Type": "statemachine",
+				"Category": "primary",
+				"Image": "images/unlockables/item_perspective_303ecf9a-50ad-4a90-a705-324ef225c0ac_0.jpg",
+				"BriefingName": "$loc UI_CONTRACT_HELLEBORE_RETRIEVE_SNIPER_NAME",
+				"BriefingText": "$loc UI_CONVENTION_FILES_TITLE",
+				"IsHidden": false,
+				"LongBriefingText": "$loc UI_CONVENTION_FILES_DESC",
+				"ObjectiveType": "custom",
+				"ForceShowOnLoadingScreen": true,
+				"HUDTemplate": {
+					"display": "$loc UI_CONVENTION_FILES_TITLE",
+					"iconType": 17
+				},
+				"Scope": "hit",
+				"Definition": {
+					"Scope": "session",
+					"States": {
+						"Start": {
+							"ItemPickedUp": [
+								{
+									"Condition": {
+										"$eq": ["$Value.RepositoryId", "44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"]
+									},
+									"Transition": "Success"
+								}
+							]
+						}
+					}
+				}
+			},
+			{
+				"Activation": {
+					"$eq": ["$0c5eb0aa-6b87-4006-a80a-074612c9e782", "Completed"]
+				},
+				"Comment": "--- Eliminate the Targets ---",
+				"Id": "9b045f92-a4fe-4252-a593-bc1983e3219ef",
+				"ObjectiveType": "custom",
+				"IgnoreIfInactive": true,
+				"CounterVisibleInTile": false,
+				"UpdateActivationWhileCompleted": true,
+				"OnInactive": { "IfCompleted": { "State": "InProgress" } },
+				"Image": "images/contracts/gamechangers/gamechanger_global_nonontargetkillpenalty.jpg",
+				"BriefingName": "$loc UI_CONTRACT_VS_RACE_TARGETS_OBJ",
+				"BriefingText": "$loc UI_CONTRACT_TRADITIONS_COTC_ELIMINATE_OBJ_DESC",
+				"Category": "primary",
+				"Type": "statemachine",
+				"HUDTemplate": {
+					"display": "$loc UI_CONTRACT_VS_RACE_TARGETS_OBJ"
+				},
+				"Definition": {
+					"ContextListeners": {
+						"TargetsCounter": {
+							"type": "objective-counter",
+							"header": "UI_CONTRACT_WHITEDRYAS_OBJ_COUNTER"
+						}
+					},
+					"Context": {
+						"KilledActors": [],
+						"Targets": [],
+						"TargetsCounter": 0
+					},
+					"States": {
+						"Start": {
+							"TargetPicked": [
+								{
+									"Actions": {
+										"$inc": "TargetsCounter",
+										"$pushunique": ["Targets", "$Value.RepositoryId"]
+									}
+								}
+							],
+							"Kill": [
+								{
+									"Actions": {
+										"$pushunique": ["KilledActors", "$Value.RepositoryId"]
+									}
+								},
+								{
+									"Actions": {
+										"$dec": "TargetsCounter"
+									},
+									"Condition": {
+										"$inarray": {
+											"in": "$.Targets",
+											"?": {
+												"$eq": ["$.#", "$Value.RepositoryId"]
+											}
+										}
+									}
+								},
+								{
+									"Transition": "Check"
+								}
+							]
+						},
+						"Check": {
+							"-": [
+								{
+									"Condition": {
+										"$and": [
+											{
+												"$gt": ["$.TargetsCounter", 0]
+											},
+											{
+												"$all": {
+													"in": "$.Targets",
+													"?": {
+														"$any": {
+															"in": "$.KilledActors",
+															"?": {
+																"$eq": ["$.#", "$.##"]
+															}
+														}
+													}
+												}
+											}
+										]
+									},
+									"Transition": "Success"
+								},
+								{
+									"Transition": "Start"
+								}
+							]
+						}
+					}
+				}
+			}
+		],
+		"Bricks": [
+			"assembly:/_pro/scenes/missions/bangkok/traditions_cotc.brick",
+			"assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick",
+			"assembly:/_pro/scenes/missions/bangkok/traditions_npcs_kercyx.brick",
+			"assembly:/_pro/scenes/missions/bangkok/traditions_npcs_bryndo.brick",
+			"assembly:/_pro/scenes/missions/bangkok/traditions_npcs_dinozafr.brick"
+		],
+		"GameDifficulties": [
+			{
+				"Difficulty": "easy",
+				"Bricks": []
+			},
+			{
+				"Difficulty": "normal",
+				"Bricks": []
+			},
+			{
+				"Difficulty": "hard",
+				"Bricks": []
+			}
+		],
+		"GameChangers": [],
+		"Stashpoints": [],
+		"Entrances": []
+	},
+	"Metadata": {
+		"CodeName_Hint": "Convention",
+		"CreationTimestamp": "2012-12-12T12:12:12.743Z",
+		"CreatorUserId": "00000000-0000-0000-0000-000000000000",
+		"Description": "UI_TRADITION_BRIEFING",
+		"Id": "28dad460-fd10-4fb4-9d83-c4bc7697def6",
+		"IsPublished": true,
+		"LastUpdate": "2015-03-10T12:00:00.441Z",
+		"Location": "LOCATION_BUDAPEST",
+		"Release": "1.13.x",
+		"ScenePath": "assembly:/_pro/scenes/missions/budapest/scene_traditions_contracts.entity",
+		"TileImage": "images/traditions/conventions_tile.jpg",
+		"Title": "UI_LOCATION_CONVENTION_TITLE",
+		"Type": "flashback",
+		"Subtype": "specialassignment",
+		"Drops": [],
+		"Entitlements": []
+	},
+	"UserData": {},
+	"SMF": {
+		"destinations": {
+			"addToDestinations": true,
+			"narrativeContext": "Mission"
+		}
+	}
+}

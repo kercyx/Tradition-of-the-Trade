@@ -1,0 +1,177 @@
+{
+	"tempHash": "007B8DE620881F62",
+	"tbluHash": "00BD4C53D054542C",
+	"patch": [
+		{
+			"AddEntity": [
+				"cafee7d189b56e5b",
+				{
+					"parent": "4b9c5cf18dfe01cb",
+					"name": "WetLogic",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe6d15621c963e",
+				{
+					"parent": "cafee7d189b56e5b",
+					"name": "FX_Hitman_Wet_Logic_Character",
+					"factory": "[assembly:/_pro/effects/templates/water/fx_water_hitman_wet_logic.template?/fx_hitman_wet_logic_character.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/effects/templates/water/fx_water_hitman_wet_logic.template?/fx_hitman_wet_logic_character.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"HeadMaterialToOverride": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg_heads_unique/materials/male_reg_head_47_s3.mi].pc_mi",
+								"flag": "5F"
+							}
+						},
+						"HeadMaterialOverride": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["4b9c5cf18dfe01cb"],
+							"postInit": true
+						}
+					},
+					"events": {
+						"HitmanWetness": {
+							"T": [
+								"cafe992f6143fa4a",
+								"cafe735fbf3c2f82",
+								"cafebd00cb4469a6",
+								"cafe829cf0d968b3",
+								"cafe87476a5ba40a"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe735fbf3c2f82",
+				{
+					"parent": "cafee7d189b56e5b",
+					"name": "Lerp Albedo Pants",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": {
+							"type": "float32",
+							"value": 0.6499999761581421
+						},
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": {
+							"type": "float32",
+							"value": 0.2499999761581421
+						}
+					},
+					"events": {
+						"Lerp": {
+							"ConstantVector1D_01_Value": ["ebec2b0de8e454ad"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe992f6143fa4a",
+				{
+					"parent": "cafee7d189b56e5b",
+					"name": "Lerp Albedo Jacket",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": { "type": "float32", "value": 0.5 },
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": { "type": "float32", "value": 0.1 }
+					},
+					"events": {
+						"Lerp": {
+							"ConstantVector1D_01_Value": ["24bc85b080a485ea"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafebd00cb4469a6",
+				{
+					"parent": "cafee7d189b56e5b",
+					"name": "Lerp Beret",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": {
+							"type": "float32",
+							"value": 0.9399999976158142
+						},
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": {
+							"type": "float32",
+							"value": 0.7399999976158143
+						}
+					},
+					"events": {
+						"Lerp": {
+							"ConstantVector1D_01_Value": ["f278d4c4e5c94563"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe87476a5ba40a",
+				{
+					"parent": "cafee7d189b56e5b",
+					"name": "Lerp Spec Jacket Pants",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": { "type": "float32", "value": 0 },
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": { "type": "float32", "value": 0.4 }
+					},
+					"events": {
+						"Lerp": {
+							"ConstantVector1D_14_Value": ["24bc85b080a485ea", "ebec2b0de8e454ad"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe829cf0d968b3",
+				{
+					"parent": "cafee7d189b56e5b",
+					"name": "Lerp Shoes Spec",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": {
+							"type": "float32",
+							"value": 0.20000000298023224
+						},
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": {
+							"type": "float32",
+							"value": 0.40000000298023225
+						}
+					},
+					"events": {
+						"Lerp": {
+							"ConstantVector1D_04_Value": ["72f1f46398e66242"]
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

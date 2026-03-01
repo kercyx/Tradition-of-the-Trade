@@ -1,0 +1,28 @@
+{
+	"name": "smf-mod",
+	"version": "0.0.0",
+	"description": "An SMF mod.",
+	"license": "LGPL-3.0-only",
+	"private": true,
+	"devDependencies": {
+		"@peacockproject/core": "^8.5.0",
+		"ajv": "8.12.0",
+		"conventional-changelog-conventionalcommits": "^6.1.0",
+		"fast-glob": "^3.3.3",
+		"fs-extra": "11.2.0",
+		"husky": "^8.0.3",
+		"json5": "2.2.3",
+		"klaw-sync": "6.0.0",
+		"lint-staged": "^13.2.3",
+		"lossless-json": "^4.3.0",
+		"prettier": "3.0.0",
+		"semantic-release-export-data": "^1.0.1"
+	},
+	"scripts": {
+		"prepare": "husky install",
+		"update-npc-repository": "node ./src/update_npc_repository.js"
+	},
+	"lint-staged": {
+		"**/*": "prettier --write --ignore-unknown"
+	}
+}

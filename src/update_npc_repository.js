@@ -1,0 +1,117 @@
+const fg = require("fast-glob")
+const { readFile, writeFile } = require("fs-extra")
+const { randomUUID } = require("crypto")
+const LosslessJSON = require("lossless-json")
+
+const UNIQUE_NPCS_PATH = "content/chunk0/traditions_unique_npcs.repository.json"
+const NPCS_PATH = "content/chunk0/traditions_npcs.repository.json"
+
+async function main() {
+	const paths = await fg("content/**/*.entity.json")
+	const uniques = JSON.parse(await readFile(UNIQUE_NPCS_PATH))
+	const npcs = JSON.parse(await readFile(NPCS_PATH))
+
+	const actors = {}
+
+	for (const path of paths) {
+		const file = LosslessJSON.parse((await readFile(path)).toString())
+		const ents = file["entities"]
+
+		const newIds = {}
+		let shouldWrite = false
+
+		for (const [id, ent] of Object.entries(ents)) {
+			if (
+				ent["factory"] != "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+			)
+				continue
+			if (id in actors) {
+				console.log(`Actor with duplicate entity id (${id}) found in ${path}! Skipping...`)
+				continue
+			}
+
+			const props = ent["properties"]
+			const data = {
+				id: props["RepositoryId"]?.["value"],
+				name: props["m_sActorName"]?.["value"] ?? "John Doe",
+				outfit: props["m_OutfitRepositoryID"]?.["value"],
+				charset: Math.floor(props["m_nOutfitCharset"]?.["value"] ?? 0),
+				variation: Math.floor(props["m_nOutfitVariation"]?.["value"] ?? 0)
+			}
+
+			if (Object.values(actors).some((entry) => entry["id"] == data["id"])) {
+				const old = data["id"]
+				ent["properties"]["RepositoryId"]["value"] = data["id"] = randomUUID()
+				shouldWrite = true
+				newIds[id] = [old, data["id"]]
+			}
+
+			actors[id] = data
+		}
+
+		if (shouldWrite) {
+			file["entities"] = ents
+			await writeFile(path, LosslessJSON.stringify(file, null, 4))
+
+			console.log(
+				`The following entities in "${path}" were given new repository ids [<entity id>: <old repository id> - <new repository id> (<actor name>)]:`
+			)
+			for (const [id, data] of Object.entries(newIds)) {
+				console.log(`\t${id}: ${data[0]} - ${data[1]} (${actors[id]["name"]})`)
+			}
+		}
+	}
+
+	for (const [id, data] of Object.entries(actors)) {
+		if (data.id in uniques) {
+			console.log(`${data.id} (${id}) found in unique npcs repository - skipping.`)
+
+			if (data.id in npcs) {
+				console.log(`\tThe above ID was also found in the NPCs repository - this entry will be removed.`)
+				delete npcs[data.id]
+			}
+
+			continue
+		}
+
+		npcs[data.id] = {
+			Image: `images/actors/actor_${data.outfit}_${data.variation}_${data.charset}_0.jpg`,
+			Name: data.name,
+			Outfit: data.outfit,
+			CharacterSetIndex: data.charset,
+			OutfitVariationIndex: data.variation,
+			Description: "Unknown",
+			Description_LOC: "actor_description",
+			Tile: "images/actors/default_target.png"
+		}
+	}
+
+	const foundActorIds = Object.values(actors).flatMap((data) => data.id)
+	const oldIds = Object.keys(npcs).filter((id) => !foundActorIds.includes(id))
+	if (oldIds.length > 0) {
+		console.log(
+			"The following IDs were found in the NPCs repository, but no longer exist in any entities - these will be removed:"
+		)
+		for (const id of oldIds) {
+			console.log(`\t${id}`)
+			delete npcs[id]
+		}
+	}
+
+	await writeFile(
+		NPCS_PATH,
+		JSON.stringify(
+			Object.keys(npcs)
+				.sort()
+				.reduce((result, key) => {
+					result[key] = npcs[key]
+					return result
+				}, {}),
+			null,
+			4
+		)
+	)
+	console.log("Successfully updated NPC repository entries.")
+}
+
+main()

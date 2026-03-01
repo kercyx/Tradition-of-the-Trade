@@ -1,0 +1,2348 @@
+{
+	"tempHash": "0061A4C457188A39",
+	"tbluHash": "00F113A86CA108AD",
+	"rootEntity": "92751ae9ae1d087f",
+	"entities": {
+		"3c62d0bb37f5ad80": {
+			"parent": "92751ae9ae1d087f",
+			"name": "Seq_DoubleDoor_D_Tall_Sliding_A_Basement",
+			"factory": "[modules:/zsequenceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": { "m_nTicks": 1048576 }
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["df01adb42bbd2873", "360ea8294c3c8f44"],
+					"postInit": true
+				},
+				"m_rUpdateCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb44fd876b54c"
+				}
+			}
+		},
+		"9e4f6f29f7e8124f": {
+			"parent": "df01adb42bbd2873",
+			"name": "TrajectoryTrack",
+			"factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
+			"blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
+			"properties": {
+				"m_bRestoreValueAfterEnd": {
+					"type": "bool",
+					"value": false
+				},
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "df01adb42bbd2873",
+					"postInit": true
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["7763597b0ca52c20"],
+					"postInit": true
+				}
+			}
+		},
+		"451c2f33ef8bf3fa": {
+			"parent": "cafe3c7c48ed764b",
+			"name": "door_doubledoor_sliding_expo_entrance_a_frame",
+			"factory": "[assembly:/_pro/environment/geometry/door_doubledoor_sliding_expo_entrance_a_frame_rigid_elevator/door_doubledoor_sliding_expo_entrance_a_frame_rigid_elevator.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplaterigidbody.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": {
+							"x": -0.0434417724609375,
+							"y": 0.14093685150146484,
+							"z": 0.0028839111328125
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3c7c48ed764b",
+					"postInit": true
+				}
+			}
+		},
+		"7763597b0ca52c20": {
+			"parent": "9e4f6f29f7e8124f",
+			"name": "CurveTrajectoryItem",
+			"factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": { "m_nTicks": 0 }
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": { "m_nTicks": 1048576 }
+				},
+				"m_CurveX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0, -0.06682014465332031, 2.1995396614074707, -5.498848915100098, 5.865438938140869,
+								-3.299309253692627, 0, -0.06682014465332031
+							],
+							[1, -0.800000011920929, 0, 0, 0, 0, 0, -0.800000011920929]
+						]
+					}
+				},
+				"m_CurveRotX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0.03054198622703552, 0, 0, 0, 0, 0, 0.03054198622703552],
+							[1, 0.03054198622703552, 0, 0, 0, 0, 0, 0.03054198622703552]
+						]
+					}
+				},
+				"m_CurveRotY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveRotZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				}
+			}
+		},
+		"e5caa286fb2836d2": {
+			"parent": "360ea8294c3c8f44",
+			"name": "TrajectoryTrack",
+			"factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
+			"blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
+			"properties": {
+				"m_bRestoreValueAfterEnd": {
+					"type": "bool",
+					"value": false
+				},
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "360ea8294c3c8f44",
+					"postInit": true
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["dc1d98d1a0ddf6f2"],
+					"postInit": true
+				}
+			}
+		},
+		"360ea8294c3c8f44": {
+			"parent": "3c62d0bb37f5ad80",
+			"name": "EntityTrack_Door_Basic_Sliding_B",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+			"properties": {
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["e5caa286fb2836d2"]
+				},
+				"m_targetEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef2364c5369fd",
+					"postInit": true
+				}
+			}
+		},
+		"dc1d98d1a0ddf6f2": {
+			"parent": "e5caa286fb2836d2",
+			"name": "CurveTrajectoryItem",
+			"factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": { "m_nTicks": 0 }
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": { "m_nTicks": 1048576 }
+				},
+				"m_CurveX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0, 0.7357664108276367, -2.29270076751709, 5.731751918792725, -6.113868713378906,
+								3.4390511512756348, 0, 0.7357664108276367
+							],
+							[1, 1.5, 0, 0, 0, 0, 0, 1.5]
+						]
+					}
+				},
+				"m_CurveRotX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0.024217993021011353, 0, 0, 0, 0, 0, 0.024217993021011353],
+							[1, 0.024217993021011353, 0, 0, 0, 0, 0, 0.024217993021011353]
+						]
+					}
+				},
+				"m_CurveRotY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveRotZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 180, 0, 0, 0, 0, 0, 180],
+							[1, 180, 0, 0, 0, 0, 0, 180]
+						]
+					}
+				}
+			}
+		},
+		"12a44ad081344492": {
+			"parent": "cafe3c7c48ed764b",
+			"name": "Access_Helper_DoubleDoor_Ground",
+			"factory": "[assembly:/_pro/design/gamecore/accesshelpers.template?/access_helper_doubledoor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/accesshelpers.template?/access_helper_doubledoor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"m_rSequenceEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafebc052f98feda"
+				},
+				"A_AudioOpenInitial": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "00E87570C673F43F",
+						"flag": "5F"
+					}
+				},
+				"C_AudioOpenComplete": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "005B9942CE7DF48F",
+						"flag": "5F"
+					}
+				},
+				"A_AudioCloseInitial": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "005863A48B359887",
+						"flag": "5F"
+					}
+				},
+				"C_AudioCloseComplete": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "00A2D7C9D068B567",
+						"flag": "5F"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "451c2f33ef8bf3fa"
+				},
+				"m_fCloseTime": { "type": "float32", "value": 6 },
+				"m_bNeverCloseGate": { "type": "bool", "value": false },
+				"m_bIgnoreCovers": { "type": "bool", "value": true },
+				"RequireActivation": { "type": "bool", "value": true },
+				"Reinforced": { "type": "bool", "value": true },
+				"m_bAutoClose": { "type": "bool", "value": true },
+				"m_bManualClose": { "type": "bool", "value": false },
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_fOcclusionMaxDistance": {
+					"type": "float32",
+					"value": 15
+				},
+				"m_bValueUnlockIfOpened": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bValueOpenFromOutside": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bValueOpenFromInside": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bPathfindingObstacleEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIsLocked": { "type": "bool", "value": true },
+				"m_fRotAngle": { "type": "float32", "value": 90 },
+				"m_OpenDir": {
+					"type": "IHM5Door.EOpenDir",
+					"value": "OD_AWAY"
+				},
+				"m_InitialState": {
+					"type": "IHM5Door.EInitialState",
+					"value": "IS_CLOSED"
+				},
+				"m_rGateEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rDoorFrame1": {
+					"type": "SEntityTemplateReference",
+					"value": "8de3cd62f821e9ba",
+					"postInit": true
+				},
+				"m_rDoorFrame2": {
+					"type": "SEntityTemplateReference",
+					"value": "32e2fa03c2d651ec",
+					"postInit": true
+				},
+				"m_aUIHighlightGeom": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["8de3cd62f821e9ba", "32e2fa03c2d651ec"],
+					"postInit": true
+				}
+			},
+			"outputCopying": {
+				"DoorOpen": { "DoorOpen": ["92751ae9ae1d087f"] },
+				"DoorClose": { "DoorClose": ["92751ae9ae1d087f"] }
+			},
+			"subsets": { "AudioEmitters": ["92751ae9ae1d087f"] }
+		},
+		"8de3cd62f821e9ba": {
+			"parent": "cafe3c7c48ed764b",
+			"name": "door_doubledoor_sliding_expo_entrance_a_slideb",
+			"factory": "00E44F109D997667",
+			"blueprint": "00B910AFEF772037",
+			"properties": {
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": {
+							"x": -0.06682000309228897,
+							"y": 0.030541999265551567,
+							"z": 0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 1, "y": 0.4, "z": 1 }
+				},
+				"m_bBlurBufferEarly": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"assembly:/_pro/environment/materials/generic/trim/metal_trims_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"assembly:/_pro/environment/materials/generic/metal/steel_stainless_clean_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3c7c48ed764b",
+					"postInit": true
+				}
+			}
+		},
+		"32e2fa03c2d651ec": {
+			"parent": "cafe3c7c48ed764b",
+			"name": "door_doubledoor_sliding_expo_entrance_a_slidea",
+			"factory": "00D3FEED22C9EA5E",
+			"blueprint": "005B5687FC80E329",
+			"properties": {
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": {
+							"x": 0.7357659935951233,
+							"y": 0.02421800047159195,
+							"z": 0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 1, "y": 0.4, "z": 1 }
+				},
+				"m_bBlurBufferEarly": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"assembly:/_pro/environment/materials/generic/trim/metal_trims_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"assembly:/_pro/environment/materials/generic/metal/steel_stainless_clean_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3c7c48ed764b",
+					"postInit": true
+				}
+			}
+		},
+		"92751ae9ae1d087f": {
+			"parent": null,
+			"name": "DoubleDoor_Sliding_Elevator_Doors_A",
+			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": {
+							"x": -14.305740356445312,
+							"y": -0.453700989484787,
+							"z": 0
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"m_bManualClose": { "type": "bool", "value": false },
+				"m_bIsLocked": { "type": "bool", "value": false },
+				"m_bAutoClose": { "type": "bool", "value": true },
+				"RequireActivation": { "type": "bool", "value": true },
+				"Reinforced": { "type": "bool", "value": true }
+			},
+			"inputCopying": {
+				"LockDoor": { "LockDoor": ["12a44ad081344492"] },
+				"UnlockDoor": { "UnlockDoor": ["12a44ad081344492"] },
+				"OpenDoorIn": { "OpenDoorIn": ["12a44ad081344492"] },
+				"OpenDoorOut": { "Get": ["cafe75c91ac7a913"] },
+				"CloseDoor": {
+					"CloseDoor": ["12a44ad081344492", "cafe75742b8b69f1"]
+				}
+			},
+			"propertyAliases": {
+				"Reinforced": [
+					{
+						"originalProperty": "Reinforced",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"RequireActivation": [
+					{
+						"originalProperty": "RequireActivation",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"m_InitialState": [
+					{
+						"originalProperty": "m_InitialState",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"m_OpenDir": [
+					{
+						"originalProperty": "m_OpenDir",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"m_bAutoClose": [
+					{
+						"originalProperty": "m_bAutoClose",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"m_bEnabled": [
+					{
+						"originalProperty": "m_bEnabled",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"m_bIsLocked": [
+					{
+						"originalProperty": "m_bIsLocked",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"m_bManualClose": [
+					{
+						"originalProperty": "m_bManualClose",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"m_bPathfindingObstacleEnabled": [
+					{
+						"originalProperty": "m_bPathfindingObstacleEnabled",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"m_bValueOpenFromInside": [
+					{
+						"originalProperty": "m_bValueOpenFromInside",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"m_bValueOpenFromOutside": [
+					{
+						"originalProperty": "m_bValueOpenFromOutside",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"m_bValueUnlockIfOpened": [
+					{
+						"originalProperty": "m_bValueUnlockIfOpened",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"m_fRotAngle": [
+					{
+						"originalProperty": "m_fRotAngle",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"m_rGateEntity": [
+					{
+						"originalProperty": "m_rGateEntity",
+						"originalEntity": "12a44ad081344492"
+					}
+				],
+				"VB_ElevatorMoving": [
+					{
+						"originalProperty": "m_rValueEntity",
+						"originalEntity": "cafedadf74609b1e"
+					}
+				],
+				"m_rValueEntity": [
+					{
+						"originalProperty": "m_rValueEntity",
+						"originalEntity": "cafe75c91ac7a913"
+					}
+				]
+			},
+			"exposedEntities": {
+				"IsDoorLocked_Basement": {
+					"isArray": false,
+					"refersTo": [
+						{
+							"ref": "cafe75742b8b69f1",
+							"externalScene": null,
+							"exposedEntity": "IsDoorLocked"
+						}
+					]
+				},
+				"IsDoorLocked_Ground": {
+					"isArray": false,
+					"refersTo": [
+						{
+							"ref": "12a44ad081344492",
+							"externalScene": null,
+							"exposedEntity": "IsDoorLocked"
+						}
+					]
+				},
+				"IsOpen_Basement": {
+					"isArray": false,
+					"refersTo": [
+						{
+							"ref": "cafe75742b8b69f1",
+							"externalScene": null,
+							"exposedEntity": "IsOpen"
+						}
+					]
+				},
+				"IsOpen_Ground": {
+					"isArray": false,
+					"refersTo": [
+						{
+							"ref": "12a44ad081344492",
+							"externalScene": null,
+							"exposedEntity": "IsOpen"
+						}
+					]
+				},
+				"VB_DoorMoving_Basement": {
+					"isArray": false,
+					"refersTo": [
+						{
+							"ref": "cafe75742b8b69f1",
+							"externalScene": null,
+							"exposedEntity": "VB_DoorMoving"
+						}
+					]
+				},
+				"VB_DoorMoving_Ground": {
+					"isArray": false,
+					"refersTo": [
+						{
+							"ref": "12a44ad081344492",
+							"externalScene": null,
+							"exposedEntity": "VB_DoorMoving"
+						}
+					]
+				}
+			}
+		},
+		"df01adb42bbd2873": {
+			"parent": "3c62d0bb37f5ad80",
+			"name": "EntityTrack_Door_Basic_Sliding_A",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+			"properties": {
+				"m_targetEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe7207e4fe6ea3"
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["9e4f6f29f7e8124f"]
+				}
+			}
+		},
+		"feed4b43c73a047a": {
+			"parent": "feedb72a6cef047d",
+			"name": "Walls",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"feedb72a6cef047d": {
+			"parent": "92751ae9ae1d087f",
+			"name": "Other stuff",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafedadf74609b1e": {
+			"parent": "92751ae9ae1d087f",
+			"name": "VB_ElevatorMoving",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": { "Send": ["cafe6238816e5331"] },
+				"OnFalse": { "Stop": ["cafe6238816e5331"] }
+			}
+		},
+		"cafeb44fd876b54c": {
+			"parent": "cafedadf74609b1e",
+			"name": "VB_ElevatorNotMoving",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafedadf74609b1e"
+				}
+			}
+		},
+		"cafe2d9cc29ae1bd": {
+			"parent": "feedb72a6cef047d",
+			"name": "elevator_button_panel_a",
+			"factory": "[assembly:/_pro/environment/templates/architecture/doors/doors_gecko_a.template?/elevator_button_panel_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/architecture/doors/doors_gecko_a.template?/elevator_button_panel_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -90 },
+						"position": { "x": 1.2, "y": 0.73, "z": 1.341 }
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"m_bVisible": { "type": "bool", "value": true },
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"assembly:/_pro/environment/materials/generic/trim/metal_trims_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/environment/materials/generic/trim/metal_trims_a_gold.mi].pc_mi",
+						"flag": "5F"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafed68922123f5b": {
+			"parent": "92751ae9ae1d087f",
+			"name": "Sound",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe6238816e5331": {
+			"parent": "cafed68922123f5b",
+			"name": "play_refrigerator_si6000_36_st_loop",
+			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_pEmitter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeabc63cd21295"
+				},
+				"m_eCullingBehavior": {
+					"type": "AudioEventCullingBehavior",
+					"value": "NoDistanceCulling"
+				},
+				"m_bUseOcclusionForCulling": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bSavable": { "type": "bool", "value": true },
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/sfx_compressorengines/refrigerator_si6000_36_start_loop_stop/play_refrigerator_si6000_36_st_loop.wwiseevent].pc_wwisebank"
+				},
+				"m_fTransitionTime": { "type": "float32", "value": 0 }
+			}
+		},
+		"cafeabc63cd21295": {
+			"parent": "cafed68922123f5b",
+			"name": "3DAE",
+			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": -1, "z": 1.6 }
+					}
+				},
+				"m_bOneShotEmitter": { "type": "bool", "value": false },
+				"m_bIsEnabled": { "type": "bool", "value": true },
+				"m_bUseRaycastObstruction": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bUseRoomOcclusion": { "type": "bool", "value": false },
+				"m_nMaxObstruction": { "type": "int32", "value": 100 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f",
+					"postInit": true
+				}
+			},
+			"subsets": { "AudioEmitters": ["92751ae9ae1d087f"] }
+		},
+		"cafe56b2182c3745": {
+			"parent": "cafed68922123f5b",
+			"name": "RTPC_StaticProps_ATT - Affects volume",
+			"factory": "[modules:/zaudioparamentity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioparamentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pEmitter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeabc63cd21295"
+				},
+				"m_sName": {
+					"type": "ZString",
+					"value": "RTPC_StaticProps_ATT"
+				},
+				"m_fValue": { "type": "float32", "value": 3.2 }
+			}
+		},
+		"cafe4ca9260747c7": {
+			"parent": "feed4b43c73a047a",
+			"name": "suburban_basement_wall_1x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_1x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_1x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 90 },
+						"position": { "x": 1.75, "y": -0.07, "z": 0 }
+					}
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 1, "y": 1, "z": 1 }
+				},
+				"assembly:/_pro/environment/materials/generic/trim/trims_wood_indoor_skunk_b.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/generic/wall/concrete_bare_skunk_e.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_concrete_broken_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_wood_generic_a_normals_red_inverted.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/dirt/decal_dirt_facade_b_decal.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafecfe3bf8e3130": {
+			"parent": "feed4b43c73a047a",
+			"name": "suburban_basement_wall_cornerin_1x4_a_03",
+			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_cornerin_1x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_cornerin_1x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": { "x": 1.75, "y": -1.07, "z": 0 }
+					}
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"assembly:/_pro/environment/materials/generic/trim/trims_wood_indoor_skunk_b.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/generic/wall/concrete_bare_skunk_e.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_wood_generic_a_normals_red_inverted.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_concrete_broken_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/dirt/decal_dirt_facade_b_decal.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafe8049a0866e5e": {
+			"parent": "feed4b43c73a047a",
+			"name": "suburban_basement_wall_cornerin_1x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_cornerin_1x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_cornerin_1x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": {
+							"x": -1.840000033378601,
+							"y": -0.07000000029802322,
+							"z": 0
+						}
+					}
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"assembly:/_pro/environment/materials/generic/trim/trims_wood_indoor_skunk_b.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/generic/wall/concrete_bare_skunk_e.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_wood_generic_a_normals_red_inverted.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_concrete_broken_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/dirt/decal_dirt_facade_b_decal.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafe2376729dfdcc": {
+			"parent": "feed4b43c73a047a",
+			"name": "suburban_basement_wall_cornerin_1x4_a_02",
+			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_cornerin_1x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_cornerin_1x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": -0.8401718139648438,
+							"y": -2.0699996948242188,
+							"z": 0
+						}
+					}
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"assembly:/_pro/environment/materials/generic/trim/trims_wood_indoor_skunk_b.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/generic/wall/concrete_bare_skunk_e.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_wood_generic_a_normals_red_inverted.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_concrete_broken_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/dirt/decal_dirt_facade_b_decal.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafe30204d583f7a": {
+			"parent": "feed4b43c73a047a",
+			"name": "suburban_basement_wall_cornerin_1x4_a_01",
+			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_cornerin_1x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_cornerin_1x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 89.9999965849052
+						},
+						"position": {
+							"x": 0.75,
+							"y": 0.9300000071525574,
+							"z": 0
+						}
+					}
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"assembly:/_pro/environment/materials/generic/trim/trims_wood_indoor_skunk_b.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/generic/wall/concrete_bare_skunk_e.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_wood_generic_a_normals_red_inverted.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_concrete_broken_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/dirt/decal_dirt_facade_b_decal.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafe0dff96c09b2b": {
+			"parent": "feed4b43c73a047a",
+			"name": "suburban_basement_wall_1x4_a_01",
+			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_1x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_1x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": -1.8397293090820312,
+							"y": -1.070000171661377,
+							"z": 0
+						}
+					}
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 1, "y": 1, "z": 1 }
+				},
+				"assembly:/_pro/environment/materials/generic/trim/trims_wood_indoor_skunk_b.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/generic/wall/concrete_bare_skunk_e.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_concrete_broken_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_wood_generic_a_normals_red_inverted.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/dirt/decal_dirt_facade_b_decal.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafec67fdfe6a599": {
+			"parent": "feedb72a6cef047d",
+			"name": "suburban_int_ceiling_4x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_int_ceiling_4x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_int_ceiling_4x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": -1.65, "y": 0.73, "z": 3.19 }
+					}
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 0.8, "y": 0.65, "z": 1 }
+				},
+				"assembly:/_pro/environment/materials/generic/ceiling/ceiling_suburban_clean_worldmapped_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi",
+						"flag": "5F"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f",
+					"postInit": true
+				}
+			}
+		},
+		"cafe90eb94a45ece": {
+			"parent": "feedb72a6cef047d",
+			"name": "suburban_int_floor_4x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_int_floor_4x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_int_floor_4x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": -1.65, "y": 0.73, "z": 0.01 }
+					}
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 0.8, "y": 0.65, "z": 1 }
+				},
+				"assembly:/_pro/environment/materials/generic/floor/carpet_suburb_white_worldmapped_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/environment/materials/generic/plastic/resin_black_b_zmapped.mi].pc_mi",
+						"flag": "5F"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f",
+					"postInit": true
+				}
+			}
+		},
+		"cafea9f123222b4d": {
+			"parent": "92751ae9ae1d087f",
+			"name": "Doors",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe3c7c48ed764b": {
+			"parent": "cafea9f123222b4d",
+			"name": "Ground side",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": -180 },
+						"position": { "x": -0.1, "y": -1.925, "z": 0 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f",
+					"postInit": true
+				}
+			}
+		},
+		"cafe745c5723ae0e": {
+			"parent": "cafe4ca1a67595d5",
+			"name": "door_doubledoor_sliding_expo_entrance_a_frame",
+			"factory": "[assembly:/_pro/environment/geometry/door_doubledoor_sliding_expo_entrance_a_frame_rigid_elevator/door_doubledoor_sliding_expo_entrance_a_frame_rigid_elevator.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplaterigidbody.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": {
+							"x": -0.0434417724609375,
+							"y": 0.14093685150146484,
+							"z": 0.0028839111328125
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4ca1a67595d5",
+					"postInit": true
+				}
+			}
+		},
+		"cafe75742b8b69f1": {
+			"parent": "cafe4ca1a67595d5",
+			"name": "Access_Helper_DoubleDoor_Basement",
+			"factory": "[assembly:/_pro/design/gamecore/accesshelpers.template?/access_helper_doubledoor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/accesshelpers.template?/access_helper_doubledoor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"m_rSequenceEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "3c62d0bb37f5ad80"
+				},
+				"A_AudioOpenInitial": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "00E87570C673F43F",
+						"flag": "5F"
+					}
+				},
+				"C_AudioOpenComplete": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "005B9942CE7DF48F",
+						"flag": "5F"
+					}
+				},
+				"A_AudioCloseInitial": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "005863A48B359887",
+						"flag": "5F"
+					}
+				},
+				"C_AudioCloseComplete": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "00A2D7C9D068B567",
+						"flag": "5F"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe745c5723ae0e"
+				},
+				"m_fCloseTime": { "type": "float32", "value": 6 },
+				"m_bNeverCloseGate": { "type": "bool", "value": false },
+				"m_bIgnoreCovers": { "type": "bool", "value": true },
+				"RequireActivation": { "type": "bool", "value": true },
+				"Reinforced": { "type": "bool", "value": true },
+				"m_bAutoClose": { "type": "bool", "value": true },
+				"m_bManualClose": { "type": "bool", "value": false },
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_fOcclusionMaxDistance": {
+					"type": "float32",
+					"value": 15
+				},
+				"m_bValueUnlockIfOpened": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bValueOpenFromOutside": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bValueOpenFromInside": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bPathfindingObstacleEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIsLocked": { "type": "bool", "value": true },
+				"m_fRotAngle": { "type": "float32", "value": 90 },
+				"m_OpenDir": {
+					"type": "IHM5Door.EOpenDir",
+					"value": "OD_AWAY"
+				},
+				"m_InitialState": {
+					"type": "IHM5Door.EInitialState",
+					"value": "IS_CLOSED"
+				},
+				"m_rGateEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rDoorFrame1": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe7207e4fe6ea3",
+					"postInit": true
+				},
+				"m_rDoorFrame2": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef2364c5369fd",
+					"postInit": true
+				},
+				"m_aUIHighlightGeom": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe7207e4fe6ea3", "cafef2364c5369fd"],
+					"postInit": true
+				}
+			},
+			"outputCopying": {
+				"DoorOpen": { "DoorOpen": ["92751ae9ae1d087f"] },
+				"DoorClose": { "DoorClose": ["92751ae9ae1d087f"] }
+			},
+			"subsets": { "AudioEmitters": ["92751ae9ae1d087f"] }
+		},
+		"cafe7207e4fe6ea3": {
+			"parent": "cafe4ca1a67595d5",
+			"name": "door_doubledoor_sliding_expo_entrance_a_slideb",
+			"factory": "00E44F109D997667",
+			"blueprint": "00B910AFEF772037",
+			"properties": {
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": {
+							"x": -0.06682000309228897,
+							"y": 0.030541999265551567,
+							"z": 0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 1, "y": 0.4, "z": 1 }
+				},
+				"m_bBlurBufferEarly": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"assembly:/_pro/environment/materials/generic/trim/metal_trims_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"assembly:/_pro/environment/materials/generic/metal/steel_stainless_clean_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4ca1a67595d5",
+					"postInit": true
+				}
+			}
+		},
+		"cafef2364c5369fd": {
+			"parent": "cafe4ca1a67595d5",
+			"name": "door_doubledoor_sliding_expo_entrance_a_slidea",
+			"factory": "00D3FEED22C9EA5E",
+			"blueprint": "005B5687FC80E329",
+			"properties": {
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": {
+							"x": 0.7357659935951233,
+							"y": 0.02421800047159195,
+							"z": 0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 1, "y": 0.4, "z": 1 }
+				},
+				"m_bBlurBufferEarly": { "type": "bool", "value": false },
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"assembly:/_pro/environment/materials/generic/trim/metal_trims_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"assembly:/_pro/environment/materials/generic/metal/steel_stainless_clean_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4ca1a67595d5",
+					"postInit": true
+				}
+			}
+		},
+		"cafe4ca1a67595d5": {
+			"parent": "cafea9f123222b4d",
+			"name": "Basement side",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 180 },
+						"position": { "x": -0.1, "y": 0.8, "z": 0 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f",
+					"postInit": true
+				}
+			}
+		},
+		"cafebc052f98feda": {
+			"parent": "92751ae9ae1d087f",
+			"name": "Seq_DoubleDoor_D_Tall_Sliding_A_Ground",
+			"factory": "[modules:/zsequenceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": { "m_nTicks": 1048576 }
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe577f8a307a26", "cafeb58379cdc563"],
+					"postInit": true
+				},
+				"m_rUpdateCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb44fd876b54c"
+				}
+			}
+		},
+		"cafefe7baad641ce": {
+			"parent": "cafe577f8a307a26",
+			"name": "TrajectoryTrack",
+			"factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
+			"blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
+			"properties": {
+				"m_bRestoreValueAfterEnd": {
+					"type": "bool",
+					"value": false
+				},
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe577f8a307a26",
+					"postInit": true
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe79ac8605b90a"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe79ac8605b90a": {
+			"parent": "cafefe7baad641ce",
+			"name": "CurveTrajectoryItem",
+			"factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": { "m_nTicks": 0 }
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": { "m_nTicks": 1048576 }
+				},
+				"m_CurveX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0, -0.06682014465332031, 2.1995396614074707, -5.498848915100098, 5.865438938140869,
+								-3.299309253692627, 0, -0.06682014465332031
+							],
+							[1, -0.800000011920929, 0, 0, 0, 0, 0, -0.800000011920929]
+						]
+					}
+				},
+				"m_CurveRotX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0.03054198622703552, 0, 0, 0, 0, 0, 0.03054198622703552],
+							[1, 0.03054198622703552, 0, 0, 0, 0, 0, 0.03054198622703552]
+						]
+					}
+				},
+				"m_CurveRotY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveRotZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				}
+			}
+		},
+		"cafe3cf4d54d029f": {
+			"parent": "cafeb58379cdc563",
+			"name": "TrajectoryTrack",
+			"factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
+			"blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
+			"properties": {
+				"m_bRestoreValueAfterEnd": {
+					"type": "bool",
+					"value": false
+				},
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb58379cdc563",
+					"postInit": true
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe521e4bd1db1f"],
+					"postInit": true
+				}
+			}
+		},
+		"cafeb58379cdc563": {
+			"parent": "cafebc052f98feda",
+			"name": "EntityTrack_Door_Basic_Sliding_B",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+			"properties": {
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe3cf4d54d029f"]
+				},
+				"m_targetEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "32e2fa03c2d651ec",
+					"postInit": true
+				}
+			}
+		},
+		"cafe521e4bd1db1f": {
+			"parent": "cafe3cf4d54d029f",
+			"name": "CurveTrajectoryItem",
+			"factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": { "m_nTicks": 0 }
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": { "m_nTicks": 1048576 }
+				},
+				"m_CurveX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0, 0.7357664108276367, -2.29270076751709, 5.731751918792725, -6.113868713378906,
+								3.4390511512756348, 0, 0.7357664108276367
+							],
+							[1, 1.5, 0, 0, 0, 0, 0, 1.5]
+						]
+					}
+				},
+				"m_CurveRotX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0.024217993021011353, 0, 0, 0, 0, 0, 0.024217993021011353],
+							[1, 0.024217993021011353, 0, 0, 0, 0, 0, 0.024217993021011353]
+						]
+					}
+				},
+				"m_CurveRotY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveRotZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 180, 0, 0, 0, 0, 0, 180],
+							[1, 180, 0, 0, 0, 0, 0, 180]
+						]
+					}
+				}
+			}
+		},
+		"cafe577f8a307a26": {
+			"parent": "cafebc052f98feda",
+			"name": "EntityTrack_Door_Basic_Sliding_A",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+			"properties": {
+				"m_targetEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "8de3cd62f821e9ba"
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafefe7baad641ce"]
+				}
+			}
+		},
+		"cafe75c91ac7a913": {
+			"parent": "cafea9f123222b4d",
+			"name": "ValueInt_Poll_OpenDoor",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": { "GetValue": { "In": ["cafe77bb090e0f33"] } }
+		},
+		"cafe77bb090e0f33": {
+			"parent": "cafea9f123222b4d",
+			"name": "SignalBranch_OpenDoor",
+			"factory": "[modules:/zsignalbranchentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalbranchentity.class].pc_entityblueprint",
+			"events": {
+				"Out00": { "OpenDoorOut": ["cafe75742b8b69f1"] },
+				"Out01": { "OpenDoorOut": ["12a44ad081344492"] }
+			}
+		},
+		"cafe5a017ac97e91": {
+			"parent": "92751ae9ae1d087f",
+			"name": "Rigid collision",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe42cdd61375e8": {
+			"parent": "cafe5a017ac97e91",
+			"name": "BoxRigidBody",
+			"factory": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": -0.05, "y": -0.555, "z": -0.1 }
+					}
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": { "x": 3.2, "y": 2.65, "z": 0.2 }
+				},
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafeaa9555bb876a": {
+			"parent": "cafe5a017ac97e91",
+			"name": "BoxRigidBody_02",
+			"factory": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 90, "z": 0 },
+						"position": { "x": 1.6, "y": -0.555, "z": 1.6 }
+					}
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": { "x": 3.2, "y": 2.65, "z": 0.1 }
+				},
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafed8c6597243b5": {
+			"parent": "cafe5a017ac97e91",
+			"name": "BoxRigidBody_03",
+			"factory": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": -0.05, "y": -0.555, "z": 2.9 }
+					}
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": { "x": 3.2, "y": 2.65, "z": 0.2 }
+				},
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafef67a8bf4f7f5": {
+			"parent": "cafe5a017ac97e91",
+			"name": "BoxRigidBody_07",
+			"factory": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 90, "y": 0, "z": 0 },
+						"position": { "x": 1.2, "y": 0.75, "z": 1.3 }
+					}
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": { "x": 0.7, "y": 2.65, "z": 0.1 }
+				},
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafe756c74b57aea": {
+			"parent": "cafe5a017ac97e91",
+			"name": "BoxRigidBody_01",
+			"factory": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0.03376934450893024,
+							"y": 89.97858758965901,
+							"z": 0
+						},
+						"position": {
+							"x": -1.6722412109375,
+							"y": -0.5549964904785156,
+							"z": 1.600000023841858
+						}
+					}
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": { "x": 3.2, "y": 2.65, "z": 0.1 }
+				},
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafeeda40f46a4be": {
+			"parent": "cafe5a017ac97e91",
+			"name": "BoxRigidBody_04",
+			"factory": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 90, "y": 0, "z": 0 },
+						"position": { "x": 1.2, "y": -1.9, "z": 1.3 }
+					}
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": { "x": 0.7, "y": 2.65, "z": 0.1 }
+				},
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafecb2e67bef5d3": {
+			"parent": "cafe5a017ac97e91",
+			"name": "BoxRigidBody_06",
+			"factory": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 90, "y": 0, "z": 0 },
+						"position": { "x": -1.3, "y": 0.75, "z": 1.3 }
+					}
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": { "x": 0.7, "y": 2.65, "z": 0.1 }
+				},
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafe4ffe82ef0e5c": {
+			"parent": "cafe5a017ac97e91",
+			"name": "BoxRigidBody_05",
+			"factory": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 90, "y": 0, "z": 0 },
+						"position": { "x": -1.3, "y": -1.9, "z": 1.3 }
+					}
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": { "x": 0.7, "y": 2.65, "z": 0.1 }
+				},
+				"m_bKinematic": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafe5cd695442cc2": {
+			"parent": "cafe42cdd61375e8",
+			"name": "CollisionLayer",
+			"factory": "[modules:/zhm5collisionlayerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5collisionlayerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eLayer": {
+					"type": "ECollidableLayer",
+					"value": "eCollLayer_STATIC_COLLIDABLES_ONLY"
+				},
+				"m_pPhysics": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe42cdd61375e8"
+				}
+			}
+		},
+		"cafe6ed4723652d8": {
+			"parent": "cafe756c74b57aea",
+			"name": "CollisionLayer",
+			"factory": "[modules:/zhm5collisionlayerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5collisionlayerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eLayer": {
+					"type": "ECollidableLayer",
+					"value": "eCollLayer_STATIC_COLLIDABLES_ONLY"
+				},
+				"m_pPhysics": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe756c74b57aea"
+				}
+			}
+		},
+		"cafe3740db09ee75": {
+			"parent": "cafeaa9555bb876a",
+			"name": "CollisionLayer",
+			"factory": "[modules:/zhm5collisionlayerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5collisionlayerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eLayer": {
+					"type": "ECollidableLayer",
+					"value": "eCollLayer_STATIC_COLLIDABLES_ONLY"
+				},
+				"m_pPhysics": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeaa9555bb876a"
+				}
+			}
+		},
+		"cafe6197c3c3b46a": {
+			"parent": "cafed8c6597243b5",
+			"name": "CollisionLayer",
+			"factory": "[modules:/zhm5collisionlayerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5collisionlayerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eLayer": {
+					"type": "ECollidableLayer",
+					"value": "eCollLayer_STATIC_COLLIDABLES_ONLY"
+				},
+				"m_pPhysics": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed8c6597243b5"
+				}
+			}
+		},
+		"cafe51338f1f249b": {
+			"parent": "cafeeda40f46a4be",
+			"name": "CollisionLayer",
+			"factory": "[modules:/zhm5collisionlayerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5collisionlayerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eLayer": {
+					"type": "ECollidableLayer",
+					"value": "eCollLayer_STATIC_COLLIDABLES_ONLY"
+				},
+				"m_pPhysics": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeeda40f46a4be"
+				}
+			}
+		},
+		"cafe7f7e129746e0": {
+			"parent": "cafe4ffe82ef0e5c",
+			"name": "CollisionLayer",
+			"factory": "[modules:/zhm5collisionlayerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5collisionlayerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eLayer": {
+					"type": "ECollidableLayer",
+					"value": "eCollLayer_STATIC_COLLIDABLES_ONLY"
+				},
+				"m_pPhysics": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4ffe82ef0e5c"
+				}
+			}
+		},
+		"cafe3f245468d1ee": {
+			"parent": "cafecb2e67bef5d3",
+			"name": "CollisionLayer",
+			"factory": "[modules:/zhm5collisionlayerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5collisionlayerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eLayer": {
+					"type": "ECollidableLayer",
+					"value": "eCollLayer_STATIC_COLLIDABLES_ONLY"
+				},
+				"m_pPhysics": {
+					"type": "SEntityTemplateReference",
+					"value": "cafecb2e67bef5d3"
+				}
+			}
+		},
+		"cafe1adcba1addf5": {
+			"parent": "cafef67a8bf4f7f5",
+			"name": "CollisionLayer",
+			"factory": "[modules:/zhm5collisionlayerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5collisionlayerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eLayer": {
+					"type": "ECollidableLayer",
+					"value": "eCollLayer_STATIC_COLLIDABLES_ONLY"
+				},
+				"m_pPhysics": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef67a8bf4f7f5"
+				}
+			}
+		},
+		"cafe81f4d3b7281d": {
+			"parent": "feedb72a6cef047d",
+			"name": "lamp_spot_light_small_a",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_spot_light_small_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_spot_light_small_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": -0.58, "z": 2.82 }
+					}
+				},
+				"DiffuseColor": {
+					"type": "SColorRGB",
+					"value": "#d1f0ff"
+				},
+				"DiffusePower": { "type": "float32", "value": 50 },
+				"GlowPower": { "type": "float32", "value": 200 },
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": { "x": 0.10000000149011612, "y": 5 }
+				},
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": { "x": 0.401, "y": 1.4 }
+				},
+				"m_bCastShadows": { "type": "bool", "value": true },
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"feedb05d17226bf9": {
+			"parent": "feed4b43c73a047a",
+			"name": "suburban_basement_wall_1x4_a_03",
+			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_1x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_1x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -180 },
+						"position": {
+							"x": 2.1600000858306885,
+							"y": -1.0670100450515747,
+							"z": -0.000019073486328125
+						}
+					}
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 3.3, "y": 1, "z": 1 }
+				},
+				"m_ResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "000C8C82958F5A36",
+						"flag": "5F"
+					}
+				},
+				"m_CollisionResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "008A86B1C5DB82FE",
+						"flag": "5F"
+					}
+				},
+				"assembly:/_pro/environment/materials/generic/trim/trims_wood_indoor_skunk_b.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/generic/wall/concrete_bare_skunk_e.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_wood_generic_a_normals_red_inverted.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_concrete_broken_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/dirt/decal_dirt_facade_b_decal.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"feed03c711912e36": {
+			"parent": "feed4b43c73a047a",
+			"name": "suburban_basement_wall_1x4_a_02",
+			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_1x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_house_a.template?/suburban_basement_wall_1x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": {
+							"x": -1.6679999828338623,
+							"y": -0.07100000232458115,
+							"z": 0
+						}
+					}
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 3.3, "y": 1, "z": 1 }
+				},
+				"m_ResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "000C8C82958F5A36",
+						"flag": "5F"
+					}
+				},
+				"m_CollisionResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "008A86B1C5DB82FE",
+						"flag": "5F"
+					}
+				},
+				"assembly:/_pro/environment/materials/generic/trim/trims_wood_indoor_skunk_b.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/generic/wall/concrete_bare_skunk_e.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/environment/materials/levels/raccoon/metal_wall_panels_vault_a.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_wood_generic_a_normals_red_inverted.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/edges/edge_decal_concrete_broken_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"assembly:/_pro/environment/materials/decals/dirt/decal_dirt_facade_b_decal.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/materials/basicmaterials/effects/hackinvisible.mi].pc_mi"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafe34281302034c": {
+			"parent": "92751ae9ae1d087f",
+			"name": "FX_Plane_1m",
+			"factory": "[assembly:/_pro/effects/geometry/misc/fx_basic_shapes.wl2?/fx_plane_1m.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": -0.045, "y": -2.04, "z": 0.004 }
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 1.6, "y": 0.3, "z": 1 }
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafef785d64ffab1": {
+			"parent": "cafe34281302034c",
+			"name": "black_a",
+			"factory": "[assembly:/_pro/effects/materials/custom/evergreen/black_a.mi].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/materials/custom/evergreen/black_a.mi].pc_entityblueprint",
+			"properties": {
+				"Active": { "type": "bool", "value": true },
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe34281302034c"]
+				},
+				"Override": { "type": "bool", "value": true }
+			}
+		},
+		"cafeb5d19b71b946": {
+			"parent": "92751ae9ae1d087f",
+			"name": "FX_Plane_1m_01",
+			"factory": "[assembly:/_pro/effects/geometry/misc/fx_basic_shapes.wl2?/fx_plane_1m.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": -0.045, "y": 0.9, "z": 0.004 }
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 1.6, "y": 0.3, "z": 1 }
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafe9b7f578c2b5d": {
+			"parent": "cafeb5d19b71b946",
+			"name": "black_a",
+			"factory": "[assembly:/_pro/effects/materials/custom/evergreen/black_a.mi].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/materials/custom/evergreen/black_a.mi].pc_entityblueprint",
+			"properties": {
+				"Active": { "type": "bool", "value": true },
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafeb5d19b71b946"]
+				},
+				"Override": { "type": "bool", "value": true }
+			}
+		},
+		"cafeabd95d2f052b": {
+			"parent": "feedb72a6cef047d",
+			"name": "elevator_button_panel_a_01",
+			"factory": "[assembly:/_pro/environment/templates/architecture/doors/doors_gecko_a.template?/elevator_button_panel_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/architecture/doors/doors_gecko_a.template?/elevator_button_panel_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 90 },
+						"position": {
+							"x": -1.300003,
+							"y": -1.8699999,
+							"z": 1.3409996
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"m_bVisible": { "type": "bool", "value": true },
+				"m_bCastShadows": { "type": "bool", "value": false },
+				"assembly:/_pro/environment/materials/generic/trim/metal_trims_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/environment/materials/generic/trim/metal_trims_a_gold.mi].pc_mi",
+						"flag": "5F"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.1,
+	"extraFactoryDependencies": [
+		{
+			"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_door.sweetline].pc_sweetline",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_crowbar_wood_break/play_door_crowbar_wood_open_01b.wwiseevent].pc_wwisebank",
+			"flag": "5F"
+		},
+		{
+			"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_crowbar_wood_break/play_door_crowbar_wood_impact_01a.wwiseevent].pc_wwisebank",
+			"flag": "5F"
+		},
+		{ "resource": "00CEABFFCDF4E325", "flag": "5F" },
+		{
+			"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/turn_lock_action/play_door_key_unlock_fast.wwiseevent].pc_wwisebank",
+			"flag": "5F"
+		},
+		{ "resource": "00EBD71303AD03BD", "flag": "5F" },
+		{ "resource": "002B3FBD161A3774", "flag": "5F" },
+		{ "resource": "00AB21B6CBC1949B", "flag": "5F" },
+		{ "resource": "00FA492C0B02AB15", "flag": "5F" },
+		{ "resource": "000961AB00251D06", "flag": "5F" },
+		{ "resource": "0032F6BBE8CC8051", "flag": "5F" },
+		{ "resource": "0044EC4A30997417", "flag": "5F" },
+		{ "resource": "0051D8D69CEC6511", "flag": "5F" }
+	],
+	"extraBlueprintDependencies": [],
+	"comments": []
+}

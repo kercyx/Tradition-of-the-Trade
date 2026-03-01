@@ -1,0 +1,274 @@
+{
+	"tempHash": "000FDC63D3E27359",
+	"tbluHash": "00686F79B184AE56",
+	"patch": [
+		{ "RemoveEntityByID": "4e28549ec7d1eec8" },
+		{
+			"AddEntity": [
+				"cafe314e6772978f",
+				{
+					"parent": "9debce6a3874c808",
+					"name": "WetLogic",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe3d66e59e2b91",
+				{
+					"parent": "cafe314e6772978f",
+					"name": "FX_Hitman_Wet_Logic_Character",
+					"factory": "[assembly:/_pro/effects/templates/water/fx_water_hitman_wet_logic.template?/fx_hitman_wet_logic_character.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/effects/templates/water/fx_water_hitman_wet_logic.template?/fx_hitman_wet_logic_character.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"HeadMaterialToOverride": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg_heads_unique/materials/male_reg_head_47_s3.mi].pc_mi",
+								"flag": "5F"
+							}
+						},
+						"HeadMaterialOverride": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["9debce6a3874c808"],
+							"postInit": true
+						}
+					},
+					"events": {
+						"HitmanWetness": {
+							"T": ["cafebc41ece7cde0", "cafebc405f90d23d", "cafee8693607c3cd", "cafe967e4c46bdf2"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafebc405f90d23d",
+				{
+					"parent": "cafe314e6772978f",
+					"name": "Lerp Body",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": { "type": "float32", "value": 0 },
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": {
+							"type": "float32",
+							"value": 0.4300000071525574
+						}
+					},
+					"events": {
+						"Lerp": {
+							"ConstantVector1D_04_Value": ["cafe34cb0f0889dd"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe34cb0f0889dd",
+				{
+					"parent": "cafe314e6772978f",
+					"name": "male_reg_body",
+					"factory": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/materials/male_reg_body.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/materials/male_reg_body.mi].pc_entityblueprint",
+					"properties": {
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "9debce6a3874c808",
+							"postInit": true
+						},
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["9debce6a3874c808"],
+							"postInit": true
+						},
+						"ConstantVector1D_01_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_06_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_04_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"Texture2DNormal_01_enab": {
+							"type": "bool",
+							"value": true
+						},
+						"Texture2D_03_enab": {
+							"type": "bool",
+							"value": true
+						},
+						"Texture2D_01_enab": {
+							"type": "bool",
+							"value": true
+						},
+						"Texture2D_01": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/textures/male_reg_body_47.texture?/diffuse_a.tex](ascolormap).pc_tex",
+								"flag": "5F"
+							}
+						},
+						"Texture2DNormal_01": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/textures/male_reg_body_47.texture?/normal_a.tex](asnormalmap).pc_tex",
+								"flag": "5F"
+							}
+						},
+						"Texture2D_03": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/textures/male_reg_body_47.texture?/specular_a.tex](ascolormap).pc_tex",
+								"flag": "5F"
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe57a3b4aab352",
+				{
+					"parent": "cafe314e6772978f",
+					"name": "male_mansionstaff_01_trousers_01",
+					"factory": "[assembly:/_pro/characters/assets/workers/mansionstaff_01/materials/male_mansionstaff_01_trousers_01.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/characters/assets/workers/mansionstaff_01/materials/male_mansionstaff_01_trousers_01.mi].pc_entityblueprint",
+					"properties": {
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "9debce6a3874c808",
+							"postInit": true
+						},
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["9debce6a3874c808"],
+							"postInit": true
+						},
+						"ConstantVector1D_01_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_06_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_14_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafee8693607c3cd",
+				{
+					"parent": "cafe314e6772978f",
+					"name": "Lerp Clothing",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": { "type": "float32", "value": 0 },
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": { "type": "float32", "value": 0.3 }
+					},
+					"events": {
+						"Lerp": {
+							"ConstantVector1D_14_Value": ["cafec0b0e59beb92", "cafe57a3b4aab352"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafebc41ece7cde0",
+				{
+					"parent": "cafe314e6772978f",
+					"name": "Lerp Albedo",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": { "type": "float32", "value": 0.5 },
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": { "type": "float32", "value": 0.3 }
+					},
+					"events": {
+						"Lerp": {
+							"ConstantVector1D_01_Value": ["cafec0b0e59beb92", "cafe57a3b4aab352"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe967e4c46bdf2",
+				{
+					"parent": "cafe314e6772978f",
+					"name": "Lerp Norm",
+					"factory": "[modules:/zmathlerp.class].pc_entitytype",
+					"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+					"properties": {
+						"m_A": { "type": "float32", "value": 1 },
+						"m_fT": { "type": "float32", "value": 0.0 },
+						"m_B": { "type": "float32", "value": 1.3 }
+					},
+					"events": {
+						"Lerp": {
+							"ConstantVector1D_06_Value": ["cafec0b0e59beb92", "cafe57a3b4aab352"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec0b0e59beb92",
+				{
+					"parent": "cafe314e6772978f",
+					"name": "male_mansionstaff_01_shirtwaistcoat_01",
+					"factory": "[assembly:/_pro/characters/assets/workers/mansionstaff_01/materials/male_mansionstaff_01_shirtwaistcoat_01.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/characters/assets/workers/mansionstaff_01/materials/male_mansionstaff_01_shirtwaistcoat_01.mi].pc_entityblueprint",
+					"properties": {
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "9debce6a3874c808",
+							"postInit": true
+						},
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["9debce6a3874c808"],
+							"postInit": true
+						},
+						"ConstantVector1D_01_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_06_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_14_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

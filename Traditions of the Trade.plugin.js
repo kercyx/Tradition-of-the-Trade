@@ -1,0 +1,2060 @@
+/**
+ * @import {SavedChallengeGroup} from "@peacockproject/core/types/challenges.d.ts"
+ * @import {MasteryPackage} from "@peacockproject/core/types/mastery.d.ts"
+ * @import {Controller} from "@peacockproject/core/controller.d.ts"
+ */
+const { log, LogLevel } = require("@peacockproject/core/loggingInterop")
+const { getUserData, writeUserData } = require("@peacockproject/core/databaseHandler")
+const { defaultSuits } = require("@peacockproject/core/utils")
+
+/**
+ * @type {SavedChallengeGroup[]}
+ */
+const budapestChallenges = [
+	{
+		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+		Image: "images/challenges/categories/assassination/tile.jpg",
+		Icon: "challenge_category_assassination",
+		CategoryId: "assassination",
+		Description: "UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_SIGNATUREKILL",
+		OrderIndex: 0,
+		Challenges: [
+			{
+				Id: "7ef1605c-5103-4323-aa28-c5652e88075c",
+				Name: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRANTZ_SHOWER_NAME",
+				ImageName: "images/challenges/traditions/frantz_shower.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRANTZ_SHOWER_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							FRANTZINSHOWER: {
+								Transition: "ConfirmKill"
+							}
+						},
+						ConfirmKill: {
+							Kill: {
+								Condition: {
+									$eq: ["$Value.RepositoryId", "7a43073b-f3cc-42d6-92b7-ad6e1a46ccea"]
+								},
+								Transition: "Success"
+							},
+							FRANTZOUTOFSHOWER: {
+								Transition: "Start"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "assassination"]
+			},
+			{
+				Id: "d6442eda-f3e6-4105-902f-8182ae162ce6",
+				Name: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRANTZ_SMOTHER_NAME",
+				ImageName: "images/challenges/traditions/frantz_smother.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRANTZ_SMOTHER_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: ["$Value.Event_metricvalue", "Frantz_Smothered"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "assassination"]
+			},
+			{
+				Id: "dc75d6ba-2f3c-4a90-b552-d7c1ff055448",
+				Name: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRITZ_SAUNA_NAME",
+				ImageName: "images/challenges/traditions/fritz_sauna.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRITZ_SAUNA_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							FRITZINSAUNA: {
+								Transition: "ConfirmKill"
+							}
+						},
+						ConfirmKill: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.RepositoryId", "4678f98b-8bb9-483c-882d-338349a94123"]
+										},
+										{
+											$eq: ["$Value.Accident", true]
+										}
+									]
+								},
+								Transition: "Success"
+							},
+							FRITZOUTOFSAUNA: {
+								Transition: "Start"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "assassination"]
+			},
+			{
+				Id: "e24fc008-6783-4eca-a3a0-92fd34468552",
+				Name: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRITZ_POOL_NAME",
+				ImageName: "images/challenges/traditions/fritz_pool.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRITZ_POOL_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: ["$Value.Event_metricvalue", "Fritz_Drowned_In_Pool"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "assassination"]
+			},
+			{
+				Id: "e827c221-37b0-4e27-865b-d2e771a3a27c",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_FIBER_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_fiberwire.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_FIBER_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.KillItemCategory", "fiberwire"]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "b64a36c7-0bf3-4b29-baf9-59a4c6305f4b",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_DROWN_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_drown.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_DROWN_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.KillMethodStrict", "accident_drown"]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "1a875353-e0b0-4365-af03-5d26aab6d1bc",
+				Name: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_TRADE_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_versatile.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_TRADE_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						RequiredChallenges: [
+							"7ca94dc8-4a75-4397-b726-df83e37eee0d",
+							"719e1bf4-62f2-4cc1-a98f-daa4b4d26f77",
+							"6081dfa8-56c8-407b-8434-639e36a47d5f",
+							"b64a36c7-0bf3-4b29-baf9-59a4c6305f4b",
+							"e827c221-37b0-4e27-865b-d2e771a3a27c"
+						]
+					},
+					Context: {
+						CompletedChallenges: []
+					},
+					ContextListeners: {
+						CompletedChallenges: {
+							comparand: "$.RequiredChallenges",
+							type: "challengetree"
+						}
+					},
+					Scope: "hit",
+					States: {
+						Start: {
+							ChallengeCompleted: [
+								{
+									$pushunique: ["CompletedChallenges", "$Value.ChallengeId"]
+								},
+								{
+									Condition: {
+										$all: {
+											"?": {
+												$any: {
+													"?": {
+														$eq: ["$.#", "$.##"]
+													},
+													in: "$.CompletedChallenges"
+												}
+											},
+											in: "$.RequiredChallenges"
+										}
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: ["story", "hard", "assassination"]
+			},
+			{
+				Id: "7ca94dc8-4a75-4397-b726-df83e37eee0d",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_HEADSHOT_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_headshot.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_HEADSHOT_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.IsHeadshot", true]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "719e1bf4-62f2-4cc1-a98f-daa4b4d26f77",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_POISON_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_poison.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_POISON_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.KillClass", "poison"]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "6081dfa8-56c8-407b-8434-639e36a47d5f",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_ACCIDENT_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_accident.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_ACCIDENT_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.Accident", true]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			}
+		]
+	},
+	{
+		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+		Image: "images/challenges/categories/feats/tile.jpg",
+		Icon: "challenge_category_feats",
+		CategoryId: "feats",
+		Description: "UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_COMMUNITY",
+		OrderIndex: 2,
+		Challenges: [
+			{
+				Id: "9e0734df-61f0-4baa-b7db-143bc92cd8f0",
+				Name: "UI_CHALLENGES_TRADITIONS_HOTEL_ROBE_NAME",
+				ImageName: "images/challenges/traditions/free_hotel_stuff.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_HOTEL_ROBE_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: ["TOKEN_OUTFIT_HERO_HOTEL_ROBES"],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: ["$Value.Event_metricvalue", "47_Taken_Robe"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "feats"]
+			},
+			{
+				Id: "527adf00-af5e-42cd-a579-057e31acaae0",
+				Name: "UI_CHALLENGES_TRADITIONS_DENTIST_DOOR_NAME",
+				ImageName: "images/challenges/traditions/dentist_door.jpg",
+				Description: "UI_UNLOCKABLE_REDACTED_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: ["$Value.Event_metricvalue", "Door_FuckyWucky"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "feats"]
+			},
+			{
+				Id: "f2bdddbc-e59e-4afa-82c5-f43edfb50ebe",
+				Name: "UI_CHALLENGES_TRADITIONS_DOINKED_NAME",
+				ImageName: "images/challenges/traditions/doinked.jpg",
+				Description: "UI_UNLOCKABLE_REDACTED_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							FRITZDOINKED: {
+								Transition: "ConfirmKill"
+							}
+						},
+						ConfirmKill: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.RepositoryId", "4678f98b-8bb9-483c-882d-338349a94123"]
+										},
+										{
+											$eq: ["$Value.KillMethodStrict", "accident_drown"]
+										}
+									]
+								},
+								Transition: "Success"
+							},
+							DOINKTIMEOUT: {
+								Transition: "Start"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "feats"]
+			}
+		]
+	},
+	{
+		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_PROFESSIONAL",
+		Image: "images/challenges/categories/targets/tile.jpg",
+		Icon: "challenge_category_targets",
+		CategoryId: "targets",
+		Description: "UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_PROFESSIONAL",
+		OrderIndex: 3,
+		Challenges: [
+			{
+				Id: "9c9ad720-5cc7-47bd-8170-ebb03156fce4",
+				Name: "UI_CHALLENGES_TRADITIONS_FRANTZ_FUCHS_NAME",
+				ImageName: "images/challenges/traditions/traditions_frantz.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_FRANTZ_FUCHS_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_PROFESSIONAL",
+				Icon: "challenge_category_targets",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$eq: ["$Value.RepositoryId", "7a43073b-f3cc-42d6-92b7-ad6e1a46ccea"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "targets"]
+			},
+			{
+				Id: "04e0eb8f-7b51-4db6-ad3b-406030161b90",
+				Name: "UI_CHALLENGES_TRADITIONS_FRITZ_FUCHS_NAME",
+				ImageName: "images/challenges/traditions/traditions_fritz.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_FRITZ_FUCHS_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_PROFESSIONAL",
+				Icon: "challenge_category_targets",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$eq: ["$Value.RepositoryId", "4678f98b-8bb9-483c-882d-338349a94123"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "targets"]
+			}
+		]
+	},
+	{
+		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+		Image: "images/challenges/categories/classic/tile.jpg",
+		Icon: "profile",
+		CategoryId: "classic",
+		Description: "",
+		OrderIndex: 4,
+		Challenges: [
+			{
+				Id: "274c6341-1159-4c8e-a0da-96aaaf0dc6b4",
+				Name: "UI_CHALLENGES_TRADITIONS_SUIT_ONLY_DIFFICULTY_EASY_NAME",
+				ImageName: "images/challenges/profile_challenges/classics_normal_47_suit_only.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_SUIT_ONLY_DIFFICULTY_EASY_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: ["easy"],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					Context: {},
+					States: {
+						Start: {
+							ContractStart: [
+								{
+									Condition: {
+										$eq: ["$Value.IsHitmanSuit", false]
+									},
+									Transition: "Failure"
+								}
+							],
+							Disguise: {
+								Transition: "Failure"
+							},
+							ContractEnd: {
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "classic", "difficulty_easy"]
+			},
+			{
+				Id: "2811bb7f-936b-496b-b4a7-2f225d46d9a9",
+				Name: "UI_CHALLENGES_TRADITIONS_SNIPER_ASSASSIN_DIFFICULTY_EASY_NAME",
+				ImageName: "images/challenges/profile_challenges/classics_normal_47_sniper_assassin.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_SNIPER_ASSASSIN_DIFFICULTY_EASY_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: ["easy"],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {
+						Witnesses: [],
+						Targets: [],
+						RecordingDestroyed: true,
+						SniperKillSierraCar: false
+					},
+					Scope: "session",
+					States: {
+						Start: {
+							ContractEnd: {
+								Condition: {
+									$and: [
+										{
+											$eq: [true, "$.RecordingDestroyed"]
+										},
+										{
+											$all: {
+												in: "$.Witnesses",
+												"?": {
+													$any: {
+														in: "$.Targets",
+														"?": {
+															$eq: ["$.#", "$.##"]
+														}
+													}
+												}
+											}
+										}
+									]
+								},
+								Transition: "Success"
+							},
+							Witnesses: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: ["Witnesses", "$.#"]
+										}
+									}
+								}
+							},
+							Spotted: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: ["Witnesses", "$.#"]
+										}
+									}
+								}
+							},
+							SniperKillSierraCar: {
+								$set: ["SniperKillSierraCar", true]
+							},
+							Kill: [
+								{
+									Condition: {
+										$or: [
+											{
+												$and: [
+													{
+														$not: {
+															$contains: ["$Value.KillItemCategory", "sniperrifle"]
+														}
+													},
+													{
+														$eq: ["$Value.IsTarget", true]
+													},
+													{
+														$or: [
+															{
+																$not: {
+																	$eq: [
+																		"$Value.RepositoryId",
+																		"c0ab162c-1502-40d5-801f-c5471289d6b7"
+																	]
+																}
+															},
+															{
+																$and: [
+																	{
+																		$eq: [
+																			"$Value.RepositoryId",
+																			"c0ab162c-1502-40d5-801f-c5471289d6b7"
+																		]
+																	},
+																	{
+																		$eq: ["$.SniperKillSierraCar", false]
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												$and: [
+													{
+														$eq: ["$Value.IsTarget", false]
+													},
+													{
+														$not: {
+															$eq: ["$Value.KillContext", 1]
+														}
+													}
+												]
+											}
+										]
+									},
+									Transition: "Failure"
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsTarget", false]
+											},
+											{
+												$eq: ["$Value.KillContext", 1]
+											}
+										]
+									},
+									Actions: {
+										$pushunique: ["Targets", "$Value.RepositoryId"]
+									}
+								},
+								{
+									Condition: {
+										$eq: ["$Value.IsTarget", true]
+									},
+									Actions: {
+										$pushunique: ["Targets", "$Value.RepositoryId"]
+									}
+								}
+							],
+							CrowdNPC_Died: {
+								Transition: "Failure"
+							},
+							SecuritySystemRecorder: [
+								{
+									Actions: {
+										$set: ["RecordingDestroyed", false]
+									},
+									Condition: {
+										$eq: ["$Value.event", "spotted"]
+									}
+								},
+								{
+									Actions: {
+										$set: ["RecordingDestroyed", true]
+									},
+									Condition: {
+										$or: [
+											{
+												$eq: ["$Value.event", "erased"]
+											},
+											{
+												$eq: ["$Value.event", "destroyed"]
+											}
+										]
+									}
+								}
+							]
+						}
+					}
+				},
+				Tags: ["story", "hard", "sniper", "classic", "difficulty_easy"]
+			},
+			{
+				Id: "1bba9f66-9d3d-4621-956c-39038123483f",
+				Name: "UI_CHALLENGES_TRADITIONS_SILENT_ASSASSIN_DIFFICULTY_EASY_NAME",
+				ImageName: "images/challenges/profile_challenges/classics_normal_47_silent_assassin.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_SILENT_ASSASSIN_DIFFICULTY_EASY_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: ["easy"],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {
+						Witnesses: [],
+						KilledTargets: [],
+						RecordingDestroyed: true,
+						LastAccidentTime: 0
+					},
+					Scope: "session",
+					States: {
+						Start: {
+							ContractEnd: {
+								Condition: {
+									$and: [
+										{
+											$eq: [true, "$.RecordingDestroyed"]
+										},
+										{
+											$all: {
+												in: "$.Witnesses",
+												"?": {
+													$any: {
+														in: "$.KilledTargets",
+														"?": {
+															$eq: ["$.#", "$.##"]
+														}
+													}
+												}
+											}
+										}
+									]
+								},
+								Transition: "Success"
+							},
+							AccidentBodyFound: {
+								$set: ["LastAccidentTime", "$Timestamp"]
+							},
+							Witnesses: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: ["Witnesses", "$.#"]
+										}
+									}
+								}
+							},
+							Spotted: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: ["Witnesses", "$.#"]
+										}
+									}
+								}
+							},
+							Kill: [
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsTarget", false]
+											},
+											{
+												$not: {
+													$eq: ["$Value.KillContext", 1]
+												}
+											}
+										]
+									},
+									Transition: "Failure"
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsTarget", false]
+											},
+											{
+												$eq: ["$Value.KillContext", 1]
+											}
+										]
+									},
+									Actions: {
+										$pushunique: ["KilledTargets", "$Value.RepositoryId"]
+									}
+								},
+								{
+									Condition: {
+										$eq: ["$Value.IsTarget", true]
+									},
+									Actions: {
+										$pushunique: ["KilledTargets", "$Value.RepositoryId"]
+									}
+								}
+							],
+							CrowdNPC_Died: {
+								Transition: "Failure"
+							},
+							MurderedBodySeen: [
+								{
+									Condition: {
+										$eq: ["$Value.IsWitnessTarget", true]
+									},
+									Actions: {
+										$pushunique: ["Witnesses", "$Value.Witness"]
+									}
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsWitnessTarget", false]
+											},
+											{
+												$not: {
+													$eq: ["$.LastAccidentTime", "$Timestamp"]
+												}
+											}
+										]
+									},
+									Transition: "Failure"
+								}
+							],
+							SecuritySystemRecorder: [
+								{
+									Actions: {
+										$set: ["RecordingDestroyed", false]
+									},
+									Condition: {
+										$eq: ["$Value.event", "spotted"]
+									}
+								},
+								{
+									Actions: {
+										$set: ["RecordingDestroyed", true]
+									},
+									Condition: {
+										$or: [
+											{
+												$eq: ["$Value.event", "erased"]
+											},
+											{
+												$eq: ["$Value.event", "destroyed"]
+											}
+										]
+									}
+								}
+							]
+						}
+					}
+				},
+				Tags: ["story", "hard", "classic", "difficulty_easy"]
+			},
+			{
+				Id: "38c3fd4f-d4e4-4b28-a8fa-e623bf54b319",
+				Name: "UI_CHALLENGES_TRADITIONS_BIG5_EASY_NAME",
+				ImageName: "Images/Challenges/profile_challenges/classics_location_normal.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_BIG5_EASY_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: ["easy"],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						RequiredChallenges: [
+							"1bba9f66-9d3d-4621-956c-39038123483f",
+							"411b848c-5a71-45bb-a7fb-c4407a08a641",
+							"2811bb7f-936b-496b-b4a7-2f225d46d9a9",
+							"274c6341-1159-4c8e-a0da-96aaaf0dc6b4"
+						]
+					},
+					Context: {
+						CompletedChallenges: []
+					},
+					ContextListeners: {
+						CompletedChallenges: {
+							comparand: "$.RequiredChallenges",
+							type: "challengetree"
+						}
+					},
+					Scope: "hit",
+					States: {
+						Start: {
+							ChallengeCompleted: [
+								{
+									$pushunique: ["CompletedChallenges", "$Value.ChallengeId"]
+								},
+								{
+									Condition: {
+										$all: {
+											"?": {
+												$any: {
+													"?": {
+														$eq: ["$.#", "$.##"]
+													},
+													in: "$.CompletedChallenges"
+												}
+											},
+											in: "$.RequiredChallenges"
+										}
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: ["story", "hard", "difficulty_easy", "classic"]
+			},
+			{
+				Id: "411b848c-5a71-45bb-a7fb-c4407a08a641",
+				Name: "UI_CHALLENGES_TRADITIONS_SILENT_ASSASSIN_SUIT_DIFFICULTY_EASY_NAME",
+				ImageName: "images/challenges/profile_challenges/classics_normal_47_sa_suit.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_SILENT_ASSASSIN_SUIT_DIFFICULTY_EASY_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: ["easy"],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {
+						Witnesses: [],
+						Targets: [],
+						RecordingDestroyed: true,
+						LastAccidentTime: 0
+					},
+					Scope: "session",
+					States: {
+						Start: {
+							ContractEnd: {
+								Condition: {
+									$and: [
+										{
+											$eq: [true, "$.RecordingDestroyed"]
+										},
+										{
+											$all: {
+												in: "$.Witnesses",
+												"?": {
+													$any: {
+														in: "$.Targets",
+														"?": {
+															$eq: ["$.#", "$.##"]
+														}
+													}
+												}
+											}
+										}
+									]
+								},
+								Transition: "Success"
+							},
+							AccidentBodyFound: {
+								$set: ["LastAccidentTime", "$Timestamp"]
+							},
+							Witnesses: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: ["Witnesses", "$.#"]
+										}
+									}
+								}
+							},
+							Spotted: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: ["Witnesses", "$.#"]
+										}
+									}
+								}
+							},
+							ContractStart: [
+								{
+									Condition: {
+										$eq: ["$Value.IsHitmanSuit", false]
+									},
+									Transition: "Failure"
+								}
+							],
+							Kill: [
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsTarget", false]
+											},
+											{
+												$not: {
+													$eq: ["$Value.KillContext", 1]
+												}
+											}
+										]
+									},
+									Transition: "Failure"
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsTarget", false]
+											},
+											{
+												$eq: ["$Value.KillContext", 1]
+											}
+										]
+									},
+									Actions: {
+										$pushunique: ["Targets", "$Value.RepositoryId"]
+									}
+								},
+								{
+									Condition: {
+										$eq: ["$Value.IsTarget", true]
+									},
+									Actions: {
+										$pushunique: ["Targets", "$Value.RepositoryId"]
+									}
+								}
+							],
+							CrowdNPC_Died: {
+								Transition: "Failure"
+							},
+							MurderedBodySeen: [
+								{
+									Condition: {
+										$eq: ["$Value.IsWitnessTarget", true]
+									},
+									Actions: {
+										$pushunique: ["Witnesses", "$Value.Witness"]
+									}
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsWitnessTarget", false]
+											},
+											{
+												$not: {
+													$eq: ["$.LastAccidentTime", "$Timestamp"]
+												}
+											}
+										]
+									},
+									Transition: "Failure"
+								}
+							],
+							SecuritySystemRecorder: [
+								{
+									Actions: {
+										$set: ["RecordingDestroyed", false]
+									},
+									Condition: {
+										$eq: ["$Value.event", "spotted"]
+									}
+								},
+								{
+									Actions: {
+										$set: ["RecordingDestroyed", true]
+									},
+									Condition: {
+										$or: [
+											{
+												$eq: ["$Value.event", "erased"]
+											},
+											{
+												$eq: ["$Value.event", "destroyed"]
+											}
+										]
+									}
+								}
+							],
+							Disguise: {
+								Transition: "Failure"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "suitonly", "classic", "difficulty_easy"]
+			}
+		]
+	},
+	{
+		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+		Image: "images/challenges/categories/discovery/tile.jpg",
+		Icon: "challenge_category_discovery",
+		CategoryId: "discovery",
+		Description: "UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_EXPLORATION",
+		OrderIndex: 1,
+		Challenges: [
+			{
+				Id: "bf1d5d72-31bd-4fe7-bcd7-aff7713b5b7b",
+				Name: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_DISGUISE_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_chameleon.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_DISGUISE_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						EligibleDisguises: [
+							"00df8c42-2f8f-492f-b03c-23257b4adc2c",
+							"e9ed2969-146a-472d-8e87-39c77bd1757d",
+							"430e8743-df1a-4e88-955f-793bff2e3a6a",
+							"10601c6b-1f65-44ed-92a1-bf843f023d3f",
+							"138eda40-501a-48b8-affc-928321566a4e",
+							"5edcef70-c4bb-4856-9124-de3d39fa814a",
+							"57669117-fbf3-4630-80e3-53e5420a8f30",
+							"85971c2e-34ae-423f-9653-bc32c5f3e4f7",
+							"c96f9796-0194-47c6-836c-102473cc6c3c",
+							"07f3479a-29fc-45e0-bb80-e49a41c0c410",
+							"d01c8adc-735c-44f0-9105-b28d85062def",
+							"4c8941af-541c-4bb9-a8e3-8b8e61b0a789",
+							"7f6da010-1a96-4783-83e0-48c55a3e7103",
+							"f0a52fef-608a-4fa8-9fd6-bd5c15506188",
+							"7fed7c24-08b2-468b-8e49-22b5ad59b56b",
+							"8546e94d-a270-4190-ab72-d5dae02a833e",
+							"cebd2b06-eda0-44ed-a6e0-6dcc8068ea8d",
+							"23deaaaf-d0af-41a5-98a3-e2708670083f"
+						]
+					},
+					Context: {
+						DisguiseEquipped: []
+					},
+					ContextListeners: {
+						DisguiseEquipped: {
+							count: "($.DisguiseEquipped).Count",
+							total: "($.EligibleDisguises).Count",
+							type: "challengecounter"
+						}
+					},
+					Scope: "hit",
+					States: {
+						Start: {
+							Disguise: [
+								{
+									Condition: {
+										$any: {
+											"?": {
+												$eq: ["$.#", "$Value"]
+											},
+											in: "$.EligibleDisguises"
+										}
+									},
+									Actions: {
+										$pushunique: ["DisguiseEquipped", "$Value"]
+									}
+								},
+								{
+									Condition: {
+										$all: {
+											"?": {
+												$any: {
+													"?": {
+														$eq: ["$.#", "$.##"]
+													},
+													in: "$.DisguiseEquipped"
+												}
+											},
+											in: "$.EligibleDisguises"
+										}
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: ["story", "hard", "discovery"]
+			},
+			{
+				Id: "7ffe038e-89eb-4dc8-8ad7-6ee1668c2e47",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_FUCHS_BODYGUARD_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_fuchs_bodyguard.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_FUCHS_BODYGUARD_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "4c8941af-541c-4bb9-a8e3-8b8e61b0a789"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "6ade59bf-22f8-4f72-af0d-481ac3e0d191",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_BELLBOY_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_bellboy.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_BELLBOY_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "57669117-fbf3-4630-80e3-53e5420a8f30"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "7242c27c-9e3b-4814-9d67-29c114d42726",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_HOTEL_STAFF_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_hotel_staff.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_HOTEL_STAFF_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "c96f9796-0194-47c6-836c-102473cc6c3c"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "f3ef610a-8ed5-492d-b4d9-0669b452440c",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_SHEIKH_BODYGUARD_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_sheikh_bodyguard.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_SHEIKH_BODYGUARD_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "f0a52fef-608a-4fa8-9fd6-bd5c15506188"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "dbf27cf3-705c-453c-af99-e33904c31a77",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_CASINO_STAFF_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_casino_staff.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_CASINO_STAFF_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "5edcef70-c4bb-4856-9124-de3d39fa814a"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "4ace641d-2fc8-4a09-bd40-d4f79f7ef4bd",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_GUARD_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_guard.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_GUARD_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "07f3479a-29fc-45e0-bb80-e49a41c0c410"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "42c65c59-ca9a-490b-8df2-28550d74ccf8",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_KITCHEN_STAFF_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_kitchen_staff.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_KITCHEN_STAFF_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "85971c2e-34ae-423f-9653-bc32c5f3e4f7"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "8ab159f2-9f0e-4d3b-b39d-e02855c209f7",
+				Name: "UI_CHALLENGES_BUDAPEST_CHEMICAL_BOMB_NAME",
+				ImageName: "images/challenges/traditions/budapest_chemical_bomb.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_CHEMICAL_BOMB_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							ItemPickedUp: {
+								Condition: {
+									$eq: ["$Value.RepositoryId", "7f90421c-fd20-499e-8821-0950cc8995ba"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "32a361a2-df5e-43e4-b009-d417cbabb1ac",
+				Name: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_NAME",
+				ImageName: "images/challenges/traditions/area_discovered.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						Goal: 51
+					},
+					Context: {
+						AreaIDs: []
+					},
+					ContextListeners: {
+						AreaIDs: {
+							type: "challengecounter",
+							count: "($.AreaIDs).Count",
+							total: "$.Goal",
+							text: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_NAME"
+						}
+					},
+					Scope: "profile",
+					States: {
+						Start: {
+							AreaDiscovered: [
+								{
+									Actions: {
+										$pushunique: ["AreaIDs", "$Value.RepositoryId"]
+									}
+								},
+								{
+									Condition: {
+										$eq: ["($.AreaIDs).Count", "$.Goal"]
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: ["story", "easy", "discovery"]
+			}
+		]
+	}
+]
+
+/**
+ * @type {MasteryPackage}
+ */
+const budapestMastery = {
+	LocationId: "LOCATION_PARENT_BUDAPEST",
+	GameVersions: ["h3"],
+	Drops: [
+		{
+			Id: "TOKEN_OUTFIT_REWARD_FEKETE",
+			Level: 5
+		},
+		{
+			Id: "TOKEN_OUTFIT_REWARD_SZURKE",
+			Level: 9
+		},
+		{
+			Id: "FIREARMS_HERO_REVOLVER",
+			Level: 11
+		},
+		{
+			Id: "FIREARMS_HERO_SG220S",
+			Level: 17
+		},
+		{
+			Id: "TOKEN_OUTFIT_REWARD_TRADITIONS",
+			Level: 20
+		}
+	]
+}
+
+/**
+ * @param {Controller} controller
+ */
+module.exports = function TraditionsOfTheTrade(controller) {
+	if (!controller.smf.modIsInstalled("Kercyx.Tradition")) {
+		log(LogLevel.ERROR, "[Traditions of the Trade] Mod currently not deployed, please deploy it in SMF")
+		return
+	}
+
+	controller.configManager.configs.LocationsData["parents"]["LOCATION_PARENT_BUDAPEST"] = {
+		Id: "LOCATION_PARENT_BUDAPEST",
+		Guid: "fda6cdff-4ae0-45d6-8d82-f80e2b4e647d",
+		Type: "location",
+		Subtype: "location",
+		RMTPrice: -1,
+		GamePrice: -1,
+		IsPurchasable: false,
+		IsPublished: true,
+		IsDroppable: false,
+		Capabilities: [],
+		Qualities: {},
+		Properties: {
+			Icon: "images/bdm_tiles/location_parent_budapest/tile.jpg",
+			LockedIcon: "images/bdm_tiles/location_parent_budapest/tile.jpg",
+			DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
+			DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
+			IsLocked: false,
+			UpcomingContent: false,
+			UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
+			Background: "images/bdm_tiles/location_parent_budapest/background.jpg",
+			Order: 75,
+			LimitedLoadout: false,
+			NormalLoadoutUnlock: "",
+			ProgressionKey: "LOCATION_BUDAPEST",
+			Season: 1,
+			RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
+			Entitlements: ["LOCATION_BANGKOK"]
+		}
+	}
+
+	controller.configManager.configs.LocationsData["children"]["LOCATION_BUDAPEST"] = {
+		Id: "LOCATION_BUDAPEST",
+		Guid: "33edd1c0-d327-440f-92b0-f9a251f195d3",
+		Type: "location",
+		Subtype: "sublocation",
+		RMTPrice: -1,
+		GamePrice: -1,
+		IsPurchasable: false,
+		IsPublished: true,
+		IsDroppable: false,
+		Capabilities: [],
+		Qualities: {},
+		Properties: {
+			ParentLocation: "LOCATION_PARENT_BUDAPEST",
+			Icon: "images/bdm_tiles/location_parent_budapest/tile.jpg",
+			LockedIcon: "images/bdm_tiles/location_parent_budapest/tile.jpg",
+			DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
+			DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
+			IsLocked: false,
+			UpcomingContent: false,
+			UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
+			Background: "images/bdm_tiles/location_parent_budapest/background.jpg",
+			Order: 0,
+			LimitedLoadout: false,
+			ProgressionKey: "LOCATION_BUDAPEST",
+			CreateContractId: "964fd95c-789c-412c-bff5-17d276a92844",
+			HideProgression: false,
+			RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
+			Entitlements: ["H1_LEGACY_EXPANSION"]
+		}
+	}
+
+	controller.configManager.configs.LocationsData["parents"] = Object.entries(
+		controller.configManager.configs.LocationsData["parents"]
+	)
+		.sort((a, b) => a[1]["Properties"]["Order"] - b[1]["Properties"]["Order"])
+		.reduce(
+			(obj, [key, value]) => ({
+				...obj,
+				[key]: value
+			}),
+			{}
+		)
+
+	controller.configManager.configs.LocationsData["children"] = Object.entries(
+		controller.configManager.configs.LocationsData["children"]
+	)
+		.sort((a, b) => a[1]["Properties"]["Order"] - b[1]["Properties"]["Order"])
+		.reduce(
+			(obj, [key, value]) => ({
+				...obj,
+				[key]: value
+			}),
+			{}
+		)
+
+	controller.configManager.configs["Entrances"][
+		"assembly:/_pro/scenes/missions/budapest/scene_traditions_contracts.entity"
+	] = [
+		"f1a49231-137a-4f18-8b77-989e041f7142",
+		"840e1843-6aad-4890-81c0-a1f1d0cfa3d2",
+		"cbf9dce4-04ad-4c6a-bcb7-53feaff40c31"
+	]
+
+	controller.configManager.configs["AgencyPickups"][
+		"assembly:/_pro/scenes/missions/budapest/scene_traditions_contracts.entity"
+	] = [
+		"42ba447d-8616-4b9d-baaa-1ac48c15cee1",
+		"404df0c2-fa0a-4bed-99f2-28fd094bd379",
+		"4a15565b-1fca-4c5a-8ed3-a05f508b3606",
+		"b982b3e7-bae8-4ab7-8c54-81db2277d2c9",
+		"15daf48b-ced6-4e1c-b7e1-959ac8ebad1f"
+	]
+
+	// Add area discovered persistentBools to AreaMap
+	const persistentBools = [
+		"77fccd1a-f345-4339-951b-eeecbc431698",
+		"8867e383-ef61-4bb0-bc49-e58f7f20c630",
+		"6ec84d11-fba8-490d-85fe-64bcb26b9afe",
+		"1d163209-6799-4ead-843a-73d4100e289e",
+		"22b19a79-c6a8-4ecd-8f08-1ace1bf4516c",
+		"03308329-300f-4ea0-b13f-546f26596820",
+		"e09d18aa-f11b-4cfa-8ae4-f4832aa99e6c",
+		"3906e8b0-9a95-4f8f-89d3-9e38e4aa1c83",
+		"5ac493b8-d274-45f5-a010-bd4e4996892c",
+		"6dd12404-6d9e-49d9-88dd-442137d5bd28",
+		"74ac4ea5-d5d0-4e94-9c8f-c97551d13e07",
+		"b3a8ed81-0243-463a-9dae-d721a72175de",
+		"02f7aa4a-c6f4-4955-a6d6-24de430e8eaf",
+		"e7b9ecc7-d2fb-40f7-9f80-d88eb05de9bf",
+		"e4c6eb05-2706-4d0b-b92c-13ffcc6013d0",
+		"3f8f4018-74a0-4529-bf8d-764dee6047c2",
+		"ffca6140-4a40-48c6-bffb-54f8cd142e5d",
+		"5cda1e7b-a301-45b9-8ac0-909cf4d1bfd0",
+		"1f9697b9-a785-49a7-adf7-0e2f0b4eebe2",
+		"839c8d25-7a47-4280-b8e3-4c0658331d87",
+		"c62d03fa-1af4-4ec9-9bf8-82b44ca14452",
+		"45e438ea-12c8-4abd-a86b-7e255f56cb77",
+		"10a101b3-e9ef-489f-97f1-64ec6245604a",
+		"e3203608-e9b6-41e3-b324-755fdad4f16b",
+		"c41198bb-19e7-486d-9d03-42dd7d54dd66",
+		"87a8e7b1-07ff-413f-adf1-dd78f8357cba",
+		"a7209998-f6db-45b6-ad63-7ee94c64bf7a",
+		"eb5883ae-872d-475b-86e4-3ba6a5a4efa5",
+		"53a30349-e22b-4c21-862f-6b746f5c3150",
+		"d8bc99ae-3063-4197-9a60-253bd44645df",
+		"9183c418-a521-4030-a5b3-85279ab09ad1",
+		"80f0b168-6b3c-4055-a2db-4435e1992b6c",
+		"11ab1f05-0b91-4bc4-94cd-ff56df5e74f7",
+		"c73d0de4-f9dd-4551-9f1e-b88c43a4c451",
+		"f89c553e-1dd0-45f7-9c2e-f9230aa4fa28",
+		"08dd434a-b4a7-41b6-b8fd-ab15d20d5739",
+		"16b8ad6b-bebc-45de-be38-bd1d87d6e360",
+		"839e2e0f-6c8e-4b2f-9974-3c54d41e8281",
+		"7f30e3e3-c512-4de1-bcc2-8d05b13a8db1",
+		"d3f0d073-91c3-4bec-8c7c-a30291c5d58b",
+		"1cc79327-42e4-4b34-b7fe-5b1a1ee0c182",
+		"96f8edde-268b-4781-bc3f-4c2d484ffa7c",
+		"3c46f86f-52e2-4b27-a1a3-ba331281587e",
+		"1c7ee93a-5b02-42a1-b824-722919f5a365",
+		"e4adcb45-85ec-443b-b071-f0a7cc61e147",
+		"5191fd51-73da-4e11-a5b1-5cc4de5dfc17",
+		"c348dabb-a48a-43cc-8ff3-fd4975ca423b",
+		"f9e7b68f-a8ea-4cdd-b2a5-1bdf205aa803",
+		"31eaf07d-f8c6-408d-ae1b-ed14b1ffea83",
+		"54fae473-b7ac-47a2-8424-1a64d7e4ec3b",
+		"abdc2cb0-7529-4acc-b27b-c59b74fbee5b"
+	]
+
+	// area discovered challenge UUID
+	persistentBools.forEach(
+		(bool) => (controller.configManager.configs["AreaMap"][bool] = "32a361a2-df5e-43e4-b009-d417cbabb1ac")
+	)
+
+	for (const group of budapestChallenges) {
+		controller.challengeService.registerGroup(group, "LOCATION_PARENT_BUDAPEST", "h3")
+
+		controller.challengeService.registerChallengeList(
+			group.Challenges,
+			group.CategoryId,
+			"LOCATION_PARENT_BUDAPEST",
+			"h3"
+		)
+	}
+
+	controller.hooks.onUserLogin.tap("Traditions of the Trade", async (version, userId) => {
+		const userData = getUserData(userId, version)
+		if (!userData.Extensions.progression.Locations["LOCATION_PARENT_BUDAPEST"]) {
+			log(LogLevel.INFO, "[Traditions of the Trade] LOCATION_PARENT_BUDAPEST not found in userdata. Creating entry...")
+			userData.Extensions.progression.Locations["LOCATION_PARENT_BUDAPEST"] = {
+				Xp: 0,
+				Level: 1,
+				PreviouslySeenXp: 0
+			}
+			writeUserData(userId, version)
+		}
+	})
+
+	controller.masteryService.registerMasteryData(budapestMastery)
+	controller.masteryService.rebuildDropIndexes("h3")
+	defaultSuits["LOCATION_PARENT_BUDAPEST"] = "TOKEN_OUTFIT_TRADITIONS_HERO_STARTINGOUTFIT"
+
+	log(LogLevel.INFO, "[Traditions of the Trade] Plugin active.")
+}

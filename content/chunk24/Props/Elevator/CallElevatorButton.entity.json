@@ -1,0 +1,534 @@
+{
+	"tempHash": "00CDA14AD3BEC3FA",
+	"tbluHash": "00D12432D5181E7A",
+	"rootEntity": "cafe89016296ebac",
+	"entities": {
+		"cafe89016296ebac": {
+			"parent": null,
+			"name": "CallElevatorButton",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"inputCopying": {
+				"RingBell": { "Send": ["cafe169fb205f027"] },
+				"FloorIndicator": {
+					"FloorIndicator": ["cafe3918f09b2273"]
+				},
+				"GoingDown": {
+					"FloorIndicator_Arrows": [
+						{
+							"ref": "cafe3918f09b2273",
+							"value": { "type": "float32", "value": 1 }
+						}
+					]
+				},
+				"GoingUp": {
+					"FloorIndicator_Arrows": [
+						{
+							"ref": "cafe3918f09b2273",
+							"value": { "type": "float32", "value": 2 }
+						}
+					]
+				},
+				"FloorReached": {
+					"FloorIndicator_Arrows": [
+						{
+							"ref": "cafe3918f09b2273",
+							"value": { "type": "float32", "value": 0 }
+						}
+					]
+				}
+			},
+			"propertyAliases": {
+				"IndicatorDigitColour": [
+					{
+						"originalProperty": "IndicatorDigitColour",
+						"originalEntity": "cafe3918f09b2273"
+					}
+				],
+				"FloorIndicatorSideColour": [
+					{
+						"originalProperty": "FloorIndicatorSideColour",
+						"originalEntity": "cafe3918f09b2273"
+					}
+				],
+				"ScreenDisplayTexture": [
+					{
+						"originalProperty": "ScreenDisplayTexture",
+						"originalEntity": "cafe3918f09b2273"
+					}
+				],
+				"ScreenDisplayTexture_enab": [
+					{
+						"originalProperty": "ScreenDisplayTexture_enab",
+						"originalEntity": "cafe3918f09b2273"
+					}
+				],
+				"IsLocked": [
+					{
+						"originalProperty": "m_rValueEntity",
+						"originalEntity": "cafe8de39fccbc00"
+					}
+				]
+			},
+			"exposedEntities": {
+				"Spatial_InteractionSpatialsAndGizmos": {
+					"isArray": false,
+					"refersTo": ["cafea4db4eb2abc3"]
+				}
+			}
+		},
+		"cafe378891454af3": {
+			"parent": "cafe89016296ebac",
+			"name": "elevator_button_panel_a",
+			"factory": "[assembly:/_pro/environment/templates/architecture/doors/doors_gecko_a.template?/elevator_button_panel_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/architecture/doors/doors_gecko_a.template?/elevator_button_panel_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0.12, "y": -2.7, "z": -0.2 }
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"m_bRemovePhysics": { "type": "bool", "value": true },
+				"assembly:/_pro/environment/materials/generic/trim/metal_trims_a.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/environment/materials/generic/trim/metal_trims_a_gold.mi].pc_mi",
+						"flag": "5F"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe89016296ebac"
+				}
+			}
+		},
+		"cafefef6bbc267f4": {
+			"parent": "cafe89016296ebac",
+			"name": "Prompt position",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0.02, "z": 0.25 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafea4db4eb2abc3",
+						"externalScene": null,
+						"exposedEntity": "PromptSpatial"
+					},
+					"postInit": true
+				}
+			}
+		},
+		"cafe78188dfa1df5": {
+			"parent": "cafe89016296ebac",
+			"name": "VRHelper_Spatial_01",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_spatial.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_spatial.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -89.92087449642717,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 0.00002499999936844688,
+							"y": -0.03116999939084053,
+							"z": -0.06283599883317947
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe378891454af3",
+					"postInit": true
+				}
+			}
+		},
+		"cafe1596ba7bb740": {
+			"parent": "cafe89016296ebac",
+			"name": "VRHelperHandPoseActivator",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_volumebox.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_volumebox.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -0.004482000134885311,
+							"y": -0.08636300265789032,
+							"z": 0.9097040295600892
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.42344099283218384,
+						"y": 0.2390339970588684,
+						"z": 0.3409520089626312
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe378891454af3",
+					"postInit": true
+				}
+			}
+		},
+		"cafef3d519742c7d": {
+			"parent": "cafe89016296ebac",
+			"name": "VRHelper_Interaction_Touch",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interaction_touch.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interaction_touch.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eLeftPose": {
+					"type": "EHeroEmptyHandPose",
+					"value": "EHEHP_Point"
+				},
+				"m_eRightPose": {
+					"type": "EHeroEmptyHandPose",
+					"value": "EHEHP_Point"
+				},
+				"m_bLeftPoseEnabled": { "type": "bool", "value": true },
+				"m_bRightPoseEnabled": { "type": "bool", "value": true },
+				"m_PoseBoxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1596ba7bb740"]
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5bfeba370105"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe0c202e0cde53": {
+			"parent": "cafe89016296ebac",
+			"name": "VRHelper_Spatial",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_spatial.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_spatial.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": 180.0 },
+						"position": { "x": 0.0, "y": 0.0, "z": 0.0 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe78188dfa1df5",
+					"postInit": true
+				}
+			}
+		},
+		"cafea4db4eb2abc3": {
+			"parent": "cafe89016296ebac",
+			"name": "SetPieceHelpers_InteractionSpatialsAndGizmos",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": -90 },
+						"position": { "x": -0.6, "y": 0, "z": -1.15 }
+					}
+				},
+				"PromptPoint": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": 0.05000000074505806,
+							"z": 0.0
+						}
+					}
+				},
+				"InteractionPoint": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.0,
+							"y": -0.6000000238418579,
+							"z": 0.8999999761581421
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe378891454af3",
+					"postInit": true
+				}
+			}
+		},
+		"cafe5bfeba370105": {
+			"parent": "cafe89016296ebac",
+			"name": "VR trigger box",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_volumebox.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_volumebox.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": 0.000707999977748841,
+							"y": -0.011785999871790407,
+							"z": 0.9105989933013916
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.12106099724769592,
+						"y": 0.08988100290298462,
+						"z": 0.1705549955368042
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe378891454af3",
+					"postInit": true
+				}
+			}
+		},
+		"cafe74dbb2a67bbd": {
+			"parent": "cafe89016296ebac",
+			"name": "SetPieceHelpers_Activator_NoTool",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_notool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_notool.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.99998497313405
+						},
+						"position": {
+							"x": 5.24536716284274e-8,
+							"y": 1.6558180604420162e-8,
+							"z": 0.0
+						}
+					}
+				},
+				"m_aPromptPositions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafefef6bbc267f4"]
+				},
+				"m_rContextLocation": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea4db4eb2abc3"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea4db4eb2abc3"
+				},
+				"m_TurnOnAnim": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_TurnOffAnim": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_bIsOn": { "type": "bool", "value": false },
+				"m_sTurnOnPromptText": {
+					"type": "ZString",
+					"value": "Open"
+				},
+				"m_aUIHighlightGeom": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe378891454af3"]
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_activate.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_bUseOnlyOnce": { "type": "bool", "value": false },
+				"m_bIsToggleAction": { "type": "bool", "value": false },
+				"m_bPlaySwipeIfThereIsNoAnim": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bApplyPromptDescriptionText": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bIsIllegal": { "type": "bool", "value": false },
+				"m_rVrPromptLocationOverride_TurnOn": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe0c202e0cde53"
+				},
+				"m_vrMotionProgress_TurnOn": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef3d519742c7d"
+				},
+				"m_vrMotionProgress_TurnOff": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef3d519742c7d"
+				},
+				"m_rVrPromptLocationOverride_TurnOff": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe0c202e0cde53"
+				},
+				"m_rContextObjectSpatial": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe378891454af3",
+					"postInit": true
+				},
+				"VisibilityConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafebb3e1fe4bd68"],
+					"postInit": true
+				}
+			},
+			"outputCopying": {
+				"Completed": { "ButtonPressed": ["cafe89016296ebac"] }
+			}
+		},
+		"cafe85d52d4f2d31": {
+			"parent": "cafe89016296ebac",
+			"name": "Audio",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe169fb205f027": {
+			"parent": "cafe85d52d4f2d31",
+			"name": "Foley_RingBell_Play",
+			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_pEmitter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2bf5313fb4b7"
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/activator_receptionbell/play_activator_receptionbell.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				}
+			}
+		},
+		"cafe2bf5313fb4b7": {
+			"parent": "cafe85d52d4f2d31",
+			"name": "3DAudioEmitter",
+			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bUseRaycastObstruction": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bUseRoomOcclusion": { "type": "bool", "value": false },
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": -1.32, "z": 1.3 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe89016296ebac"
+				}
+			},
+			"subsets": { "AudioEmitters": ["cafe89016296ebac"] }
+		},
+		"cafe3918f09b2273": {
+			"parent": "cafe89016296ebac",
+			"name": "FloorIndicator_A",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers_elevator_traditions.template?/floorindicator_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers_elevator_traditions.template?/floorindicator_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 90, "z": 0 },
+						"position": { "x": 0.35, "y": -1.316, "z": 1.35 }
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 0.25, "y": 0.25, "z": 0.25 }
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe89016296ebac"
+				}
+			}
+		},
+		"cafebb3e1fe4bd68": {
+			"parent": "cafe89016296ebac",
+			"name": "ButtonUnlocked",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8de39fccbc00"
+				}
+			}
+		},
+		"cafe8de39fccbc00": {
+			"parent": "cafe89016296ebac",
+			"name": "ButtonLockState",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bFireOnLevelStart": { "type": "bool", "value": true },
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec4f7c196a20e",
+					"postInit": true
+				}
+			}
+		},
+		"cafec4f7c196a20e": {
+			"parent": "cafe89016296ebac",
+			"name": "DefaultLockState",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": { "type": "bool", "value": false }
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.1,
+	"extraFactoryDependencies": [],
+	"extraBlueprintDependencies": [],
+	"comments": []
+}

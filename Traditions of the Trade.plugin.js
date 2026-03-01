@@ -1,7 +1,15 @@
+/**
+ * @import {SavedChallengeGroup} from "@peacockproject/core/types/challenges.d.ts"
+ * @import {MasteryPackage} from "@peacockproject/core/types/mastery.d.ts"
+ * @import {Controller} from "@peacockproject/core/controller.d.ts"
+ */
 const { log, LogLevel } = require("@peacockproject/core/loggingInterop")
 const { getUserData, writeUserData } = require("@peacockproject/core/databaseHandler")
 const { defaultSuits } = require("@peacockproject/core/utils")
 
+/**
+ * @type {SavedChallengeGroup[]}
+ */
 const budapestChallenges = [
 	{
 		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
@@ -1816,6 +1824,9 @@ const budapestChallenges = [
 	}
 ]
 
+/**
+ * @type {MasteryPackage}
+ */
 const budapestMastery = {
 	LocationId: "LOCATION_PARENT_BUDAPEST",
 	GameVersions: ["h3"],
@@ -1843,6 +1854,9 @@ const budapestMastery = {
 	]
 }
 
+/**
+ * @param {Controller} controller
+ */
 module.exports = function TraditionsOfTheTrade(controller) {
 	if (!controller.smf.modIsInstalled("Kercyx.Tradition")) {
 		log(LogLevel.ERROR, "[Traditions of the Trade] Mod currently not deployed, please deploy it in SMF")

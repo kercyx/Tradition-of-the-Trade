@@ -51,7 +51,7 @@ jobs:
               uses: mskri/check-uncommitted-changes-action@v1.0.1
 
             - name: Commit Repository Migration
-              if: steps.check-changes.outputs.outcome == failure()
+              if: steps.check-changes.outputs.changes != ''
               run: |
                   git config --global user.name "github-actions"
                   git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"

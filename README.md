@@ -5,4 +5,4 @@ Remake of Traditions of the Trade from Hitman: Contracts and C47
 
 ---
 
-`Kercyx.Tradition` v0.20.0, by Kercyx, Kevin Rudd, Jojje, Notex, 2kpr, Luka, Bryndo, AtomicForce, Dinozafr. This README was automatically generated from the mod's manifest.
+`Kercyx.Tradition` v0.21.0, by TEAM TRADITIONS. This README was automatically generated from the mod's manifest.

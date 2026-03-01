@@ -85,7 +85,31 @@ async function main() {
 		}
 	}
 
-	await writeFile(NPCS_PATH, JSON.stringify(npcs, null, 4))
+	const foundActorIds = Object.values(actors).flatMap((data) => data.id)
+	const oldIds = Object.keys(npcs).filter((id) => !foundActorIds.includes(id))
+	if (oldIds.length > 0) {
+		console.log(
+			"The following IDs were found in the NPCs repository, but no longer exist in any entities - these will be removed:"
+		)
+		for (const id of oldIds) {
+			console.log(`\t${id}`)
+			delete npcs[id]
+		}
+	}
+
+	await writeFile(
+		NPCS_PATH,
+		JSON.stringify(
+			npcs,
+			Object.keys(npcs)
+				.sort()
+				.reduce((result, key) => {
+					result[key] = npcs[key]
+					return result
+				}, {}),
+			4
+		)
+	)
 	console.log("Successfully updated NPC repository entries.")
 }
 

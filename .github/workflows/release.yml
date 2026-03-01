@@ -43,6 +43,15 @@ jobs:
               with:
                   tag: "0.1.0"
 
+            - name: Perform Repository Migration
+              run: npm run update-npc-repository
+
+            - name: Commit Repository Migration
+              uses: EndBug/add-and-commit@v9.1.0
+              with:
+                  default_author: github_actions
+                  message: "chore: perform repository migration"
+
             - name: Create tag
               if: ${{ steps.checkTag.outputs.exists == 'false' }}
               uses: tvdias/github-tagger@v0.0.2

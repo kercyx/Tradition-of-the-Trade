@@ -1,6 +1,7 @@
 const fg = require("fast-glob")
 const { readFile, writeFile } = require("fs-extra")
 const { randomUUID } = require("crypto")
+const LosslessJSON = require("lossless-json")
 
 const UNIQUE_NPCS_PATH = "content/chunk0/traditions_unique_npcs.repository.json"
 const NPCS_PATH = "content/chunk0/traditions_npcs.repository.json"
@@ -13,7 +14,7 @@ async function main() {
 	const actors = {}
 
 	for (const path of paths) {
-		const file = JSON.parse(await readFile(path))
+		const file = LosslessJSON.parse((await readFile(path)).toString())
 		const ents = file["entities"]
 
 		const newIds = {}
@@ -50,7 +51,7 @@ async function main() {
 
 		if (shouldWrite) {
 			file["entities"] = ents
-			await writeFile(path, JSON.stringify(file, null, 4))
+			await writeFile(path, LosslessJSON.stringify(file, null, 4))
 
 			console.log(
 				`The following entities in "${path}" were given new repository ids [<entity id>: <old repository id> - <new repository id> (<actor name>)]:`

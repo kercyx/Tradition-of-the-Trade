@@ -1,9 +1,9 @@
 {
 	"Data": {
 		"EnableSaving": true,
-
 		"Objectives": [
 			{
+				"Comment": "--- Retrieve Files ---",
 				"Id": "0c5eb0aa-6b87-4006-a80a-074612c9e782",
 				"Type": "statemachine",
 				"Category": "primary",
@@ -21,9 +21,6 @@
 				"Scope": "hit",
 				"Definition": {
 					"Scope": "session",
-					"Context": {
-						"Targets": ["44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"]
-					},
 					"States": {
 						"Start": {
 							"ItemPickedUp": [
@@ -37,10 +34,108 @@
 						}
 					}
 				}
+			},
+			{
+				"Activation": {
+					"$eq": ["$0c5eb0aa-6b87-4006-a80a-074612c9e782", "Completed"]
+				},
+				"Comment": "--- Eliminate the Targets ---",
+				"Id": "9b045f92-a4fe-4252-a593-bc1983e3219ef",
+				"ObjectiveType": "custom",
+				"IgnoreIfInactive": true,
+				"CounterVisibleInTile": false,
+				"UpdateActivationWhileCompleted": true,
+				"OnInactive": { "IfCompleted": { "State": "InProgress" } },
+				"Image": "images/contracts/gamechangers/gamechanger_global_nonontargetkillpenalty.jpg",
+				"BriefingName": "$loc UI_CONTRACT_VS_RACE_TARGETS_OBJ",
+				"BriefingText": "$loc UI_CONTRACT_TRADITIONS_COTC_ELIMINATE_OBJ_DESC",
+				"Category": "primary",
+				"Type": "statemachine",
+				"HUDTemplate": {
+					"display": "$loc UI_CONTRACT_VS_RACE_TARGETS_OBJ"
+				},
+				"Definition": {
+					"ContextListeners": {
+						"TargetsCounter": {
+							"type": "objective-counter",
+							"header": "UI_CONTRACT_WHITEDRYAS_OBJ_COUNTER"
+						}
+					},
+					"Context": {
+						"KilledActors": [],
+						"Targets": [],
+						"TargetsCounter": 0
+					},
+					"States": {
+						"Start": {
+							"TargetPicked": [
+								{
+									"Actions": {
+										"$inc": "TargetsCounter",
+										"$pushunique": ["Targets", "$Value.RepositoryId"]
+									}
+								}
+							],
+							"Kill": [
+								{
+									"Actions": {
+										"$pushunique": ["KilledActors", "$Value.RepositoryId"]
+									}
+								},
+								{
+									"Actions": {
+										"$dec": "TargetsCounter"
+									},
+									"Condition": {
+										"$inarray": {
+											"in": "$.Targets",
+											"?": {
+												"$eq": ["$.#", "$Value.RepositoryId"]
+											}
+										}
+									}
+								},
+								{
+									"Transition": "Check"
+								}
+							]
+						},
+						"Check": {
+							"-": [
+								{
+									"Condition": {
+										"$and": [
+											{
+												"$gt": ["$.TargetsCounter", 0]
+											},
+											{
+												"$all": {
+													"in": "$.Targets",
+													"?": {
+														"$any": {
+															"in": "$.KilledActors",
+															"?": {
+																"$eq": ["$.#", "$.##"]
+															}
+														}
+													}
+												}
+											}
+										]
+									},
+									"Transition": "Success"
+								},
+								{
+									"Transition": "Start"
+								}
+							]
+						}
+					}
+				}
 			}
 		],
 		"Bricks": [
-			"assembly:/_pro/scenes/missions/bangkok/traditions.brick",
+			"assembly:/_pro/scenes/missions/bangkok/traditions_cotc.brick",
 			"assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick",
 			"assembly:/_pro/scenes/missions/bangkok/traditions_npcs_kercyx.brick",
 			"assembly:/_pro/scenes/missions/bangkok/traditions_npcs_bryndo.brick",

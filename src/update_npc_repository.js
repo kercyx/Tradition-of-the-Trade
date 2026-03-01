@@ -100,13 +100,13 @@ async function main() {
 	await writeFile(
 		NPCS_PATH,
 		JSON.stringify(
-			npcs,
 			Object.keys(npcs)
 				.sort()
 				.reduce((result, key) => {
 					result[key] = npcs[key]
 					return result
 				}, {}),
+			null,
 			4
 		)
 	)

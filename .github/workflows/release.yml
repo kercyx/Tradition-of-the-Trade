@@ -48,10 +48,10 @@ jobs:
 
             - name: Check for uncommitted changes
               id: check-changes
-              uses: mskri/check-uncommitted-changes-action@v1.0.1
+              run: echo "changed=$(git status --porcelain | wc -l)" >> $GITHUB_OUTPUT
 
             - name: Commit Repository Migration
-              if: steps.check-changes.outputs.changes != ''
+              if: steps.check-changes.outputs.changed != 0
               run: |
                   git config --global user.name "github-actions"
                   git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"

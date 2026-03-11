@@ -1185397,18 +1185397,12 @@
 			},
 			"events": {
 				"OnUnlock": {
-					"SetFalse": ["cafe1e4a27effb7e"]
+					"SetFalse": ["cafe1e4a27effb7e"],
+					"SetTrue": ["cafed61d652e4c6d"]
 				},
-				"Completed": {
-					"FloorNumber": [
-						{
-							"ref": "cafe339bbf6cce6f",
-							"value": {
-								"type": "int32",
-								"value": 0
-							}
-						}
-					]
+				"OnInteractionAnimEvent_A": {
+					"SetFalse": ["cafe1e4a27effb7e"],
+					"In": ["cafe97aca38d277d"]
 				}
 			}
 		},
@@ -1185445,9 +1185439,10 @@
 			},
 			"events": {
 				"OnUnlock": {
-					"SetFalse": ["cafefee313531431"]
+					"SetFalse": ["cafefee313531431"],
+					"SetTrue": ["cafe3be2c673d7a1"]
 				},
-				"Completed": {
+				"OnInteractionAnimEvent_A": {
 					"SetFalse": ["cafefee313531431"],
 					"In": ["cafe252fad4fee92"]
 				}
@@ -1208736,7 +1208731,7 @@
 			},
 			"events": {
 				"Out": {
-					"SetTrue": ["cafefee313531431"]
+					"Poll": ["cafe8b42d068791f"]
 				}
 			}
 		},
@@ -1220731,6 +1220726,81 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe97aca38d277d": {
+			"parent": "cafe1e260f0ddec1",
+			"name": "TimerSimple",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 5000
+				}
+			},
+			"events": {
+				"Out": {
+					"Poll": ["cafed11c33c4e749"]
+				}
+			}
+		},
+		"cafed61d652e4c6d": {
+			"parent": "cafe1e260f0ddec1",
+			"name": "VB_Hacked",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe3be2c673d7a1": {
+			"parent": "cafe27cac076a8f5",
+			"name": "VB_Hacked",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafed11c33c4e749": {
+			"parent": "cafe1e260f0ddec1",
+			"name": "Poll_WasHacked",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed61d652e4c6d"
+				}
+			},
+			"events": {
+				"PollFalse": {
+					"SetTrue": ["cafe1e4a27effb7e"]
+				}
+			}
+		},
+		"cafe8b42d068791f": {
+			"parent": "cafe27cac076a8f5",
+			"name": "Poll_WasHacked",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3be2c673d7a1"
+				}
+			},
+			"events": {
+				"PollFalse": {
+					"SetTrue": ["cafefee313531431"]
 				}
 			}
 		}

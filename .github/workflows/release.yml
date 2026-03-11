@@ -46,19 +46,11 @@ jobs:
             - name: Perform Repository Migration
               run: npm run update-npc-repository
 
-            - name: Check for uncommitted changes
-              id: check-changes
-              run: echo "changed=$(git status --porcelain | wc -l)" >> $GITHUB_OUTPUT
-
             - name: Commit Repository Migration
-              if: steps.check-changes.outputs.changed != 0
-              run: |
-                  git config --global user.name "github-actions"
-                  git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-                  git add .
-                  npx lint-staged
-                  git commit -m "chore: perform repository migration"
-                  git push
+              uses: stefanzweifel/git-auto-commit-action@v5
+              with:
+                commit_message: 'chore: perform repository migration'
+                file_pattern: '*.json'
 
             - name: Create tag
               if: ${{ steps.checkTag.outputs.exists == 'false' }}

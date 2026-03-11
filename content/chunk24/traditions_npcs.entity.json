@@ -29822,6 +29822,44 @@
 					}
 				]
 			}
+		},
+		"cafe345f5783ee05": {
+			"parent": "cafe54405e87029f",
+			"name": "DramaStateCondition_Paused",
+			"factory": "[modules:/zdramastatecondition.class].pc_entitytype",
+			"blueprint": "[modules:/zdramastatecondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe54405e87029f"
+				},
+				"m_bPaused": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe7fb14111fb52": {
+			"parent": "cafe54405e87029f",
+			"name": "ValueBool_Changed_DramaStateCondition_Paused",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe345f5783ee05"
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"SetTrue": [
+						"cafe385a77f0e0d9"
+					],
+					"SetFalse": [
+						"cafe58bd9499283b"
+					]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [

@@ -26,7 +26,10 @@
 							"ItemPickedUp": [
 								{
 									"Condition": {
-										"$eq": ["$Value.RepositoryId", "44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"]
+										"$eq": [
+											"$Value.RepositoryId",
+											"44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"
+										]
 									},
 									"Transition": "Success"
 								}
@@ -37,7 +40,10 @@
 			},
 			{
 				"Activation": {
-					"$eq": ["$0c5eb0aa-6b87-4006-a80a-074612c9e782", "Completed"]
+					"$eq": [
+						"$0c5eb0aa-6b87-4006-a80a-074612c9e782",
+						"Completed"
+					]
 				},
 				"Comment": "--- Eliminate the Targets ---",
 				"Id": "9b045f92-a4fe-4252-a593-bc1983e3219ef",
@@ -45,7 +51,11 @@
 				"IgnoreIfInactive": true,
 				"CounterVisibleInTile": false,
 				"UpdateActivationWhileCompleted": true,
-				"OnInactive": { "IfCompleted": { "State": "InProgress" } },
+				"OnInactive": {
+					"IfCompleted": {
+						"State": "InProgress"
+					}
+				},
 				"Image": "images/contracts/gamechangers/gamechanger_global_nonontargetkillpenalty.jpg",
 				"BriefingName": "$loc UI_CONTRACT_VS_RACE_TARGETS_OBJ",
 				"BriefingText": "$loc UI_CONTRACT_TRADITIONS_COTC_ELIMINATE_OBJ_DESC",
@@ -72,14 +82,20 @@
 								{
 									"Actions": {
 										"$inc": "TargetsCounter",
-										"$pushunique": ["Targets", "$Value.RepositoryId"]
+										"$pushunique": [
+											"Targets",
+											"$Value.RepositoryId"
+										]
 									}
 								}
 							],
 							"Kill": [
 								{
 									"Actions": {
-										"$pushunique": ["KilledActors", "$Value.RepositoryId"]
+										"$pushunique": [
+											"KilledActors",
+											"$Value.RepositoryId"
+										]
 									}
 								},
 								{
@@ -90,7 +106,10 @@
 										"$inarray": {
 											"in": "$.Targets",
 											"?": {
-												"$eq": ["$.#", "$Value.RepositoryId"]
+												"$eq": [
+													"$.#",
+													"$Value.RepositoryId"
+												]
 											}
 										}
 									}
@@ -106,7 +125,10 @@
 									"Condition": {
 										"$and": [
 											{
-												"$gt": ["$.TargetsCounter", 0]
+												"$gt": [
+													"$.TargetsCounter",
+													0
+												]
 											},
 											{
 												"$all": {
@@ -115,7 +137,10 @@
 														"$any": {
 															"in": "$.KilledActors",
 															"?": {
-																"$eq": ["$.#", "$.##"]
+																"$eq": [
+																	"$.#",
+																	"$.##"
+																]
 															}
 														}
 													}

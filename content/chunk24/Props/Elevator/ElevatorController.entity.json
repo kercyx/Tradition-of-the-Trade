@@ -9,8 +9,16 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
 			"inputCopying": {
-				"FloorNumber": { "SetValue": ["cafe29c58100bc1b"] },
-				"FloorIndicator": { "Variant": ["cafe8989cafab312"] }
+				"FloorNumber": {
+					"SetValue": [
+						"cafe29c58100bc1b"
+					]
+				},
+				"FloorIndicator": {
+					"Variant": [
+						"cafe8989cafab312"
+					]
+				}
 			},
 			"propertyAliases": {
 				"InitialFloor": [
@@ -93,23 +101,33 @@
 			"exposedEntities": {
 				"VB_ElevatorMoving": {
 					"isArray": false,
-					"refersTo": ["cafe22e4d67b7cb3"]
+					"refersTo": [
+						"cafe22e4d67b7cb3"
+					]
 				},
 				"VB_ElevatorAboutToMove": {
 					"isArray": false,
-					"refersTo": ["cafec4d39043cecc"]
+					"refersTo": [
+						"cafec4d39043cecc"
+					]
 				},
 				"Int_FloorNumber": {
 					"isArray": false,
-					"refersTo": ["cafe3ab2dafebf00"]
+					"refersTo": [
+						"cafe3ab2dafebf00"
+					]
 				},
 				"Int_RequestedFloorNumber": {
 					"isArray": false,
-					"refersTo": ["cafe84405cc110f7"]
+					"refersTo": [
+						"cafe84405cc110f7"
+					]
 				},
 				"VB_AnyActorsInDoorway": {
 					"isArray": false,
-					"refersTo": ["cafef2f79147b346"]
+					"refersTo": [
+						"cafef2f79147b346"
+					]
 				}
 			}
 		},
@@ -119,16 +137,31 @@
 			"factory": "[modules:/zspatialmoverentity.class].pc_entitytype",
 			"blueprint": "[modules:/zspatialmoverentity.class].pc_entityblueprint",
 			"properties": {
-				"m_bEnabled": { "type": "bool", "value": false },
-				"m_bLooping": { "type": "bool", "value": false },
-				"m_bOneDirection": { "type": "bool", "value": true },
+				"m_bEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bLooping": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bOneDirection": {
+					"type": "bool",
+					"value": true
+				},
 				"m_End": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe933729666044",
 					"postInit": true
 				},
-				"m_fSpeed": { "type": "float32", "value": 1 },
-				"m_fWaitBetween": { "type": "float32", "value": 0 },
+				"m_fSpeed": {
+					"type": "float32",
+					"value": 1
+				},
+				"m_fWaitBetween": {
+					"type": "float32",
+					"value": 0
+				},
 				"m_rUpdateCondition": {
 					"type": "SEntityTemplateReference",
 					"value": null
@@ -136,14 +169,22 @@
 			},
 			"events": {
 				"OnPositionReached": {
-					"SetFalse": ["cafe22e4d67b7cb3"],
-					"Deactivate": ["cafe394660a7054c"]
+					"SetFalse": [
+						"cafe22e4d67b7cb3"
+					],
+					"Deactivate": [
+						"cafe394660a7054c"
+					]
 				}
 			},
 			"outputCopying": {
 				"OnPositionReached": {
-					"OnFloorReached": ["cafe69fe5657ce66"],
-					"RingBell": ["cafe69fe5657ce66"]
+					"OnFloorReached": [
+						"cafe69fe5657ce66"
+					],
+					"RingBell": [
+						"cafe69fe5657ce66"
+					]
 				}
 			}
 		},
@@ -178,9 +219,18 @@
 			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"Delay time (ms)": { "type": "int32", "value": 2500 }
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 2500
+				}
 			},
-			"events": { "Out": { "Poll": ["cafef9a71ad0fb7e"] } }
+			"events": {
+				"Out": {
+					"Poll": [
+						"cafef9a71ad0fb7e"
+					]
+				}
+			}
 		},
 		"cafe22e4d67b7cb3": {
 			"parent": "cafe69fe5657ce66",
@@ -188,16 +238,27 @@
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_bValue": { "type": "bool", "value": false }
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
 			},
 			"events": {
 				"OnFalse": {
-					"Disable": ["cafeed6d96b824c5"],
-					"SetFalse": ["cafec4d39043cecc"]
+					"Disable": [
+						"cafeed6d96b824c5"
+					],
+					"SetFalse": [
+						"cafec4d39043cecc"
+					]
 				}
 			},
 			"outputCopying": {
-				"OnTrue": { "ElevatorMoving": ["cafe69fe5657ce66"] }
+				"OnTrue": {
+					"ElevatorMoving": [
+						"cafe69fe5657ce66"
+					]
+				}
 			}
 		},
 		"cafe7c9591867bd4": {
@@ -225,17 +286,32 @@
 			},
 			"events": {
 				"PollFalse": {
-					"Enable": ["cafe8cc115eedf06"],
-					"Poll": ["cafebaa6b4fa4ee0"],
-					"SetTrue": ["cafe22e4d67b7cb3"]
+					"Enable": [
+						"cafe8cc115eedf06"
+					],
+					"Poll": [
+						"cafebaa6b4fa4ee0"
+					],
+					"SetTrue": [
+						"cafe22e4d67b7cb3"
+					]
 				},
 				"PollTrue": {
-					"SetFalse": ["cafe22e4d67b7cb3", "cafec4d39043cecc"],
-					"Deactivate": ["cafe394660a7054c"]
+					"SetFalse": [
+						"cafe22e4d67b7cb3",
+						"cafec4d39043cecc"
+					],
+					"Deactivate": [
+						"cafe394660a7054c"
+					]
 				}
 			},
 			"outputCopying": {
-				"PollTrue": { "OnFloorReached": ["cafe69fe5657ce66"] }
+				"PollTrue": {
+					"OnFloorReached": [
+						"cafe69fe5657ce66"
+					]
+				}
 			}
 		},
 		"cafe394660a7054c": {
@@ -244,10 +320,22 @@
 			"factory": "[modules:/zhm5cripplebox.class].pc_entitytype",
 			"blueprint": "[modules:/zhm5cripplebox.class].pc_entityblueprint",
 			"properties": {
-				"m_bThrowItem": { "type": "bool", "value": false },
-				"m_bVRThrow": { "type": "bool", "value": false },
-				"m_bActivateOnStart": { "type": "bool", "value": false },
-				"m_bUseDeathAnimation": { "type": "bool", "value": false }
+				"m_bThrowItem": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bVRThrow": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bActivateOnStart": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bUseDeathAnimation": {
+					"type": "bool",
+					"value": false
+				}
 			}
 		},
 		"cafeed6d96b824c5": {
@@ -267,7 +355,13 @@
 					"value": true
 				}
 			},
-			"events": { "OnValue": { "Variant": ["cafe1d75645d26ca"] } }
+			"events": {
+				"OnValue": {
+					"Variant": [
+						"cafe1d75645d26ca"
+					]
+				}
+			}
 		},
 		"cafed8163d8cfa21": {
 			"parent": "cafe69fe5657ce66",
@@ -290,9 +384,17 @@
 			},
 			"events": {
 				"GetFalse": {
-					"Get": ["cafe41900f5b0660", "cafe7049b50ba92d", "cafe2e924a230c3f"]
+					"Get": [
+						"cafe41900f5b0660",
+						"cafe7049b50ba92d",
+						"cafe2e924a230c3f"
+					]
 				},
-				"GetTrue": { "Poll": ["cafe3c44d7ae97ee"] }
+				"GetTrue": {
+					"Poll": [
+						"cafe3c44d7ae97ee"
+					]
+				}
 			}
 		},
 		"cafe41900f5b0660": {
@@ -308,8 +410,12 @@
 			},
 			"events": {
 				"GetValue": {
-					"SetIndexReparent": ["cafe933729666044"],
-					"Poll": ["cafe05fb9c5fbcbf"]
+					"SetIndexReparent": [
+						"cafe933729666044"
+					],
+					"Poll": [
+						"cafe05fb9c5fbcbf"
+					]
 				}
 			}
 		},
@@ -318,7 +424,13 @@
 			"name": "VariantConverterEntity_int_FloorNumber",
 			"factory": "[modules:/zhm5variantconverterentity_int.class].pc_entitytype",
 			"blueprint": "[modules:/zhm5variantconverterentity_int.class].pc_entityblueprint",
-			"events": { "Value": { "SetValue": ["cafe3ab2dafebf00"] } }
+			"events": {
+				"Value": {
+					"SetValue": [
+						"cafe3ab2dafebf00"
+					]
+				}
+			}
 		},
 		"cafe1608b9a52309": {
 			"parent": "cafe69fe5657ce66",
@@ -346,7 +458,11 @@
 				}
 			},
 			"outputCopying": {
-				"GetTrue": { "GoingUp": ["cafe69fe5657ce66"] }
+				"GetTrue": {
+					"GoingUp": [
+						"cafe69fe5657ce66"
+					]
+				}
 			}
 		},
 		"cafe2e924a230c3f": {
@@ -369,7 +485,11 @@
 				}
 			},
 			"outputCopying": {
-				"GetTrue": { "GoingDown": ["cafe69fe5657ce66"] }
+				"GetTrue": {
+					"GoingDown": [
+						"cafe69fe5657ce66"
+					]
+				}
 			}
 		},
 		"cafec4d39043cecc": {
@@ -378,7 +498,10 @@
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_bValue": { "type": "bool", "value": false }
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
 			}
 		},
 		"cafe1e60c4432d9f": {
@@ -395,11 +518,15 @@
 			"properties": {
 				"m_aEnterEffects": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafee9401a2c8004"]
+					"value": [
+						"cafee9401a2c8004"
+					]
 				},
 				"m_aLeaveEffects": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafee9401a2c8004"]
+					"value": [
+						"cafee9401a2c8004"
+					]
 				}
 			}
 		},
@@ -412,8 +539,16 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"rotation": { "x": 0, "y": 0, "z": 0 },
-						"position": { "x": 0, "y": 0, "z": 0 }
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
 					}
 				}
 			}
@@ -424,17 +559,34 @@
 			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_bEnabled": { "type": "bool", "value": true },
-				"m_TriggerOnActorAlive": { "type": "bool", "value": true },
-				"m_TriggerOnHitman": { "type": "bool", "value": false },
+				"m_bEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_TriggerOnActorAlive": {
+					"type": "bool",
+					"value": true
+				},
+				"m_TriggerOnHitman": {
+					"type": "bool",
+					"value": false
+				},
 				"m_Boxes": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": []
 				}
 			},
 			"events": {
-				"OnTrue": { "SetTrue": ["cafef2f79147b346"] },
-				"OnFalse": { "SetFalse": ["cafef2f79147b346"] }
+				"OnTrue": {
+					"SetTrue": [
+						"cafef2f79147b346"
+					]
+				},
+				"OnFalse": {
+					"SetFalse": [
+						"cafef2f79147b346"
+					]
+				}
 			}
 		},
 		"cafef2f79147b346": {
@@ -443,7 +595,10 @@
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_bValue": { "type": "bool", "value": false }
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
 			}
 		},
 		"cafee9401a2c8004": {
@@ -482,7 +637,10 @@
 			"factory": "[modules:/zgetpositionentity.class].pc_entitytype",
 			"blueprint": "[modules:/zgetpositionentity.class].pc_entityblueprint",
 			"properties": {
-				"m_bPosPinOnActivate": { "type": "bool", "value": false },
+				"m_bPosPinOnActivate": {
+					"type": "bool",
+					"value": false
+				},
 				"m_bPosPinOnTransformChange": {
 					"type": "bool",
 					"value": true
@@ -494,7 +652,11 @@
 				}
 			},
 			"events": {
-				"PositionOutput": { "TransmitEvent": ["cafe2e72e94880c1"] }
+				"PositionOutput": {
+					"TransmitEvent": [
+						"cafe2e72e94880c1"
+					]
+				}
 			}
 		},
 		"cafe2e72e94880c1": {
@@ -533,7 +695,11 @@
 				}
 			},
 			"events": {
-				"EventReceived": { "GetPosition": ["cafe0678b96fd19a"] }
+				"EventReceived": {
+					"GetPosition": [
+						"cafe0678b96fd19a"
+					]
+				}
 			}
 		},
 		"cafe6f2ed8965298": {
@@ -560,7 +726,11 @@
 				}
 			},
 			"events": {
-				"OnValue": { "TransmitEvent": ["cafeace868574153"] }
+				"OnValue": {
+					"TransmitEvent": [
+						"cafeace868574153"
+					]
+				}
 			}
 		},
 		"cafe05fb9c5fbcbf": {
@@ -574,9 +744,19 @@
 					"value": "cafef2f79147b346"
 				}
 			},
-			"events": { "PollFalse": { "Get": ["cafe21e6ee2138a4"] } },
+			"events": {
+				"PollFalse": {
+					"Get": [
+						"cafe21e6ee2138a4"
+					]
+				}
+			},
 			"outputCopying": {
-				"PollTrue": { "OnFloorReached": ["cafe69fe5657ce66"] }
+				"PollTrue": {
+					"OnFloorReached": [
+						"cafe69fe5657ce66"
+					]
+				}
 			}
 		},
 		"cafe44889a2d3249": {
@@ -585,20 +765,34 @@
 			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_bEnabled": { "type": "bool", "value": true },
+				"m_bEnabled": {
+					"type": "bool",
+					"value": true
+				},
 				"m_TriggerOnActorAlive": {
 					"type": "bool",
 					"value": false
 				},
-				"m_TriggerOnHitman": { "type": "bool", "value": true },
+				"m_TriggerOnHitman": {
+					"type": "bool",
+					"value": true
+				},
 				"m_Boxes": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": []
 				}
 			},
 			"events": {
-				"OnTrue": { "SetTrue": ["cafe56b95fc17057"] },
-				"OnFalse": { "SetFalse": ["cafe56b95fc17057"] }
+				"OnTrue": {
+					"SetTrue": [
+						"cafe56b95fc17057"
+					]
+				},
+				"OnFalse": {
+					"SetFalse": [
+						"cafe56b95fc17057"
+					]
+				}
 			}
 		},
 		"cafe56b95fc17057": {
@@ -607,11 +801,22 @@
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_bValue": { "type": "bool", "value": false }
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
 			},
 			"events": {
-				"OnTrue": { "Activate": ["cafea122583b47da"] },
-				"OnFalse": { "Deactivate": ["cafea122583b47da"] }
+				"OnTrue": {
+					"Activate": [
+						"cafea122583b47da"
+					]
+				},
+				"OnFalse": {
+					"Deactivate": [
+						"cafea122583b47da"
+					]
+				}
 			}
 		},
 		"cafebaa6b4fa4ee0": {
@@ -625,14 +830,26 @@
 					"value": "cafe56b95fc17057"
 				}
 			},
-			"events": { "PollTrue": { "Activate": ["cafe394660a7054c"] } }
+			"events": {
+				"PollTrue": {
+					"Activate": [
+						"cafe394660a7054c"
+					]
+				}
+			}
 		},
 		"cafe1d75645d26ca": {
 			"parent": "cafe84405cc110f7",
 			"name": "VariantConverterEntity_void",
 			"factory": "[modules:/zhm5variantconverterentity_void.class].pc_entitytype",
 			"blueprint": "[modules:/zhm5variantconverterentity_void.class].pc_entityblueprint",
-			"events": { "Value": { "Get": ["cafed8163d8cfa21"] } }
+			"events": {
+				"Value": {
+					"Get": [
+						"cafed8163d8cfa21"
+					]
+				}
+			}
 		},
 		"cafe21e6ee2138a4": {
 			"parent": "cafe69fe5657ce66",
@@ -655,14 +872,26 @@
 			},
 			"events": {
 				"GetFalse": {
-					"SetTrue": ["cafec4d39043cecc"],
-					"In": ["cafeb5191fab1d41"],
-					"Enable": ["cafeed6d96b824c5"],
-					"Pick": ["cafe00cdc2f11025"]
+					"SetTrue": [
+						"cafec4d39043cecc"
+					],
+					"In": [
+						"cafeb5191fab1d41"
+					],
+					"Enable": [
+						"cafeed6d96b824c5"
+					],
+					"Pick": [
+						"cafe00cdc2f11025"
+					]
 				}
 			},
 			"outputCopying": {
-				"GetFalse": { "ElevatorAboutToMove": ["cafe69fe5657ce66"] }
+				"GetFalse": {
+					"ElevatorAboutToMove": [
+						"cafe69fe5657ce66"
+					]
+				}
 			}
 		},
 		"cafed4d297635167": {
@@ -673,7 +902,10 @@
 			"properties": {
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe22e4d67b7cb3", "cafec4d39043cecc"]
+					"value": [
+						"cafe22e4d67b7cb3",
+						"cafec4d39043cecc"
+					]
 				},
 				"m_eEvaluation": {
 					"type": "ZValueBool_Operation_Signal.EEvaluationType",
@@ -687,8 +919,14 @@
 			"factory": "[modules:/zhm5cripplebox.class].pc_entitytype",
 			"blueprint": "[modules:/zhm5cripplebox.class].pc_entityblueprint",
 			"properties": {
-				"m_bActivateOnStart": { "type": "bool", "value": false },
-				"m_bTakeClothes": { "type": "bool", "value": false }
+				"m_bActivateOnStart": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bTakeClothes": {
+					"type": "bool",
+					"value": false
+				}
 			}
 		},
 		"cafe3c44d7ae97ee": {
@@ -703,10 +941,18 @@
 				}
 			},
 			"events": {
-				"PollFalse": { "SetFalse": ["cafec4d39043cecc"] }
+				"PollFalse": {
+					"SetFalse": [
+						"cafec4d39043cecc"
+					]
+				}
 			},
 			"outputCopying": {
-				"PollFalse": { "OnFloorReached": ["cafe69fe5657ce66"] }
+				"PollFalse": {
+					"OnFloorReached": [
+						"cafe69fe5657ce66"
+					]
+				}
 			}
 		},
 		"cafe4e0c7b9dcf21": {
@@ -720,7 +966,13 @@
 					"value": "cafed4d297635167"
 				}
 			},
-			"events": { "PollFalse": { "Get": ["cafebed79175c9f1"] } }
+			"events": {
+				"PollFalse": {
+					"Get": [
+						"cafebed79175c9f1"
+					]
+				}
+			}
 		},
 		"cafe29c58100bc1b": {
 			"parent": "cafe69fe5657ce66",
@@ -733,14 +985,26 @@
 					"value": true
 				}
 			},
-			"events": { "OnValue": { "Variant": ["cafee83712313832"] } }
+			"events": {
+				"OnValue": {
+					"Variant": [
+						"cafee83712313832"
+					]
+				}
+			}
 		},
 		"cafee83712313832": {
 			"parent": "cafe29c58100bc1b",
 			"name": "VariantConverterEntity_void",
 			"factory": "[modules:/zhm5variantconverterentity_void.class].pc_entitytype",
 			"blueprint": "[modules:/zhm5variantconverterentity_void.class].pc_entityblueprint",
-			"events": { "Value": { "Poll": ["cafe4e0c7b9dcf21"] } }
+			"events": {
+				"Value": {
+					"Poll": [
+						"cafe4e0c7b9dcf21"
+					]
+				}
+			}
 		},
 		"cafebed79175c9f1": {
 			"parent": "cafe29c58100bc1b",
@@ -753,7 +1017,13 @@
 					"value": "cafe29c58100bc1b"
 				}
 			},
-			"events": { "GetValue": { "SetValue": ["cafe84405cc110f7"] } }
+			"events": {
+				"GetValue": {
+					"SetValue": [
+						"cafe84405cc110f7"
+					]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [],

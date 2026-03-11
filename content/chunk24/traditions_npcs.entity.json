@@ -29852,10 +29852,37 @@
 			},
 			"events": {
 				"OnTrue": {
+					"Poll": [
+						"cafe0f15f8f90f35"
+					]
+				}
+			}
+		},
+		"cafe0f15f8f90f35": {
+			"parent": "cafe54405e87029f",
+			"name": "Poll_InElevator",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafefe3bf4099cb0"
+				}
+			},
+			"events": {
+				"PollFalse": {
 					"SetTrue": [
 						"cafe385a77f0e0d9"
 					],
 					"SetFalse": [
+						"cafe58bd9499283b"
+					]
+				},
+				"PollTrue": {
+					"SetFalse": [
+						"cafe385a77f0e0d9"
+					],
+					"SetTrue": [
 						"cafe58bd9499283b"
 					]
 				}

@@ -469,6 +469,290 @@ const budapestChallenges = [
 					}
 				},
 				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "3fe9fe22-2dbf-465b-a217-9ea29bce61be",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_FIBER_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_fiberwire.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_FIBER_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST_CONVENTION",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.KillItemCategory", "fiberwire"]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "200c6303-c723-44b7-8a3d-f9171fd62dad",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_DROWN_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_drown.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_DROWN_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST_CONVENTION",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.KillMethodStrict", "accident_drown"]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "1f0feb3f-bd1e-4789-8f01-e4116c0e3842",
+				Name: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_TRADE_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_versatile.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_TRADE_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST_CONVENTION",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						RequiredChallenges: [
+							"6f937b3e-31a6-46b2-9f68-de585c743131",
+							"9c574246-956e-40df-ad41-80ce9aef600b",
+							"92b2b121-a6a8-41d5-9527-aed7b75628a8",
+							"200c6303-c723-44b7-8a3d-f9171fd62dad",
+							"3fe9fe22-2dbf-465b-a217-9ea29bce61be"
+						]
+					},
+					Context: {
+						CompletedChallenges: []
+					},
+					ContextListeners: {
+						CompletedChallenges: {
+							comparand: "$.RequiredChallenges",
+							type: "challengetree"
+						}
+					},
+					Scope: "hit",
+					States: {
+						Start: {
+							ChallengeCompleted: [
+								{
+									$pushunique: ["CompletedChallenges", "$Value.ChallengeId"]
+								},
+								{
+									Condition: {
+										$all: {
+											"?": {
+												$any: {
+													"?": {
+														$eq: ["$.#", "$.##"]
+													},
+													in: "$.CompletedChallenges"
+												}
+											},
+											in: "$.RequiredChallenges"
+										}
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: ["story", "hard", "assassination"]
+			},
+			{
+				Id: "6f937b3e-31a6-46b2-9f68-de585c743131",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_HEADSHOT_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_headshot.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_HEADSHOT_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST_CONVENTION",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.IsHeadshot", true]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "9c574246-956e-40df-ad41-80ce9aef600b",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_POISON_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_poison.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_POISON_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST_CONVENTION",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.KillClass", "poison"]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
+			},
+			{
+				Id: "92b2b121-a6a8-41d5-9527-aed7b75628a8",
+				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_ACCIDENT_NAME",
+				ImageName: "images/challenges/profile_challenges/generic_location_47_accident.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_ACCIDENT_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST_CONVENTION",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: ["$Value.IsTarget", true]
+										},
+										{
+											$eq: ["$Value.Accident", true]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "assassination"]
 			}
 		]
 	},
@@ -494,9 +778,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 				Icon: "challenge_category_feats",
-				LocationId: "LOCATION_BUDAPEST",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "parentlocation",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -531,9 +815,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 				Icon: "challenge_category_feats",
-				LocationId: "LOCATION_BUDAPEST",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "parentlocation",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1363,6 +1647,671 @@ const budapestChallenges = [
 					}
 				},
 				Tags: ["story", "hard", "suitonly", "classic", "difficulty_easy"]
+			},
+			{
+				Id: "cd4ed910-a038-4a7a-a53e-0dd5218b294a",
+				Name: "UI_CHALLENGES_TRADITIONS_SUIT_ONLY_DIFFICULTY_EASY_NAME",
+				ImageName: "images/challenges/profile_challenges/classics_normal_47_suit_only.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_COTC_SUIT_ONLY_DIFFICULTY_EASY_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_BUDAPEST_CONVENTION",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: ["easy"],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					Context: {},
+					States: {
+						Start: {
+							ContractStart: [
+								{
+									Condition: {
+										$eq: ["$Value.IsHitmanSuit", false]
+									},
+									Transition: "Failure"
+								}
+							],
+							Disguise: {
+								Transition: "Failure"
+							},
+							ContractEnd: {
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "classic", "difficulty_easy"]
+			},
+			{
+				Id: "4b2d6097-adaa-48ac-aedd-dca470bc65b3",
+				Name: "UI_CHALLENGES_TRADITIONS_SNIPER_ASSASSIN_DIFFICULTY_EASY_NAME",
+				ImageName: "images/challenges/profile_challenges/classics_normal_47_sniper_assassin.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_COTC_SNIPER_ASSASSIN_DIFFICULTY_EASY_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_BUDAPEST_CONVENTION",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: ["easy"],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {
+						Witnesses: [],
+						Targets: [],
+						RecordingDestroyed: true,
+						SniperKillSierraCar: false
+					},
+					Scope: "session",
+					States: {
+						Start: {
+							ContractEnd: {
+								Condition: {
+									$and: [
+										{
+											$eq: [true, "$.RecordingDestroyed"]
+										},
+										{
+											$all: {
+												in: "$.Witnesses",
+												"?": {
+													$any: {
+														in: "$.Targets",
+														"?": {
+															$eq: ["$.#", "$.##"]
+														}
+													}
+												}
+											}
+										}
+									]
+								},
+								Transition: "Success"
+							},
+							Witnesses: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: ["Witnesses", "$.#"]
+										}
+									}
+								}
+							},
+							Spotted: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: ["Witnesses", "$.#"]
+										}
+									}
+								}
+							},
+							SniperKillSierraCar: {
+								$set: ["SniperKillSierraCar", true]
+							},
+							Kill: [
+								{
+									Condition: {
+										$or: [
+											{
+												$and: [
+													{
+														$not: {
+															$contains: ["$Value.KillItemCategory", "sniperrifle"]
+														}
+													},
+													{
+														$eq: ["$Value.IsTarget", true]
+													},
+													{
+														$or: [
+															{
+																$not: {
+																	$eq: [
+																		"$Value.RepositoryId",
+																		"c0ab162c-1502-40d5-801f-c5471289d6b7"
+																	]
+																}
+															},
+															{
+																$and: [
+																	{
+																		$eq: [
+																			"$Value.RepositoryId",
+																			"c0ab162c-1502-40d5-801f-c5471289d6b7"
+																		]
+																	},
+																	{
+																		$eq: ["$.SniperKillSierraCar", false]
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												$and: [
+													{
+														$eq: ["$Value.IsTarget", false]
+													},
+													{
+														$not: {
+															$eq: ["$Value.KillContext", 1]
+														}
+													}
+												]
+											}
+										]
+									},
+									Transition: "Failure"
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsTarget", false]
+											},
+											{
+												$eq: ["$Value.KillContext", 1]
+											}
+										]
+									},
+									Actions: {
+										$pushunique: ["Targets", "$Value.RepositoryId"]
+									}
+								},
+								{
+									Condition: {
+										$eq: ["$Value.IsTarget", true]
+									},
+									Actions: {
+										$pushunique: ["Targets", "$Value.RepositoryId"]
+									}
+								}
+							],
+							CrowdNPC_Died: {
+								Transition: "Failure"
+							},
+							SecuritySystemRecorder: [
+								{
+									Actions: {
+										$set: ["RecordingDestroyed", false]
+									},
+									Condition: {
+										$eq: ["$Value.event", "spotted"]
+									}
+								},
+								{
+									Actions: {
+										$set: ["RecordingDestroyed", true]
+									},
+									Condition: {
+										$or: [
+											{
+												$eq: ["$Value.event", "erased"]
+											},
+											{
+												$eq: ["$Value.event", "destroyed"]
+											}
+										]
+									}
+								}
+							]
+						}
+					}
+				},
+				Tags: ["story", "hard", "sniper", "classic", "difficulty_easy"]
+			},
+			{
+				Id: "d1fa39eb-c3e4-4d6b-b0d6-562c0062d089",
+				Name: "UI_CHALLENGES_TRADITIONS_SILENT_ASSASSIN_DIFFICULTY_EASY_NAME",
+				ImageName: "images/challenges/profile_challenges/classics_normal_47_silent_assassin.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_COTC_SILENT_ASSASSIN_DIFFICULTY_EASY_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_BUDAPEST_CONVENTION",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: ["easy"],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {
+						Witnesses: [],
+						KilledTargets: [],
+						RecordingDestroyed: true,
+						LastAccidentTime: 0
+					},
+					Scope: "session",
+					States: {
+						Start: {
+							ContractEnd: {
+								Condition: {
+									$and: [
+										{
+											$eq: [true, "$.RecordingDestroyed"]
+										},
+										{
+											$all: {
+												in: "$.Witnesses",
+												"?": {
+													$any: {
+														in: "$.KilledTargets",
+														"?": {
+															$eq: ["$.#", "$.##"]
+														}
+													}
+												}
+											}
+										}
+									]
+								},
+								Transition: "Success"
+							},
+							AccidentBodyFound: {
+								$set: ["LastAccidentTime", "$Timestamp"]
+							},
+							Witnesses: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: ["Witnesses", "$.#"]
+										}
+									}
+								}
+							},
+							Spotted: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: ["Witnesses", "$.#"]
+										}
+									}
+								}
+							},
+							Kill: [
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsTarget", false]
+											},
+											{
+												$not: {
+													$eq: ["$Value.KillContext", 1]
+												}
+											}
+										]
+									},
+									Transition: "Failure"
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsTarget", false]
+											},
+											{
+												$eq: ["$Value.KillContext", 1]
+											}
+										]
+									},
+									Actions: {
+										$pushunique: ["KilledTargets", "$Value.RepositoryId"]
+									}
+								},
+								{
+									Condition: {
+										$eq: ["$Value.IsTarget", true]
+									},
+									Actions: {
+										$pushunique: ["KilledTargets", "$Value.RepositoryId"]
+									}
+								}
+							],
+							CrowdNPC_Died: {
+								Transition: "Failure"
+							},
+							MurderedBodySeen: [
+								{
+									Condition: {
+										$eq: ["$Value.IsWitnessTarget", true]
+									},
+									Actions: {
+										$pushunique: ["Witnesses", "$Value.Witness"]
+									}
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsWitnessTarget", false]
+											},
+											{
+												$not: {
+													$eq: ["$.LastAccidentTime", "$Timestamp"]
+												}
+											}
+										]
+									},
+									Transition: "Failure"
+								}
+							],
+							SecuritySystemRecorder: [
+								{
+									Actions: {
+										$set: ["RecordingDestroyed", false]
+									},
+									Condition: {
+										$eq: ["$Value.event", "spotted"]
+									}
+								},
+								{
+									Actions: {
+										$set: ["RecordingDestroyed", true]
+									},
+									Condition: {
+										$or: [
+											{
+												$eq: ["$Value.event", "erased"]
+											},
+											{
+												$eq: ["$Value.event", "destroyed"]
+											}
+										]
+									}
+								}
+							]
+						}
+					}
+				},
+				Tags: ["story", "hard", "classic", "difficulty_easy"]
+			},
+			{
+				Id: "a951528b-763c-4c08-94c3-3c103a7ad0f1",
+				Name: "UI_CHALLENGES_TRADITIONS_BIG5_EASY_NAME",
+				ImageName: "Images/Challenges/profile_challenges/classics_location_normal.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_COTC_BIG5_EASY_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_BUDAPEST_CONVENTION",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: ["easy"],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						RequiredChallenges: [
+							"d1fa39eb-c3e4-4d6b-b0d6-562c0062d089",
+							"647a70ff-fd4e-47d8-9065-41d6adff5d1f",
+							"4b2d6097-adaa-48ac-aedd-dca470bc65b3",
+							"cd4ed910-a038-4a7a-a53e-0dd5218b294a"
+						]
+					},
+					Context: {
+						CompletedChallenges: []
+					},
+					ContextListeners: {
+						CompletedChallenges: {
+							comparand: "$.RequiredChallenges",
+							type: "challengetree"
+						}
+					},
+					Scope: "hit",
+					States: {
+						Start: {
+							ChallengeCompleted: [
+								{
+									$pushunique: ["CompletedChallenges", "$Value.ChallengeId"]
+								},
+								{
+									Condition: {
+										$all: {
+											"?": {
+												$any: {
+													"?": {
+														$eq: ["$.#", "$.##"]
+													},
+													in: "$.CompletedChallenges"
+												}
+											},
+											in: "$.RequiredChallenges"
+										}
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: ["story", "hard", "difficulty_easy", "classic"]
+			},
+			{
+				Id: "647a70ff-fd4e-47d8-9065-41d6adff5d1f",
+				Name: "UI_CHALLENGES_TRADITIONS_SILENT_ASSASSIN_SUIT_DIFFICULTY_EASY_NAME",
+				ImageName: "images/challenges/profile_challenges/classics_normal_47_sa_suit.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_COTC_SILENT_ASSASSIN_SUIT_DIFFICULTY_EASY_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_BUDAPEST_CONVENTION",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: ["easy"],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {
+						Witnesses: [],
+						Targets: [],
+						RecordingDestroyed: true,
+						LastAccidentTime: 0
+					},
+					Scope: "session",
+					States: {
+						Start: {
+							ContractEnd: {
+								Condition: {
+									$and: [
+										{
+											$eq: [true, "$.RecordingDestroyed"]
+										},
+										{
+											$all: {
+												in: "$.Witnesses",
+												"?": {
+													$any: {
+														in: "$.Targets",
+														"?": {
+															$eq: ["$.#", "$.##"]
+														}
+													}
+												}
+											}
+										}
+									]
+								},
+								Transition: "Success"
+							},
+							AccidentBodyFound: {
+								$set: ["LastAccidentTime", "$Timestamp"]
+							},
+							Witnesses: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: ["Witnesses", "$.#"]
+										}
+									}
+								}
+							},
+							Spotted: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: ["Witnesses", "$.#"]
+										}
+									}
+								}
+							},
+							ContractStart: [
+								{
+									Condition: {
+										$eq: ["$Value.IsHitmanSuit", false]
+									},
+									Transition: "Failure"
+								}
+							],
+							Kill: [
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsTarget", false]
+											},
+											{
+												$not: {
+													$eq: ["$Value.KillContext", 1]
+												}
+											}
+										]
+									},
+									Transition: "Failure"
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsTarget", false]
+											},
+											{
+												$eq: ["$Value.KillContext", 1]
+											}
+										]
+									},
+									Actions: {
+										$pushunique: ["Targets", "$Value.RepositoryId"]
+									}
+								},
+								{
+									Condition: {
+										$eq: ["$Value.IsTarget", true]
+									},
+									Actions: {
+										$pushunique: ["Targets", "$Value.RepositoryId"]
+									}
+								}
+							],
+							CrowdNPC_Died: {
+								Transition: "Failure"
+							},
+							MurderedBodySeen: [
+								{
+									Condition: {
+										$eq: ["$Value.IsWitnessTarget", true]
+									},
+									Actions: {
+										$pushunique: ["Witnesses", "$Value.Witness"]
+									}
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: ["$Value.IsWitnessTarget", false]
+											},
+											{
+												$not: {
+													$eq: ["$.LastAccidentTime", "$Timestamp"]
+												}
+											}
+										]
+									},
+									Transition: "Failure"
+								}
+							],
+							SecuritySystemRecorder: [
+								{
+									Actions: {
+										$set: ["RecordingDestroyed", false]
+									},
+									Condition: {
+										$eq: ["$Value.event", "spotted"]
+									}
+								},
+								{
+									Actions: {
+										$set: ["RecordingDestroyed", true]
+									},
+									Condition: {
+										$or: [
+											{
+												$eq: ["$Value.event", "erased"]
+											},
+											{
+												$eq: ["$Value.event", "destroyed"]
+											}
+										]
+									}
+								}
+							],
+							Disguise: {
+								Transition: "Failure"
+							}
+						}
+					}
+				},
+				Tags: ["story", "hard", "suitonly", "classic", "difficulty_easy"]
 			}
 		]
 	},
@@ -1388,9 +2337,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
 				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_BUDAPEST",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "parentlocation",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1481,9 +2430,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
 				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_BUDAPEST",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "parentlocation",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1518,9 +2467,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
 				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_BUDAPEST",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "parentlocation",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1555,9 +2504,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
 				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_BUDAPEST",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "parentlocation",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1592,9 +2541,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
 				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_BUDAPEST",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "parentlocation",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1629,9 +2578,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
 				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_BUDAPEST",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "parentlocation",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1666,9 +2615,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
 				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_BUDAPEST",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "parentlocation",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -1703,9 +2652,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
 				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_BUDAPEST",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "parentlocation",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},

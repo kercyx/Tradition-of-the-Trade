@@ -1926,6 +1926,38 @@ module.exports = function TraditionsOfTheTrade(controller) {
 		}
 	}
 
+	controller.configManager.configs.LocationsData["children"]["LOCATION_BUDAPEST_CONVENTION"] = {
+		Id: "LOCATION_BUDAPEST_CONVENTION",
+		Guid: "ea59fe4e-9aed-4667-b59f-695c7e33bf43",
+		Type: "location",
+		Subtype: "sublocation",
+		RMTPrice: -1,
+		GamePrice: -1,
+		IsPurchasable: false,
+		IsPublished: true,
+		IsDroppable: false,
+		Capabilities: [],
+		Qualities: {},
+		Properties: {
+			ParentLocation: "LOCATION_PARENT_BUDAPEST",
+			Icon: "images/bdm_tiles/location_parent_budapest/tile.jpg",
+			LockedIcon: "images/bdm_tiles/location_parent_budapest/tile.jpg",
+			DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
+			DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
+			IsLocked: false,
+			UpcomingContent: false,
+			UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
+			Background: "images/bdm_tiles/location_parent_budapest/background.jpg",
+			Order: 2,
+			LimitedLoadout: false,
+			ProgressionKey: "LOCATION_BUDAPEST",
+			CreateContractId: "964fd95c-789c-412c-bff5-17d276a92844",
+			HideProgression: false,
+			RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
+			Entitlements: ["H1_LEGACY_EXPANSION"],
+		},
+  };
+
 	controller.configManager.configs.LocationsData["parents"] = Object.entries(
 		controller.configManager.configs.LocationsData["parents"]
 	)

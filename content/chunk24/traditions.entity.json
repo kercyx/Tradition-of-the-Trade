@@ -48879,6 +48879,14 @@
 				"m_bValueOpenFromInside": {
 					"type": "bool",
 					"value": true
+				},
+				"m_bAutoClose": {
+					"type": "bool",
+					"value": false
+				},
+				"m_InitialState": {
+					"type": "IHM5Door.EInitialState",
+					"value": "IS_OPEN"
 				}
 			},
 			"subsets": {
@@ -48930,6 +48938,14 @@
 				"m_bValueOpenFromInside": {
 					"type": "bool",
 					"value": true
+				},
+				"m_InitialState": {
+					"type": "IHM5Door.EInitialState",
+					"value": "IS_OPEN"
+				},
+				"m_bAutoClose": {
+					"type": "bool",
+					"value": false
 				}
 			},
 			"subsets": {
@@ -421959,6 +421975,13 @@
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe0e39785a80a0"
+					],
+					"postInit": true
 				}
 			},
 			"subsets": {
@@ -454950,7 +454973,7 @@
 				},
 				"m_OpenDir": {
 					"type": "IHM5Door.EOpenDir",
-					"value": "OD_IN"
+					"value": "OD_AWAY"
 				}
 			},
 			"subsets": {
@@ -519264,7 +519287,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.980211953186512e-9,
+							"y": 1.9802119531865122e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -519291,7 +519314,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.980211953186512e-9,
+							"y": 1.9802119531865122e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -519318,7 +519341,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.980211953186512e-9,
+							"y": 1.9802119531865122e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -519345,7 +519368,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.980211953186512e-9,
+							"y": 1.9802119531865122e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -764606,6 +764629,17 @@
 						"feed6e7db5b21880"
 					],
 					"postInit": true
+				},
+				"m_bIsIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"Loop_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_environmentmusic/sfx_environmentmusic_props/play_envmusic_theclass_stars_radio_lp.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
 				}
 			},
 			"subsets": {
@@ -1164269,7 +1164303,7 @@
 				"AllowDistraction": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"feedaf3a6a441f80"
+						"cafed3c5b8a59d2c"
 					],
 					"postInit": true
 				}
@@ -1179483,7 +1179517,7 @@
 				"AllowDistraction": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"feed621032f71faf"
+						"cafed3c5b8a59d2c"
 					],
 					"postInit": true
 				}
@@ -1195093,7 +1195127,7 @@
 				"AllowDistraction": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"feed468f044b9b22"
+						"cafed3c5b8a59d2c"
 					],
 					"postInit": true
 				}
@@ -1201013,14 +1201047,8 @@
 				}
 			}
 		},
-		"cafe7d3fc428d12c": {
-			"parent": "cafe54a07add7067",
-			"name": "Shops DisguiseZones",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
 		"cafe1c46f62f5216": {
-			"parent": "cafe7d3fc428d12c",
+			"parent": "cafed8810ba2f4f7",
 			"name": "Common Backrooms",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -1201131,7 +1201159,7 @@
 			}
 		},
 		"cafe2bdbb9011859": {
-			"parent": "cafe7d3fc428d12c",
+			"parent": "cafed8810ba2f4f7",
 			"name": "Hair Salon",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -1201230,7 +1201258,7 @@
 			}
 		},
 		"cafea1d3526b4bc3": {
-			"parent": "cafe7d3fc428d12c",
+			"parent": "cafe936d6efba936",
 			"name": "Food Stand",
 			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
@@ -1201265,7 +1201293,7 @@
 			}
 		},
 		"cafe95d9ad226404": {
-			"parent": "cafe7d3fc428d12c",
+			"parent": "cafed8810ba2f4f7",
 			"name": "Escort Points",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -1201317,7 +1201345,7 @@
 			}
 		},
 		"cafee2b0b58eebf4": {
-			"parent": "cafe7d3fc428d12c",
+			"parent": "cafed8810ba2f4f7",
 			"name": "Winery",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -1201439,7 +1201467,7 @@
 			}
 		},
 		"cafe91f1d3e6b6af": {
-			"parent": "cafe7d3fc428d12c",
+			"parent": "cafed8810ba2f4f7",
 			"name": "Butcher",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -1201549,14 +1201577,8 @@
 				}
 			}
 		},
-		"cafe0f520d5cb483": {
-			"parent": "cafe7d3fc428d12c",
-			"name": "Miami parking lot",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
 		"cafe627977173df7": {
-			"parent": "cafe0f520d5cb483",
+			"parent": "cafeb4c2e400e549",
 			"name": "Miami_parking_lot_3",
 			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
@@ -1201591,7 +1201613,7 @@
 			}
 		},
 		"cafe1e355efe1e3b": {
-			"parent": "cafe0f520d5cb483",
+			"parent": "cafeb4c2e400e549",
 			"name": "Miami_parking_lot_1",
 			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
@@ -1201626,7 +1201648,7 @@
 			}
 		},
 		"cafeb91c9147fa7c": {
-			"parent": "cafe0f520d5cb483",
+			"parent": "cafeb4c2e400e549",
 			"name": "Miami_parking_lot_2",
 			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
@@ -1201707,7 +1201729,7 @@
 			}
 		},
 		"cafe3b59d82c73f9": {
-			"parent": "cafe7d3fc428d12c",
+			"parent": "cafed8810ba2f4f7",
 			"name": "Cafe",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -1202159,7 +1202181,7 @@
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
 		"cafe71116a84b0c6": {
-			"parent": "cafed8810ba2f4f7",
+			"parent": "cafe1c46f62f5216",
 			"name": "Common Backrooms",
 			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
 			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
@@ -1202258,7 +1202280,7 @@
 			}
 		},
 		"cafeb91d15bfca2d": {
-			"parent": "cafed8810ba2f4f7",
+			"parent": "feed8693b5b00e68",
 			"name": "Bakery",
 			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
 			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
@@ -1202351,7 +1202373,7 @@
 			}
 		},
 		"cafef07d0a73ba07": {
-			"parent": "cafed8810ba2f4f7",
+			"parent": "cafe91f1d3e6b6af",
 			"name": "Butcher",
 			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
 			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
@@ -1202445,7 +1202467,7 @@
 			}
 		},
 		"cafea933f9f4c9b1": {
-			"parent": "cafed8810ba2f4f7",
+			"parent": "cafe3b59d82c73f9",
 			"name": "Cafe",
 			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
 			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
@@ -1202542,7 +1202564,7 @@
 			}
 		},
 		"cafe2ee7aa5d4f70": {
-			"parent": "cafed8810ba2f4f7",
+			"parent": "cafe2bdbb9011859",
 			"name": "Salon",
 			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
 			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
@@ -1202603,7 +1202625,7 @@
 			}
 		},
 		"cafeae9e0070b01d": {
-			"parent": "cafed8810ba2f4f7",
+			"parent": "cafee2b0b58eebf4",
 			"name": "Winery",
 			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
 			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
@@ -1203282,10 +1203304,10 @@
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
 		"cafedc027ca617c6": {
-			"parent": "cafe54a07add7067",
+			"parent": "cafefd6ccf5767c6",
 			"name": "2nd_Floor_Cleaning_Cupboard_VOL",
-			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
-			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1203310,9 +1203332,9 @@
 						"z": 3.5648
 					}
 				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_HIGH"
 				}
 			}
 		},
@@ -1203352,7 +1203374,7 @@
 			}
 		},
 		"cafe0e39785a80a0": {
-			"parent": "cafe54a07add7067",
+			"parent": "feed53e4d79a79a3",
 			"name": "Dentist_Room_VOL",
 			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
 			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
@@ -1217204,14 +1217226,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 89.9999965849052
+							"x": -179.9860117736915,
+							"y": 0.013988227559146822,
+							"z": 90.00000683018958
 						},
 						"position": {
 							"x": 3.0110015869140625,
-							"y": 4.417189121246338,
-							"z": 1.7669999599456787
+							"y": 4.3025803565979,
+							"z": 0.772979736328125
 						}
 					}
 				},
@@ -1217235,12 +1217257,12 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": 0.019767859116694417,
+							"y": 0.05935184654199976,
+							"z": -179.97203377933084
 						},
 						"position": {
-							"x": -5.21600341796875,
+							"x": -5.166450500488281,
 							"y": 1.315554141998291,
 							"z": 1.7658615112304688
 						}
@@ -1217266,14 +1217288,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": -0.0484469893405349,
+							"y": 0.039576507096361666,
+							"z": 179.97204027267733
 						},
 						"position": {
-							"x": -5.215576171875,
-							"y": -3.6167898178100586,
-							"z": 1.7843780517578125
+							"x": -5.1426544189453125,
+							"y": -3.6589515209198,
+							"z": 1.7326202392578125
 						}
 					}
 				},
@@ -1217297,14 +1217319,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 89.9999965849052
+							"x": -179.96116383455237,
+							"y": 0.007557539304994755,
+							"z": 90.00000085377368
 						},
 						"position": {
 							"x": -1.9912872314453125,
-							"y": 4.417144298553467,
-							"z": 1.766876220703125
+							"y": 4.288065433502197,
+							"z": 0.7393569946289062
 						}
 					}
 				},
@@ -1255694,7 +1255716,7 @@
 			}
 		},
 		"feed8693b5b00e68": {
-			"parent": "cafe7d3fc428d12c",
+			"parent": "cafed8810ba2f4f7",
 			"name": "Bakery",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -1255875,7 +1255897,7 @@
 			}
 		},
 		"feed097acb0226da": {
-			"parent": "cafe7d3fc428d12c",
+			"parent": "cafe880bfb4d20be",
 			"name": "Paris Palace DETAILED - UNUSED IN MAIN",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -1256762,9 +1256784,173 @@
 					"value": "EO_HIGH"
 				}
 			}
+		},
+		"cafe2304af244c59": {
+			"parent": "cafef4a5e804f785",
+			"name": "Parking Security Trespass Rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": {
+					"type": "bool",
+					"value": false
+				},
+				"m_Zones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeb4c2e400e549"
+					]
+				},
+				"m_ExcludedFromDeepTrespassingProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "158be035048cd4e5",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					],
+					"postInit": true
+				},
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9d1efeaa837d",
+						{
+							"ref": "158be035048cd4e5",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafeb4c2e400e549": {
+			"parent": "cafe2304af244c59",
+			"name": "Security Areas",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_aExitPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1e355efe1e3b",
+						"cafeb91c9147fa7c",
+						"cafe627977173df7"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafea210387d2734": {
+			"parent": "cafef4a5e804f785",
+			"name": "Fallback Staff Area Trespass Rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": {
+					"type": "bool",
+					"value": false
+				},
+				"m_Zones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafefd6ccf5767c6"
+					]
+				},
+				"m_ExcludedFromDeepTrespassingProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9d1efeaa837d",
+						{
+							"ref": "158be035048cd4e5",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						"cafecf0d2c4deaac"
+					],
+					"postInit": true
+				},
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9d1efeaa837d",
+						{
+							"ref": "158be035048cd4e5",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						"cafecf0d2c4deaac",
+						"cafe7ae5311892ca",
+						"cafe896b696bc0b2"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafefd6ccf5767c6": {
+			"parent": "cafea210387d2734",
+			"name": "Misc Staff Areas",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_aExitPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafedc027ca617c6"
+					],
+					"postInit": true
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "713a17bfd22a151b",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -91.28313779834858
+						},
+						"position": {
+							"x": 74.36859893798828,
+							"y": 4.9318928718566895,
+							"z": 66.68132781982422
+						}
+					}
+				}
+			}
+		},
 		{
 			"entities": [
 				{
@@ -1259182,6 +1259368,10 @@
 				},
 				{
 					"ref": "447c944383bef5d0",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "f5fdc1890d177647",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				}
 			],
@@ -1262305,6 +1262495,13 @@
 				"m_bCastShadows": {
 					"type": "bool",
 					"value": true
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.71,
+						"y": 14
+					}
 				}
 			}
 		},

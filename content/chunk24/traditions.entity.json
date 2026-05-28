@@ -32418,8 +32418,8 @@
 			}
 		},
 		"feedd05fea5aba7b": {
-			"parent": "feed2128fff0e13d",
-			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_SuiteBeingCleaned_02",
+			"parent": "feedf34fe77f8bfe",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Conference Kitchen 1",
 			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -32692,7 +32692,7 @@
 			}
 		},
 		"feed628cda6eb2ad": {
-			"parent": "feed2128fff0e13d",
+			"parent": "cafeccf7c4fd0936",
 			"name": "Keyword_KEYCARD_BANGKOK_SKELETON",
 			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordkeys.template?/keyword_keycard_bangkok_skeleton.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordkeys.template?/keyword_keycard_bangkok_skeleton.entitytemplate].pc_entityblueprint",
@@ -32860,24 +32860,6 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "feedff8bd71e6671"
-				}
-			}
-		},
-		"feedd6b3a10c9114": {
-			"parent": "feed2128fff0e13d",
-			"name": "Prof_Bangkok_Guard_CrossBodyGuard01",
-			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_crossbodyguard.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_crossbodyguard.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aHolders": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						{
-							"ref": "feedd05fea5aba7b",
-							"externalScene": null,
-							"exposedEntity": "LegalProfession"
-						}
-					]
 				}
 			}
 		},
@@ -44804,8 +44786,8 @@
 			}
 		},
 		"feed6354d0d0b2d9": {
-			"parent": "feed29b710972f13",
-			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_GeneralStaffArea",
+			"parent": "feedf34fe77f8bfe",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Loading Bay",
 			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -44849,6 +44831,13 @@
 						"exposedEntity": "IsOpen"
 					},
 					"postInit": true
+				},
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
 				}
 			},
 			"events": {
@@ -46340,6 +46329,18 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					},
 					"postInit": true
+				},
+				"m_bIsLocked": {
+					"type": "bool",
+					"value": true
+				},
+				"RequireActivation": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bValueUnlockIfOpened": {
+					"type": "bool",
+					"value": false
 				}
 			},
 			"subsets": {
@@ -46383,6 +46384,18 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					},
 					"postInit": true
+				},
+				"m_bIsLocked": {
+					"type": "bool",
+					"value": true
+				},
+				"RequireActivation": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bValueUnlockIfOpened": {
+					"type": "bool",
+					"value": false
 				}
 			},
 			"subsets": {
@@ -46426,6 +46439,18 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					},
 					"postInit": true
+				},
+				"RequireActivation": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bIsLocked": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bValueUnlockIfOpened": {
+					"type": "bool",
+					"value": false
 				}
 			},
 			"subsets": {
@@ -46512,6 +46537,18 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					},
 					"postInit": true
+				},
+				"m_bIsLocked": {
+					"type": "bool",
+					"value": true
+				},
+				"RequireActivation": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bValueUnlockIfOpened": {
+					"type": "bool",
+					"value": false
 				}
 			},
 			"subsets": {
@@ -47037,6 +47074,18 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					},
 					"postInit": true
+				},
+				"RequireActivation": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bIsLocked": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bValueOpenFromInside": {
+					"type": "bool",
+					"value": true
 				}
 			},
 			"subsets": {
@@ -49478,6 +49527,18 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					},
 					"postInit": true
+				},
+				"RequireActivation": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bIsLocked": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bValueOpenFromInside": {
+					"type": "bool",
+					"value": true
 				}
 			},
 			"subsets": {
@@ -185637,13 +185698,13 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -89.9999965849052
+							"x": -0.013995055663501165,
+							"y": 0.013981394035534419,
+							"z": -179.94404538054943
 						},
 						"position": {
-							"x": 10.164802551269531,
-							"y": -5.342532157897949,
+							"x": 46.35651016235352,
+							"y": 4.291337490081787,
 							"z": 0.00003814697265625
 						}
 					}
@@ -453235,7 +453296,7 @@
 				},
 				"m_bIsLocked": {
 					"type": "bool",
-					"value": false
+					"value": true
 				},
 				"RequireActivation": {
 					"type": "bool",
@@ -453248,6 +453309,14 @@
 				"m_OpenDir": {
 					"type": "IHM5Door.EOpenDir",
 					"value": "OD_AWAY"
+				},
+				"m_bValueUnlockIfOpened": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bValueOpenFromInside": {
+					"type": "bool",
+					"value": true
 				}
 			},
 			"subsets": {
@@ -456463,7 +456532,7 @@
 				},
 				"NPCDispatchKeyword": {
 					"type": "SEntityTemplateReference",
-					"value": null
+					"value": "cafe98e190255779"
 				},
 				"m_Boxes": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -456484,23 +456553,23 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -90
+							"x": -0.0,
+							"y": 0.0,
+							"z": 89.9999965849052
 						},
 						"position": {
-							"x": -0.8451843,
-							"y": 307.5885,
-							"z": 1.7727916
+							"x": 121.0870361328125,
+							"y": -8.776735305786133,
+							"z": 60.65473937988281
 						}
 					}
 				},
 				"m_vGlobalSize": {
 					"type": "SVector3",
 					"value": {
-						"x": 14,
-						"y": 7,
-						"z": 3
+						"x": 11.800000190734863,
+						"y": 8.199999809265137,
+						"z": 3.0
 					}
 				}
 			}
@@ -514900,7 +514969,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.980211953186512e-9,
+							"y": 1.9802119531865122e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -514927,7 +514996,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.980211953186512e-9,
+							"y": 1.9802119531865122e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -514954,7 +515023,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.980211953186512e-9,
+							"y": 1.9802119531865122e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -514981,7 +515050,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.980211953186512e-9,
+							"y": 1.9802119531865122e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -630374,6 +630443,10 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					},
 					"postInit": true
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
 				}
 			}
 		},
@@ -687378,6 +687451,31 @@
 							"ref": "feed9f51d18808f6",
 							"externalScene": null,
 							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe9bc647fae300",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe71d8a39fba38",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe5de1bb6e03e8",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe5740edb940b1",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe4724cb58fdda",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
 						}
 					]
 				}
@@ -687443,6 +687541,31 @@
 							"ref": "cafe912c13c48a63",
 							"externalScene": null,
 							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe9bc647fae300",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe71d8a39fba38",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe5de1bb6e03e8",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe5740edb940b1",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe4724cb58fdda",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
 						}
 					],
 					"postInit": true
@@ -687457,7 +687580,38 @@
 			"properties": {
 				"m_aHolders": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [],
+					"value": [
+						{
+							"ref": "cafe9bc647fae300",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe71d8a39fba38",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe5de1bb6e03e8",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "feedd05fea5aba7b",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe5740edb940b1",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe4724cb58fdda",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						}
+					],
 					"postInit": true
 				}
 			}
@@ -687550,7 +687704,18 @@
 			"properties": {
 				"m_aHolders": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [],
+					"value": [
+						{
+							"ref": "cafe9bc647fae300",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						},
+						{
+							"ref": "cafe71d8a39fba38",
+							"externalScene": null,
+							"exposedEntity": "LegalProfession"
+						}
+					],
 					"postInit": true
 				}
 			}
@@ -1065108,13 +1065273,13 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 89.9999965849052
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.9999965849052
 						},
 						"position": {
 							"x": 2.768768310546875,
-							"y": 1.5121212005615234,
+							"y": 2.7179641723632812,
 							"z": -0.0094146728515625
 						}
 					}
@@ -1065153,13 +1065318,13 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -89.9999965849052
+							"x": -0.0,
+							"y": 0.0,
+							"z": 89.9999965849052
 						},
 						"position": {
 							"x": -4.986671447753906,
-							"y": 2.6939010620117188,
+							"y": 1.5005578994750977,
 							"z": -0.00547027587890625
 						}
 					}
@@ -1133183,7 +1133348,23 @@
 						{
 							"ref": "8167d21314af5dab",
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						}
+						},
+						{
+							"ref": "bde0a6d49baa7256",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "0c56f6c9e2460f86",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						"cafe011022f92c9f",
+						"cafe23a17f85224d",
+						"cafe9bc647fae300",
+						"cafe71d8a39fba38",
+						"cafe5de1bb6e03e8",
+						"feedd05fea5aba7b",
+						"cafe5740edb940b1",
+						"cafe4724cb58fdda"
 					],
 					"postInit": true
 				}
@@ -1182567,7 +1182748,7 @@
 			}
 		},
 		"cafef66725e93d0c": {
-			"parent": "cafeccf7c4fd0936",
+			"parent": "feedf34fe77f8bfe",
 			"name": "Manager's Office",
 			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
@@ -1182616,6 +1182797,13 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					},
 					"postInit": true
+				},
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
 				}
 			},
 			"events": {
@@ -1182637,7 +1182825,7 @@
 			}
 		},
 		"cafe4b36bcde4fa4": {
-			"parent": "feedf34fe77f8bfe",
+			"parent": "cafe7acef4ff7057",
 			"name": "Basement Back",
 			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
@@ -1182734,7 +1182922,7 @@
 			}
 		},
 		"cafecfe2ed537934": {
-			"parent": "feedf34fe77f8bfe",
+			"parent": "cafe7acef4ff7057",
 			"name": "Basement Front",
 			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
@@ -1198579,7 +1198767,7 @@
 			}
 		},
 		"cafeba6939aefb9f": {
-			"parent": "feedf34fe77f8bfe",
+			"parent": "cafe7acef4ff7057",
 			"name": "Basement Pier Access",
 			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
@@ -1211523,12 +1211711,6 @@
 				}
 			}
 		},
-		"feedd46e25ad2174": {
-			"parent": "feedf34fe77f8bfe",
-			"name": "Roof Card readers",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
 		"feed2ae6eb4760c5": {
 			"parent": "feedac8a1d68215f",
 			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Suite_01",
@@ -1212022,7 +1212204,7 @@
 			}
 		},
 		"feed6a57b497ec2a": {
-			"parent": "feedd46e25ad2174",
+			"parent": "feedf34fe77f8bfe",
 			"name": "Roof access",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -1215834,7 +1216016,7 @@
 		},
 		"feed2db44f25888b": {
 			"parent": "feedbfc548d56fef",
-			"name": "ItemSpawner 2",
+			"name": "ItemSpawner Staff Keycard",
 			"factory": "[modules:/zitemspawner.class].pc_entitytype",
 			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
 			"properties": {
@@ -1251785,7 +1251967,8 @@
 					"value": [
 						"cafe3962684920a7",
 						"cafe7ae5311892ca",
-						"cafe896b696bc0b2"
+						"cafe896b696bc0b2",
+						"cafe9d1efeaa837d"
 					],
 					"postInit": true
 				}
@@ -1251856,7 +1252039,7 @@
 		},
 		"cafe8673b2826dac": {
 			"parent": "cafe72c0b796f8f5",
-			"name": "Bar",
+			"name": "Side Bar",
 			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -1251864,23 +1252047,23 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": 89.9999965849052
 						},
 						"position": {
-							"x": 79.35435485839844,
-							"y": -0.3753981292247772,
-							"z": 66.88532257080078
+							"x": 112.98455047607422,
+							"y": -19.983253479003903,
+							"z": 66.56394958496094
 						}
 					}
 				},
 				"m_vGlobalSize": {
 					"type": "SVector3",
 					"value": {
-						"x": 30.799999237060547,
-						"y": 9,
-						"z": 5
+						"x": 7.400000095367432,
+						"y": 3.5,
+						"z": 3.0999999046325684
 					}
 				},
 				"m_order": {
@@ -1254816,7 +1254999,7 @@
 		},
 		"cafece8d1f3d950a": {
 			"parent": "cafe8c79d904bd20",
-			"name": "SetPiece_Surveillance_Camera_Floor 3 Elevator",
+			"name": "SetPiece_Surveillance_Camera_Conference Entrance",
 			"factory": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -1254826,12 +1255009,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 90.00000683018958
+							"z": 89.9999965849052
 						},
 						"position": {
-							"x": 124.7196807861328,
-							"y": -13.299604415893556,
-							"z": 68.95140075683594
+							"x": 114.02349853515624,
+							"y": -73.4854507446289,
+							"z": 68.62771606445312
 						}
 					}
 				},
@@ -1254864,7 +1255047,7 @@
 				},
 				"Rotating": {
 					"type": "bool",
-					"value": false
+					"value": true
 				},
 				"m_eRoomLightFlow": {
 					"type": "ILightEntity.ERoomLightFlow",
@@ -1254876,7 +1255059,7 @@
 				},
 				"Setpiece_Vol": {
 					"type": "float32",
-					"value": 2.0
+					"value": 1.0
 				},
 				"DetectionDistance": {
 					"type": "float32",
@@ -1256133,9 +1256316,813 @@
 					"value": 16.799999237060547
 				}
 			}
+		},
+		"cafe23a17f85224d": {
+			"parent": "cafebb28c8d96155",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_01",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -180.0
+						},
+						"position": {
+							"x": 68.68617248535156,
+							"y": -77.98108673095703,
+							"z": 65.29727935791016
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bIsIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feedea618b0377e2",
+						"externalScene": null,
+						"exposedEntity": "IsOpen"
+					}
+				},
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feedea618b0377e2",
+						"externalScene": null,
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						"feedea618b0377e2"
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorIn": [
+						"feedea618b0377e2"
+					]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe0426cbed8e48": {
+			"parent": "cafebb28c8d96155",
+			"name": "Unlock front door",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "ee473a04b7b23232",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		"cafebb28c8d96155": {
+			"parent": "feedf34fe77f8bfe",
+			"name": "Conference Office (Pasted from Baiju)",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe74918610cb95": {
+			"parent": "cafebb28c8d96155",
+			"name": "Open side door",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "c5b0dc208e0b82ad",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		"cafe85eca8df7298": {
+			"parent": "cafebb28c8d96155",
+			"name": "Open front door",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "ff195ec774447ca3",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		"cafe011022f92c9f": {
+			"parent": "cafebb28c8d96155",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.0
+						},
+						"position": {
+							"x": 75.03401184082031,
+							"y": -86.59097290039062,
+							"z": 65.29721069335938
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bIsIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feedc90999b84c59",
+						"externalScene": null,
+						"exposedEntity": "IsOpen"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feedc90999b84c59",
+						"externalScene": null,
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						"feedc90999b84c59"
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorIn": [
+						"feedc90999b84c59"
+					]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafecf5d078c4697": {
+			"parent": "cafebb28c8d96155",
+			"name": "Unlock side door",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "17e8003186ce9f39",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		"cafe7acef4ff7057": {
+			"parent": "feedf34fe77f8bfe",
+			"name": "Basement",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe418a0f3e4752": {
+			"parent": "feed4450e4d70d01",
+			"name": "SetPiece_Container_Body_Laundry_Trolley_Bangkok Shower Side Room",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_containers.template?/setpiece_container_body_laundry_trolley_bangkok.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_containers.template?/setpiece_container_body_laundry_trolley_bangkok.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 10.164802551269531,
+							"y": -5.342532157897949,
+							"z": 0.00003814697265625
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed9997504aea0b",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafec52942aefd0d": {
+			"parent": "cafe8c79d904bd20",
+			"name": "SetPiece_Surveillance_Camera_Floor 3 Elevator",
+			"factory": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.00000683018958
+						},
+						"position": {
+							"x": 124.7196807861328,
+							"y": -13.299604415893556,
+							"z": 68.95140075683594
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 700
+				},
+				"RotationOffset": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 1.298217494414492,
+							"y": -0.014454928264295544,
+							"z": 4.2479359426580805
+						},
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						}
+					}
+				},
+				"m_bCastShadows": {
+					"type": "bool",
+					"value": true
+				},
+				"Rotating": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eRoomLightFlow": {
+					"type": "ILightEntity.ERoomLightFlow",
+					"value": "LOCAL"
+				},
+				"LightCastShadows": {
+					"type": "bool",
+					"value": true
+				},
+				"Setpiece_Vol": {
+					"type": "float32",
+					"value": 2.0
+				},
+				"DetectionDistance": {
+					"type": "float32",
+					"value": 14.600000381469728
+				},
+				"m_fShadowFadeDistance": {
+					"type": "float32",
+					"value": 10.800000190734863
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"SoundEnabled": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe4724cb58fdda": {
+			"parent": "feedf34fe77f8bfe",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Conference Kitchen 3",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 89.9999965849052
+						},
+						"position": {
+							"x": 114.10822296142578,
+							"y": -84.23363494873047,
+							"z": 65.29396057128906
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feed353fc08f16d9",
+						"externalScene": null,
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feed353fc08f16d9",
+						"externalScene": null,
+						"exposedEntity": "IsOpen"
+					},
+					"postInit": true
+				},
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						"feed353fc08f16d9"
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorIn": [
+						"feed353fc08f16d9"
+					]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe71d8a39fba38": {
+			"parent": "feedf34fe77f8bfe",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Casino Kitchen 2",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 89.9999965849052
+						},
+						"position": {
+							"x": 114.3130874633789,
+							"y": -1.5574661493301392,
+							"z": 65.29158782958984
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feedf54ea9a892a8",
+						"externalScene": null,
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feedf54ea9a892a8",
+						"externalScene": null,
+						"exposedEntity": "IsOpen"
+					},
+					"postInit": true
+				},
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						"feedf54ea9a892a8"
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorIn": [
+						"feedf54ea9a892a8"
+					]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe5de1bb6e03e8": {
+			"parent": "feedf34fe77f8bfe",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Conference Bar Staff",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 102.69654846191406,
+							"y": -56.961055755615234,
+							"z": 65.2939682006836
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feed3584802c57a3",
+						"externalScene": null,
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feed3584802c57a3",
+						"externalScene": null,
+						"exposedEntity": "IsOpen"
+					},
+					"postInit": true
+				},
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						"feed3584802c57a3"
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorIn": [
+						"feed3584802c57a3"
+					]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe5740edb940b1": {
+			"parent": "feedf34fe77f8bfe",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Conference Kitchen 2",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 89.9999965849052
+						},
+						"position": {
+							"x": 114.10855102539064,
+							"y": -74.13982391357422,
+							"z": 65.29396057128906
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feed491244ac90c2",
+						"externalScene": null,
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feed491244ac90c2",
+						"externalScene": null,
+						"exposedEntity": "IsOpen"
+					},
+					"postInit": true
+				},
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						"feed491244ac90c2"
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorIn": [
+						"feed491244ac90c2"
+					]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe9bc647fae300": {
+			"parent": "feedf34fe77f8bfe",
+			"name": "SetPiece_Activator_CardReader_Panel_B_Mid_Casino Kitchen",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_cardreader_panel_b_mid.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 122.21356201171876,
+							"y": -7.221116542816162,
+							"z": 65.29156494140625
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				},
+				"m_bTargetLocked": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feed86f3a3952dde",
+						"externalScene": null,
+						"exposedEntity": "IsDoorLocked"
+					},
+					"postInit": true
+				},
+				"DoorOpen": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feed86f3a3952dde",
+						"externalScene": null,
+						"exposedEntity": "IsOpen"
+					},
+					"postInit": true
+				},
+				"ActivateDevice_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/activators/play_sfx_activator_cardreader_panel_a_mid_01/play_sfx_activator_cardreader_panel_a_mid_electriclock.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				}
+			},
+			"events": {
+				"OnUnlock": {
+					"UnlockDoor": [
+						"feed86f3a3952dde"
+					]
+				},
+				"OnInteractionAnimEvent_A": {
+					"OpenDoorIn": [
+						"feed86f3a3952dde"
+					]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe5981ff4f2e98": {
+			"parent": "cafe72c0b796f8f5",
+			"name": "Bar",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 89.9999965849052
+						},
+						"position": {
+							"x": 79.35435485839844,
+							"y": -0.3753981292247772,
+							"z": 66.88532257080078
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 30.799999237060547,
+						"y": 9,
+						"z": 5
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_NORMAL"
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "594446bec5ba358d",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_rDoor": {
+					"type": "SEntityTemplateReference",
+					"value": "feed2fda65709749"
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "cab64eb5acedfc3a",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_rDoor": {
+					"type": "SEntityTemplateReference",
+					"value": "feed55ee4a13044f"
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "c2ce733819eb023a",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_rDoor": {
+					"type": "SEntityTemplateReference",
+					"value": "feedb244d15478e0"
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "f8a80527b356b467",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_rDoor": {
+					"type": "SEntityTemplateReference",
+					"value": "feede8e10bb45ce1"
+				}
+			}
+		},
 		{
 			"entities": [
 				{
@@ -1258681,6 +1259668,10 @@
 				},
 				{
 					"ref": "1ac0401b2c5e3989",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_corridors_wing_b.brick].pc_entitytype"
+				},
+				{
+					"ref": "daff73d57fe71f78",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_corridors_wing_b.brick].pc_entitytype"
 				},
 				{
@@ -1267741,6 +1268732,18 @@
 	],
 	"overrideDeletes": [
 		{
+			"ref": "8be408e2011087d9",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+		},
+		{
+			"ref": "3fba75d27e3b326b",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+		},
+		{
+			"ref": "e10fc6c7ed7b76ae",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+		},
+		{
 			"ref": "a67ec440c4f46fdd",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 		},
@@ -1268215,6 +1269218,18 @@
 		{
 			"ref": "93bbcbb8b09587c2",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_wing_b_vip_suite.brick].pc_entitytype"
+		},
+		{
+			"ref": "3d3b2e3eabe56605",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_zika.brick].pc_entitytype"
+		},
+		{
+			"ref": "496da9570edeecb7",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_zika.brick].pc_entitytype"
+		},
+		{
+			"ref": "e5022b4b8f75e217",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_zika.brick].pc_entitytype"
 		},
 		{
 			"ref": "dc2a62dc352229c2",

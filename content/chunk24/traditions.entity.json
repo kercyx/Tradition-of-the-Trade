@@ -514969,7 +514969,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -514996,7 +514996,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -515023,7 +515023,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -515050,7 +515050,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -621089,13 +621089,13 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 18.99995207265953,
-							"y": -0.0004345707828448172,
-							"z": -128.25085313236548
+							"x": 18.999950458141377,
+							"y": -0.00041237267620467894,
+							"z": -128.25087449624007
 						},
 						"position": {
-							"x": 80.61705780029297,
-							"y": -13.04415798187256,
+							"x": 80.53863525390625,
+							"y": -12.918251037597656,
 							"z": 75.27153015136719
 						}
 					}
@@ -1258771,6 +1258771,93 @@
 					"value": "cafecda14d1eb466"
 				}
 			}
+		},
+		"cafe1af2b8648780": {
+			"parent": "cafeb247e6da4993",
+			"name": "Gym Area",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe1f38497c71f2": {
+			"parent": "cafe1af2b8648780",
+			"name": "3dAE_AG_Gym_MainRoom",
+			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.00000683018958
+						},
+						"position": {
+							"x": -1.2843704223632812,
+							"y": 1.7649269104003906,
+							"z": 1.9968185424804688
+						}
+					}
+				},
+				"m_bEnableTravelDistance": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d46c8b0c8d69ed30",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					},
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": []
+			}
+		},
+		"cafe5213640d35ea": {
+			"parent": "cafe1f38497c71f2",
+			"name": "play_gym_house_01",
+			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_pEmitter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1f38497c71f2"
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/distractions/distraction_sound_militaryradio/play_distraction_militaryradio_hiphopmusic.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_bStopAtSceneReset": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bStopAtEntityDeletion": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe4abb020fbbb8": {
+			"parent": "cafe1f38497c71f2",
+			"name": "OMOD_GymMusic",
+			"factory": "[modules:/zaudioocclusionmodentity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioocclusionmodentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rTargetGroup": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_fMaxOcclusion": {
+					"type": "float32",
+					"value": 0.5
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
@@ -1271228,6 +1271315,10 @@
 		},
 		{
 			"ref": "8965a445bdda8893",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+		},
+		{
+			"ref": "3e3cbdd5ef2fcf0e",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 		},
 		{

@@ -1815,7 +1815,7 @@
 		},
 		"feed96657b1b15ad": {
 			"parent": "feed58aad713b48a",
-			"name": "CHAR_Opulent_GenericGuest_M_",
+			"name": "CHAR_Opulent_GenericGuest_M_Class Leader",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -1861,7 +1861,7 @@
 				},
 				"m_eRequiredVoiceVariation": {
 					"type": "EActorVoiceVariation",
-					"value": "eAVV_Undefined"
+					"value": "eAVV_CIVMALE07"
 				},
 				"m_nWeaponIndex": {
 					"type": "int32",
@@ -1932,17 +1932,12 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 21.064615
+							"z": 0
 						},
 						"position": {
 							"x": 74.69919,
 							"y": -13.6121645,
 							"z": 71.26461
-						},
-						"scale": {
-							"x": 0.9999999990571058,
-							"y": 0.9999999990571058,
-							"z": 1
 						}
 					}
 				},
@@ -4333,6 +4328,167 @@
 				"m_rActBehavior": {
 					"type": "SEntityTemplateReference",
 					"value": "feed30955f8f4993"
+				}
+			}
+		},
+		"cafebf7ff9a3169b": {
+			"parent": "cafef87fea08c6b8",
+			"name": "DramaSituation2Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef87fea08c6b8",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafed47bf72cb561"
+					]
+				}
+			}
+		},
+		"cafed47bf72cb561": {
+			"parent": "cafef87fea08c6b8",
+			"name": "AOL_da34029_gymtrainer",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/opulent/34000_ambient/da34029_gymtrainer.sweetdialog].pc_dialogevent",
+						"flag": "5F"
+					}
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe728e3ea3cbbc",
+					"postInit": true
+				}
+			},
+			"events": {
+				"Completed": {
+					"Done": [
+						"cafebf7ff9a3169b"
+					]
+				}
+			}
+		},
+		"cafeff5687d19d20": {
+			"parent": "cafef87fea08c6b8",
+			"name": "ActorProviderWaypoint",
+			"factory": "[modules:/zactorproviderapproach.class].pc_entitytype",
+			"blueprint": "[modules:/zactorproviderapproach.class].pc_entityblueprint",
+			"properties": {
+				"m_aWaypoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"feedd120caf2ce8c"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafeae21eca4e0d5": {
+			"parent": "cafef87fea08c6b8",
+			"name": "Biker Active",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9be7ef3dd475"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe728e3ea3cbbc": {
+			"parent": "cafef87fea08c6b8",
+			"name": "Test",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeff5687d19d20"
+				}
+			}
+		},
+		"cafe9be7ef3dd475": {
+			"parent": "cafeae21eca4e0d5",
+			"name": "ActStateCondition",
+			"factory": "[modules:/zactbehaviorstatecondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactbehaviorstatecondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rActBehavior": {
+					"type": "SEntityTemplateReference",
+					"value": "feedd120caf2ce8c"
+				},
+				"m_bIsPreparing": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bIsEntering": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIsPlaying": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bIsStopping": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafef87fea08c6b8": {
+			"parent": "feed96657b1b15ad",
+			"name": "Personal trainer training class",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe728e3ea3cbbc"
+					]
+				},
+				"m_nBasePriority": {
+					"type": "int32",
+					"value": 0
+				},
+				"m_eExclusionLayer": {
+					"type": "EExclusionLayer",
+					"value": "EL_NONE"
+				},
+				"m_nCooldown": {
+					"type": "float32",
+					"value": 5.0
+				},
+				"m_aEnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeae21eca4e0d5"
+					]
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_bTerminateOnDone": {
+					"type": "bool",
+					"value": false
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 1
 				}
 			}
 		}

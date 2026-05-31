@@ -20559,6 +20559,13 @@
 						"cafec04041e7c28d"
 					],
 					"postInit": true
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe05dc393ef6bc",
+						"cafef70298bae6ca"
+					]
 				}
 			}
 		},
@@ -20618,7 +20625,7 @@
 		},
 		"cafe64885320518b": {
 			"parent": "cafe574fcf381361",
-			"name": "CHAR_SmoothSnake_Civ_Guest_M_17",
+			"name": "CHAR_Staff_M_OnBreak",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -20739,7 +20746,8 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
 						"cafe1983381b2956",
-						"cafecbdb6b3efe3c"
+						"cafecbdb6b3efe3c",
+						"cafe05dc393ef6bc"
 					]
 				}
 			}
@@ -20970,7 +20978,7 @@
 		},
 		"cafea98ebb25da5d": {
 			"parent": "cafe574fcf381361",
-			"name": "CHAR_SmoothSnake_Civ_Guest_F_13",
+			"name": "CHAR_Staff_F_Manager",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -21040,14 +21048,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -48.47959713494828
+							"x": -0.0,
+							"y": 0.0,
+							"z": -122.00864228777938
 						},
 						"position": {
-							"x": 115.79158782958984,
-							"y": -62.88296890258789,
-							"z": 49.69686126708984
+							"x": 116.10770416259766,
+							"y": -65.8878402709961,
+							"z": 49.696807861328125
 						}
 					}
 				},
@@ -25959,11 +25967,11 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -90.62856757483236
+							"z": -90.62856078251882
 						},
 						"position": {
 							"x": 119.8778076171875,
-							"y": -67.2304458618164,
+							"y": -67.39319610595703,
 							"z": 50.44134140014648
 						}
 					}
@@ -25971,7 +25979,7 @@
 				"m_vGlobalSize": {
 					"type": "SVector3",
 					"value": {
-						"x": 21.711999893188477,
+						"x": 28.312000274658203,
 						"y": 14.789999961853027,
 						"z": 2.9937899112701416
 					}
@@ -34158,9 +34166,1411 @@
 					"value": "cafeda24aea71c16"
 				}
 			}
+		},
+		"cafef7637bda9810": {
+			"parent": "cafe05dc393ef6bc",
+			"name": "Woman",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea98ebb25da5d",
+					"postInit": true
+				}
+			}
+		},
+		"cafe05dc393ef6bc": {
+			"parent": "cafea98ebb25da5d",
+			"name": "Spots HM as Bellboy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_nCooldown": {
+					"type": "float32",
+					"value": 35
+				},
+				"m_aStartConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9d3d2cb7c3b4"
+					],
+					"postInit": true
+				},
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef7637bda9810"
+					],
+					"postInit": true
+				},
+				"m_aEnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafede4ec6e0b205",
+						"cafe42b0cbaaf9d3"
+					],
+					"postInit": true
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 50
+				}
+			}
+		},
+		"cafe9b0ce7b26532": {
+			"parent": "cafe05dc393ef6bc",
+			"name": "act_fr_stand_point",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_point.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_point.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef7637bda9810",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_rOrientToTransform": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				}
+			},
+			"events": {
+				"OnReached": {
+					"Start": [
+						"cafed4626beecc80"
+					]
+				}
+			}
+		},
+		"cafed4626beecc80": {
+			"parent": "cafe05dc393ef6bc",
+			"name": "AOL_missionstory_bellboy_f_001",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/missionstory_bellboy_f_001.sweetdialogitem].pc_dialogevent",
+						"flag": "5F"
+					}
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef7637bda9810"
+				}
+			},
+			"events": {
+				"Aborted": {
+					"Done": [
+						"cafe0f129ae419c7"
+					]
+				},
+				"Completed": {
+					"Done": [
+						"cafe0f129ae419c7"
+					],
+					"SetTrue": [
+						"cafe65175df66cfe",
+						"cafe21ee160f39ea"
+					],
+					"SetFalse": [
+						"cafe42b0cbaaf9d3"
+					]
+				}
+			}
+		},
+		"cafe9d3d2cb7c3b4": {
+			"parent": "cafe05dc393ef6bc",
+			"name": "HM is near Boss and is spotted",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeb44f3940dc49",
+						"cafe559438b80c10"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe0f129ae419c7": {
+			"parent": "cafe05dc393ef6bc",
+			"name": "DramaSituationProxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe05dc393ef6bc"
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafe9b0ce7b26532",
+						"cafed4626beecc80"
+					]
+				}
+			}
+		},
+		"cafe868a95bdf806": {
+			"parent": "cafeb44f3940dc49",
+			"name": "VolumeSphere",
+			"factory": "[modules:/zspherevolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspherevolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_fRadius": {
+					"type": "float32",
+					"value": 7.0
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea98ebb25da5d",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb44f3940dc49": {
+			"parent": "cafe9d3d2cb7c3b4",
+			"name": "VolumeTriggerCharacter",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Spheres": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe868a95bdf806"
+					]
+				},
+				"m_TriggerOnHitman": {
+					"type": "bool",
+					"value": true
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Clear": []
+				},
+				"OnTrue": {
+					"FrantzWetness": []
+				}
+			}
+		},
+		"cafe559438b80c10": {
+			"parent": "cafe9d3d2cb7c3b4",
+			"name": "ActorCanSeeCondition",
+			"factory": "[modules:/zactorcanseecondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorcanseecondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea98ebb25da5d"
+				}
+			}
+		},
+		"cafea11f1ebbbfa0": {
+			"parent": "cafef70298bae6ca",
+			"name": "ConditionList HitmanInteractionIsActive",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafea6dcb395c255"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe3d4b1b7ed83f": {
+			"parent": "cafe6f68bef7b1f7",
+			"name": "VBB_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe6f68bef7b1f7": {
+			"parent": "cafef70298bae6ca",
+			"name": "SetPiece_Activator_Dialogue",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea98ebb25da5d"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bForceVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea98ebb25da5d"
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_talkto.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_golden.sweetmenutext?/golden_unique_staffmanager_f_name_8dcff92c-9f35-42ff-9025-f1e8b3210194.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "abbbb6bc-9c04-4217-9768-c5d899054b41"
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -0.9022164940834044
+						},
+						"position": {
+							"x": -0.01917899958789349,
+							"y": -0.23585499823093417,
+							"z": 0
+						}
+					}
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe3d4b1b7ed83f",
+						"cafe65175df66cfe",
+						"cafede4ec6e0b205"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"Started": {
+					"SetTrue": [
+						"cafea6dcb395c255"
+					],
+					"SetFalse": [
+						"cafe3d4b1b7ed83f"
+					]
+				},
+				"OnFalsehmfaway": {
+					"SetFalse": [
+						"cafea6dcb395c255"
+					],
+					"SetTrue": [
+						"cafe3d4b1b7ed83f"
+					],
+					"Done": [
+						"cafe414e6790323f"
+					]
+				}
+			}
+		},
+		"cafea6dcb395c255": {
+			"parent": "cafea11f1ebbbfa0",
+			"name": "VBB_Interacting",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafef70298bae6ca": {
+			"parent": "cafea98ebb25da5d",
+			"name": "Bellboy HM conversation",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe414e6790323f"
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 51
+				},
+				"m_eReentryBehavior": {
+					"type": "ZDramaSituationEntity.EReentryBehavior",
+					"value": "RB_RESTART"
+				},
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe65175df66cfe"
+					],
+					"postInit": true
+				},
+				"m_ConditionList": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafea11f1ebbbfa0"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe00b1540419db": {
+			"parent": "cafef70298bae6ca",
+			"name": "Manager Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafea98ebb25da5d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe414e6790323f": {
+			"parent": "cafef70298bae6ca",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe00b1540419db"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafed5a29361aeff"
+					],
+					"Set": [
+						"cafe7046878cc44e"
+					]
+				},
+				"OnDone": {
+					"Clear": [
+						"cafe7046878cc44e"
+					]
+				}
+			}
+		},
+		"cafed5a29361aeff": {
+			"parent": "cafef18cf0d48de1",
+			"name": "HeroOneLiner Greeting",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/golden/gecko/40000_story/dr40423_oppgrd47reportduty.sweetdialog?/dr40423_oppgrd47reportduty_47_001.sweetdialogitem].pc_dialogevent",
+						"flag": "5F"
+					}
+				}
+			},
+			"events": {
+				"Aborted": {
+					"Done": []
+				},
+				"Completed": {
+					"Start": [
+						"cafec41350142506"
+					]
+				}
+			}
+		},
+		"cafec41350142506": {
+			"parent": "cafef18cf0d48de1",
+			"name": "DL_missionstory_bellboy_f_003",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/missionstory_bellboy_f_003.sweetdialogitem].pc_dialogevent",
+						"flag": "5F"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe00b1540419db"
+				},
+				"m_eGesture": {
+					"type": "EGestureCategory",
+					"value": "EGC_AmbientDialog"
+				}
+			}
+		},
+		"cafef18cf0d48de1": {
+			"parent": "cafef70298bae6ca",
+			"name": "Lines",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe65175df66cfe": {
+			"parent": "cafe6f68bef7b1f7",
+			"name": "Manager wants to talk to Bellboy HM",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe42b0cbaaf9d3": {
+			"parent": "cafe05dc393ef6bc",
+			"name": "Has not spoken to HM",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe45c44aafac05": {
+			"parent": "cafef18cf0d48de1",
+			"name": "HeroOneLiner Response",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/golden/gecko/40000_story/dr40456_oppstyvsnt47newguy.sweetdialog?/dr40456_oppstyvsnt47newguy_47_002.sweetdialogitem].pc_dialogevent",
+						"flag": "5F"
+					}
+				}
+			},
+			"events": {
+				"Aborted": {
+					"Done": [
+						"cafe414e6790323f"
+					],
+					"SetFalse": [
+						"cafe65175df66cfe"
+					]
+				},
+				"Completed": {
+					"Done": [
+						"cafe414e6790323f"
+					],
+					"SetFalse": [
+						"cafe65175df66cfe"
+					]
+				}
+			}
+		},
+		"cafedec9598b1c0f": {
+			"parent": "cafef18cf0d48de1",
+			"name": "HeroOneLiner Already Done",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/golden/gecko/40000_story/dr40438_oppgrdtargetsgone.sweetdialog?/dr40438_oppgrdtargetsgone_47_002.sweetdialogitem].pc_dialogevent",
+						"flag": "5F"
+					}
+				}
+			},
+			"events": {
+				"Aborted": {
+					"Done": [
+						"cafe414e6790323f"
+					],
+					"SetFalse": [
+						"cafe65175df66cfe"
+					]
+				},
+				"Completed": {
+					"Done": [
+						"cafe414e6790323f"
+					],
+					"SetFalse": [
+						"cafe65175df66cfe"
+					]
+				}
+			}
+		},
+		"cafef19363575311": {
+			"parent": "cafec41350142506",
+			"name": "Line complete",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec41350142506"
+				},
+				"m_eState": {
+					"type": "ZCharacterSpeakCondition.EState",
+					"value": "Completed"
+				},
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.20000000298023224
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Poll": [
+						"cafeaea9f88a5d97"
+					],
+					"SetTrue": [
+						"cafe21ee160f39ea"
+					],
+					"Done": [
+						"cafeac5e972b054b"
+					]
+				}
+			}
+		},
+		"cafeaea9f88a5d97": {
+			"parent": "cafec41350142506",
+			"name": "Poll_IsFrantzDed",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8da0eadc9c6e"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"Start": [
+						"cafe45c44aafac05"
+					]
+				},
+				"PollFalse": {
+					"Start": [
+						"cafedec9598b1c0f"
+					]
+				}
+			}
+		},
+		"cafeb14d763c359e": {
+			"parent": "cafeb9dc4df8b4c4",
+			"name": "ActorDeath",
+			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb9dc4df8b4c4"
+				}
+			},
+			"events": {
+				"OnDead": {
+					"SetFalse": [
+						"cafe8da0eadc9c6e"
+					]
+				}
+			}
+		},
+		"cafe8da0eadc9c6e": {
+			"parent": "cafeb14d763c359e",
+			"name": "Fat Fuch is Alive VBB",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe994e064c0a42": {
+			"parent": "cafe2a04677c0c74",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea98ebb25da5d",
+					"postInit": true
+				}
+			}
+		},
+		"cafe2a04677c0c74": {
+			"parent": "cafea98ebb25da5d",
+			"name": "Bellboy Conversation STANCE",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe994e064c0a42"
+					]
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef70298bae6ca"
+					]
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 49
+				},
+				"m_aEnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef00138e7bc26"
+					]
+				},
+				"m_aStartConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9d3d2cb7c3b4"
+					],
+					"postInit": true
+				},
+				"m_bTerminateOnDone": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafeac5e972b054b": {
+			"parent": "cafe2a04677c0c74",
+			"name": "DramaSituationProxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2a04677c0c74"
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafe24af9c2dbdad"
+					]
+				}
+			}
+		},
+		"cafe24af9c2dbdad": {
+			"parent": "cafe2a04677c0c74",
+			"name": "Act_FR_Stand_Impatient",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_impatient.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_impatient.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe994e064c0a42",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_bUseConversationHelper": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rOrientToTransform": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_rConvertionHelperTarget": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 45
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Done": [
+						"cafeac5e972b054b"
+					]
+				}
+			}
+		},
+		"cafef00138e7bc26": {
+			"parent": "cafe2a04677c0c74",
+			"name": "EC Conversation Stance",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe65175df66cfe",
+						"cafede4ec6e0b205"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe7046878cc44e": {
+			"parent": "cafef70298bae6ca",
+			"name": "No HMClose",
+			"factory": "[modules:/zaimodifieractor.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifieractor.class].pc_entityblueprint",
+			"properties": {
+				"m_bIgnoreLowNoise": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bIgnoreDistractions": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bSuppressSocialGreeting": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bIgnoreSillyHitman": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bIgnoreAnnoyingHitman": {
+					"type": "bool",
+					"value": true
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea98ebb25da5d",
+					"postInit": true
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "097ba7fd45c71809",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 0
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "cd447e8e3aa17b49",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 1
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "0175a893-bd88-432d-b41a-fd2f4e58f25d"
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "69709a5ef9246ce5",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 2
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "dfe79ddb67cbb18c",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 6
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "b5ef2cb5d2f7dc49",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 4
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "91d230deaf4b362f",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 5
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "aa6f1937f350e486",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 2
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "0175a893-bd88-432d-b41a-fd2f4e58f25d"
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "daff73d57fe71f78",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_corridors_wing_b.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 1
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "ab0a0e66d5475e6f",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_lounge.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 6
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "56d0de403d1602f5",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_lounge.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 4
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "3d7443815b8c00d9",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_dining.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 5
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "8df8730d95123ac1",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_dining.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 1
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "21b56722bca0947e",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 4
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "243a03ec8dee5b7a",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 2
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "f7bab638d371ac10",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 5
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "e9c3412339ce445e",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 0
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "3a4a5a44c0e9a447",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 108.187805,
+							"y": -32.337112,
+							"z": 54.981003
+						}
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "11b1950b7e71831d",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_corridors_wing_b.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -126.94094
+						},
+						"position": {
+							"x": 109.10512,
+							"y": -69.04949,
+							"z": 60.10745
+						}
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "96f46bc3c47423a5",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_corridors_wing_b.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -80.72328
+						},
+						"position": {
+							"x": 82.368744,
+							"y": -72.164894,
+							"z": 60.107464
+						}
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "c1b80d4ede913cd4",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_corridors_wing_b.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -49.124165
+						},
+						"position": {
+							"x": 109.43959,
+							"y": -63.719406,
+							"z": 60.10745
+						}
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "0cbf9bc8540e73fd",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_corridors_wing_b.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 10.4275465
+						},
+						"position": {
+							"x": 113.06227,
+							"y": -63.09051,
+							"z": 60.10745
+						}
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "4040446558356319",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_corridors_wing_b.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -135.04475
+						},
+						"position": {
+							"x": 82.51573,
+							"y": -75.07652,
+							"z": 60.107464
+						}
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "5ca00d78dc1ecda9",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_corridors_wing_b.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -136.38354
+						},
+						"position": {
+							"x": 84.33817,
+							"y": -75.87544,
+							"z": 60.107464
+						}
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "9aa53d782b40d9e3",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 53.468193
+						},
+						"position": {
+							"x": 67.98816,
+							"y": -38.974266,
+							"z": 49.690403
+						}
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "72e19a91622b2321",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -83.76588
+						},
+						"position": {
+							"x": 74.348,
+							"y": -37.90409,
+							"z": 49.696445
+						}
+					}
+				}
+			}
+		},
 		{
 			"entities": [
 				{
@@ -34366,7 +35776,12 @@
 		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_corridors_wing_b.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/bangkok/mapcontent_bangkok.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/bangkok/dressing_room_206_tiger.brick].pc_entitytype",
-		"[assembly:/_pro/scenes/missions/bangkok/dressing_room_207_tiger.brick].pc_entitytype"
+		"[assembly:/_pro/scenes/missions/bangkok/dressing_room_207_tiger.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_lounge.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_dining.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
 	],
 	"subType": "brick",
 	"quickEntityVersion": 3.1,

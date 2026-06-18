@@ -1,0 +1,1 @@
+G2GFxDataTool.exe -i ./hud.swf -b "/_pro/scenes/missions/budapest/hud/" -s

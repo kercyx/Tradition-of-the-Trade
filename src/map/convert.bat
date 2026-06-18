@@ -1,0 +1,1 @@
+G2GFxDataTool.exe -i ./traditionsmap.swf -b "/_pro/scenes/missions/budapest/maps/_scene_mission_traditions/" -s

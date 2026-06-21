@@ -7,6 +7,8 @@ package
    import _Scene_Mission_Tiger.SLICE_04;
    import _Scene_Mission_Tiger.SLICE_05;
    import flash.display.Sprite;
+   import hud.maptrackers.BaseMapTracker;
+   import hud.maptrackers.ElevatorMapTracker;
    
    public class _Scene_Mission_Tiger_Main extends Sprite
    {
@@ -14,7 +16,7 @@ package
       public function _Scene_Mission_Tiger_Main()
       {
          super();
-         var _loc1_:Array = [SLICE_00,SLICE_01,SLICE_02,SLICE_03,SLICE_04,SLICE_05];
+         var _loc1_:Array = [SLICE_00,SLICE_01,SLICE_02,SLICE_03,SLICE_04,SLICE_05,BaseMapTracker,ElevatorMapTracker];
       }
    }
 }

@@ -914,6 +914,12 @@ const budapestChallenges = [
 					Scope: "session",
 					States: {
 						Start: {
+							StartingSuit: {
+								Condition: {
+									$eq: ["$Value", "00df8c42-2f8f-492f-b03c-23257b4adc2c"]
+								},
+								Transition: "Primed"
+							},
 							Disguise: {
 								Condition: {
 									$eq: ["$Value", "00df8c42-2f8f-492f-b03c-23257b4adc2c"]

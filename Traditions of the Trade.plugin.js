@@ -888,6 +888,61 @@ const budapestChallenges = [
 					}
 				},
 				Tags: ["story", "easy", "feats"]
+			},
+			{
+				Id: "515435b4-2c32-4f7f-b392-25ac789c82a5",
+				Name: "UI_CHALLENGES_TRADITIONS_SWIMWEAR_NAME",
+				ImageName: "images/challenges/traditions/swimwear.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_SWIMWEAR_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							StartingSuit: {
+								Condition: {
+									$eq: ["$Value", "00df8c42-2f8f-492f-b03c-23257b4adc2c"]
+								},
+								Transition: "Primed"
+							},
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "00df8c42-2f8f-492f-b03c-23257b4adc2c"]
+								},
+								Transition: "Primed"
+							}
+						},
+						Primed: {
+							"exit_gate": {
+								Transition: "Success"
+							},
+							Disguise: {
+								Condition: {
+									$not: {
+										$eq: ["$Value", "00df8c42-2f8f-492f-b03c-23257b4adc2c"]
+									}
+								},
+								Transition: "Start"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "feats"]
 			}
 		]
 	},

@@ -2880,14 +2880,14 @@ module.exports = function TraditionsOfTheTrade(controller) {
 		Capabilities: [],
 		Qualities: {},
 		Properties: {
-			Icon: "images/bdm_tiles/location_parent_budapest/tile.jpg",
-			LockedIcon: "images/bdm_tiles/location_parent_budapest/tile.jpg",
+			Icon: "images/locations/traditions/tile.jpg",
+			LockedIcon: "images/locations/traditions/tile.jpg",
 			DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
 			DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
 			IsLocked: false,
 			UpcomingContent: false,
 			UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			Background: "images/bdm_tiles/location_parent_budapest/background.jpg",
+			Background: "images/locations/traditions/background.jpg",
 			Order: 75,
 			LimitedLoadout: false,
 			NormalLoadoutUnlock: "",
@@ -2895,7 +2895,8 @@ module.exports = function TraditionsOfTheTrade(controller) {
 			Season: 1,
 			RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
 			Entitlements: ["LOCATION_BANGKOK"]
-		}
+		},
+		DisplayNameLocKey: "UI_LOCATION_PARENT_BUDAPEST_CITY"
 	}
 
 	controller.configManager.configs.LocationsData["children"]["LOCATION_BUDAPEST"] = {
@@ -2912,22 +2913,24 @@ module.exports = function TraditionsOfTheTrade(controller) {
 		Qualities: {},
 		Properties: {
 			ParentLocation: "LOCATION_PARENT_BUDAPEST",
-			Icon: "images/bdm_tiles/location_parent_budapest/tile.jpg",
-			LockedIcon: "images/bdm_tiles/location_parent_budapest/tile.jpg",
+			Icon: "images/locations/traditions/tile.jpg",
+			LockedIcon: "images/locations/traditions/tile.jpg",
 			DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
 			DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
 			IsLocked: false,
 			UpcomingContent: false,
 			UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			Background: "images/bdm_tiles/location_parent_budapest/background.jpg",
-			Order: 0,
+			Background: "images/locations/traditions/background.jpg",
+			Order: 220,
 			LimitedLoadout: false,
 			ProgressionKey: "LOCATION_BUDAPEST",
+			Season: 1,
 			CreateContractId: "964fd95c-789c-412c-bff5-17d276a92844",
 			HideProgression: false,
 			RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
 			Entitlements: ["H1_LEGACY_EXPANSION"]
-		}
+		},
+		DisplayNameLocKey: "UI_LOCATION_BUDAPEST_CITY"
 	}
 
 	controller.configManager.configs.LocationsData["children"]["LOCATION_BUDAPEST_CONVENTION"] = {
@@ -2944,22 +2947,24 @@ module.exports = function TraditionsOfTheTrade(controller) {
 		Qualities: {},
 		Properties: {
 			ParentLocation: "LOCATION_PARENT_BUDAPEST",
-			Icon: "images/bdm_tiles/location_parent_budapest/tile_day.jpg",
-			LockedIcon: "images/bdm_tiles/location_parent_budapest/tile_day.jpg",
+			Icon: "images/locations/traditions/tile_day.jpg",
+			LockedIcon: "images/locations/traditions/tile_day.jpg",
 			DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
 			DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
 			IsLocked: false,
 			UpcomingContent: false,
 			UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			Background: "images/bdm_tiles/location_parent_budapest/background_day.jpg",
-			Order: 2,
+			Background: "images/locations/traditions/background_day.jpg",
+			Order: 230,
 			LimitedLoadout: false,
 			ProgressionKey: "LOCATION_BUDAPEST",
+			Season: 1,
 			CreateContractId: "964fd95c-789c-412c-bff5-17d276a92844",
 			HideProgression: false,
 			RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
 			Entitlements: ["H1_LEGACY_EXPANSION"],
 		},
+		DisplayNameLocKey: "UI_LOCATION_BUDAPEST_CITY"
 	};
 
 	controller.configManager.configs.LocationsData["parents"] = Object.entries(
@@ -3003,6 +3008,18 @@ module.exports = function TraditionsOfTheTrade(controller) {
 		"b982b3e7-bae8-4ab7-8c54-81db2277d2c9",
 		"15daf48b-ced6-4e1c-b7e1-959ac8ebad1f"
 	]
+
+	controller.configManager.configs["PlayerProfilePage"]["PlayerProfileXp"]["Seasons"][0]["Locations"].push(
+		{
+			"LocationId": "LOCATION_PARENT_BUDAPEST",
+			"Xp": 0,
+			"ActionXp": 0,
+			"LocationProgression": {
+				"Level": 1,
+				"MaxLevel": 20
+			}
+		}
+	);
 
 	// Add area discovered persistentBools to AreaMap
 	const persistentBools = [

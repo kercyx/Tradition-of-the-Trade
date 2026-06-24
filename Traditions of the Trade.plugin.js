@@ -903,9 +903,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 				Icon: "challenge_category_feats",
-				LocationId: "LOCATION_BUDAPEST",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "parentlocation",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -2944,14 +2944,14 @@ module.exports = function TraditionsOfTheTrade(controller) {
 		Qualities: {},
 		Properties: {
 			ParentLocation: "LOCATION_PARENT_BUDAPEST",
-			Icon: "images/bdm_tiles/location_parent_budapest/tile.jpg",
-			LockedIcon: "images/bdm_tiles/location_parent_budapest/tile.jpg",
+			Icon: "images/bdm_tiles/location_parent_budapest/tile_day.jpg",
+			LockedIcon: "images/bdm_tiles/location_parent_budapest/tile_day.jpg",
 			DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
 			DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
 			IsLocked: false,
 			UpcomingContent: false,
 			UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			Background: "images/bdm_tiles/location_parent_budapest/background.jpg",
+			Background: "images/bdm_tiles/location_parent_budapest/background_day.jpg",
 			Order: 2,
 			LimitedLoadout: false,
 			ProgressionKey: "LOCATION_BUDAPEST",
@@ -2960,7 +2960,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 			RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
 			Entitlements: ["H1_LEGACY_EXPANSION"],
 		},
-  };
+	};
 
 	controller.configManager.configs.LocationsData["parents"] = Object.entries(
 		controller.configManager.configs.LocationsData["parents"]

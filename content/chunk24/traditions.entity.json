@@ -514993,7 +514993,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -515020,7 +515020,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -515047,7 +515047,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -515074,7 +515074,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -1262683,6 +1262683,42 @@
 					}
 				}
 			}
+		},
+		"cafe31982907cfe8": {
+			"parent": "fffffffffffffffe",
+			"name": "Pathfinder",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe941bba60887e": {
+			"parent": "cafe31982907cfe8",
+			"name": "PathfinderConfiguration",
+			"factory": "[modules:/zpathfinderconfiguration.class].pc_entitytype",
+			"blueprint": "[modules:/zpathfinderconfiguration.class].pc_entityblueprint",
+			"properties": {
+				"m_NavpowerResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/scenes/missions/bangkok/scene_traditions.navp].pc_navp",
+						"flag": "5F"
+					}
+				}
+			}
+		},
+		"cafe42a15a8ae12a": {
+			"parent": "cafe31982907cfe8",
+			"name": "ReasoningGridConfig",
+			"factory": "[modules:/zreasoninggridconfigentity.class].pc_entitytype",
+			"blueprint": "[modules:/zreasoninggridconfigentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pGrid": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/scenes/missions/bangkok/_scene_traditions_scene.airg].pc_airg",
+						"flag": "5F"
+					}
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
@@ -1269517,40 +1269553,6 @@
 				"m_InitialState": {
 					"type": "IHM5Door.EInitialState",
 					"value": "IS_CLOSED"
-				}
-			}
-		},
-		{
-			"entities": [
-				{
-					"ref": "dccd60e1b45c92e4",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
-				}
-			],
-			"properties": {
-				"m_NavpowerResourceID": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/_pro/scenes/missions/bangkok/scene_traditions.navp].pc_navp",
-						"flag": "5F"
-					}
-				}
-			}
-		},
-		{
-			"entities": [
-				{
-					"ref": "9eeab27cd574f5f5",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
-				}
-			],
-			"properties": {
-				"m_pGrid": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/_pro/scenes/missions/bangkok/_scene_traditions_scene.airg].pc_airg",
-						"flag": "5F"
-					}
 				}
 			}
 		},
@@ -1289099,6 +1289101,14 @@
 		},
 		{
 			"ref": "d5209c7dc2df9f96",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
+		},
+		{
+			"ref": "dccd60e1b45c92e4",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
+		},
+		{
+			"ref": "9eeab27cd574f5f5",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
 		}
 	],

@@ -2790,7 +2790,7 @@ const budapestChallenges = [
 				RuntimeType: "Hit",
 				Definition: {
 					Constants: {
-						Goal: 51
+						Goal: 44
 					},
 					Context: {
 						AreaIDs: []
@@ -3031,7 +3031,6 @@ module.exports = function TraditionsOfTheTrade(controller) {
 		"03308329-300f-4ea0-b13f-546f26596820",
 		"e09d18aa-f11b-4cfa-8ae4-f4832aa99e6c",
 		"3906e8b0-9a95-4f8f-89d3-9e38e4aa1c83",
-		"5ac493b8-d274-45f5-a010-bd4e4996892c",
 		"6dd12404-6d9e-49d9-88dd-442137d5bd28",
 		"74ac4ea5-d5d0-4e94-9c8f-c97551d13e07",
 		"b3a8ed81-0243-463a-9dae-d721a72175de",
@@ -3052,12 +3051,6 @@ module.exports = function TraditionsOfTheTrade(controller) {
 		"a7209998-f6db-45b6-ad63-7ee94c64bf7a",
 		"eb5883ae-872d-475b-86e4-3ba6a5a4efa5",
 		"53a30349-e22b-4c21-862f-6b746f5c3150",
-		"d8bc99ae-3063-4197-9a60-253bd44645df",
-		"9183c418-a521-4030-a5b3-85279ab09ad1",
-		"80f0b168-6b3c-4055-a2db-4435e1992b6c",
-		"11ab1f05-0b91-4bc4-94cd-ff56df5e74f7",
-		"c73d0de4-f9dd-4551-9f1e-b88c43a4c451",
-		"f89c553e-1dd0-45f7-9c2e-f9230aa4fa28",
 		"08dd434a-b4a7-41b6-b8fd-ab15d20d5739",
 		"16b8ad6b-bebc-45de-be38-bd1d87d6e360",
 		"839e2e0f-6c8e-4b2f-9974-3c54d41e8281",

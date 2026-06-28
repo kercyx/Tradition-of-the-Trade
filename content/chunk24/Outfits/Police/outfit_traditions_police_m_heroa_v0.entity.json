@@ -12,8 +12,8 @@
 		"c1e434f458c274df": {
 			"parent": null,
 			"name": "OUTFIT_Traditions_Police_M_HeroA_v0",
-			"factory": "[assembly:/_pro/characters/templates/_base/outfit.template?/outfit_base.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/characters/templates/_base/outfit.template?/outfit_base.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/_sourcefiles/outfit.template?/outfit_base.entitytemplate].entitytype,[modules:/zheroidlenetworkaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/_sourcefiles/outfit.template?/outfit_base.entitytemplate].entitytype,[modules:/zheroidlenetworkaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_ResourceID": {
 					"type": "ZRuntimeResourceID",
@@ -121,6 +121,10 @@
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
 				},
+				"m_pIdleAnimNetworkEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef31ac8d8d65c"
+				},
 				"m_aBodyParts": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
@@ -129,7 +133,8 @@
 						"cafee3be259ba9a5",
 						"cafeddb24a97fd50",
 						"cafed86b6b8738d6",
-						"cafe46c3cf938464"
+						"cafe46c3cf938464",
+						"cafe3c9a2fe68991"
 					],
 					"postInit": true
 				}
@@ -400,6 +405,17 @@
 						"c1e434f458c274df"
 					]
 				}
+			},
+			"events": {
+				"HitmanWetness": {
+					"T": [
+						"cafee1a3fb602d35",
+						"cafe39d3d53b1d4f",
+						"cafeb702182b8234",
+						"cafec1abfdb82037",
+						"cafefd32d5be39a0"
+					]
+				}
 			}
 		},
 		"cafe4f8f8c5b093c": {
@@ -410,7 +426,7 @@
 			"properties": {
 				"Diffuse_Color_01_Value": {
 					"type": "SColorRGB",
-					"value": "#0f2249"
+					"value": "#0B1E45"
 				},
 				"ConstantVector1D_01_Value": {
 					"type": "float32",
@@ -480,6 +496,209 @@
 				"Diffuse_Color_01_Value": {
 					"type": "SColorRGB",
 					"value": "#ffffff"
+				}
+			}
+		},
+		"cafe3c9a2fe68991": {
+			"parent": "c1e434f458c274df",
+			"name": "Mesh_Details",
+			"factory": "[modules:/zbodypartentity.class].pc_entitytype",
+			"blueprint": "[modules:/zbodypartentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pMeshResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/characters/assets/traditions/police/geometry/traditions_police.wl2?/jacket_details.weightedprim](bodypart).pc_weightedprim",
+						"flag": "5F"
+					}
+				}
+			}
+		},
+		"cafe3e1c6f8f7b11": {
+			"parent": "44b989ff347d77c8",
+			"name": "traditions_hat_police",
+			"factory": "[assembly:/_pro/characters/templates/_part_library/male_apparel/male_apparel_headwear_prim.template?/traditions_hat_police.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/templates/_part_library/male_apparel/male_apparel_headwear_prim.template?/traditions_hat_police.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 119.607475,
+							"y": 82.268074,
+							"z": 67.34952
+						},
+						"position": {
+							"x": 0.110321045,
+							"y": 0.030030012,
+							"z": -0.0011835694
+						}
+					}
+				},
+				"Texture2D_01": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/characters/assets/guards/sovietsoldier/textures/male_regular_sovietsoldier_01_hat_01.texture?/diffuse_budapest.tex](ascolormap).pc_tex",
+						"flag": "5F"
+					}
+				},
+				"m_rLinkedProxyEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "c1e434f458c274df"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "44b989ff347d77c8"
+				}
+			}
+		},
+		"cafef31ac8d8d65c": {
+			"parent": "c1e434f458c274df",
+			"name": "Idle Network",
+			"factory": "[modules:/zchildnetworkentity.class].pc_entitytype",
+			"blueprint": "[modules:/zchildnetworkentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RuntimeNetworkResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animationnetworks/hitman01/idles/idletest.aln].pc_rtn",
+						"flag": "9F"
+					}
+				}
+			}
+		},
+		"cafeb702182b8234": {
+			"parent": "c1e434f458c274df",
+			"name": "Lerp jacket spec",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_A": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_fT": {
+					"type": "float32",
+					"value": 0.0
+				},
+				"m_B": {
+					"type": "float32",
+					"value": 0.5
+				}
+			},
+			"events": {
+				"Lerp": {
+					"ConstantVector1D_14_Value": [
+						"cafea18abd221e79"
+					]
+				}
+			}
+		},
+		"cafe39d3d53b1d4f": {
+			"parent": "c1e434f458c274df",
+			"name": "Lerp jacket diff",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_A": {
+					"type": "float32",
+					"value": 1
+				},
+				"m_fT": {
+					"type": "float32",
+					"value": 0.0
+				},
+				"m_B": {
+					"type": "float32",
+					"value": 0.7
+				}
+			},
+			"events": {
+				"Lerp": {
+					"ConstantVector1D_01_Value": [
+						"cafea18abd221e79"
+					]
+				}
+			}
+		},
+		"cafee1a3fb602d35": {
+			"parent": "c1e434f458c274df",
+			"name": "Lerp hat diff",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_A": {
+					"type": "float32",
+					"value": 1
+				},
+				"m_fT": {
+					"type": "float32",
+					"value": 0.0
+				},
+				"m_B": {
+					"type": "float32",
+					"value": 0.6
+				}
+			},
+			"events": {
+				"Lerp": {
+					"ConstantVector1D_01_Value": [
+						"cafe3e1c6f8f7b11"
+					]
+				}
+			}
+		},
+		"cafec1abfdb82037": {
+			"parent": "c1e434f458c274df",
+			"name": "Lerp pants diff",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_A": {
+					"type": "float32",
+					"value": 5
+				},
+				"m_fT": {
+					"type": "float32",
+					"value": 0.0
+				},
+				"m_B": {
+					"type": "float32",
+					"value": 4
+				}
+			},
+			"events": {
+				"Lerp": {
+					"ConstantVector1D_01_Value": [
+						"cafe4f8f8c5b093c"
+					]
+				}
+			}
+		},
+		"cafefd32d5be39a0": {
+			"parent": "c1e434f458c274df",
+			"name": "Lerp pants spec",
+			"factory": "[modules:/zmathlerp.class].pc_entitytype",
+			"blueprint": "[modules:/zmathlerp.class].pc_entityblueprint",
+			"properties": {
+				"m_A": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_fT": {
+					"type": "float32",
+					"value": 0.0
+				},
+				"m_B": {
+					"type": "float32",
+					"value": 0.4
+				}
+			},
+			"events": {
+				"Lerp": {
+					"ConstantVector1D_14_Value": [
+						"cafe4f8f8c5b093c"
+					]
 				}
 			}
 		}

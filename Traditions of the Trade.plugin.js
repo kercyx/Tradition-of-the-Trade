@@ -2419,7 +2419,8 @@ const budapestChallenges = [
 							"7fed7c24-08b2-468b-8e49-22b5ad59b56b",
 							"8546e94d-a270-4190-ab72-d5dae02a833e",
 							"cebd2b06-eda0-44ed-a6e0-6dcc8068ea8d",
-							"23deaaaf-d0af-41a5-98a3-e2708670083f"
+							"23deaaaf-d0af-41a5-98a3-e2708670083f",
+							"090b6cfd-0335-4ad5-8139-5c17388a1910"
 						]
 					},
 					Context: {
@@ -2722,6 +2723,43 @@ const budapestChallenges = [
 							Disguise: {
 								Condition: {
 									$eq: ["$Value", "85971c2e-34ae-423f-9653-bc32c5f3e4f7"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "discovery", "easy"]
+			},
+			{
+				Id: "97ac57ae-0f09-486a-b8f7-ea8f3f614523",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_POLICE_NAME",
+				ImageName: "images/challenges/traditions/budapest_opp_disguise_police.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_POLICE_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: ["$Value", "090b6cfd-0335-4ad5-8139-5c17388a1910"]
 								},
 								Transition: "Success"
 							}

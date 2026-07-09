@@ -27292,17 +27292,11 @@
 					],
 					"Set": [
 						"cafeb8a4ae55a6e4"
-					],
-					"Enable": [
-						"cafe7254a4ca3fea"
 					]
 				},
 				"OnFalse": {
 					"Clear": [
 						"cafeb8a4ae55a6e4"
-					],
-					"Disable": [
-						"cafe7254a4ca3fea"
 					]
 				}
 			}
@@ -27983,58 +27977,9 @@
 			},
 			"events": {
 				"Item": {
-					"Consume": [
-						"cafe73451b20ad79"
+					"SetItem": [
+						"cafe2e2242da49e1"
 					]
-				},
-				"OnItemGrabbed": {
-					"MakeVisible": [
-						"cafed4e9d8e782fb"
-					],
-					"SetTrue": [
-						"cafebab94cb8e4a4"
-					]
-				}
-			}
-		},
-		"cafe73451b20ad79": {
-			"parent": "cafeba915c0750df",
-			"name": "ItemConsumer",
-			"factory": "[modules:/zitemconsumer.class].pc_entitytype",
-			"blueprint": "[modules:/zitemconsumer.class].pc_entityblueprint"
-		},
-		"cafe7254a4ca3fea": {
-			"parent": "cafeba915c0750df",
-			"name": "Dentist key in Volume",
-			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerkeyword.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerkeyword.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bEnabled": {
-					"type": "bool",
-					"value": false
-				},
-				"m_TriggerOnOverlap": {
-					"type": "bool",
-					"value": true
-				},
-				"m_TriggerOnlyOnVisible": {
-					"type": "bool",
-					"value": true
-				},
-				"m_rKeywords": {
-					"type": "SEntityTemplateReference",
-					"value": "cafecbe29621945c",
-					"postInit": true
-				},
-				"m_Boxes": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						{
-							"ref": "cafe6a8e1b51bf10",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-						}
-					],
-					"postInit": true
 				}
 			}
 		},
@@ -28046,7 +27991,11 @@
 			"properties": {
 				"m_pCondition": {
 					"type": "SEntityTemplateReference",
-					"value": "cafe914ef1ebe135"
+					"value": "cafefe3bf4099cb0"
+				},
+				"m_bRepeatWhileTrue": {
+					"type": "bool",
+					"value": true
 				},
 				"m_nInterval": {
 					"type": "int32",
@@ -28058,44 +28007,6 @@
 					"Grab": [
 						"cafefc1d057903ec"
 					]
-				}
-			}
-		},
-		"cafe03731e8c66cf": {
-			"parent": "cafeba915c0750df",
-			"name": "ItemSpawner",
-			"factory": "[modules:/zitemspawner.class].pc_entitytype",
-			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 0,
-							"y": 0.15,
-							"z": 0.02
-						}
-					}
-				},
-				"m_rMainItemKey": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe5d4ab6d62f0b"
-				},
-				"m_bSpawnOnStart": {
-					"type": "bool",
-					"value": false
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "cafe30bc2f42acf8",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-					}
 				}
 			}
 		},
@@ -28118,121 +28029,6 @@
 				"m_bBlockMelee": {
 					"type": "bool",
 					"value": true
-				}
-			}
-		},
-		"cafe914ef1ebe135": {
-			"parent": "cafeba915c0750df",
-			"name": "VBO_DentistkeyinVolumeAndElevatorMovingWithActor",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe7254a4ca3fea",
-						"cafefe3bf4099cb0",
-						"cafedb8adc06af23"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ALL"
-				}
-			}
-		},
-		"cafed4e9d8e782fb": {
-			"parent": "cafeba915c0750df",
-			"name": "regular_key_root",
-			"factory": "[assembly:/_pro/items/geometry/keys/regular_key_b.wl2?/regular_key_root.prim].pc_entitytype",
-			"blueprint": "[assembly:/templates/geometrytemplaterigidbody.template?/geomentity01.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 0,
-							"y": 0.15,
-							"z": 0.02
-						}
-					}
-				},
-				"m_eCCD": {
-					"type": "ECCDUsage",
-					"value": "ECCDUSAGE_AGAINST_STATIC"
-				},
-				"m_eGlowType": {
-					"type": "ERenderGlowTypes",
-					"value": "ERENDERGLOWTYPE_ITEMS"
-				},
-				"m_bRemovePhysics": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bVisible": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bIgnoreCharacters": {
-					"type": "bool",
-					"value": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "cafe30bc2f42acf8",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-					}
-				}
-			}
-		},
-		"cafebab94cb8e4a4": {
-			"parent": "cafefc1d057903ec",
-			"name": "VB_NeedToSpawnKey",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": false
-				}
-			}
-		},
-		"cafeef7be5ed3a1b": {
-			"parent": "cafeba915c0750df",
-			"name": "VBO_NeedToSpawnKey",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafebab94cb8e4a4",
-						"cafe794ed73c1aba",
-						"cafe39b145a77373"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ALL"
-				}
-			},
-			"events": {
-				"OnTrue": {
-					"SpawnItem": [
-						"cafe03731e8c66cf"
-					],
-					"SetFalse": [
-						"cafebab94cb8e4a4"
-					],
-					"MakeInvisible": [
-						"cafed4e9d8e782fb"
-					]
 				}
 			}
 		},
@@ -45003,6 +44799,28 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [],
 					"postInit": true
+				}
+			}
+		},
+		"cafe2e2242da49e1": {
+			"parent": "cafeba915c0750df",
+			"name": "HeroItemAction",
+			"factory": "[modules:/zheroitemaction.class].pc_entitytype",
+			"blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
+			"properties": {
+				"m_rHitmanCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				}
+			},
+			"events": {
+				"OnItemChanged": {
+					"PickupIntoPocket": [
+						"cafe2e2242da49e1"
+					]
 				}
 			}
 		}

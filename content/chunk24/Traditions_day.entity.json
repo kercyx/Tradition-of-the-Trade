@@ -9,6 +9,100 @@
 			"factory": "[modules:/zspatialentity.class].pc_entitytype",
 			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint"
 		},
+		"feedc36a87192c28": {
+			"parent": "cafe347ada6b10fa",
+			"name": "Setpiece_Container_Body_GarbageTruck",
+			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_container_body_garbagetruck.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_container_body_garbagetruck.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -179.7287579275607
+						},
+						"position": {
+							"x": 47.402713775634766,
+							"y": 34.50851821899414,
+							"z": 49.355098724365234
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "2b01e2d0-f302-4b8a-822b-867ba9728f76"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"feeddb89553d0341": {
+			"parent": "feedc36a87192c28",
+			"name": "GarbageBag_Small_Black_Open_A_00_02",
+			"factory": "[assembly:/_pro/environment/templates/props/trash/garbagebags_small_a.template?/garbagebag_small_black_open_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/trash/garbagebags_small_a.template?/garbagebag_small_black_open_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 15.670674216748594,
+							"y": 24.3549164798829,
+							"z": -119.22259863420597
+						},
+						"position": {
+							"x": 47.00701522827149,
+							"y": 39.6693229675293,
+							"z": 49.43585205078125
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				}
+			}
+		},
+		"feede1e1f89a778b": {
+			"parent": "feedc36a87192c28",
+			"name": "GarbageBag_Small_Black_B_00_07",
+			"factory": "[assembly:/_pro/environment/templates/props/trash/garbagebags_small_a.template?/garbagebag_small_black_b_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/trash/garbagebags_small_a.template?/garbagebag_small_black_b_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -16.482619203577254,
+							"y": -10.026444760824624,
+							"z": 76.31449173188413
+						},
+						"position": {
+							"x": 46.62692642211914,
+							"y": 39.55194854736328,
+							"z": 49.435848236083984
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				}
+			}
+		},
 		"a46db224472b8113": {
 			"parent": "cafe5e7ed3190492",
 			"name": "Wind_Global",
@@ -119529,6 +119623,63 @@
 		{
 			"entities": [
 				{
+					"ref": "cafe4b5cdb9522cb",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "571079c754998e89",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafec3c8de3e1192",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "feed665996435195",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed3da0710072ab",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feedb318ecc4fe19",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed1f561c0df079",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_bIsLocked": {
+					"type": "bool",
+					"value": false
+				},
+				"m_InitialState": {
+					"type": "IHM5Door.EInitialState",
+					"value": "IS_OPEN"
+				},
+				"m_bAutoClose": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		{
+			"entities": [
+				{
 					"ref": "3a907f1bd2a1973e",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				},
@@ -123456,6 +123607,26 @@
 	],
 	"overrideDeletes": [
 		{
+			"ref": "feede7fe614fa5ca",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+		},
+		{
+			"ref": "feed631ecc6b740d",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+		},
+		{
+			"ref": "cafe327efd129ce0",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+		},
+		{
+			"ref": "cafe8f8aabd396e5",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+		},
+		{
+			"ref": "cafef21f8cc0d5b8",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+		},
+		{
 			"ref": "008be516234f9e2a",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_wing_b_floor0_basementaccess.brick].pc_entitytype"
 		},
@@ -123654,142 +123825,6 @@
 		{
 			"ref": "df84a667b94f6288",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_night.brick].pc_entitytype"
-		},
-		{
-			"ref": "bdd3728df7618599",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "476188c650702133",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "d76cc622ec4ae6db",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "6ab051dbf829efac",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "b79bd5a9ca4b962c",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "216e47e7b93db3b1",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "12cfcf202f09aa31",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "81aa96cd023ab156",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "ddc3d68b6befa9b1",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "13eaa097cb1f638f",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "b4694a33cf429488",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "29a27a053fa18ded",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "303e5cd83850ebd1",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "4d830e6963235a2f",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "74ae137ada7e5d9b",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "49f9755b70f0a723",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_night.brick].pc_entitytype"
-		},
-		{
-			"ref": "1e6d3fc836b2ba32",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "dd2a7af313f2c053",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "31822bf5c707552e",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "945817f33257a6f2",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "49e0d1a5f47139a0",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "c6a91d3d314e16b9",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "37b20c194d964824",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "7b86d34388b49404",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "9f45eacafbdba51d",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "1d5ec98e3b141555",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "2fd6b529875a6ace",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "4eb34f2002e4af04",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "d7e88e8440dee8d7",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "6f1406c4628e9e56",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "0f594be5e3e8e38d",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "26199f5c7caedde0",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "398f30bc717ad5c0",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-		},
-		{
-			"ref": "d8ca8a3e259bda05",
-			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 		},
 		{
 			"ref": "feed4f418bb9b8d4",

@@ -503,8 +503,8 @@
 			},
 			"events": {
 				"OnStart": {
-					"GetPosition": [
-						"cafe6d22dee6956a"
+					"Input": [
+						"cafe25e4ebf39cbd"
 					]
 				}
 			}
@@ -641,168 +641,39 @@
 				}
 			}
 		},
-		"cafeb421ada82ca7": {
-			"parent": "cafe14b658d1e736",
-			"name": "SignalRandomRoute_Void",
-			"factory": "[modules:/zsignalrandomrouteentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zsignalrandomrouteentity_void.class].pc_entityblueprint",
+		"cafe25e4ebf39cbd": {
+			"parent": "cafe2f5b25805b23",
+			"name": "ProbabilitySwitch",
+			"factory": "[modules:/zprobabilityswitch.class].pc_entitytype",
+			"blueprint": "[modules:/zprobabilityswitch.class].pc_entityblueprint",
 			"properties": {
-				"m_nMaxOutPinNum": {
-					"type": "int32",
-					"value": 3
+				"m_fWeight4": {
+					"type": "float32",
+					"value": 0.0
 				},
-				"m_bShuffleOnEachLoop": {
+				"m_fWeight5": {
+					"type": "float32",
+					"value": 0.0
+				},
+				"m_bUseGlobalRandom": {
 					"type": "bool",
-					"value": true
-				},
-				"m_rSeedEntity": {
-					"type": "SEntityTemplateReference",
-					"value": "cafea7cbf471bdf4"
+					"value": false
 				}
 			},
 			"events": {
-				"Out1": {
+				"Output1": {
 					"Start": [
 						"cafedbe5ba8d5a5d"
 					]
 				},
-				"Out2": {
+				"Output2": {
 					"Start": [
 						"cafe1525ad6e2a73"
 					]
 				},
-				"Out3": {
+				"Output3": {
 					"Start": [
 						"cafeed96d8bdb1df"
-					]
-				}
-			}
-		},
-		"cafea7cbf471bdf4": {
-			"parent": "cafe14b658d1e736",
-			"name": "RandomSeed - x pos of actor",
-			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint"
-		},
-		"cafe820eda3794c1": {
-			"parent": "cafe14b658d1e736",
-			"name": "ValueInt_Set",
-			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_set.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_set.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rValueEntity": {
-					"type": "SEntityTemplateReference",
-					"value": "cafea7cbf471bdf4"
-				}
-			}
-		},
-		"cafe14b658d1e736": {
-			"parent": "cafe2f5b25805b23",
-			"name": "Randomess",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe41f4595f5dcc": {
-			"parent": "cafe14b658d1e736",
-			"name": "SwizzleVectorToFloat",
-			"factory": "[modules:/zswizzlevectortofloat.class].pc_entitytype",
-			"blueprint": "[modules:/zswizzlevectortofloat.class].pc_entityblueprint",
-			"properties": {
-				"m_aValueXEntities": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe1fdf37cfad98"
-					]
-				}
-			}
-		},
-		"cafe1fdf37cfad98": {
-			"parent": "cafe14b658d1e736",
-			"name": "ValueFloat_Basic_X",
-			"factory": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_fValue": {
-					"type": "float32",
-					"value": 1.0
-				}
-			},
-			"events": {
-				"OnValue": {
-					"Variant": [
-						"cafec79999d1a9d9"
-					]
-				}
-			}
-		},
-		"cafec79999d1a9d9": {
-			"parent": "cafe14b658d1e736",
-			"name": "To int",
-			"factory": "[modules:/zhm5variantconverterentity_int.class].pc_entitytype",
-			"blueprint": "[modules:/zhm5variantconverterentity_int.class].pc_entityblueprint",
-			"events": {
-				"Value": {
-					"SetValue": [
-						"cafe820eda3794c1"
-					]
-				}
-			}
-		},
-		"cafeab7d6c3044f3": {
-			"parent": "cafe14b658d1e736",
-			"name": "ValueInt_Changed",
-			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_changed.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_changed.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rValueEntity": {
-					"type": "SEntityTemplateReference",
-					"value": "cafea7cbf471bdf4"
-				}
-			},
-			"events": {
-				"OnValue": {
-					"Variant": [
-						"cafe09add208070d"
-					]
-				}
-			}
-		},
-		"cafe09add208070d": {
-			"parent": "cafe14b658d1e736",
-			"name": "VariantConverter_Void",
-			"factory": "[modules:/zhm5variantconverterentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zhm5variantconverterentity_void.class].pc_entityblueprint",
-			"events": {
-				"Value": {
-					"In": [
-						"cafeb421ada82ca7"
-					]
-				}
-			}
-		},
-		"cafe6d22dee6956a": {
-			"parent": "cafe14b658d1e736",
-			"name": "GetPosition",
-			"factory": "[modules:/zgetpositionentity.class].pc_entitytype",
-			"blueprint": "[modules:/zgetpositionentity.class].pc_entityblueprint",
-			"properties": {
-				"m_Source": {
-					"type": "SEntityTemplateReference",
-					"value": "cafea24d5a3174ad"
-				},
-				"m_bPosPinOnActivate": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bPosPinOnTransformChange": {
-					"type": "bool",
-					"value": false
-				}
-			},
-			"events": {
-				"PositionOutput": {
-					"Vector3": [
-						"cafe41f4595f5dcc"
 					]
 				}
 			}

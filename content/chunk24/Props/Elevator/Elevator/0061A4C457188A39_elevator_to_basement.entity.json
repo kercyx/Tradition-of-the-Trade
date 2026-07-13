@@ -2581,6 +2581,10 @@
 					"type": "bool",
 					"value": true
 				},
+				"m_bEnableCollision": {
+					"type": "bool",
+					"value": false
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "92751ae9ae1d087f"
@@ -3364,6 +3368,65 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafef57079effbfc": {
+			"parent": "cafe5a017ac97e91",
+			"name": "BoxRigidBody for items",
+			"factory": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/physics/rigidbodyprimitives.template?/boxrigidbody.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": -0.05,
+							"y": -0.56,
+							"z": -0.1
+						}
+					}
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.2,
+						"y": 2.6,
+						"z": 0.2
+					}
+				},
+				"m_bKinematic": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bEnableCollision": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "92751ae9ae1d087f"
+				}
+			}
+		},
+		"cafe1f378c5a64dd": {
+			"parent": "cafef57079effbfc",
+			"name": "CollisionLayer",
+			"factory": "[modules:/zhm5collisionlayerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5collisionlayerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eLayer": {
+					"type": "ECollidableLayer",
+					"value": "eCollLayer_ITEMS"
+				},
+				"m_pPhysics": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef57079effbfc"
 				}
 			}
 		}

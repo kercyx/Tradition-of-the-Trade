@@ -34930,14 +34930,8 @@
 				}
 			}
 		},
-		"cafe37c9ea55fbaf": {
-			"parent": "cafe51cc7747531f",
-			"name": "Kercyx Brick",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
 		"cafe355073ab7b62": {
-			"parent": "cafe37c9ea55fbaf",
+			"parent": "cafe96d7db2cf8cd",
 			"name": "Hotel atrium",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
@@ -36251,7 +36245,7 @@
 			}
 		},
 		"cafee33b154e6426": {
-			"parent": "cafe37c9ea55fbaf",
+			"parent": "cafe96d7db2cf8cd",
 			"name": "Fitness room",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -36899,7 +36893,7 @@
 			}
 		},
 		"cafe678e8ab58407": {
-			"parent": "cafe37c9ea55fbaf",
+			"parent": "cafe96d7db2cf8cd",
 			"name": "Gym room",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -37875,13 +37869,13 @@
 			}
 		},
 		"cafe6530fd027b0f": {
-			"parent": "cafe37c9ea55fbaf",
+			"parent": "cafe96d7db2cf8cd",
 			"name": "Hotel Atrium Restaurant balconies",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
 		"cafecbfafc1d44f6": {
-			"parent": "cafe37c9ea55fbaf",
+			"parent": "cafe96d7db2cf8cd",
 			"name": "Casino second bar",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
@@ -51895,9 +51889,193 @@
 					}
 				]
 			}
+		},
+		"cafe0e797c2f327e": {
+			"parent": "cafe96d7db2cf8cd",
+			"name": "Jacuzzi",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafebab213cd3ef5": {
+			"parent": "cafe0e797c2f327e",
+			"name": "Jacuzzer",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 82.89169810259492
+						},
+						"position": {
+							"x": 83.20408630371094,
+							"y": 1.6912323236465454,
+							"z": 71.28593444824219
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "2222cd24-4bdd-42c7-89dd-5abb34574ceb"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "d9a3ec3a-376d-487d-8686-67bae1fca6c9"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 1
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "John Doe"
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 11
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALECH01"
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe1a798774c713": {
+			"parent": "cafebab213cd3ef5",
+			"name": "Jacuzzi Test",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2situation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2situation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe8dfb3ef5a295"
+					]
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"events": {},
+			"propertyAliases": {}
+		},
+		"cafee15813a58155": {
+			"parent": "cafe1a798774c713",
+			"name": "Act_MR_Lie_Jacuzzi_Bath_040CM",
+			"factory": "[assembly:/_pro/design/actor/world/levels/s02_l08_stingray.template?/act_mr_lie_jacuzzi_bath_040cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/levels/s02_l08_stingray.template?/act_mr_lie_jacuzzi_bath_040cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.99899292010238
+						},
+						"position": {
+							"x": 0.2549999952316284,
+							"y": 0.009999999776482582,
+							"z": 0.0
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8dfb3ef5a295",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feed6a128866b5a4",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+					},
+					"postInit": true
+				}
+			}
+		},
+		"cafe19332b786627": {
+			"parent": "cafe1a798774c713",
+			"name": "DramaSituationProxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1a798774c713",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafee15813a58155"
+					]
+				}
+			}
+		},
+		"cafe8dfb3ef5a295": {
+			"parent": "cafe1a798774c713",
+			"name": "Jacuzzi Boi",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafebab213cd3ef5",
+					"postInit": true
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "feed6a128866b5a4",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"Actor2": {
+					"type": "SEntityTemplateReference",
+					"value": "cafebab213cd3ef5"
+				},
+				"Actor2Act": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee15813a58155"
+				},
+				"Actor2CanKill": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "cafee15813a58155",
+							"externalScene": null,
+							"exposedEntity": "ReadyToBeKilled"
+						}
+					]
+				}
+			}
+		},
 		{
 			"entities": [
 				{

@@ -379,9 +379,9 @@
 		},
 		"cafe39ebb5c3884f": {
 			"parent": "cafedc535e812e19",
-			"name": "Setpiece_DrownKill",
-			"factory": "007AC78B9BBEAEC6",
-			"blueprint": "008102516B34C4C1",
+			"name": "setpiece_drownkill",
+			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_unique.template?/setpiece_drownkill.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_unique.template?/setpiece_drownkill.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -402,9 +402,27 @@
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
 				},
+				"Actor2": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe832b10011dd5"
+				},
 				"ActorToKill": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe832b10011dd5"
+				},
+				"Actor2Act": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec244c89ee883"
+				},
+				"Actor2CanKill": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "cafec244c89ee883",
+							"externalScene": null,
+							"exposedEntity": "ReadyToBeKilled"
+						}
+					]
 				}
 			},
 			"events": {
@@ -450,10 +468,10 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -89.9999965849052
+							"z": -90
 						},
 						"position": {
-							"x": 0.7651824951171875,
+							"x": 0.4873046875,
 							"y": -0.2999992370605469,
 							"z": 0.0
 						}
@@ -483,6 +501,10 @@
 						"cafe16979daf77fa"
 					],
 					"postInit": true
+				},
+				"m_ePerceptionSensitivity": {
+					"type": "EActorPerceptionSensitivity",
+					"value": "APS_AMBIENT_PREOCCUPIED"
 				}
 			},
 			"events": {

@@ -509466,7 +509466,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -509493,7 +509493,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -509520,7 +509520,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -509547,7 +509547,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -1173185,7 +1173185,7 @@
 				},
 				"m_bInitialStateOn": {
 					"type": "bool",
-					"value": true
+					"value": false
 				},
 				"AllowDistraction": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -1259689,6 +1259689,31 @@
 					"value": "EO_NORMAL"
 				}
 			}
+		},
+		"cafef1420f233882": {
+			"parent": "feedb2e2db65d9aa",
+			"name": "On GameplayStart",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"events": {
+				"EventOccurred": {
+					"Start": [],
+					"Send": [],
+					"SetFalse": [
+						"feed3a337408a26a"
+					],
+					"TurnOff": [
+						{
+							"ref": "d10605155643a7ed",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "edc10689e8bfece4",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
@@ -1259707,6 +1259732,31 @@
 						"y": 328.8479919433594,
 						"z": 5.318299770355225
 					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "97d3ea2edc2b89ed",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_room_207_tiger.brick].pc_entitytype"
+				},
+				{
+					"ref": "85a073b0b293d9d3",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_room_207_tiger.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"Loop_SFX_Event": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_environmentmusic/sfx_environmentmusic_props/play_radio_content_music_france.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"NPCDispatchKeyword": {
+					"type": "SEntityTemplateReference",
+					"value": null
 				}
 			}
 		},
@@ -1261745,10 +1261795,6 @@
 		{
 			"entities": [
 				{
-					"ref": "88a482555c18628e",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_room_205_tiger.brick].pc_entitytype"
-				},
-				{
 					"ref": "1035d58c91713670",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				},
@@ -1261769,6 +1261815,17 @@
 				"On": {
 					"type": "bool",
 					"value": true
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.699999988079071,
+						"y": 11
+					}
+				},
+				"m_fDiffusePower": {
+					"type": "float32",
+					"value": 10.0
 				}
 			}
 		},
@@ -1261793,10 +1261850,22 @@
 				{
 					"ref": "5da7afc74e5b77c8",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "22766bc6f6617076",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_room_207_tiger.brick].pc_entitytype"
+				},
+				{
+					"ref": "1466d1c47cb2f392",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_room_207_tiger.brick].pc_entitytype"
 				}
 			],
 			"properties": {
 				"On": {
+					"type": "bool",
+					"value": false
+				},
+				"LightOn": {
 					"type": "bool",
 					"value": false
 				}
@@ -1263986,6 +1264055,26 @@
 				},
 				{
 					"ref": "2c0cd2be8529703a",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "6a687ed632302617",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "b7df6ed5269a11ec",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "f5a5771b7192c86b",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "e8cab3fbf0007689",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "3432830ba351afa6",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				}
 			],
@@ -1271312,6 +1271401,14 @@
 	],
 	"overrideDeletes": [
 		{
+			"ref": "d4928bb1e2506de0",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_room_207_tiger.brick].pc_entitytype"
+		},
+		{
+			"ref": "9080d76dd7ea7e7b",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_room_207_tiger.brick].pc_entitytype"
+		},
+		{
 			"ref": "08b10cadfa12d282",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
 		},
@@ -1271338,6 +1271435,14 @@
 		{
 			"ref": "35440d2968e279de",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_sidegarden.brick].pc_entitytype"
+		},
+		{
+			"ref": "ccdb41c368f78b2b",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
+		},
+		{
+			"ref": "c304cf6c020d16c9",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
 		},
 		{
 			"ref": "0d76a80683664ba0",

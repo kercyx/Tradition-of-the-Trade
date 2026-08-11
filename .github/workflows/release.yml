@@ -47,11 +47,10 @@ jobs:
               run: npm run update-npc-repository
 
             - name: Commit Repository Migration
-              uses: stefanzweifel/git-auto-commit-action@v6
+              uses: stefanzweifel/git-auto-commit-action@v7
               with:
                 commit_message: 'chore: perform repository migration'
                 file_pattern: '*.json'
-                skip_dirty_check: true
 
             - name: Create tag
               if: ${{ steps.checkTag.outputs.exists == 'false' }}

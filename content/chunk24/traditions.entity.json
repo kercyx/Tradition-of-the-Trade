@@ -32144,10 +32144,24 @@
 			}
 		},
 		"feed8fba804f2418": {
-			"parent": "feed3d7f6645420a",
+			"parent": "feed959f8412942e",
 			"name": "GameEventListener",
 			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
-			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint"
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"events": {
+				"EventOccurred": {
+					"In": [],
+					"SelectSource": [
+						{
+							"ref": "cafe80cb163f991f",
+							"value": {
+								"type": "int32",
+								"value": 0
+							}
+						}
+					]
+				}
+			}
 		},
 		"feedb28c4aa9ca02": {
 			"parent": "feeded2b292b7cae",
@@ -509597,7 +509611,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -509624,7 +509638,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -509651,7 +509665,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -509678,7 +509692,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -748081,10 +748095,7 @@
 				},
 				"VideoRenderDestination": {
 					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "fa1cc2209ecb262f",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-					}
+					"value": "cafe80cb163f991f"
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -748108,7 +748119,7 @@
 				"Loop_SFX_Event": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_environmentmusic/sfx_environmentmusic_props/play_envmusic_theclass_stars_radio_lp.wwiseevent].pc_wwisebank",
+						"resource": "0057E8C4996F0375",
 						"flag": "5F"
 					}
 				}
@@ -748143,24 +748154,20 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -6.553439041718418
 						},
 						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": 70.1324234008789,
+							"y": -7.265271186828613,
+							"z": 56.720848083496094
 						}
 					}
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe"
-				},
-				"m_eRoomBehaviour": {
-					"type": "ZSpatialEntity.ERoomBehaviour",
-					"value": "ROOM_DYNAMIC"
 				}
 			}
 		},
@@ -748182,20 +748189,21 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": -0.0,
+							"y": 0.0,
+							"z": 0.3931670235955278
 						},
 						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": 70.18092346191406,
+							"y": -7.0551252365112305,
+							"z": 56.77547073364258
 						}
 					}
 				},
 				"m_aMultiSource": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
+						"cafe48977b7a1e4e",
 						"cafe48977b7a1e4e"
 					]
 				},
@@ -748214,6 +748222,10 @@
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
+				},
+				"m_bUseSimpleRendering": {
+					"type": "bool",
+					"value": false
 				}
 			}
 		},
@@ -1115698,7 +1115710,7 @@
 		},
 		"cafee8e222c2c3b3": {
 			"parent": "cafef4a5e804f785",
-			"name": "New Room Trespass Rules",
+			"name": "Metzger Room Trespass Rules",
 			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
 			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
 			"properties": {
@@ -1115719,15 +1115731,19 @@
 				"m_KeeperProfessions": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafe0c8afc878d5e"
+						"cafe3962684920a7"
 					],
 					"postInit": true
 				},
 				"m_AllowedProfessions": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
+						"cafe647c2c146177",
+						"cafe081b3fec566d",
 						"cafe3962684920a7",
-						"cafe9d1efeaa837d"
+						"cafe9d1efeaa837d",
+						"cafecf0d2c4deaac",
+						"cafefec1ff2127d7"
 					],
 					"postInit": true
 				}
@@ -1115735,7 +1115751,7 @@
 		},
 		"cafe004de7f493f3": {
 			"parent": "cafee8e222c2c3b3",
-			"name": "New Rooms Area",
+			"name": "Metzger Rooms",
 			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
 			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
 			"properties": {
@@ -1115750,193 +1115766,9 @@
 				"m_Boxes": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafee8198097ae59",
-						"cafe1f5a912d23dd",
-						"cafedb8ebc5bbf4e",
-						"cafe220eb718ab84",
-						"cafe3dfc43cfe5d7",
-						"cafe807966027e9f",
-						"cafe6fe81be35d8c",
-						"cafe48c240c26e47",
-						"cafe41c763996773",
-						"cafe526db88be7a8"
+						"cafedb8ebc5bbf4e"
 					],
 					"postInit": true
-				}
-			}
-		},
-		"cafee8198097ae59": {
-			"parent": "cafe004de7f493f3",
-			"name": "206",
-			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -89.9999965849052
-						},
-						"position": {
-							"x": 91.6586685180664,
-							"y": -9.826648712158203,
-							"z": 61.26895523071289
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 8,
-						"y": 7.800000190734863,
-						"z": 5.699999809265137
-					}
-				},
-				"m_order": {
-					"type": "EEntityOrdering",
-					"value": "EO_NORMAL"
-				}
-			}
-		},
-		"cafe1f5a912d23dd": {
-			"parent": "cafe004de7f493f3",
-			"name": "208",
-			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 103.84901428222656,
-							"y": -69.00898742675781,
-							"z": 62.16110610961914
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 9.100000381469728,
-						"y": 7.400000095367432,
-						"z": 5.699999809265137
-					}
-				},
-				"m_order": {
-					"type": "EEntityOrdering",
-					"value": "EO_NORMAL"
-				}
-			}
-		},
-		"cafe6fe81be35d8c": {
-			"parent": "cafe004de7f493f3",
-			"name": "Vanilla Cross Suites Front",
-			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 179.96043531900548
-						},
-						"position": {
-							"x": 70.4170913696289,
-							"y": -4.740169525146484,
-							"z": 58.123512268066406
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 22.799999237060547,
-						"y": 42.400001525878906,
-						"z": 12.100000381469728
-					}
-				},
-				"m_order": {
-					"type": "EEntityOrdering",
-					"value": "EO_NORMAL"
-				}
-			}
-		},
-		"cafe48c240c26e47": {
-			"parent": "cafe004de7f493f3",
-			"name": "400-01",
-			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 1.15182046988191
-						},
-						"position": {
-							"x": 119.6676025390625,
-							"y": -71.42782592773438,
-							"z": 73.38343048095703
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 10.0,
-						"y": 42.20000076293945,
-						"z": 5.699999809265137
-					}
-				},
-				"m_order": {
-					"type": "EEntityOrdering",
-					"value": "EO_HIGH"
-				}
-			}
-		},
-		"cafe41c763996773": {
-			"parent": "cafe004de7f493f3",
-			"name": "205",
-			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -89.9999965849052
-						},
-						"position": {
-							"x": 105.21809387207033,
-							"y": -9.826648712158203,
-							"z": 61.26895523071289
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 8,
-						"y": 7.800000190734863,
-						"z": 5.699999809265137
-					}
-				},
-				"m_order": {
-					"type": "EEntityOrdering",
-					"value": "EO_NORMAL"
 				}
 			}
 		},
@@ -1134168,76 +1134000,6 @@
 			"name": "Streets/Outside",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe220eb718ab84": {
-			"parent": "cafe004de7f493f3",
-			"name": "105",
-			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -89.9999965849052
-						},
-						"position": {
-							"x": 90.90353393554688,
-							"y": -9.925063133239746,
-							"z": 55.670799255371094
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 8.899999618530273,
-						"y": 6.800000190734863,
-						"z": 5.699999809265137
-					}
-				},
-				"m_order": {
-					"type": "EEntityOrdering",
-					"value": "EO_NORMAL"
-				}
-			}
-		},
-		"cafe3dfc43cfe5d7": {
-			"parent": "cafe220eb718ab84",
-			"name": "105 Bathroom",
-			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -89.9999965849052
-						},
-						"position": {
-							"x": 95.88117218017578,
-							"y": -7.604541301727295,
-							"z": 56.22199249267578
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 3.900000095367432,
-						"y": 3.700000047683716,
-						"z": 5.699999809265137
-					}
-				},
-				"m_order": {
-					"type": "EEntityOrdering",
-					"value": "EO_NORMAL"
-				}
-			}
 		},
 		"cafe6cfd0709702e": {
 			"parent": "cafe4fe2b28d2285",
@@ -1171853,7 +1171615,7 @@
 				},
 				"m_bInitialStateOn": {
 					"type": "bool",
-					"value": false
+					"value": true
 				},
 				"AllowDistraction": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -1174667,7 +1174429,7 @@
 				},
 				"On": {
 					"type": "bool",
-					"value": false
+					"value": true
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -1174680,12 +1174442,20 @@
 					"type": "SVector2",
 					"value": {
 						"x": 0.699999988079071,
-						"y": 11
+						"y": 6.900000095367432
 					}
 				},
 				"m_fDiffusePower": {
 					"type": "float32",
 					"value": 10.0
+				},
+				"m_bCastShadows": {
+					"type": "bool",
+					"value": true
+				},
+				"GlowPower": {
+					"type": "float32",
+					"value": 40.0
 				}
 			}
 		},
@@ -1174712,7 +1174482,7 @@
 				},
 				"On": {
 					"type": "bool",
-					"value": false
+					"value": true
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -1174725,12 +1174495,24 @@
 					"type": "SVector2",
 					"value": {
 						"x": 0.699999988079071,
-						"y": 11
+						"y": 7.0
 					}
 				},
 				"m_fDiffusePower": {
 					"type": "float32",
 					"value": 10.0
+				},
+				"m_bCastShadows": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fLightFadeDistance": {
+					"type": "float32",
+					"value": 17.600000381469727
+				},
+				"GlowPower": {
+					"type": "float32",
+					"value": 40.0
 				}
 			}
 		},
@@ -1186085,9 +1185867,7 @@
 				"EventOccurred": {
 					"Start": [],
 					"Send": [],
-					"SetFalse": [
-						"feed66853fc85c3e"
-					],
+					"SetFalse": [],
 					"TurnOff": []
 				}
 			}
@@ -1242826,13 +1242606,13 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 89.9999965849052
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.00000683018958
 						},
 						"position": {
 							"x": 87.52529907226562,
-							"y": -8.75562858581543,
+							"y": -20.66861915588379,
 							"z": 62.58759307861328
 						}
 					}
@@ -1242861,7 +1242641,7 @@
 					"type": "SVector2",
 					"value": {
 						"x": 0.8360710144042969,
-						"y": 5
+						"y": 9.699999809265137
 					}
 				},
 				"m_bCastShadows": {
@@ -1242871,7 +1242651,7 @@
 			}
 		},
 		"feed742f81f56239": {
-			"parent": "feedea0ecd44a914",
+			"parent": "feed03207474e7f2",
 			"name": "lamp_wall_hotel_classic_b_06",
 			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_bangkok.template?/lamp_wall_hotel_classic_b_00.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_bangkok.template?/lamp_wall_hotel_classic_b_00.entitytemplate].pc_entityblueprint",
@@ -1242880,14 +1242660,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 89.9999965849052
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.00000683018958
 						},
 						"position": {
-							"x": 87.47123718261719,
-							"y": -9.554755210876465,
-							"z": 57.347999572753906
+							"x": 87.46730041503906,
+							"y": -21.433927536010746,
+							"z": 57.34823989868164
 						}
 					}
 				},
@@ -1242915,7 +1242695,7 @@
 					"type": "SVector2",
 					"value": {
 						"x": 0.8360710144042969,
-						"y": 5
+						"y": 9.100000381469728
 					}
 				},
 				"m_bCastShadows": {
@@ -1258722,41 +1258502,6 @@
 				}
 			}
 		},
-		"cafe526db88be7a8": {
-			"parent": "cafe004de7f493f3",
-			"name": "210",
-			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 91.65040588378906,
-							"y": -69.00898742675781,
-							"z": 62.16110610961914
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 8.300000190734863,
-						"y": 7.400000095367432,
-						"z": 5.699999809265137
-					}
-				},
-				"m_order": {
-					"type": "EEntityOrdering",
-					"value": "EO_NORMAL"
-				}
-			}
-		},
 		"cafeb5939191f4e3": {
 			"parent": "cafeb5cf1c17f442",
 			"name": "Gym Changeroom Area",
@@ -1259692,6 +1259437,416 @@
 		},
 		"cafedb8ebc5bbf4e": {
 			"parent": "cafe004de7f493f3",
+			"name": "103",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.00000683018958
+						},
+						"position": {
+							"x": 73.35408020019531,
+							"y": 1.355920910835266,
+							"z": 56.60483932495117
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 17.799999237060547,
+						"y": 16.899999618530273,
+						"z": 5.699999809265137
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_HIGH"
+				}
+			}
+		},
+		"cafef1420f233882": {
+			"parent": "feedb2e2db65d9aa",
+			"name": "On GameplayStart",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"events": {
+				"EventOccurred": {
+					"Start": [],
+					"Send": [],
+					"SetFalse": [
+						"feed3a337408a26a"
+					],
+					"TurnOff": [
+						{
+							"ref": "d10605155643a7ed",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "edc10689e8bfece4",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		"cafe0c5b2cc6e9af": {
+			"parent": "cafef4a5e804f785",
+			"name": "Regular Room Trespass Rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": {
+					"type": "bool",
+					"value": false
+				},
+				"m_Zones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe394c3ffb7ae9"
+					]
+				},
+				"m_ExcludedFromDeepTrespassingProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe0c8afc878d5e"
+					],
+					"postInit": true
+				},
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe3962684920a7",
+						"cafe9d1efeaa837d",
+						"cafecf0d2c4deaac"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe394c3ffb7ae9": {
+			"parent": "cafe0c5b2cc6e9af",
+			"name": "New Rooms Area",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_aExitPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafed196b6050764",
+						"cafebd334dd402e0",
+						"cafe7d0bf39ef041",
+						"cafe8380b39f83a9",
+						"cafe3d6ad9b9288c",
+						"cafe565310387e1e",
+						"cafeed0a4d650294",
+						"cafef7a36fb07aa5",
+						"cafe55e2b770a619",
+						"cafe9bdc8b8874d2"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafed196b6050764": {
+			"parent": "cafe394c3ffb7ae9",
+			"name": "206",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 91.6586685180664,
+							"y": -9.826648712158203,
+							"z": 61.26895523071289
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 8,
+						"y": 7.800000190734863,
+						"z": 5.699999809265137
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_NORMAL"
+				}
+			}
+		},
+		"cafebd334dd402e0": {
+			"parent": "cafe394c3ffb7ae9",
+			"name": "208",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 103.84901428222656,
+							"y": -69.00898742675781,
+							"z": 62.16110610961914
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 9.100000381469728,
+						"y": 7.400000095367432,
+						"z": 5.699999809265137
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_NORMAL"
+				}
+			}
+		},
+		"cafeed0a4d650294": {
+			"parent": "cafe394c3ffb7ae9",
+			"name": "Vanilla Cross Suites Front",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 179.96043531900548
+						},
+						"position": {
+							"x": 70.4170913696289,
+							"y": -4.740169525146484,
+							"z": 58.123512268066406
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 22.799999237060547,
+						"y": 42.400001525878906,
+						"z": 12.100000381469728
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_NORMAL"
+				}
+			}
+		},
+		"cafef7a36fb07aa5": {
+			"parent": "cafe394c3ffb7ae9",
+			"name": "400-01",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 1.15182046988191
+						},
+						"position": {
+							"x": 119.6676025390625,
+							"y": -71.42782592773438,
+							"z": 73.38343048095703
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 10.0,
+						"y": 42.20000076293945,
+						"z": 5.699999809265137
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_HIGH"
+				}
+			}
+		},
+		"cafe55e2b770a619": {
+			"parent": "cafe394c3ffb7ae9",
+			"name": "205",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 105.21809387207033,
+							"y": -9.826648712158203,
+							"z": 61.26895523071289
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 8,
+						"y": 7.800000190734863,
+						"z": 5.699999809265137
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_NORMAL"
+				}
+			}
+		},
+		"cafe8380b39f83a9": {
+			"parent": "cafe394c3ffb7ae9",
+			"name": "105",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 90.90353393554688,
+							"y": -9.925063133239746,
+							"z": 55.670799255371094
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 8.899999618530273,
+						"y": 6.800000190734863,
+						"z": 5.699999809265137
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_NORMAL"
+				}
+			}
+		},
+		"cafe3d6ad9b9288c": {
+			"parent": "cafe8380b39f83a9",
+			"name": "105 Bathroom",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 95.88117218017578,
+							"y": -7.604541301727295,
+							"z": 56.22199249267578
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.900000095367432,
+						"y": 3.700000047683716,
+						"z": 5.699999809265137
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_NORMAL"
+				}
+			}
+		},
+		"cafe9bdc8b8874d2": {
+			"parent": "cafe394c3ffb7ae9",
+			"name": "210",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 91.65040588378906,
+							"y": -69.00898742675781,
+							"z": 62.16110610961914
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 8.300000190734863,
+						"y": 7.400000095367432,
+						"z": 5.699999809265137
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_NORMAL"
+				}
+			}
+		},
+		"cafe7d0bf39ef041": {
+			"parent": "cafe394c3ffb7ae9",
 			"name": "106",
 			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
@@ -1259725,8 +1259880,8 @@
 				}
 			}
 		},
-		"cafe807966027e9f": {
-			"parent": "cafe004de7f493f3",
+		"cafe565310387e1e": {
+			"parent": "cafe394c3ffb7ae9",
 			"name": "Vanilla Cross Suites Side",
 			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
@@ -1259760,33 +1259915,241 @@
 				}
 			}
 		},
-		"cafef1420f233882": {
-			"parent": "feedb2e2db65d9aa",
-			"name": "On GameplayStart",
-			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
-			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
-			"events": {
-				"EventOccurred": {
-					"Start": [],
-					"Send": [],
-					"SetFalse": [
-						"feed3a337408a26a"
-					],
-					"TurnOff": [
-						{
-							"ref": "d10605155643a7ed",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						},
-						{
-							"ref": "edc10689e8bfece4",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-						}
+		"cafeb63f8418492f": {
+			"parent": "cafef4a5e804f785",
+			"name": "VIP Room Trespass Rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": {
+					"type": "bool",
+					"value": false
+				},
+				"m_Zones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafed80876c9fbf3"
 					]
+				},
+				"m_ExcludedFromDeepTrespassingProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe0c8afc878d5e",
+						"cafefec1ff2127d7"
+					],
+					"postInit": true
+				},
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe3962684920a7",
+						"cafe9d1efeaa837d",
+						"cafecf0d2c4deaac",
+						"cafefec1ff2127d7"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafed80876c9fbf3": {
+			"parent": "cafeb63f8418492f",
+			"name": "Guarded Rooms",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_aExitPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeb0acef5c27b8",
+						"cafe489ee8bb064f",
+						"cafe83965df11c4a",
+						"cafe5c296df30746"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafeb0acef5c27b8": {
+			"parent": "cafed80876c9fbf3",
+			"name": "209 - Not Alma and Orson",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 91.82101440429688,
+							"y": -84.74272918701172,
+							"z": 62.16110610961914
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 21.0,
+						"y": 16.100000381469727,
+						"z": 5.699999809265137
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_HIGH"
+				}
+			}
+		},
+		"cafe83965df11c4a": {
+			"parent": "cafed80876c9fbf3",
+			"name": "101 - Tren Po",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 114.89596557617188,
+							"y": 6.262852191925049,
+							"z": 56.718162536621094
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 24.5,
+						"y": 16.100000381469727,
+						"z": 5.699999809265137
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_HIGH"
+				}
+			}
+		},
+		"cafe5c296df30746": {
+			"parent": "cafed80876c9fbf3",
+			"name": "201 - Kalu",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 114.89596557617188,
+							"y": 6.262852191925049,
+							"z": 61.4800910949707
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 24.5,
+						"y": 16.100000381469727,
+						"z": 5.699999809265137
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_HIGH"
+				}
+			}
+		},
+		"cafe489ee8bb064f": {
+			"parent": "cafed80876c9fbf3",
+			"name": "104 - Congressman Walsh",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.9999965849052
+						},
+						"position": {
+							"x": 73.35408020019531,
+							"y": -16.570322036743164,
+							"z": 56.60483932495117
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 17.799999237060547,
+						"y": 16.899999618530273,
+						"z": 5.699999809265137
+					}
+				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_HIGH"
+				}
+			}
+		},
+		"cafe081b3fec566d": {
+			"parent": "cafe0f8921577134",
+			"name": "Prof_Traditions_Swimwear",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_traditions_swimwear.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_traditions_swimwear.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
 				}
 			}
 		}
 	},
 	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "0ff9714b372e0a09",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_room_101_tiger.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_bInitialStateOn": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
 		{
 			"entities": [
 				{
@@ -1259812,19 +1260175,31 @@
 				{
 					"ref": "c793a4369329c727",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "90fcd5c956189239",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_room_103_tiger.brick].pc_entitytype"
+				},
+				{
+					"ref": "764fd1ae8d28658f",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_room_103_tiger.brick].pc_entitytype"
 				}
 			],
 			"properties": {
 				"m_vFarAttenuation": {
 					"type": "SVector2",
 					"value": {
-						"x": 0.699999988079071,
+						"x": 0.7,
 						"y": 11
 					}
 				},
 				"m_fDiffusePower": {
 					"type": "float32",
 					"value": 10.0
+				},
+				"GlowPower": {
+					"type": "float32",
+					"value": 40
 				}
 			}
 		},
@@ -1261989,6 +1262364,10 @@
 				{
 					"ref": "1bbf6d36328ac203",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_room_104_tiger.brick].pc_entitytype"
+				},
+				{
+					"ref": "952fd4208d6df656",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_hotel_floor2_tiger.brick].pc_entitytype"
 				}
 			],
 			"properties": {
@@ -1264238,6 +1264617,34 @@
 				},
 				{
 					"ref": "679391b41799cc0f",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "6ea009ce02921582",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "37818f0a20bd3b3c",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "665edeec44c83136",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "482aff5169c49b1c",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "885f18e66600a279",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "7be2e0f5cf423770",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "2bb076c8b5f4c4da",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				}
 			],
@@ -1266710,6 +1267117,10 @@
 				{
 					"ref": "604bb3b2a1fe22a4",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "b29a5900ec9d00c8",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				}
 			],
 			"properties": {
@@ -1266923,10 +1267334,6 @@
 				},
 				{
 					"ref": "229a205270dc2b89",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-				},
-				{
-					"ref": "b29a5900ec9d00c8",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				},
 				{
@@ -1268484,10 +1268891,6 @@
 				{
 					"ref": "311b9366c36db5ff",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-				},
-				{
-					"ref": "af9264d734c52717",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_room_101_tiger.brick].pc_entitytype"
 				},
 				{
 					"ref": "746951759df7a30b",

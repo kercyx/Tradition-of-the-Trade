@@ -11564,7 +11564,7 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 2.2682648514532832e-9
+							"z": 2.268264851453283e-9
 						},
 						"position": {
 							"x": -5.416370072452992e-7,
@@ -21810,6 +21810,330 @@
 							"z": 49.68864059448242
 						}
 					}
+				}
+			}
+		},
+		"cafe87df6d595585": {
+			"parent": "cafee6dc3036374c",
+			"name": "Florist",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe86c8f1046548": {
+			"parent": "cafe4a05ec531334",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef06905eab85f"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe4442903c41bd": {
+			"parent": "cafe4a05ec531334",
+			"name": "Act_FR_Gardener_Stand_Adjust_Plant_120cm01",
+			"factory": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_gardener_stand_adjust_plant_120cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_gardener_stand_adjust_plant_120cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -3.9642261422011313
+						},
+						"position": {
+							"x": 96.72003936767578,
+							"y": -32.05384063720703,
+							"z": 49.69644927978515
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 15.0
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe86c8f1046548",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafe3e4839b60785"
+					]
+				}
+			}
+		},
+		"cafe0ba2ecafb9ba": {
+			"parent": "cafe4a05ec531334",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe86c8f1046548"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafeb4348839adc2"
+					]
+				}
+			}
+		},
+		"cafef06905eab85f": {
+			"parent": "cafe87df6d595585",
+			"name": "CHAR_Bangkok_Worker_HotelStaff_F",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -173.7238952790558
+						},
+						"position": {
+							"x": 94.50396728515624,
+							"y": -28.810510635375977,
+							"z": 49.69644927978515
+						}
+					}
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Jane Doe"
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "2dc543c9-a41a-4b4e-8c41-9c98e6f8d5ec"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "e4f605f7-075f-4aff-a531-2cbdeed7cff7"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 0
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe1f824fdf0ee5": {
+			"parent": "cafe4a05ec531334",
+			"name": "Act_FR_Gardener_Stand_Adjust_Plant_120cm",
+			"factory": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_gardener_stand_adjust_plant_120cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_gardener_stand_adjust_plant_120cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -91.4745274345604
+						},
+						"position": {
+							"x": 108.3552703857422,
+							"y": -30.05409240722656,
+							"z": 49.69644927978515
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 10.0
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe86c8f1046548",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafe4442903c41bd"
+					]
+				}
+			}
+		},
+		"cafeb4348839adc2": {
+			"parent": "cafe4a05ec531334",
+			"name": "Act_FR_Staff_Stand_Wei_Greet_ArmsBack",
+			"factory": "[assembly:/_pro/design/actor/acts/levels/bangkok.template?/act_fr_staff_stand_wei_greet_armsback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/levels/bangkok.template?/act_fr_staff_stand_wei_greet_armsback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -5.811328087903148
+						},
+						"position": {
+							"x": 100.93472290039064,
+							"y": -28.373655319213867,
+							"z": 49.69644927978515
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 30.0
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe86c8f1046548",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafe1f824fdf0ee5"
+					]
+				}
+			}
+		},
+		"cafea4043246f952": {
+			"parent": "cafe4a05ec531334",
+			"name": "AWA_HouseStaff_Discussion",
+			"factory": "[modules:/zactorproviderapproach.class].pc_entitytype",
+			"blueprint": "[modules:/zactorproviderapproach.class].pc_entityblueprint",
+			"properties": {
+				"m_aWaypoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeb4348839adc2"
+					]
+				},
+				"m_fMaxApproachDistance": {
+					"type": "float32",
+					"value": 4.0
+				}
+			},
+			"events": {
+				"OnActorReleased": {
+					"Start": [
+						"cafe1f824fdf0ee5"
+					]
+				}
+			}
+		},
+		"cafe4a05ec531334": {
+			"parent": "cafef06905eab85f",
+			"name": "DR static idle01",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe0ba2ecafb9ba"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef06905eab85f"
+					]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "cafe86c8f1046548"
+					}
+				]
+			},
+			"exposedInterfaces": {
+				"IActorProvider": "cafea4043246f952"
+			}
+		},
+		"cafe3e4839b60785": {
+			"parent": "cafe4a05ec531334",
+			"name": "Act_FR_Gardener_Stand_Adjust_Plant_120cm02",
+			"factory": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_gardener_stand_adjust_plant_120cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_gardener_stand_adjust_plant_120cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -85.78268643548817
+						},
+						"position": {
+							"x": 103.68904876708984,
+							"y": -30.16661262512207,
+							"z": 49.69644546508789
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 10.0
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe86c8f1046548",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafeb4348839adc2"
+					]
 				}
 			}
 		}

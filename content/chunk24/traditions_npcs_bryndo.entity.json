@@ -18610,7 +18610,7 @@
 				},
 				"m_nOutfitVariation": {
 					"type": "int32",
-					"value": 2
+					"value": 5
 				},
 				"m_sActorName": {
 					"type": "ZString",
@@ -18629,6 +18629,10 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 11
 				}
 			},
 			"subsets": {
@@ -18654,7 +18658,7 @@
 			}
 		},
 		"cafe3a0b858d7219": {
-			"parent": "cafe2da3f3387170",
+			"parent": "cafecc9f726252b4",
 			"name": "Woman_relax_washface",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -18693,80 +18697,6 @@
 						"cafe2a42f2551135"
 					]
 				}
-			}
-		},
-		"cafe8146a441fe61": {
-			"parent": "cafe2da3f3387170",
-			"name": "HM Close",
-			"factory": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_fRadius": {
-					"type": "float32",
-					"value": 17
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafecc9f726252b4",
-					"postInit": true
-				}
-			}
-		},
-		"cafeddb41e88da14": {
-			"parent": "cafeb4f8285f30d8",
-			"name": "Any Drama Active",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe3a0b858d7219"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				}
-			}
-		},
-		"cafeb4f8285f30d8": {
-			"parent": "cafe2da3f3387170",
-			"name": "Drama Active",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafeddb41e88da14"
-					],
-					"postInit": true
-				}
-			}
-		},
-		"cafe2da3f3387170": {
-			"parent": "cafecc9f726252b4",
-			"name": "Core loop",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				}
-			},
-			"propertyAliases": {
-				"m_aHigherPriority": [
-					{
-						"originalProperty": "m_aHigherPriority",
-						"originalEntity": "cafe3a0b858d7219"
-					}
-				]
-			},
-			"exposedEntities": {},
-			"exposedInterfaces": {
-				"ZValueBoolBasic": "cafeb4f8285f30d8"
 			}
 		},
 		"cafe2a42f2551135": {
@@ -18932,7 +18862,7 @@
 			}
 		},
 		"cafe97be199823ff": {
-			"parent": "cafe98a6942c69a2",
+			"parent": "cafedee2707ad5ad",
 			"name": "Woman_sleep_vape",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -18971,80 +18901,6 @@
 						"cafedca07e16acd0"
 					]
 				}
-			}
-		},
-		"cafeca179821933a": {
-			"parent": "cafe98a6942c69a2",
-			"name": "HM Close",
-			"factory": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_fRadius": {
-					"type": "float32",
-					"value": 17
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafedee2707ad5ad",
-					"postInit": true
-				}
-			}
-		},
-		"cafe800f62426b65": {
-			"parent": "cafe5aaf9660afd6",
-			"name": "Any Drama Active",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe97be199823ff"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				}
-			}
-		},
-		"cafe5aaf9660afd6": {
-			"parent": "cafe98a6942c69a2",
-			"name": "Drama Active",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe800f62426b65"
-					],
-					"postInit": true
-				}
-			}
-		},
-		"cafe98a6942c69a2": {
-			"parent": "cafedee2707ad5ad",
-			"name": "Core loop",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				}
-			},
-			"propertyAliases": {
-				"m_aHigherPriority": [
-					{
-						"originalProperty": "m_aHigherPriority",
-						"originalEntity": "cafe97be199823ff"
-					}
-				]
-			},
-			"exposedEntities": {},
-			"exposedInterfaces": {
-				"ZValueBoolBasic": "cafe5aaf9660afd6"
 			}
 		},
 		"cafe79f7d0fe8164": {
@@ -19175,7 +19031,7 @@
 			}
 		},
 		"cafeef5e613e8a54": {
-			"parent": "cafe6537776d2ee4",
+			"parent": "cafe954ac1d0319f",
 			"name": "Woman_sleep_text",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -19214,80 +19070,6 @@
 						"cafe0d309efefaed"
 					]
 				}
-			}
-		},
-		"cafe0763fe34f5cd": {
-			"parent": "cafe6537776d2ee4",
-			"name": "HM Close",
-			"factory": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_fRadius": {
-					"type": "float32",
-					"value": 17
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe954ac1d0319f",
-					"postInit": true
-				}
-			}
-		},
-		"cafe7db3a45a9495": {
-			"parent": "cafe0d9373bc2938",
-			"name": "Any Drama Active",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafeef5e613e8a54"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				}
-			}
-		},
-		"cafe0d9373bc2938": {
-			"parent": "cafe6537776d2ee4",
-			"name": "Drama Active",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe7db3a45a9495"
-					],
-					"postInit": true
-				}
-			}
-		},
-		"cafe6537776d2ee4": {
-			"parent": "cafe954ac1d0319f",
-			"name": "Core loop",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				}
-			},
-			"propertyAliases": {
-				"m_aHigherPriority": [
-					{
-						"originalProperty": "m_aHigherPriority",
-						"originalEntity": "cafeef5e613e8a54"
-					}
-				]
-			},
-			"exposedEntities": {},
-			"exposedInterfaces": {
-				"ZValueBoolBasic": "cafe0d9373bc2938"
 			}
 		},
 		"cafe374d945833f9": {
@@ -19365,7 +19147,7 @@
 			}
 		},
 		"cafe050602f75df0": {
-			"parent": "cafe45bfb43c9f87",
+			"parent": "cafe374d945833f9",
 			"name": "Guy_brushteeth_smoke_sleep",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -19406,80 +19188,6 @@
 				}
 			}
 		},
-		"cafe209fba499574": {
-			"parent": "cafe45bfb43c9f87",
-			"name": "HM Close",
-			"factory": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_fRadius": {
-					"type": "float32",
-					"value": 17
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe374d945833f9",
-					"postInit": true
-				}
-			}
-		},
-		"cafed9cfb98333d0": {
-			"parent": "cafeebbcddc72a23",
-			"name": "Any Drama Active",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe050602f75df0"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				}
-			}
-		},
-		"cafeebbcddc72a23": {
-			"parent": "cafe45bfb43c9f87",
-			"name": "Drama Active",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafed9cfb98333d0"
-					],
-					"postInit": true
-				}
-			}
-		},
-		"cafe45bfb43c9f87": {
-			"parent": "cafe374d945833f9",
-			"name": "Core loop",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				}
-			},
-			"propertyAliases": {
-				"m_aHigherPriority": [
-					{
-						"originalProperty": "m_aHigherPriority",
-						"originalEntity": "cafe050602f75df0"
-					}
-				]
-			},
-			"exposedEntities": {},
-			"exposedInterfaces": {
-				"ZValueBoolBasic": "cafeebbcddc72a23"
-			}
-		},
 		"cafe0d299ab1f35b": {
 			"parent": "cafe67142adf562c",
 			"name": "CHAR_CIVMALE_01",
@@ -19515,7 +19223,7 @@
 				},
 				"m_sActorName": {
 					"type": "ZString",
-					"value": "David Csonka"
+					"value": "John Doe"
 				},
 				"m_InventoryItemKeys": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -19559,7 +19267,7 @@
 			}
 		},
 		"cafeb3a5d8a1edb7": {
-			"parent": "cafed6aebfeda7f5",
+			"parent": "cafe0d299ab1f35b",
 			"name": "Guy_getice_drink_toilet",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -19598,80 +19306,6 @@
 						"cafe4a901ec34ad4"
 					]
 				}
-			}
-		},
-		"cafe17972c981e7d": {
-			"parent": "cafed6aebfeda7f5",
-			"name": "HM Close",
-			"factory": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic.template?/distancetriggercharacter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_fRadius": {
-					"type": "float32",
-					"value": 17
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe0d299ab1f35b",
-					"postInit": true
-				}
-			}
-		},
-		"cafe51b515ab1aef": {
-			"parent": "cafe6416aa8fd222",
-			"name": "Any Drama Active",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafeb3a5d8a1edb7"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				}
-			}
-		},
-		"cafe6416aa8fd222": {
-			"parent": "cafed6aebfeda7f5",
-			"name": "Drama Active",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe51b515ab1aef"
-					],
-					"postInit": true
-				}
-			}
-		},
-		"cafed6aebfeda7f5": {
-			"parent": "cafe0d299ab1f35b",
-			"name": "Core loop",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				}
-			},
-			"propertyAliases": {
-				"m_aHigherPriority": [
-					{
-						"originalProperty": "m_aHigherPriority",
-						"originalEntity": "cafeb3a5d8a1edb7"
-					}
-				]
-			},
-			"exposedEntities": {},
-			"exposedInterfaces": {
-				"ZValueBoolBasic": "cafe6416aa8fd222"
 			}
 		},
 		"cafe37ea0fd9ba61": {
@@ -19753,7 +19387,7 @@
 			}
 		},
 		"cafe537195c0e3bf": {
-			"parent": "cafe76194a4f18b9",
+			"parent": "cafe37ea0fd9ba61",
 			"name": "Woman_drink_lookmirror",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -19792,63 +19426,6 @@
 						"cafee940682561d8"
 					]
 				}
-			}
-		},
-		"cafeb7db4ff03d76": {
-			"parent": "cafe504d28b5ed50",
-			"name": "Any Drama Active",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe537195c0e3bf"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				}
-			}
-		},
-		"cafe504d28b5ed50": {
-			"parent": "cafe76194a4f18b9",
-			"name": "Drama Active",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafeb7db4ff03d76"
-					],
-					"postInit": true
-				}
-			}
-		},
-		"cafe76194a4f18b9": {
-			"parent": "cafe37ea0fd9ba61",
-			"name": "Core loop",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				}
-			},
-			"propertyAliases": {
-				"m_aHigherPriority": [
-					{
-						"originalProperty": "m_aHigherPriority",
-						"originalEntity": "cafe537195c0e3bf"
-					}
-				]
-			},
-			"exposedEntities": {},
-			"exposedInterfaces": {
-				"ZValueBoolBasic": "cafe504d28b5ed50"
 			}
 		},
 		"cafe0d309efefaed": {
@@ -22022,7 +21599,7 @@
 				},
 				"m_sActorName": {
 					"type": "ZString",
-					"value": "David Csonka"
+					"value": "Hermano Sombrero"
 				},
 				"m_eRequiredVoiceVariation": {
 					"type": "EActorVoiceVariation",

@@ -320,75 +320,6 @@
 				]
 			}
 		},
-		"cafe1b8458af1ff5": {
-			"parent": "cafe9dcaf415b4c9",
-			"name": "CHAR_CIVMALE_00",
-			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 21.738480433379053
-						},
-						"position": {
-							"x": 139.98974609375,
-							"y": -55.13081741333008,
-							"z": 49.7143669128418
-						}
-					}
-				},
-				"RepositoryId": {
-					"type": "ZGuid",
-					"value": "746c7640-7363-4742-af69-30fceec740ca"
-				},
-				"m_bStartEnabled": {
-					"type": "bool",
-					"value": true
-				},
-				"m_OutfitRepositoryID": {
-					"type": "ZGuid",
-					"value": "d9a3ec3a-376d-487d-8686-67bae1fca6c9"
-				},
-				"m_nOutfitVariation": {
-					"type": "int32",
-					"value": 2
-				},
-				"m_sActorName": {
-					"type": "ZString",
-					"value": "John Doe"
-				},
-				"m_InventoryItemKeys": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				},
-				"m_aEnforcedOutfits": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [],
-					"postInit": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				},
-				"m_nOutfitCharset": {
-					"type": "int32",
-					"value": 11
-				}
-			},
-			"subsets": {
-				"AudioEmitters": [
-					"fffffffffffffffe"
-				],
-				"Replicable": [
-					"fffffffffffffffe"
-				]
-			}
-		},
 		"cafecae212ce751a": {
 			"parent": "cafe9dcaf415b4c9",
 			"name": "CHAR_CIVFEM_02",
@@ -2018,13 +1949,16 @@
 				"m_aActors": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafe1b8458af1ff5"
+						{
+							"ref": "cafe14978f96ed1d",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs_bryndo.brick].pc_entitytype"
+						}
 					]
 				}
 			}
 		},
 		"cafe572be915da98": {
-			"parent": "cafe1b8458af1ff5",
+			"parent": "cafe9dcaf415b4c9",
 			"name": "DS_NormalPatient_SpaLoop03",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -2036,12 +1970,15 @@
 				"m_aActors": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafe1b8458af1ff5"
+						{
+							"ref": "cafe14978f96ed1d",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs_bryndo.brick].pc_entitytype"
+						}
 					]
 				},
 				"m_nPriority": {
 					"type": "int32",
-					"value": 0
+					"value": 10
 				}
 			},
 			"propertyAliases": {
@@ -9022,7 +8959,8 @@
 	"externalScenes": [
 		"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
-		"[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+		"[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/traditions_npcs_bryndo.brick].pc_entitytype"
 	],
 	"subType": "brick",
 	"quickEntityVersion": 3.1,

@@ -16569,13 +16569,7 @@
 			"properties": {
 				"m_aHolders": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						{
-							"ref": "feedb24e76eb5351",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",
-							"exposedEntity": "RequiredKey"
-						}
-					]
+					"value": []
 				}
 			}
 		},
@@ -57597,6 +57591,23 @@
 		{
 			"entities": [
 				{
+					"ref": "3f44e6d5a8a4d0f0",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/bangkok/4000_elusive/4000_baiju/4300_baiju_story/dr4554_any47baijudrggd2.sweetdialog?/dr4554_any47baijudrggd2_47_001.sweetdialogitem].pc_dialogevent",
+						"flag": "5F"
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
 					"ref": "feeda7ac5db9f038",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 				}
@@ -58592,7 +58603,20 @@
 			"toPin": "SetTrue"
 		}
 	],
-	"pinConnectionOverrideDeletes": [],
+	"pinConnectionOverrideDeletes": [
+		{
+			"fromEntity": {
+				"ref": "e2d987cefb12133c",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype"
+			},
+			"fromPin": "PollTrue",
+			"toEntity": {
+				"ref": "3f44e6d5a8a4d0f0",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype"
+			},
+			"toPin": "Start"
+		}
+	],
 	"externalScenes": [
 		"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",

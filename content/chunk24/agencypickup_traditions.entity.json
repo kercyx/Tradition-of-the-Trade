@@ -14,7 +14,7 @@
 				"ref": "85cbfb1c3cd38f07",
 				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 			},
-			"name": "HeroSpawn_47s_Suite",
+			"name": "HeroSpawn_Metzger's_Suite",
 			"factory": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -124,7 +124,17 @@
 			"parent": "cafe9dbe8fe99aff",
 			"name": "VB_47StartsInSuite",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": {
+					"SetTrue": [
+						{
+							"ref": "763e6ebb7aec7552",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype"
+						}
+					]
+				}
+			}
 		},
 		"cafef2f3849698c4": {
 			"parent": "cafe80d4a37095b2",
@@ -2089,7 +2099,8 @@
 	"pinConnectionOverrides": [],
 	"pinConnectionOverrideDeletes": [],
 	"externalScenes": [
-		"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+		"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype"
 	],
 	"subType": "brick",
 	"quickEntityVersion": 3.1,

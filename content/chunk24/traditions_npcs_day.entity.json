@@ -22428,12 +22428,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 4.6368381061997885
+							"z": -126.3835782378635
 						},
 						"position": {
-							"x": 136.2471466064453,
-							"y": -37.00620651245117,
-							"z": 48.32460021972656
+							"x": 135.44996643066406,
+							"y": -43.797122955322266,
+							"z": 49.17414093017578
 						}
 					}
 				},
@@ -22481,46 +22481,6 @@
 				]
 			}
 		},
-		"cafe068eedbe2be4": {
-			"parent": "cafec74c5ef89a25",
-			"name": "Fritz laying in Pool ActStateCondition",
-			"factory": "[modules:/zactbehaviorstatecondition.class].pc_entitytype",
-			"blueprint": "[modules:/zactbehaviorstatecondition.class].pc_entityblueprint",
-			"properties": {
-				"m_rActBehavior": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "cafec244c89ee883",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
-					}
-				},
-				"m_bIsPreparing": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bIsEntering": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bIsPlaying": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
-		"cafe2f7a1372d7dd": {
-			"parent": "cafe068eedbe2be4",
-			"name": "Fritz NOT laying in pool",
-			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_rCondition": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe068eedbe2be4",
-					"postInit": true
-				}
-			}
-		},
 		"cafef4ace07debd1": {
 			"parent": "cafe35fa42964222",
 			"name": "Showering",
@@ -22545,7 +22505,10 @@
 				"m_aEnableConditions": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafe068eedbe2be4"
+						{
+							"ref": "cafea350931a810d",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+						}
 					]
 				}
 			}
@@ -23933,7 +23896,10 @@
 				"m_EnableConditions": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafe068eedbe2be4"
+						{
+							"ref": "cafea350931a810d",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+						}
 					]
 				},
 				"m_aHigherPriority": {
@@ -24032,6 +23998,10 @@
 				{
 					"ref": "cafe7f0f60743d26",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+				},
+				{
+					"ref": "cafe2140c1950589",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 				}
 			],
 			"properties": {
@@ -24045,6 +24015,14 @@
 	"overrideDeletes": [
 		{
 			"ref": "cafe4ddbb5bcfbba",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+		},
+		{
+			"ref": "cafef6f506506660",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+		},
+		{
+			"ref": "cafe173ba689635d",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 		}
 	],

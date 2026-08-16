@@ -516,6 +516,14 @@
 						"feed85cddbe4dac2"
 					]
 				},
+				"OnReached": {
+					"SetTrue": [
+						"cafea350931a810d"
+					],
+					"In": [
+						"cafe3c9508ce3528"
+					]
+				},
 				"OnActTimeout": {
 					"SetTrue": [
 						"cafe13a8e9d0b0fa"
@@ -27805,12 +27813,7 @@
 			},
 			"events": {
 				"GetValue": {
-					"FloorNumber": [
-						{
-							"ref": "cafe6f248d2d901d",
-							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-						}
-					]
+					"FloorNumber": []
 				}
 			}
 		},
@@ -29140,8 +29143,8 @@
 			},
 			"events": {
 				"Out": {
-					"SetMode": [
-						"cafe62b6fa6de3c9"
+					"Poll": [
+						"cafec7f858621a3f"
 					],
 					"In": [
 						"cafee1dad2e559e5"
@@ -30033,7 +30036,7 @@
 		},
 		"cafe2140c1950589": {
 			"parent": "cafe5049d1446726",
-			"name": "CHAR_Guard_01 SENTRY",
+			"name": "CHAR_Guard_01 209 SENTRY",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -31090,7 +31093,8 @@
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafe3666b860d595"
+						"cafe3666b860d595",
+						"cafef6f506506660"
 					],
 					"postInit": true
 				}
@@ -31770,8 +31774,7 @@
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafe35ac736ec7f5",
-						"cafef6f506506660"
+						"cafe35ac736ec7f5"
 					]
 				}
 			}
@@ -57585,6 +57588,87 @@
 			"name": "Keys",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafec7f858621a3f": {
+			"parent": "cafe62b6fa6de3c9",
+			"name": "ValueInt_Poll_IsAlive",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97e83847f48a"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"SetMode": [
+						"cafe62b6fa6de3c9"
+					]
+				}
+			}
+		},
+		"cafe5f92877cecc8": {
+			"parent": "cafe62b6fa6de3c9",
+			"name": "ActorDeath",
+			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe832b10011dd5"
+				}
+			},
+			"events": {
+				"OnDead": {
+					"SetFalse": [
+						"cafe97e83847f48a"
+					]
+				}
+			}
+		},
+		"cafe97e83847f48a": {
+			"parent": "cafe5f92877cecc8",
+			"name": "Skinny Fuch is Alive VBB",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafea350931a810d": {
+			"parent": "cafe3e7e62737c51",
+			"name": "Fritz Began Pool Liedown (USED FOR DAYTIME)",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe3c9508ce3528": {
+			"parent": "cafea350931a810d",
+			"name": "TimerSimple",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 225000
+				}
+			},
+			"events": {
+				"Out": {
+					"SetFalse": [
+						"cafea350931a810d"
+					]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [

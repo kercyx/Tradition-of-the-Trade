@@ -21661,7 +21661,7 @@
 			}
 		},
 		"cafe2101a12166f5": {
-			"parent": "cafeef02496e9ab2",
+			"parent": "cafe14978f96ed1d",
 			"name": "Guy getting angry knock",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -21672,9 +21672,9 @@
 						"cafe8d6688c329e5"
 					]
 				},
-				"m_nBasePriority": {
+				"m_nPriority": {
 					"type": "int32",
-					"value": 10
+					"value": 1
 				},
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -21700,63 +21700,6 @@
 						"cafeee75328e3e44"
 					]
 				}
-			}
-		},
-		"cafea5a4e13e4b4d": {
-			"parent": "cafeb5e6dfe26587",
-			"name": "Any Drama Active",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe2101a12166f5"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				}
-			}
-		},
-		"cafeb5e6dfe26587": {
-			"parent": "cafeef02496e9ab2",
-			"name": "Drama Active",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafea5a4e13e4b4d"
-					],
-					"postInit": true
-				}
-			}
-		},
-		"cafeef02496e9ab2": {
-			"parent": "cafe14978f96ed1d",
-			"name": "Core loop",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				}
-			},
-			"propertyAliases": {
-				"m_aHigherPriority": [
-					{
-						"originalProperty": "m_aHigherPriority",
-						"originalEntity": "cafe2101a12166f5"
-					}
-				]
-			},
-			"exposedEntities": {},
-			"exposedInterfaces": {
-				"ZValueBoolBasic": "cafeb5e6dfe26587"
 			}
 		},
 		"cafec4daaf21abf2": {

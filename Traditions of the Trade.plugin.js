@@ -3067,7 +3067,8 @@ module.exports = function TraditionsOfTheTrade(controller) {
 	] = [
 		"f1a49231-137a-4f18-8b77-989e041f7142",
 		"840e1843-6aad-4890-81c0-a1f1d0cfa3d2",
-		"cbf9dce4-04ad-4c6a-bcb7-53feaff40c31"
+		"cbf9dce4-04ad-4c6a-bcb7-53feaff40c31",
+		"69336db3-5ba9-41a5-a87b-57958c0eda72"
 	]
 
 	controller.configManager.configs["AgencyPickups"][

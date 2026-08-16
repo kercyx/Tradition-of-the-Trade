@@ -2872,26 +2872,59 @@ const budapestChallenges = [
 const budapestMastery = {
 	LocationId: "LOCATION_PARENT_BUDAPEST",
 	GameVersions: ["h3"],
+	MaxLevel: 15,
 	Drops: [
+		{
+			Id: "AGENCYPICKUP_TRADITIONS_PUBLIC_TOILET",
+			Level: 1
+		},
+		{
+			Id: "STARTING_LOCATION_TRADITIONS_47_SUITE",
+			Level: 2
+		},
+		{
+			Id: "PROP_CONTAINER_SUITCASE_CHEMICALBOMB_REWARD",
+			Level: 3
+		},
+		{
+			Id: "AGENCYPICKUP_TRADITIONS_UTILITY_ROOM",
+			Level: 4
+		},
 		{
 			Id: "TOKEN_OUTFIT_REWARD_FEKETE",
 			Level: 5
+		},
+		{
+			Id: "STARTING_LOCATION_TRADITIONS_CASINO_BAR",
+			Level: 6
+		},
+		{
+			Id: "AGENCYPICKUP_TRADITIONS_FLOWER_SHOP",
+			Level: 7
+		},
+		{
+			Id: "FIREARMS_HERO_REVOLVER",
+			Level: 8
 		},
 		{
 			Id: "TOKEN_OUTFIT_REWARD_SZURKE",
 			Level: 9
 		},
 		{
-			Id: "FIREARMS_HERO_REVOLVER",
+			Id: "AGENCYPICKUP_TRADITIONS_ICEMACHINE_SHOP",
 			Level: 11
 		},
 		{
 			Id: "FIREARMS_HERO_SG220S",
-			Level: 17
+			Level: 12
+		},
+		{
+			Id: "AGENCYPICKUP_TRADITIONS_CAR_PARK_VAN",
+			Level: 13
 		},
 		{
 			Id: "TOKEN_OUTFIT_REWARD_TRADITIONS",
-			Level: 20
+			Level: 15
 		}
 	]
 }
@@ -3054,7 +3087,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 			"ActionXp": 0,
 			"LocationProgression": {
 				"Level": 1,
-				"MaxLevel": 20
+				"MaxLevel": 15
 			}
 		}
 	);

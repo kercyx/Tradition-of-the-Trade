@@ -2912,6 +2912,10 @@ const budapestMastery = {
 			Level: 9
 		},
 		{
+			Id: "STARTING_LOCATION_TRADITIONS_KITCHEN_STAFF",
+			Level: 10
+		},
+		{
 			Id: "AGENCYPICKUP_TRADITIONS_ICEMACHINE_SHOP",
 			Level: 11
 		},

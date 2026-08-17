@@ -7,6 +7,27 @@ const { log, LogLevel } = require("@peacockproject/core/loggingInterop")
 const { getUserData, writeUserData } = require("@peacockproject/core/databaseHandler")
 const { defaultSuits } = require("@peacockproject/core/utils")
 
+const chameleonOutfits = Object.values({
+	"swim trunks": "00df8c42-2f8f-492f-b03c-23257b4adc2c",
+	"food stand worker": "e9ed2969-146a-472d-8e87-39c77bd1757d",
+	"sapienza cafe waiter": "430e8743-df1a-4e88-955f-793bff2e3a6a",
+	"bakery guys": "10601c6b-1f65-44ed-92a1-bf843f023d3f",
+	"casino staff": "5edcef70-c4bb-4856-9124-de3d39fa814a",
+	"bellboy": "57669117-fbf3-4630-80e3-53e5420a8f30",
+	"kitchen staff": "85971c2e-34ae-423f-9653-bc32c5f3e4f7",
+	"hotel staff": "c96f9796-0194-47c6-836c-102473cc6c3c",
+	"hotel security": "07f3479a-29fc-45e0-bb80-e49a41c0c410",
+	"cicada bodyguard": "d01c8adc-735c-44f0-9105-b28d85062def",
+	"fuchs bodyguard": "4c8941af-541c-4bb9-a8e3-8b8e61b0a789",
+	"groundskeeper": "7f6da010-1a96-4783-83e0-48c55a3e7103",
+	"sheikh guard": "f0a52fef-608a-4fa8-9fd6-bd5c15506188",
+	"wine shop somellier": "7fed7c24-08b2-468b-8e49-22b5ad59b56b",
+	"piano black": "8546e94d-a270-4190-ab72-d5dae02a833e",
+	"granite grey": "cebd2b06-eda0-44ed-a6e0-6dcc8068ea8d",
+	"hotel robes": "23deaaaf-d0af-41a5-98a3-e2708670083f",
+	"police": "090b6cfd-0335-4ad5-8139-5c17388a1910"
+});
+
 /**
  * @type {SavedChallengeGroup[]}
  */
@@ -2401,27 +2422,7 @@ const budapestChallenges = [
 				RuntimeType: "Hit",
 				Definition: {
 					Constants: {
-						EligibleDisguises: [
-							"00df8c42-2f8f-492f-b03c-23257b4adc2c",
-							"e9ed2969-146a-472d-8e87-39c77bd1757d",
-							"430e8743-df1a-4e88-955f-793bff2e3a6a",
-							"10601c6b-1f65-44ed-92a1-bf843f023d3f",
-							"138eda40-501a-48b8-affc-928321566a4e",
-							"5edcef70-c4bb-4856-9124-de3d39fa814a",
-							"57669117-fbf3-4630-80e3-53e5420a8f30",
-							"85971c2e-34ae-423f-9653-bc32c5f3e4f7",
-							"c96f9796-0194-47c6-836c-102473cc6c3c",
-							"07f3479a-29fc-45e0-bb80-e49a41c0c410",
-							"d01c8adc-735c-44f0-9105-b28d85062def",
-							"4c8941af-541c-4bb9-a8e3-8b8e61b0a789",
-							"7f6da010-1a96-4783-83e0-48c55a3e7103",
-							"f0a52fef-608a-4fa8-9fd6-bd5c15506188",
-							"7fed7c24-08b2-468b-8e49-22b5ad59b56b",
-							"8546e94d-a270-4190-ab72-d5dae02a833e",
-							"cebd2b06-eda0-44ed-a6e0-6dcc8068ea8d",
-							"23deaaaf-d0af-41a5-98a3-e2708670083f",
-							"090b6cfd-0335-4ad5-8139-5c17388a1910"
-						]
+						EligibleDisguises: chameleonOutfits
 					},
 					Context: {
 						DisguiseEquipped: []

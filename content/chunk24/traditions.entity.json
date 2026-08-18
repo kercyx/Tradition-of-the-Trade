@@ -1172190,14 +1172190,10 @@
 		},
 		"cafeaa89d2f9dba6": {
 			"parent": "cafe1742eea5026f",
-			"name": "play_envmusic_party",
+			"name": "Play_Drummers_House_Music",
 			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
 			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
 			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe95b22300d8b5"
-				},
 				"m_eCullingBehavior": {
 					"type": "AudioEventCullingBehavior",
 					"value": "AutoSendStop"
@@ -1172205,122 +1172201,24 @@
 				"m_pMainEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "00409EDAE568D68F",
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_environmentmusic/sfx_environmentmusic_props/play_hms02_hippo_house_party.wwiseevent].pc_wwisebank",
 						"flag": "5F"
 					}
-				}
-			}
-		},
-		"cafe9f14dcf13339": {
-			"parent": "cafe95b22300d8b5",
-			"name": "GeomBox",
-			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
-			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": -0.08952291309833527,
-							"y": -0.3322230875492096,
-							"z": 0.40677642822265625
-						}
-					}
 				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 0.48647499084472656,
-						"y": 0.4883410036563874,
-						"z": 0.7674859762191772
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe9a72f702cecf"
-				},
-				"m_bUseRaycastObstruction": {
-					"type": "bool",
-					"value": false
-				}
-			},
-			"subsets": {
-				"AudioVolumetricGeom": [
-					"cafe95b22300d8b5"
-				]
-			}
-		},
-		"cafe95b22300d8b5": {
-			"parent": "cafe1742eea5026f",
-			"name": "VolumetricAudioEmitter",
-			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/volumetricaudioemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/volumetricaudioemitter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 179.24826563531636
-						},
-						"position": {
-							"x": 73.67855072021484,
-							"y": -0.31884270906448364,
-							"z": 60.09471130371094
-						}
-					}
-				},
-				"m_aGeoms": {
+				"m_aEmitters": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafe9f14dcf13339"
-					]
-				},
-				"m_fObstructionAttenuation": {
-					"type": "float32",
-					"value": 1
-				},
-				"m_fMasterVolume": {
-					"type": "float32",
-					"value": 9.09999942779541
-				},
-				"m_f3DWeight": {
-					"type": "float32",
-					"value": 4.900000095367432
-				},
-				"m_bUseRoomOcclusion": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bUseOcclusionFiltering": {
-					"type": "bool",
-					"value": false
-				}
-			},
-			"inputCopying": {
-				"SetVolumetricGain": {
-					"SetVolumetricGain": [
-						"cafe9f14dcf13339"
+						"cafee73f26e0cb64",
+						"cafe2bb1954b1a43"
 					]
 				}
-			},
-			"subsets": {
-				"AudioEmitters": [
-					"fffffffffffffffe"
-				]
 			}
 		},
 		"cafe9a72f702cecf": {
 			"parent": "cafe1742eea5026f",
-			"name": "Loudspeaker_D_00",
-			"factory": "[assembly:/_pro/environment/templates/props/electronics/electronics_sound_a.template?/loudspeaker_d_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/electronics_sound_a.template?/loudspeaker_d_00.entitytemplate].pc_entityblueprint",
+			"name": "hifi_speaker_a02",
+			"factory": "[assembly:/_pro/environment/templates/props/electronics/electronics_sound_a.template?/hifi_speaker_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/electronics_sound_a.template?/hifi_speaker_a.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1172344,20 +1172242,10 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					},
 					"postInit": true
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 0.5,
-						"y": 0.5,
-						"z": 0.5
-					}
 				}
 			},
 			"subsets": {
-				"AudioEmitters": [
-					"fffffffffffffffe"
-				]
+				"AudioEmitters": []
 			}
 		},
 		"cafe926e91af1e56": {
@@ -1172385,13 +1172273,6 @@
 				"SecondInterpolTime": {
 					"type": "float32",
 					"value": 1
-				}
-			},
-			"events": {
-				"Output": {
-					"SetVolumetricGain": [
-						"cafe95b22300d8b5"
-					]
 				}
 			}
 		},
@@ -1255495,6 +1255376,434 @@
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
+				}
+			}
+		},
+		"cafeedb3a5569e5d": {
+			"parent": "cafe1742eea5026f",
+			"name": "mini_hi_fi_system_kidsbedroom_a",
+			"factory": "[assembly:/_pro/environment/templates/props/electronics/electronics_sound_a.template?/mini_hi_fi_system_kidsbedroom_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/electronics_sound_a.template?/mini_hi_fi_system_kidsbedroom_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 72.88449343049652
+						},
+						"position": {
+							"x": 3.3825912475585938,
+							"y": 2.6018433570861816,
+							"z": -0.030101776123046875
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "b2acc0266df45e82",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					},
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": []
+			}
+		},
+		"cafe4859fa2b50f4": {
+			"parent": "cafee73f26e0cb64",
+			"name": "GeomBox 3",
+			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
+			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -105.78866962178708
+						},
+						"position": {
+							"x": -0.4220504760742187,
+							"y": -0.5272245407104492,
+							"z": 0.3770713806152344
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.7817080020904541,
+						"y": 0.5550500154495239,
+						"z": 1.385200023651123
+					}
+				},
+				"m_bUseRaycastObstruction": {
+					"type": "bool",
+					"value": false
+				},
+				"m_nMaxObstruction": {
+					"type": "int32",
+					"value": 5
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee73f26e0cb64",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioVolumetricGeom": [
+					"cafee73f26e0cb64"
+				]
+			}
+		},
+		"cafe040610097bbc": {
+			"parent": "cafee73f26e0cb64",
+			"name": "GeomBox 4",
+			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
+			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -124.69327183035873
+						},
+						"position": {
+							"x": -9.022117614746094,
+							"y": 9.871467590332031,
+							"z": 0.6277999877929688
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.7817080020904541,
+						"y": 0.5550500154495239,
+						"z": 1.385200023651123
+					}
+				},
+				"m_bUseRaycastObstruction": {
+					"type": "bool",
+					"value": false
+				},
+				"m_nMaxObstruction": {
+					"type": "int32",
+					"value": 5
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee73f26e0cb64",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioVolumetricGeom": [
+					"cafee73f26e0cb64"
+				]
+			}
+		},
+		"cafef3527b56e0b2": {
+			"parent": "cafee73f26e0cb64",
+			"name": "GeomBox",
+			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
+			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -42.90900224010436
+						},
+						"position": {
+							"x": -10.934562683105469,
+							"y": -0.465181827545166,
+							"z": 0.7057075500488281
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.7817080020904541,
+						"y": 0.5246400237083435,
+						"z": 1.3778599500656128
+					}
+				},
+				"m_bUseRaycastObstruction": {
+					"type": "bool",
+					"value": true
+				},
+				"m_nMaxObstruction": {
+					"type": "int32",
+					"value": 100
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee73f26e0cb64",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioVolumetricGeom": [
+					"cafee73f26e0cb64"
+				]
+			}
+		},
+		"cafe6152b0c9f4a1": {
+			"parent": "cafee73f26e0cb64",
+			"name": "GeomBox 2",
+			"factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
+			"blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -4.98668405489312
+						},
+						"position": {
+							"x": -9.835952758789064,
+							"y": -3.344671726226806,
+							"z": 0.4891510009765625
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.7817080020904541,
+						"y": 0.4451760053634643,
+						"z": 1.57532000541687
+					}
+				},
+				"m_bUseRaycastObstruction": {
+					"type": "bool",
+					"value": false
+				},
+				"m_nMaxObstruction": {
+					"type": "int32",
+					"value": 5
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee73f26e0cb64",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioVolumetricGeom": [
+					"cafee73f26e0cb64"
+				]
+			}
+		},
+		"cafee73f26e0cb64": {
+			"parent": "cafeaa89d2f9dba6",
+			"name": "VolumetricAudioEmitter_Speakers",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/volumetricaudioemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/volumetricaudioemitter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 9.568763732910156,
+							"y": -1.7021434307098389,
+							"z": 0.24965667724609375
+						}
+					}
+				},
+				"m_fAttenuationScaling": {
+					"type": "float32",
+					"value": 1.0
+				},
+				"m_bEnablePositionProjection": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f004ad98391a7893",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					},
+					"postInit": true
+				},
+				"m_bUseRoomOcclusion": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fMasterVolume": {
+					"type": "float32",
+					"value": 7.899999618530273
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe9ef95bdfde6a": {
+			"parent": "cafe3727e82addca",
+			"name": "SoundBankEntity_Hippo",
+			"factory": "[modules:/zsoundbankentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsoundbankentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pBankResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/soundbanks/levelspecific/colombia.wwisesoundbank].pc_wwisebank",
+						"flag": "5F"
+					}
+				}
+			}
+		},
+		"cafe2bb1954b1a43": {
+			"parent": "cafeaa89d2f9dba6",
+			"name": "3DAE_Bar_music1",
+			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": -0.12549039721488953,
+							"y": -1.4498682022094729,
+							"z": 0.0
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bIsEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bEnablePositionProjection": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bEnableTravelDistance": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fMaxAzimuthDistance": {
+					"type": "float32",
+					"value": 17.700000762939453
+				},
+				"m_bForceActive": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bEnableAzimuth": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bUseRoomOcclusion": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe9a72f702cecf",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe6353f10996c8": {
+			"parent": "cafef72232381666",
+			"name": "DrummersHouse_Distance_RTPC_SpatialReference",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 2.4063034057617188,
+							"y": 0.996430277824402,
+							"z": 0.3092803955078125
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f004ad98391a7893",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					},
+					"postInit": true
+				}
+			}
+		},
+		"cafef72232381666": {
+			"parent": "cafeaa89d2f9dba6",
+			"name": "ListenerDistanceMeasurerEntity",
+			"factory": "[modules:/zlistenerdistancemeasurerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zlistenerdistancemeasurerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6353f10996c8"
+				}
+			},
+			"events": {
+				"Distance": {
+					"SetValue": [
+						"cafed7463be13633"
+					]
+				}
+			}
+		},
+		"cafed7463be13633": {
+			"parent": "cafef72232381666",
+			"name": "DrummersHouse_Distance_RTPC",
+			"factory": "[modules:/zaudioparamentity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioparamentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pEmitter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee73f26e0cb64"
+				},
+				"m_sName": {
+					"type": "ZString",
+					"value": "Colombia_DrummersHouse_Music_Distance"
 				}
 			}
 		}

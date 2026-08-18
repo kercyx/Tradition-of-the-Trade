@@ -148814,14 +148814,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -89.99971352110967
+							"x": -0.0,
+							"y": 0.0,
+							"z": -89.99971654714945
 						},
 						"position": {
-							"x": -1.7480109930038452,
-							"y": -2.4260499477386475,
-							"z": -6.000000212225132e-6
+							"x": -1.748016357421875,
+							"y": -2.418739318847656,
+							"z": -7.62939453125e-6
 						}
 					}
 				},
@@ -154300,20 +154300,20 @@
 		"feed204b8ec5e34b": {
 			"parent": "feed42dc28b65c87",
 			"name": "Setpiece_Hokkaido_Activator_Sauna_Heat",
-			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_hokkaido_unique.template?/setpiece_hokkaido_activator_sauna_heat.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_hokkaido_unique.template?/setpiece_hokkaido_activator_sauna_heat.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_pipe_valve.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_pipe_valve.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -90
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.00000683018958
 						},
 						"position": {
-							"x": 131.18357849121094,
-							"y": -56.66358184814453,
+							"x": 130.4706573486328,
+							"y": -56.61597442626953,
 							"z": 49.7353515625
 						}
 					}
@@ -154322,13 +154322,14 @@
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
 				},
-				"EmissiveIntensity_Pulse": {
-					"type": "float32",
-					"value": 25
-				},
-				"EmissiveIntensity": {
-					"type": "float32",
-					"value": 5
+				"OuterGlowTargets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9d1e439cf87c",
+						"cafe492b7592a89c",
+						"cafee1411df9c4d4"
+					],
+					"postInit": true
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -154336,7 +154337,7 @@
 				}
 			},
 			"events": {
-				"TemperatureIncreased": {
+				"TurnOn": {
 					"SetTrue": [
 						"feedfc2ac7fcda85",
 						"feed439ea4b65e11",
@@ -506084,7 +506085,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -506111,7 +506112,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -506138,7 +506139,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -506165,7 +506166,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -1254612,6 +1254613,134 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe9d1e439cf87c": {
+			"parent": "feed204b8ec5e34b",
+			"name": "Pipe_D10_Steel_Straight_100cm_03",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_100cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_100cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 89.99997097162162,
+							"y": -0.1296864069701036,
+							"z": -0.003017624524529414
+						},
+						"position": {
+							"x": 0.00389862060546875,
+							"y": -0.7108392119407654,
+							"z": 3.0027618408203125
+						}
+					}
+				},
+				"m_eGlowType": {
+					"type": "ERenderGlowTypes",
+					"value": "ERENDERGLOWTYPE_NONE"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed204b8ec5e34b",
+					"postInit": true
+				}
+			}
+		},
+		"cafee1411df9c4d4": {
+			"parent": "feed204b8ec5e34b",
+			"name": "Pipe_D10_Steel_Straight_100cm_02",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_100cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_100cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 90.00000170755168,
+							"y": -0.12968640697013678,
+							"z": -0.003017591173905857
+						},
+						"position": {
+							"x": 0.00196075439453125,
+							"y": -0.7108392119407654,
+							"z": 2.0003662109375
+						}
+					}
+				},
+				"m_eGlowType": {
+					"type": "ERenderGlowTypes",
+					"value": "ERENDERGLOWTYPE_NONE"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed204b8ec5e34b",
+					"postInit": true
+				}
+			}
+		},
+		"cafe492b7592a89c": {
+			"parent": "feed204b8ec5e34b",
+			"name": "Pipe_D10_Steel_Straight_100cm_01",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_100cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_100cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 90,
+							"y": -0.1296864069701036,
+							"z": -0.003017624524529414
+						},
+						"position": {
+							"x": 0.0,
+							"y": -0.7108392119407654,
+							"z": 1.0010948181152344
+						}
+					}
+				},
+				"m_eGlowType": {
+					"type": "ERenderGlowTypes",
+					"value": "ERENDERGLOWTYPE_NONE"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed204b8ec5e34b",
+					"postInit": true
+				}
+			}
+		},
+		"cafed31d1d8528d9": {
+			"parent": "feed204b8ec5e34b",
+			"name": "Pipe_D10_Steel_Straight_100cm_00",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_100cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_100cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 90,
+							"y": -0.08835915792936755,
+							"z": 0.0044137615127809214
+						},
+						"position": {
+							"x": 0.0,
+							"y": -0.7108392119407654,
+							"z": 0.0
+						}
+					}
+				},
+				"m_eGlowType": {
+					"type": "ERenderGlowTypes",
+					"value": "ERENDERGLOWTYPE_NONE"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed204b8ec5e34b",
+					"postInit": true
 				}
 			}
 		}

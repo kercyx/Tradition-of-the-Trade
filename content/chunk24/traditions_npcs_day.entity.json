@@ -16989,12 +16989,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 1.2182000983873331
+							"z": 104.4268477673018
 						},
 						"position": {
-							"x": 14.932559967041016,
-							"y": -9.658815383911133,
-							"z": 4.528037071228027
+							"x": 165.79518127441406,
+							"y": 106.03436279296876,
+							"z": 49.690792083740234
 						}
 					}
 				},
@@ -17013,11 +17013,7 @@
 				},
 				"m_aApproachPath": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe604700ea62d4",
-						"cafefbbfedbee8e3",
-						"cafee652737af2e5"
-					],
+					"value": [],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -17081,7 +17077,7 @@
 		},
 		"cafe66d41968ca60": {
 			"parent": "cafe158c5cb68d40",
-			"name": "Act_FR_Stand_Sweating",
+			"name": "Act_FR_Stand_Sweating 3",
 			"factory": "00084B5A7EC434D4",
 			"blueprint": "0023058CB8F6552A",
 			"properties": {
@@ -17091,12 +17087,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -179.8812830773193
+							"z": 89.73177067488015
 						},
 						"position": {
-							"x": -137.7178955078125,
-							"y": 54.56486892700195,
-							"z": 4.561142921447754
+							"x": 24.553407669067383,
+							"y": 50.04786682128906,
+							"z": 44.50230407714844
 						}
 					}
 				},
@@ -17115,11 +17111,7 @@
 				},
 				"m_aApproachPath": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe604700ea62d4",
-						"cafefbbfedbee8e3",
-						"cafee652737af2e5"
-					],
+					"value": [],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -17131,13 +17123,13 @@
 			"events": {
 				"OnActTimeout": {
 					"Start": [
-						"cafe204f6db0eaf7"
+						"cafea434b6887cdf"
 					]
 				}
 			}
 		},
 		"cafed8ffdbb9c74d": {
-			"parent": "cafe3a21bdcd0fcb",
+			"parent": "cafe7afaf35a3c5a",
 			"name": "Jogger",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
@@ -17148,12 +17140,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 1.5648556
+							"z": 102.90661
 						},
 						"position": {
-							"x": 37.867252,
-							"y": 15.242656,
-							"z": 49.68899
+							"x": 60.372322,
+							"y": -148.33336,
+							"z": 49.688644
 						}
 					}
 				},
@@ -17179,8 +17171,12 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafe66d41968ca60",
+					"value": "fffffffffffffffe",
 					"postInit": true
+				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVFEM05"
 				}
 			},
 			"subsets": {
@@ -17193,7 +17189,7 @@
 			}
 		},
 		"cafe158c5cb68d40": {
-			"parent": "cafed98c835e9c73",
+			"parent": "cafed8ffdbb9c74d",
 			"name": "Jogger core",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -17261,21 +17257,6 @@
 				}
 			}
 		},
-		"cafeabfa5af40ca5": {
-			"parent": "cafed98c835e9c73",
-			"name": "Drama Active",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafef5a9e7ee5cf5"
-					],
-					"postInit": true
-				}
-			}
-		},
 		"cafe631236312dca": {
 			"parent": "cafe55797c62eb02",
 			"name": "VRI_Civ_Female_Jogger",
@@ -17288,49 +17269,8 @@
 				}
 			}
 		},
-		"cafe2e4c08a970fd": {
-			"parent": "cafed98c835e9c73",
-			"name": "PriorityNode",
-			"factory": "[modules:/zprioritynode.class].pc_entitytype",
-			"blueprint": "[modules:/zprioritynode.class].pc_entityblueprint",
-			"properties": {
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe158c5cb68d40"
-					]
-				}
-			}
-		},
-		"cafed98c835e9c73": {
-			"parent": "cafe3a21bdcd0fcb",
-			"name": "Core loop",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [],
-					"postInit": true
-				}
-			},
-			"propertyAliases": {
-				"m_aHigherPriority": []
-			},
-			"exposedEntities": {
-				"PriorityNode": {
-					"isArray": false,
-					"refersTo": [
-						"cafe2e4c08a970fd"
-					]
-				}
-			},
-			"exposedInterfaces": {
-				"ZValueBoolBasic": "cafeabfa5af40ca5"
-			}
-		},
 		"cafe969e74a560b1": {
-			"parent": "cafed98c835e9c73",
+			"parent": "cafed8ffdbb9c74d",
 			"name": "Jogger Humming",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -17358,12 +17298,6 @@
 					"value": "EL_AMBIENT"
 				}
 			}
-		},
-		"cafe3a21bdcd0fcb": {
-			"parent": "cafe7afaf35a3c5a",
-			"name": "Jogger",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
 		"cafe204f6db0eaf7": {
 			"parent": "cafe158c5cb68d40",
@@ -17393,9 +17327,7 @@
 				"m_aApproachPath": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafe604700ea62d4",
-						"cafefbbfedbee8e3",
-						"cafee652737af2e5"
+						"cafe604700ea62d4"
 					]
 				},
 				"m_bAlignPosition": {
@@ -17417,20 +17349,6 @@
 				"OnActTimeout": {
 					"Start": [
 						"cafe8bac9a058bf8"
-					]
-				}
-			}
-		},
-		"cafef5a9e7ee5cf5": {
-			"parent": "cafeabfa5af40ca5",
-			"name": "ValueBool_Operation",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe158c5cb68d40"
 					]
 				}
 			}
@@ -17481,12 +17399,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -66.578125
+							"z": 70.70561706478799
 						},
 						"position": {
-							"x": 37.721626,
-							"y": 0.12339851,
-							"z": 49.6878
+							"x": 72.45378112792969,
+							"y": 33.78682327270508,
+							"z": 49.68986129760742
 						}
 					}
 				},
@@ -17496,11 +17414,7 @@
 				},
 				"m_aApproachPath": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe604700ea62d4",
-						"cafefbbfedbee8e3",
-						"cafee652737af2e5"
-					]
+					"value": []
 				},
 				"m_bAlignPosition": {
 					"type": "bool",
@@ -17561,11 +17475,7 @@
 				},
 				"m_aApproachPath": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe604700ea62d4",
-						"cafefbbfedbee8e3",
-						"cafee652737af2e5"
-					]
+					"value": []
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -17583,7 +17493,7 @@
 		},
 		"cafea434b6887cdf": {
 			"parent": "cafe158c5cb68d40",
-			"name": "Act_FR_Stand_Sweating_02",
+			"name": "Act_FR_Stand_Sweating_04",
 			"factory": "00084B5A7EC434D4",
 			"blueprint": "0023058CB8F6552A",
 			"properties": {
@@ -17593,12 +17503,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 96.416084
+							"z": 68.70700263330927
 						},
 						"position": {
-							"x": 76.7531,
-							"y": 32.32116,
-							"z": 49.689857
+							"x": 20.125669479370117,
+							"y": -27.934171676635746,
+							"z": 43.59251022338867
 						}
 					}
 				},
@@ -17617,11 +17527,7 @@
 				},
 				"m_aApproachPath": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe604700ea62d4",
-						"cafefbbfedbee8e3",
-						"cafee652737af2e5"
-					],
+					"value": [],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -17633,7 +17539,7 @@
 			"events": {
 				"OnActTimeout": {
 					"Start": [
-						"cafee15d2c1f0b3f"
+						"cafe0004f9d60b58"
 					]
 				}
 			}
@@ -33611,10 +33517,6 @@
 				{
 					"ref": "cafe7727c7a47512",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
-				},
-				{
-					"ref": "cafe96959563a0ce",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 				}
 			],
 			"properties": {
@@ -33670,6 +33572,10 @@
 				},
 				{
 					"ref": "cafe2140c1950589",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+				},
+				{
+					"ref": "cafe96959563a0ce",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 				}
 			],

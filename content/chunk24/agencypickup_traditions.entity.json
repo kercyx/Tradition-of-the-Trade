@@ -2757,7 +2757,7 @@
 				"ref": "3c60d88bb0d7e6b1",
 				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 			},
-			"name": "StartingLocation_Car_Park",
+			"name": "StartingLocation_Atrium_Rooftop",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
@@ -2766,7 +2766,7 @@
 				"ref": "85cbfb1c3cd38f07",
 				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 			},
-			"name": "HeroSpawn_Car_Park",
+			"name": "HeroSpawn_Atrium_Rooftop",
 			"factory": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -2776,12 +2776,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0,
-							"z": 89.40730600906114
+							"z": 90
 						},
 						"position": {
-							"x": 153.14621,
-							"y": 5.630225,
-							"z": 49.487698
+							"x": 150.24895,
+							"y": -61.50564,
+							"z": 60.1334
 						}
 					}
 				},
@@ -2897,7 +2897,7 @@
 				},
 				"m_eCoordinateSpace": {
 					"type": "ECoordinateSpace",
-					"value": "CSPACE_OBJECT_TO_WORLD"
+					"value": "CSPACE_SEQUENCE_ORIGIN"
 				},
 				"m_animationResourceID": {
 					"type": "ZRuntimeResourceID",
@@ -2921,7 +2921,7 @@
 				"m_targetEntity": {
 					"type": "SEntityTemplateReference",
 					"value": {
-						"ref": "ec28ce9cc340b648",
+						"ref": "d6ed3028a877d200",
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 					}
 				},
@@ -2968,7 +2968,7 @@
 		},
 		"cafe35f299a7d757": {
 			"parent": "cafe25bd5bff3b74",
-			"name": "Intro_Sequence_Car_Park",
+			"name": "Intro_Sequence_Atrium_Rooftop",
 			"factory": "[modules:/zsequenceentity.class].pc_entitytype",
 			"blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
 			"properties": {
@@ -2976,6 +2976,12 @@
 					"type": "ZGameTime",
 					"value": {
 						"m_nTicks": 3530178
+					}
+				},
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 15428047
 					}
 				},
 				"m_aTracksAndGroups": {
@@ -2996,12 +3002,6 @@
 					"type": "ZSequenceEntity.ELetterBoxAspect",
 					"value": "LETTERBOXASPECT_CINEMASCOPE"
 				},
-				"m_startTime": {
-					"type": "ZGameTime",
-					"value": {
-						"m_nTicks": 15428047
-					}
-				},
 				"m_bFadeOutBeforeEnd": {
 					"type": "bool",
 					"value": true
@@ -3011,6 +3011,10 @@
 					"value": {
 						"m_nTicks": 524288
 					}
+				},
+				"m_sequenceOrigin": {
+					"type": "SEntityTemplateReference",
+					"value": "cafece612699a1cc"
 				}
 			}
 		},
@@ -3023,7 +3027,7 @@
 				"m_startTime": {
 					"type": "ZGameTime",
 					"value": {
-						"m_nTicks": 11513364
+						"m_nTicks": 0
 					}
 				},
 				"m_duration": {
@@ -3099,22 +3103,25 @@
 						"cafe35f299a7d757"
 					]
 				},
+				"m_nPriority": {
+					"type": "uint32",
+					"value": 0
+				},
+				"m_fInterpolationTime": {
+					"type": "float32",
+					"value": 8.0
+				},
 				"EnableWorldSFX": {
+					"type": "bool",
+					"value": true
+				},
+				"use3dCinematics": {
 					"type": "bool",
 					"value": true
 				}
 			},
 			"events": {
 				"OnPlay": {
-					"SetTrue": [
-						"cafe631d13d58268"
-					],
-					"SpawnItem": [
-						"cafe702a453b3c42"
-					],
-					"Unlock": [
-						"cafe63258066760f"
-					],
 					"PickupIntoPocket": [
 						"cafeb5dc2be680c9"
 					]
@@ -3157,20 +3164,20 @@
 				"m_startTime": {
 					"type": "ZGameTime",
 					"value": {
-						"m_nTicks": 0
+						"m_nTicks": 15428047
 					}
 				},
 				"m_duration": {
 					"type": "ZGameTime",
 					"value": {
-						"m_nTicks": 4437184
+						"m_nTicks": 3530178
 					}
 				}
 			}
 		},
 		"cafe0a44753b5ebd": {
 			"parent": "cafe35f299a7d757",
-			"name": "EntityTrack_Dummy_Camera_Car_Park",
+			"name": "EntityTrack_Dummy_Camera_Atrium_Rooftop",
 			"factory": "[modules:/zentitygroup.class].pc_entitytype",
 			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
 			"properties": {
@@ -3223,13 +3230,13 @@
 				"m_startTime": {
 					"type": "ZGameTime",
 					"value": {
-						"m_nTicks": 0
+						"m_nTicks": 15428047
 					}
 				},
 				"m_duration": {
 					"type": "ZGameTime",
 					"value": {
-						"m_nTicks": 4437184
+						"m_nTicks": 3530178
 					}
 				},
 				"m_eCoordinateSpace": {
@@ -3242,23 +3249,23 @@
 						"data": [
 							[
 								0.0,
-								89.1545,
+								152.09966,
 								0.0,
 								0.0,
-								0.0,
-								0.0,
-								1.0,
-								89.1545
+								1.4825199999999938,
+								-1.4825199999999938,
+								-1.4825199999999938,
+								152.09966
 							],
 							[
 								1.0,
-								89.45479,
+								150.61714,
 								0.0,
 								0.0,
 								0.0,
 								0.0,
 								0.0,
-								89.45479
+								150.61714
 							]
 						]
 					}
@@ -3269,23 +3276,23 @@
 						"data": [
 							[
 								0.0,
-								247.020628,
+								254.647565,
 								0.0,
 								0.0,
-								0.0,
-								0.0,
-								0.0,
-								247.020628
+								-15.352435000000014,
+								15.352435000000014,
+								15.352435000000014,
+								254.647565
 							],
 							[
 								1.0,
-								247.020628,
+								270,
 								0.0,
 								0.0,
 								0.0,
 								0.0,
 								0.0,
-								247.020628
+								270
 							]
 						]
 					}
@@ -3296,23 +3303,23 @@
 						"data": [
 							[
 								0.0,
-								-12.031398,
+								-59.70966,
 								0.0,
 								0.0,
-								0.0,
-								0.0,
-								0.0,
-								-12.031398
+								1.2986059999999997,
+								-1.2986059999999997,
+								-1.2986059999999997,
+								-59.70966
 							],
 							[
 								1.0,
-								-12.031398,
+								-61.008266,
 								0.0,
 								0.0,
 								0.0,
 								0.0,
 								0.0,
-								-12.031398
+								-61.008266
 							]
 						]
 					}
@@ -3323,23 +3330,23 @@
 						"data": [
 							[
 								0.0,
-								183.585849505,
+								180.0010266628,
 								0.0,
 								0.0,
-								0.0,
-								0.0,
-								0.0,
-								183.585849505
+								0.001026662800001077,
+								-0.001026662800001077,
+								-0.001026662800001077,
+								180.0010266628
 							],
 							[
 								1.0,
-								183.585849505,
+								180,
 								0.0,
 								0.0,
 								0.0,
 								0.0,
 								0.0,
-								183.585849505
+								180
 							]
 						]
 					}
@@ -3350,23 +3357,23 @@
 						"data": [
 							[
 								0.0,
-								69.16494,
+								61.59217,
 								0.0,
 								0.0,
-								0.0,
-								0.0,
-								0.0,
-								69.16494
+								-0.12110200000000047,
+								0.12110200000000047,
+								0.12110200000000047,
+								61.59217
 							],
 							[
 								1.0,
-								69.16494,
+								61.713272,
 								0.0,
 								0.0,
 								0.0,
 								0.0,
 								0.0,
-								69.16494
+								61.713272
 							]
 						]
 					}
@@ -3377,26 +3384,54 @@
 						"data": [
 							[
 								0.0,
-								-136.71959,
+								29.37591,
 								0.0,
 								0.0,
-								0.0,
-								0.0,
-								0.0,
-								-136.71959
+								-19.472753,
+								19.472753000000004,
+								19.472753,
+								29.37591
 							],
 							[
 								1.0,
-								-136.71959,
+								48.848663,
 								0.0,
 								0.0,
 								0.0,
 								0.0,
 								0.0,
-								-136.71959
+								48.848663
 							]
 						]
 					}
+				}
+			}
+		},
+		"cafece612699a1cc": {
+			"parent": "cafe35f299a7d757",
+			"name": "Seq_Orig_Intro_Atrium_Rooftop",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 151.55988,
+							"y": -54.500942,
+							"z": 64.61752
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
 				}
 			}
 		}

@@ -2928,6 +2928,10 @@ const budapestMastery = {
 			Level: 13
 		},
 		{
+			Id: "STARTING_LOCATION_TRADITIONS_ATRIUM_ROOF",
+			Level: 14
+		},
+		{
 			Id: "TOKEN_OUTFIT_REWARD_TRADITIONS",
 			Level: 15
 		}

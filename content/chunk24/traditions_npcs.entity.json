@@ -6773,6 +6773,10 @@
 						"cafecc98cda597db"
 					],
 					"postInit": true
+				},
+				"m_rMayPlayGreetingDialogCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe50b8c4601ad1"
 				}
 			}
 		},
@@ -20144,7 +20148,7 @@
 			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_files.entitytemplate].pc_entityblueprint"
 		},
 		"cafef897354c0797": {
-			"parent": "cafeb37b8bf60137",
+			"parent": "cafeb755929176c5",
 			"name": "ItemKey_Towels",
 			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
 			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
@@ -20157,7 +20161,7 @@
 		},
 		"cafef26a05b98c0b": {
 			"parent": "cafef897354c0797",
-			"name": "Towel Spawn DEBUG",
+			"name": "Towel Spawn Basement",
 			"factory": "[modules:/zitemspawner.class].pc_entitytype",
 			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
 			"properties": {
@@ -20165,14 +20169,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -21.08298942975813,
-							"y": -33.48788518963419,
-							"z": -124.94323306076348
+							"x": -0.0,
+							"y": 0.0,
+							"z": -180.0
 						},
 						"position": {
-							"x": 86.69732666015625,
-							"y": -60.91823959350586,
-							"z": 61.32234954833984
+							"x": 147.11033630371094,
+							"y": -50.4503288269043,
+							"z": 50.52482223510742
 						}
 					}
 				},
@@ -29964,12 +29968,6 @@
 				}
 			}
 		},
-		"cafe5049d1446726": {
-			"parent": "cafe9f651ce24037",
-			"name": "CICADA Extras",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
 		"cafe8a48f37ef6f7": {
 			"parent": "cafe2140c1950589",
 			"name": "Door Sentry",
@@ -30033,7 +30031,7 @@
 			}
 		},
 		"cafe2140c1950589": {
-			"parent": "cafe5049d1446726",
+			"parent": "cafe8ea757bd22f5",
 			"name": "CHAR_Guard_01 209 SENTRY",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
@@ -83604,6 +83602,762 @@
 				"m_rActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe3caeb6553463"
+				}
+			}
+		},
+		"cafee7c8642d50fe": {
+			"parent": "cafeee943da28ffb",
+			"name": "Entrance",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.6934587242187
+						},
+						"position": {
+							"x": 80.82405090332031,
+							"y": -21.917518615722656,
+							"z": 54.89662551879883
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.5390000343322754,
+						"y": 3.7039999961853023,
+						"z": 3.8167099952697754
+					}
+				}
+			}
+		},
+		"cafef36a9040bd39": {
+			"parent": "cafeee943da28ffb",
+			"name": "Greeting",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.01374353179426934,
+							"y": 0.014228714896587794,
+							"z": 178.012588893589
+						},
+						"position": {
+							"x": 82.966796875,
+							"y": -21.469013214111328,
+							"z": 54.90683364868164
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.708750009536743,
+						"y": 7.203000068664551,
+						"z": 3.3574399948120117
+					}
+				}
+			}
+		},
+		"cafe96e27d9b31a5": {
+			"parent": "cafeee943da28ffb",
+			"name": "Refrisk",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.6934587242187
+						},
+						"position": {
+							"x": 81.92945861816406,
+							"y": -22.06180953979492,
+							"z": 54.89662551879883
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.799999952316284,
+						"y": 3.0,
+						"z": 3.5
+					}
+				}
+			}
+		},
+		"cafeee943da28ffb": {
+			"parent": "cafe807af28d79fe",
+			"name": "SentryZone01",
+			"factory": "[modules:/zsentryzoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsentryzoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe807af28d79fe"
+					]
+				},
+				"m_aEntranceZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafee7c8642d50fe"
+					]
+				},
+				"m_aReFriskZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe96e27d9b31a5"
+					]
+				},
+				"m_aGreetingZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef36a9040bd39"
+					]
+				},
+				"m_aWarningZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe4c59d6a152ce"
+					]
+				},
+				"m_aWaypointActs": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafee01766f8825d"
+					]
+				},
+				"m_fLookAtRange": {
+					"type": "float32",
+					"value": 4
+				},
+				"m_aDisguisesAllowed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe5e9c4a0a29f2",
+						"cafe72d14a2a1711",
+						"cafe94d75cf0f94d"
+					],
+					"postInit": true
+				},
+				"m_aDisguisesFriskExempt": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe5e9c4a0a29f2"
+					]
+				},
+				"m_bFrisk": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe4c59d6a152ce": {
+			"parent": "cafeee943da28ffb",
+			"name": "Warning",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.6934587242187
+						},
+						"position": {
+							"x": 80.18072509765625,
+							"y": -21.917518615722656,
+							"z": 54.89662551879883
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.900000095367432,
+						"y": 3.200000047683716,
+						"z": 3.67497992515564
+					}
+				}
+			}
+		},
+		"cafe916fac82926b": {
+			"parent": "cafed12e804bdd14",
+			"name": "Entrance",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -180.0
+						},
+						"position": {
+							"x": 114.26435089111328,
+							"y": -1.330095291137695,
+							"z": 60.092716217041016
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.438999891281128,
+						"y": 2.9040000438690186,
+						"z": 3.8167099952697754
+					}
+				}
+			}
+		},
+		"cafe14cfc8ad8099": {
+			"parent": "cafed12e804bdd14",
+			"name": "Greeting",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90
+						},
+						"position": {
+							"x": 113.26900482177734,
+							"y": -2.437819480895996,
+							"z": 60.092716217041016
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 2.509000062942505,
+						"y": 7.203000068664551,
+						"z": 3.3574399948120117
+					}
+				}
+			}
+		},
+		"cafe18e8b7cc6089": {
+			"parent": "cafed12e804bdd14",
+			"name": "Refrisk",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -180.0
+						},
+						"position": {
+							"x": 114.2573471069336,
+							"y": -2.025658130645752,
+							"z": 60.092716217041016
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.299999952316284,
+						"y": 2.200000047683716,
+						"z": 3.5
+					}
+				}
+			}
+		},
+		"cafed12e804bdd14": {
+			"parent": "cafe2c97b8624111",
+			"name": "SentryZone01",
+			"factory": "[modules:/zsentryzoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsentryzoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe2c97b8624111"
+					]
+				},
+				"m_aEntranceZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe916fac82926b"
+					]
+				},
+				"m_aReFriskZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe18e8b7cc6089"
+					]
+				},
+				"m_aGreetingZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe14cfc8ad8099"
+					]
+				},
+				"m_aWarningZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe34df8eb7c5f5"
+					]
+				},
+				"m_aWaypointActs": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe4c13f5733e4c"
+					]
+				},
+				"m_fLookAtRange": {
+					"type": "float32",
+					"value": 4
+				},
+				"m_aDisguisesAllowed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe5e9c4a0a29f2",
+						"cafe72d14a2a1711",
+						"cafe94d75cf0f94d"
+					],
+					"postInit": true
+				},
+				"m_aDisguisesFriskExempt": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe5e9c4a0a29f2"
+					]
+				},
+				"m_bFrisk": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe34df8eb7c5f5": {
+			"parent": "cafed12e804bdd14",
+			"name": "Warning",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -180.0
+						},
+						"position": {
+							"x": 114.26100158691406,
+							"y": -0.2760569155216217,
+							"z": 60.092716217041016
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 4.400000095367432,
+						"y": 2.9000000953674316,
+						"z": 3.67497992515564
+					}
+				}
+			}
+		},
+		"cafe4299455d19bd": {
+			"parent": "cafee1fc4ec3a714",
+			"name": "Entrance",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -180.0
+						},
+						"position": {
+							"x": 114.30665588378906,
+							"y": -1.3303120136260986,
+							"z": 54.89662551879883
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.5390000343322754,
+						"y": 2.9040000438690186,
+						"z": 3.8167099952697754
+					}
+				}
+			}
+		},
+		"cafe33619f68eb99": {
+			"parent": "cafee1fc4ec3a714",
+			"name": "Greeting",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.31644427526368
+						},
+						"position": {
+							"x": 114.67841339111328,
+							"y": -2.288412094116211,
+							"z": 54.89662551879883
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 2.309000015258789,
+						"y": 6.4029998779296875,
+						"z": 3.3574399948120117
+					}
+				}
+			}
+		},
+		"cafe181b38f7e441": {
+			"parent": "cafee1fc4ec3a714",
+			"name": "Refrisk",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -178.3083459329412
+						},
+						"position": {
+							"x": 114.30665588378906,
+							"y": -1.13005793094635,
+							"z": 54.89662551879883
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.700000047683716,
+						"y": 3.299999952316284,
+						"z": 3.5
+					}
+				}
+			}
+		},
+		"cafee1fc4ec3a714": {
+			"parent": "cafeb21fb766f355",
+			"name": "SentryZone01",
+			"factory": "[modules:/zsentryzoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsentryzoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeb21fb766f355"
+					]
+				},
+				"m_aEntranceZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe4299455d19bd"
+					]
+				},
+				"m_aReFriskZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe181b38f7e441"
+					]
+				},
+				"m_aGreetingZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe33619f68eb99"
+					]
+				},
+				"m_aWarningZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafec71bef946467"
+					]
+				},
+				"m_aWaypointActs": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe2f185bced5bd"
+					]
+				},
+				"m_fLookAtRange": {
+					"type": "float32",
+					"value": 4
+				},
+				"m_aDisguisesAllowed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe5e9c4a0a29f2",
+						"cafe72d14a2a1711",
+						"cafe94d75cf0f94d"
+					],
+					"postInit": true
+				},
+				"m_aDisguisesFriskExempt": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe5e9c4a0a29f2"
+					]
+				},
+				"m_bFrisk": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafec71bef946467": {
+			"parent": "cafee1fc4ec3a714",
+			"name": "Warning",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.20672422331546
+						},
+						"position": {
+							"x": 114.14627838134766,
+							"y": -0.10381457209587096,
+							"z": 54.89662551879883
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 4.0,
+						"y": 3.299999952316284,
+						"z": 3.67497992515564
+					}
+				}
+			}
+		},
+		"cafe8d1d9fa04e84": {
+			"parent": "cafedb696ed49177",
+			"name": "Entrance",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 92.53518676757812,
+							"y": -77.0342025756836,
+							"z": 60.093360900878906
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.5390000343322754,
+						"y": 2.6040000915527344,
+						"z": 3.8167099952697754
+					}
+				}
+			}
+		},
+		"cafefc47b78f546f": {
+			"parent": "cafedb696ed49177",
+			"name": "Greeting",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.6138933001497784
+						},
+						"position": {
+							"x": 92.46296691894533,
+							"y": -75.51803588867188,
+							"z": 60.093360900878906
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 6.008999824523926,
+						"y": 2.003000020980835,
+						"z": 3.3574399948120117
+					}
+				}
+			}
+		},
+		"cafe93f82dd236d2": {
+			"parent": "cafedb696ed49177",
+			"name": "Refrisk",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 0
+						},
+						"position": {
+							"x": 92.53518676757812,
+							"y": -76.14995574951172,
+							"z": 60.093360900878906
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 3.5,
+						"y": 2.0,
+						"z": 3.5
+					}
+				}
+			}
+		},
+		"cafedb696ed49177": {
+			"parent": "cafe2140c1950589",
+			"name": "SentryZone01",
+			"factory": "[modules:/zsentryzoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsentryzoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe2140c1950589"
+					]
+				},
+				"m_aEntranceZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe8d1d9fa04e84"
+					]
+				},
+				"m_aReFriskZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe93f82dd236d2"
+					]
+				},
+				"m_aGreetingZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafefc47b78f546f"
+					]
+				},
+				"m_aWarningZones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe5c75e6b57f4e"
+					]
+				},
+				"m_aWaypointActs": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeedb349d6a261"
+					]
+				},
+				"m_fLookAtRange": {
+					"type": "float32",
+					"value": 4
+				},
+				"m_aDisguisesAllowed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe5e9c4a0a29f2"
+					],
+					"postInit": true
+				},
+				"m_bFrisk": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe5c75e6b57f4e": {
+			"parent": "cafedb696ed49177",
+			"name": "Warning",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 92.62661743164064,
+							"y": -77.99125671386719,
+							"z": 60.3328742980957
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 4.699999809265137,
+						"y": 2.5999999046325684,
+						"z": 3.67497992515564
+					}
 				}
 			}
 		}

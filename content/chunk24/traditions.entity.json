@@ -1149300,6 +1149300,10 @@
 						}
 					]
 				},
+				"ElevatorSpeed": {
+					"type": "float32",
+					"value": 1.5
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe"
@@ -1152973,6 +1152977,10 @@
 				"Elevator_Song_Enabled": {
 					"type": "bool",
 					"value": false
+				},
+				"ElevatorSpeed": {
+					"type": "float32",
+					"value": 1.5
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -1246506,6 +1246514,10 @@
 					"type": "bool",
 					"value": false
 				},
+				"ElevatorSpeed": {
+					"type": "float32",
+					"value": 1.5
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe"
@@ -1246542,9 +1246554,6 @@
 					"Disable": [
 						"cafe630716c25337",
 						"cafeafc30d04665d"
-					],
-					"Enable": [
-						"cafeeb40d3022b5b"
 					]
 				},
 				"RingBell": {
@@ -1246565,11 +1246574,6 @@
 					"Enable": [
 						"cafe630716c25337",
 						"cafeafc30d04665d"
-					]
-				},
-				"ElevatorMoving": {
-					"Disable": [
-						"cafeeb40d3022b5b"
 					]
 				},
 				"GoingUp": {
@@ -1248062,304 +1248066,6 @@
 				}
 			}
 		},
-		"cafeeb40d3022b5b": {
-			"parent": "cafe320d93e4f785",
-			"name": "For navmesh and AI",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
-			"inputCopying": {
-				"Enable": {
-					"Enable": [
-						{
-							"ref": "cafebd76379d5668",
-							"value": {
-								"type": "bool",
-								"value": false
-							}
-						},
-						{
-							"ref": "cafe80f06425324f",
-							"value": {
-								"type": "bool",
-								"value": false
-							}
-						}
-					]
-				},
-				"Disable": {
-					"Disable": [
-						{
-							"ref": "cafebd76379d5668",
-							"value": {
-								"type": "bool",
-								"value": true
-							}
-						},
-						{
-							"ref": "cafe80f06425324f",
-							"value": {
-								"type": "bool",
-								"value": true
-							}
-						}
-					]
-				}
-			}
-		},
-		"cafed792ad17e191": {
-			"parent": "cafe80f06425324f",
-			"name": "mockup_box_1x1x1_a_01",
-			"factory": "[assembly:/_glacier/geometry/mockup.wl2?/mockup_box_1x1x1_a.prim].pc_entitytype",
-			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 0.13500214,
-							"y": 1.12,
-							"z": 0
-						}
-					}
-				},
-				"m_bVisible": {
-					"type": "bool",
-					"value": false
-				},
-				"m_eRoomBehaviour": {
-					"type": "ZSpatialEntity.ERoomBehaviour",
-					"value": "ROOM_DYNAMIC"
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 1.56,
-						"y": 0.5,
-						"z": 0.1
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe80f06425324f"
-				}
-			}
-		},
-		"cafe80f06425324f": {
-			"parent": "cafeeb40d3022b5b",
-			"name": "Ground",
-			"factory": "[modules:/zspatialentity.class].pc_entitytype",
-			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 120.95,
-							"y": -7.6,
-							"z": 49.653
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				}
-			},
-			"inputCopying": {
-				"Enable": {
-					"RemovePhysics": [
-						"cafe7ac2096d3ed1",
-						"cafed792ad17e191"
-					]
-				},
-				"Disable": {
-					"RemovePhysics": [
-						"cafe7ac2096d3ed1",
-						"cafed792ad17e191"
-					]
-				}
-			}
-		},
-		"cafe2f6645ef1b21": {
-			"parent": "cafebd76379d5668",
-			"name": "mockup_box_1x1x1_a_01",
-			"factory": "[assembly:/_glacier/geometry/mockup.wl2?/mockup_box_1x1x1_a.prim].pc_entitytype",
-			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 0.13500214,
-							"y": -1.65,
-							"z": 0
-						}
-					}
-				},
-				"m_bVisible": {
-					"type": "bool",
-					"value": false
-				},
-				"m_eRoomBehaviour": {
-					"type": "ZSpatialEntity.ERoomBehaviour",
-					"value": "ROOM_DYNAMIC"
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 1.56,
-						"y": 0.5,
-						"z": 0.1
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafebd76379d5668"
-				}
-			}
-		},
-		"cafef62580f6ce0a": {
-			"parent": "cafebd76379d5668",
-			"name": "mockup_box_1x1x1_a",
-			"factory": "[assembly:/_glacier/geometry/mockup.wl2?/mockup_box_1x1x1_a.prim].pc_entitytype",
-			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 0.123,
-							"y": -0.244,
-							"z": 0
-						}
-					}
-				},
-				"m_bVisible": {
-					"type": "bool",
-					"value": false
-				},
-				"m_eRoomBehaviour": {
-					"type": "ZSpatialEntity.ERoomBehaviour",
-					"value": "ROOM_DYNAMIC"
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 3.2,
-						"y": 2.53,
-						"z": 0.1
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafebd76379d5668"
-				}
-			}
-		},
-		"cafebd76379d5668": {
-			"parent": "cafeeb40d3022b5b",
-			"name": "Basement",
-			"factory": "[modules:/zspatialentity.class].pc_entitytype",
-			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 120.95,
-							"y": -7.6,
-							"z": 44.454
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				}
-			},
-			"inputCopying": {
-				"Enable": {
-					"RemovePhysics": [
-						"cafef62580f6ce0a",
-						"cafe2f6645ef1b21"
-					]
-				},
-				"Disable": {
-					"RemovePhysics": [
-						"cafef62580f6ce0a",
-						"cafe2f6645ef1b21"
-					]
-				}
-			}
-		},
-		"cafe7ac2096d3ed1": {
-			"parent": "cafe80f06425324f",
-			"name": "mockup_box_1x1x1_a",
-			"factory": "[assembly:/_glacier/geometry/mockup.wl2?/mockup_box_1x1x1_a.prim].pc_entitytype",
-			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 0.123,
-							"y": -0.244,
-							"z": 0
-						}
-					}
-				},
-				"m_bVisible": {
-					"type": "bool",
-					"value": false
-				},
-				"m_eRoomBehaviour": {
-					"type": "ZSpatialEntity.ERoomBehaviour",
-					"value": "ROOM_DYNAMIC"
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 3.2,
-						"y": 2.53,
-						"z": 0.1
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe80f06425324f"
-				}
-			}
-		},
 		"cafe6563c20e7e9d": {
 			"parent": "cafeb48402cd6f9a",
 			"name": "ValueBool_Delayed_DoorOpen_Basement",
@@ -1248511,98 +1248217,6 @@
 				}
 			}
 		},
-		"cafe61a06781fa67": {
-			"parent": "cafe320d93e4f785",
-			"name": "PFObstacles",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe7675396d5de9": {
-			"parent": "cafe61a06781fa67",
-			"name": "Ground",
-			"factory": "[modules:/zpfobstacleentity.class].pc_entitytype",
-			"blueprint": "[modules:/zpfobstacleentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 120.6,
-							"y": -7.5,
-							"z": 50.65
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 4,
-						"y": 3,
-						"z": 5
-					}
-				},
-				"m_fPenaltyMultiplier": {
-					"type": "float32",
-					"value": -1
-				},
-				"m_bEnabled": {
-					"type": "bool",
-					"value": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				}
-			}
-		},
-		"cafe4c73bee5742c": {
-			"parent": "cafe61a06781fa67",
-			"name": "Basement",
-			"factory": "[modules:/zpfobstacleentity.class].pc_entitytype",
-			"blueprint": "[modules:/zpfobstacleentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 120.6,
-							"y": -8.200001,
-							"z": 45.65
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 4,
-						"y": 3,
-						"z": 5
-					}
-				},
-				"m_fPenaltyMultiplier": {
-					"type": "float32",
-					"value": -1
-				},
-				"m_bEnabled": {
-					"type": "bool",
-					"value": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				}
-			}
-		},
 		"cafe8d007df87763": {
 			"parent": "cafe320d93e4f785",
 			"name": "ValueInt_Changed",
@@ -1248630,25 +1248244,7 @@
 			"parent": "cafe8d007df87763",
 			"name": "SignalBranch",
 			"factory": "[modules:/zsignalbranchentity.class].pc_entitytype",
-			"blueprint": "[modules:/zsignalbranchentity.class].pc_entityblueprint",
-			"events": {
-				"Out00": {
-					"Disable": [
-						"cafe4c73bee5742c"
-					],
-					"Enable": [
-						"cafe7675396d5de9"
-					]
-				},
-				"Out01": {
-					"Disable": [
-						"cafe7675396d5de9"
-					],
-					"Enable": [
-						"cafe4c73bee5742c"
-					]
-				}
-			}
+			"blueprint": "[modules:/zsignalbranchentity.class].pc_entityblueprint"
 		},
 		"cafe630716c25337": {
 			"parent": "cafe320d93e4f785",

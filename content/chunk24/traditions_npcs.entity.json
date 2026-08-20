@@ -8626,10 +8626,6 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafe09e7a4942335",
 					"postInit": true
-				},
-				"m_eRequiredVoiceVariation": {
-					"type": "EActorVoiceVariation",
-					"value": "eAVV_ET_FRENTINI"
 				}
 			},
 			"subsets": {
@@ -35500,51 +35496,10 @@
 				]
 			}
 		},
-		"cafe38570d807846": {
-			"parent": "cafed7df8cea3c5f",
-			"name": "ValueBool_Operation",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				},
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe014f4a9a0575"
-					],
-					"postInit": true
-				}
-			},
-			"outputCopying": {
-				"OnTrue": {
-					"AnyActIsPlaying": [
-						"cafed7df8cea3c5f"
-					]
-				}
-			}
-		},
-		"cafe740d96566e05": {
-			"parent": "cafed7df8cea3c5f",
-			"name": "Random phone chat with friends",
-			"factory": "[modules:/zactorproviderapproach.class].pc_entitytype",
-			"blueprint": "[modules:/zactorproviderapproach.class].pc_entityblueprint",
-			"properties": {
-				"m_aWaypoints": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe85e38f4eece1"
-					],
-					"postInit": true
-				}
-			}
-		},
 		"cafe85e38f4eece1": {
 			"parent": "cafed7df8cea3c5f",
 			"name": "Act_FR_Sit_Read_Magazine_v02",
-			"factory": "000C8267677250C5",
+			"factory": "[assembly:/_pro/design/actor/world/levels/s02_l07_raccoon.template?/act_fr_sit_read_magazine_v02.entitytemplate].pc_entitytype",
 			"blueprint": "00BB3F15926B0D2F",
 			"properties": {
 				"m_mTransform": {
@@ -35564,7 +35519,7 @@
 				},
 				"m_fActTimeout": {
 					"type": "float32",
-					"value": 12
+					"value": 45
 				},
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
@@ -35601,48 +35556,6 @@
 				"OnEnterRole": {
 					"Start": [
 						"cafe85e38f4eece1"
-					]
-				}
-			}
-		},
-		"cafe014f4a9a0575": {
-			"parent": "cafed7df8cea3c5f",
-			"name": "ActStateCondition",
-			"factory": "007E378EA87BA806",
-			"blueprint": "0018FB9506135A96",
-			"properties": {
-				"m_bIsPlaying": {
-					"type": "bool",
-					"value": true
-				},
-				"m_rActBehavior": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe85e38f4eece1"
-				}
-			}
-		},
-		"cafeaaa9ea809b8d": {
-			"parent": "cafedf552f7e6c43",
-			"name": "ValueBool_Operation",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				},
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafeb56058631fe7"
-					],
-					"postInit": true
-				}
-			},
-			"outputCopying": {
-				"OnTrue": {
-					"AnyActIsPlaying": [
-						"cafedf552f7e6c43"
 					]
 				}
 			}
@@ -35710,68 +35623,10 @@
 				}
 			}
 		},
-		"cafeb56058631fe7": {
-			"parent": "cafedf552f7e6c43",
-			"name": "ActStateCondition",
-			"factory": "007E378EA87BA806",
-			"blueprint": "0018FB9506135A96",
-			"properties": {
-				"m_bIsPlaying": {
-					"type": "bool",
-					"value": true
-				},
-				"m_rActBehavior": {
-					"type": "SEntityTemplateReference",
-					"value": "cafedf79359e26f2"
-				}
-			}
-		},
-		"cafe1268043071c0": {
-			"parent": "cafe2e154dc8c492",
-			"name": "ActStateCondition",
-			"factory": "007E378EA87BA806",
-			"blueprint": "0018FB9506135A96",
-			"properties": {
-				"m_bIsPlaying": {
-					"type": "bool",
-					"value": true
-				},
-				"m_rActBehavior": {
-					"type": "SEntityTemplateReference",
-					"value": "cafeec7e0251256b",
-					"postInit": true
-				}
-			}
-		},
-		"cafe71ad9abdf15b": {
-			"parent": "cafe2e154dc8c492",
-			"name": "ValueBool_Operation",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe1268043071c0"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				}
-			},
-			"outputCopying": {
-				"OnTrue": {
-					"AnyActIsPlaying": [
-						"cafe2e154dc8c492"
-					]
-				}
-			}
-		},
 		"cafeec7e0251256b": {
 			"parent": "cafe2e154dc8c492",
 			"name": "Act_FR_Stand_Impatient",
-			"factory": "00FE4262250DC899",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_impatient.entitytemplate].pc_entitytype",
 			"blueprint": "00E607AE401204E0",
 			"properties": {
 				"m_mTransform": {
@@ -35798,6 +35653,17 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 40.0
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafe7e5a6583b93c"
+					]
 				}
 			}
 		},
@@ -35819,47 +35685,6 @@
 				"OnEnterRole": {
 					"Start": [
 						"cafeec7e0251256b"
-					]
-				}
-			}
-		},
-		"cafe283b7fcd240f": {
-			"parent": "cafe43bf76d447cd",
-			"name": "Random phone chat with friends",
-			"factory": "[modules:/zactorproviderapproach.class].pc_entitytype",
-			"blueprint": "[modules:/zactorproviderapproach.class].pc_entityblueprint",
-			"properties": {
-				"m_aWaypoints": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe9919738c7e3c"
-					],
-					"postInit": true
-				}
-			}
-		},
-		"cafec4ef9b3d63e2": {
-			"parent": "cafe43bf76d447cd",
-			"name": "ValueBool_Operation",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				},
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe11c59b16d4ed"
-					],
-					"postInit": true
-				}
-			},
-			"outputCopying": {
-				"OnTrue": {
-					"AnyActIsPlaying": [
-						"cafe43bf76d447cd"
 					]
 				}
 			}
@@ -35906,22 +35731,6 @@
 				]
 			}
 		},
-		"cafe11c59b16d4ed": {
-			"parent": "cafe43bf76d447cd",
-			"name": "ActStateCondition",
-			"factory": "007E378EA87BA806",
-			"blueprint": "0018FB9506135A96",
-			"properties": {
-				"m_bIsPlaying": {
-					"type": "bool",
-					"value": true
-				},
-				"m_rActBehavior": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe9919738c7e3c"
-				}
-			}
-		},
 		"cafe03470f1f47da": {
 			"parent": "cafe43bf76d447cd",
 			"name": "Drama2Role",
@@ -35940,44 +35749,6 @@
 				"OnEnterRole": {
 					"Start": [
 						"cafe9919738c7e3c"
-					]
-				}
-			}
-		},
-		"cafec6f93cacf1b2": {
-			"parent": "cafefa8c4aa77410",
-			"name": "ItemKey_Poisonable_Water Bottle",
-			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
-			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
-			"properties": {
-				"m_RepositoryId": {
-					"type": "ZGuid",
-					"value": "e1f1be10-ace7-43d6-a673-2314e3403a2e"
-				}
-			}
-		},
-		"cafe3bd9baef0538": {
-			"parent": "cafefa8c4aa77410",
-			"name": "ValueBool_Operation",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				},
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe6327758cb116"
-					],
-					"postInit": true
-				}
-			},
-			"outputCopying": {
-				"OnTrue": {
-					"AnyActIsPlaying": [
-						"cafefa8c4aa77410"
 					]
 				}
 			}
@@ -36046,83 +35817,10 @@
 				}
 			}
 		},
-		"cafe6327758cb116": {
-			"parent": "cafefa8c4aa77410",
-			"name": "ActStateCondition 2",
-			"factory": "007E378EA87BA806",
-			"blueprint": "0018FB9506135A96",
-			"properties": {
-				"m_rActBehavior": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe2da28b38f558"
-				},
-				"m_bIsPlaying": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
-		"cafedaab4b3b8723": {
-			"parent": "cafe4190c81e25fc",
-			"name": "ActStateCondition",
-			"factory": "007E378EA87BA806",
-			"blueprint": "0018FB9506135A96",
-			"properties": {
-				"m_bIsPlaying": {
-					"type": "bool",
-					"value": true
-				},
-				"m_rActBehavior": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe388fb31084f6",
-					"postInit": true
-				}
-			}
-		},
-		"cafe9019f4b66f0e": {
-			"parent": "cafe4190c81e25fc",
-			"name": "Random phone chat with friends",
-			"factory": "[modules:/zactorproviderapproach.class].pc_entitytype",
-			"blueprint": "[modules:/zactorproviderapproach.class].pc_entityblueprint",
-			"properties": {
-				"m_aWaypoints": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe388fb31084f6"
-					],
-					"postInit": true
-				}
-			}
-		},
-		"cafeb3d827cb5375": {
-			"parent": "cafe4190c81e25fc",
-			"name": "ValueBool_Operation",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafedaab4b3b8723"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				}
-			},
-			"outputCopying": {
-				"OnTrue": {
-					"AnyActIsPlaying": [
-						"cafe4190c81e25fc"
-					]
-				}
-			}
-		},
 		"cafe388fb31084f6": {
 			"parent": "cafe4190c81e25fc",
 			"name": "Act_FR_Sit_Read_Magazine",
-			"factory": "008A06A580F89C68",
+			"factory": "[assembly:/_pro/design/actor/world/levels/s02_l07_raccoon.template?/act_fr_sit_read_magazine.entitytemplate].pc_entitytype",
 			"blueprint": "00F5C1A0A4062CAB",
 			"properties": {
 				"m_mTransform": {
@@ -36142,7 +35840,7 @@
 				},
 				"m_fActTimeout": {
 					"type": "float32",
-					"value": 12
+					"value": 45
 				},
 				"m_pActor": {
 					"type": "SEntityTemplateReference",
@@ -36153,6 +35851,13 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafe8547624e8bbc"
+					]
 				}
 			},
 			"subsets": {
@@ -84024,6 +83729,103 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
+				}
+			}
+		},
+		"cafe8547624e8bbc": {
+			"parent": "cafe4190c81e25fc",
+			"name": "act_fr_stand_phone_talk",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_phone_talk.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_phone_talk.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 57.6528414559224
+						},
+						"position": {
+							"x": 85.56822967529297,
+							"y": -15.910440444946287,
+							"z": 49.70039749145508
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 30
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4d9db4b8e925",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_bValueGenericDialog": {
+					"type": "bool",
+					"value": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafe388fb31084f6"
+					]
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe7e5a6583b93c": {
+			"parent": "cafe2e154dc8c492",
+			"name": "Act_FR_Stand_Impatient 2",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_impatient.entitytemplate].pc_entitytype",
+			"blueprint": "00E607AE401204E0",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -107.64017143813308
+						},
+						"position": {
+							"x": 110.4539031982422,
+							"y": -41.078575134277344,
+							"z": 49.69644546508789
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe774762d48764",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 30.0
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafeec7e0251256b"
+					]
 				}
 			}
 		}

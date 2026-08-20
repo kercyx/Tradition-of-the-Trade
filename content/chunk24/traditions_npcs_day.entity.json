@@ -2171,7 +2171,7 @@
 			}
 		},
 		"cafe291c3f451faf": {
-			"parent": "cafe7706b73f73fb",
+			"parent": "cafe1f42dce3e161",
 			"name": "ItemSpawner_Cup",
 			"factory": "[modules:/zitemspawner.class].pc_entitytype",
 			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
@@ -11564,7 +11564,7 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 2.2682648514532832e-9
+							"z": 2.268264851453283e-9
 						},
 						"position": {
 							"x": -5.416370072452992e-7,
@@ -19606,7 +19606,7 @@
 		},
 		"cafee652737af2e5": {
 			"parent": "cafe9b347d5aab97",
-			"name": "Left Staircase",
+			"name": "Public Staircase",
 			"factory": "[modules:/zspatialentity.class].pc_entitytype",
 			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
 			"properties": {
@@ -19616,12 +19616,12 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -70.84158147473717
+							"z": -64.39630008064276
 						},
 						"position": {
-							"x": 86.42527770996094,
-							"y": -80.2889404296875,
-							"z": 69.29471588134766
+							"x": 95.57134246826172,
+							"y": -82.17355346679688,
+							"z": 65.29719543457031
 						}
 					}
 				},
@@ -33530,7 +33530,7 @@
 			"events": {
 				"OnStart": {
 					"Start": [
-						"cafeddfffb69138a"
+						"cafe630062077871"
 					]
 				}
 			}
@@ -33755,11 +33755,11 @@
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 37.47103019431744
+							"z": 10.538514652715683
 						},
 						"position": {
-							"x": 106.6086883544922,
-							"y": -74.43766021728516,
+							"x": 106.76312255859376,
+							"y": -74.91010284423828,
 							"z": 71.25843048095703
 						}
 					}
@@ -35571,6 +35571,112 @@
 				"m_rActor": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe85fa835e6aa5"
+				}
+			}
+		},
+		"cafe630062077871": {
+			"parent": "cafe9b347d5aab97",
+			"name": "Act_MR_Sit_Chair_Table_DrinkCoffee_Enter_B_L",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_iteminteraction.template?/act_mr_sit_chair_table_drinkcoffee_enter_b_l.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_iteminteraction.template?/act_mr_sit_chair_table_drinkcoffee_enter_b_l.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe127eda93c377",
+					"postInit": true
+				},
+				"m_bSelectVisibleOnly": {
+					"type": "bool",
+					"value": true
+				},
+				"Consume_Duration": {
+					"type": "int32",
+					"value": -1
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 60.034649553761774
+						},
+						"position": {
+							"x": 107.94290924072266,
+							"y": -75.08075714111328,
+							"z": 71.25843811035156
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 100
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_rChair": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feedbae1a43fead1",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+					}
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafeddfffb69138a"
+					]
+				}
+			}
+		},
+		"cafe9b1e730d42bf": {
+			"parent": "cafe630062077871",
+			"name": "ItemSpawner_Cup",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_ePhysicsMode": {
+					"type": "ZItemSpawner.EPhysicsMode",
+					"value": "EPM_KINEMATIC"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafe630062077871",
+						"externalScene": null,
+						"exposedEntity": "Spatial_Cup"
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea464d6d6e33e"
+				},
+				"m_bUsePlacementAttach": {
+					"type": "bool",
+					"value": false
 				}
 			}
 		}

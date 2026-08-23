@@ -504298,7 +504298,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -504325,7 +504325,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -504352,7 +504352,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -504379,7 +504379,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -1255292,6 +1255292,871 @@
 					"value": {
 						"ref": "5a1a05405020bbbb",
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				}
+			}
+		},
+		"cafe3ae8500c0f7e": {
+			"parent": "feed959f8412942e",
+			"name": "Guidance",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafee0f1db741e5d": {
+			"parent": "cafe3ae8500c0f7e",
+			"name": "Opportunities",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe2be598bce596": {
+			"parent": "cafee0f1db741e5d",
+			"name": "Towels",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafeb62e871f6f2f": {
+			"parent": "cafe2be598bce596",
+			"name": "Opportunity_Towels",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/opportunity.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/opportunity.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0,
+							"z": 0.18130822
+						},
+						"position": {
+							"x": 121.65206,
+							"y": -64.80387,
+							"z": 51.137253
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "10188f44-6e26-481a-9c1d-bf2b2de017b7"
+				},
+				"m_aStages": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef6eb4eb06d3f",
+						"cafe4dad88ef407e",
+						"cafe12d872f3834c",
+						"cafe5b12715ae22f"
+					]
+				},
+				"m_aFinishedStages": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafee7c11839be32",
+						"cafef4cbadb7caea"
+					]
+				},
+				"m_aFailedStages": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9d1543682ea7",
+						"cafe4a719e113ed5",
+						"cafec61be1253fd1"
+					]
+				},
+				"OpportunityNameResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/1000_frantz/1000_opportunities/opp1001_towels.sweetmenutext?/frantz_opp1001_name.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"OpportunityName": {
+					"type": "ZString",
+					"value": "\n      "
+				},
+				"OpportunityDescriptionResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/1000_frantz/1000_opportunities/opp1001_towels.sweetmenutext?/frantz_opp1001_description.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_rFlavorResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/1000_frantz/1000_opportunities/opp1001_towels.sweetmenutext?/frantz_opp1001_briefing.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"Disabled": {
+					"StopShowing": [
+						"cafe7277f43614a0"
+					]
+				}
+			}
+		},
+		"cafe7277f43614a0": {
+			"parent": "cafe2be598bce596",
+			"name": "OpportunityRevealPrototype",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/opportunityrevealprototype.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/opportunityrevealprototype.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pDataProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb62e871f6f2f"
+				},
+				"m_rName": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/1000_frantz/1000_opportunities/opp1001_towels.sweetmenutext?/frantz_opp1001_name.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_pTextureRID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/online/default/cloudstorage/resources/images/opportunities/traditions/towels.jpg].pc_gfx",
+						"flag": "9F"
+					}
+				},
+				"m_aValues_Disable": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "cafeb62e871f6f2f",
+							"externalScene": null,
+							"exposedEntity": "Failed"
+						},
+						{
+							"ref": "cafeb62e871f6f2f",
+							"externalScene": null,
+							"exposedEntity": "Disabled"
+						},
+						{
+							"ref": "cafeb62e871f6f2f",
+							"externalScene": null,
+							"exposedEntity": "Finished"
+						}
+					]
+				},
+				"m_aDiscovered": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "cafeb62e871f6f2f",
+							"externalScene": null,
+							"exposedEntity": "Revealed"
+						}
+					],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb62e871f6f2f",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OpenedMenuDuringTimer": {
+					"SetTrue": [
+						"cafe8191a97d4523"
+					]
+				},
+				"SetImageRID": {
+					"ImageRID": [
+						"cafeb62e871f6f2f"
+					]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe8191a97d4523": {
+			"parent": "cafe2be598bce596",
+			"name": "_PersistentBool",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValueEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe0f3e8bf48b7b"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe5618a08ae508": {
+			"parent": "cafe2be598bce596",
+			"name": "Revealed",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ANY"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe0f3e8bf48b7b",
+						"cafeed8a56965991"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafeed8a56965991": {
+			"parent": "cafe5618a08ae508",
+			"name": "_OpportunityRevealConversation_Opportunity_Revealed",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entityblueprint"
+		},
+		"cafe0f3e8bf48b7b": {
+			"parent": "cafe5618a08ae508",
+			"name": "PersistentBool",
+			"factory": "[modules:/zpersistentbool.class].pc_entitytype",
+			"blueprint": "[modules:/zpersistentbool.class].pc_entityblueprint",
+			"properties": {
+				"m_sUniqueIdentifier": {
+					"type": "ZString",
+					"value": "Traditions_opp_Towels"
+				},
+				"m_eSyncType": {
+					"type": "EPersistentBoolDataSyncType",
+					"value": "ePBDST_Full"
+				}
+			}
+		},
+		"cafecda048c72a02": {
+			"parent": "cafe9d1543682ea7",
+			"name": "Staff1",
+			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+			"events": {
+				"OnDead": {
+					"Poll": [
+						"cafe61fc2f0107c7"
+					]
+				},
+				"OnPacified": {
+					"Poll": [
+						"cafe61fc2f0107c7"
+					]
+				}
+			}
+		},
+		"cafe166115ec770a": {
+			"parent": "cafe9d1543682ea7",
+			"name": "Staff2",
+			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+			"events": {
+				"OnDead": {
+					"Poll": [
+						"cafe61fc2f0107c7"
+					]
+				},
+				"OnPacified": {
+					"Poll": [
+						"cafe61fc2f0107c7"
+					]
+				}
+			}
+		},
+		"cafe2ae1b142a75a": {
+			"parent": "cafe9d1543682ea7",
+			"name": "_Opportunity_Revealed",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5618a08ae508"
+				}
+			}
+		},
+		"cafe61fc2f0107c7": {
+			"parent": "cafe9d1543682ea7",
+			"name": "ValueBool_Poll",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2ae1b142a75a"
+				}
+			},
+			"events": {
+				"PollFalse": {
+					"SetTrue": [
+						"cafee464bfa4d484"
+					]
+				}
+			},
+			"outputCopying": {
+				"PollTrue": {
+					"PollTrue": [
+						"cafe9d1543682ea7"
+					]
+				},
+				"PollFalse": {
+					"PollTrue": [
+						"cafe9d1543682ea7"
+					]
+				}
+			}
+		},
+		"cafe9d1543682ea7": {
+			"parent": "cafe2be598bce596",
+			"name": "OppFail_IntelLost",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/opportunityfailure.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/opportunityfailure.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"FailureReason": {
+					"type": "ZString",
+					"value": "\n      "
+				},
+				"FailureReasonResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/opportunities_location/fail_messages_categories.sweetmenutext?/fail_messages_categories_002.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5618a08ae508"
+				},
+				"UnlockConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafee464bfa4d484"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"StopShowing": [
+						"cafe7277f43614a0"
+					]
+				}
+			},
+			"propertyAliases": {
+				"m_rValueEntity": [
+					{
+						"originalProperty": "m_rValueEntity",
+						"originalEntity": "cafe2ae1b142a75a"
+					}
+				]
+			}
+		},
+		"cafee464bfa4d484": {
+			"parent": "cafe9d1543682ea7",
+			"name": "Intel Lost",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe551cf17c6107": {
+			"parent": "cafe4a719e113ed5",
+			"name": "Bellboy",
+			"factory": "[modules:/zoutfitrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zoutfitrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "57669117-fbf3-4630-80e3-53e5420a8f30"
+				}
+			}
+		},
+		"cafe6cc7a1492257": {
+			"parent": "cafe4a719e113ed5",
+			"name": "ValueBool_Basic",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe087dabe7a8cf": {
+			"parent": "cafe4a719e113ed5",
+			"name": "LongTermMemoryCondition",
+			"factory": "[modules:/zlongtermmemorycondition.class].pc_entitytype",
+			"blueprint": "[modules:/zlongtermmemorycondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rOutfit": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe551cf17c6107"
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"SetTrue": [
+						"cafe6cc7a1492257"
+					]
+				}
+			}
+		},
+		"cafe4a719e113ed5": {
+			"parent": "cafe2be598bce596",
+			"name": "OppFail_DisguiseBlown",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/opportunityfailure.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/opportunityfailure.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"FailureReason": {
+					"type": "ZString",
+					"value": "\n      "
+				},
+				"UnlockConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe6cc7a1492257"
+					]
+				},
+				"FailureReasonResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/opportunities_location/fail_messages_categories.sweetmenutext?/fail_messages_categories_005.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				}
+			}
+		},
+		"cafe8386b8747d5d": {
+			"parent": "cafe2be598bce596",
+			"name": "ActorBoneAttachEntity_Bellboy",
+			"factory": "[modules:/zactorboneattachentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactorboneattachentity.class].pc_entityblueprint",
+			"properties": {
+				"m_spatial": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef6eb4eb06d3f"
+				},
+				"m_BoneName": {
+					"type": "ZString",
+					"value": "Spine2"
+				}
+			}
+		},
+		"cafef6eb4eb06d3f": {
+			"parent": "cafe2be598bce596",
+			"name": "OST_GetBellboyDisguise",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/opportunitystagetemp.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/opportunitystagetemp.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "5ade22e6-ecd7-48ab-843b-b293537dd70b"
+				},
+				"StageObjectiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/1000_frantz/1000_opportunities/opp1001_towels.sweetmenutext?/frantz_opp1001_step_getbellboydisguise.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_bValueShowTracker": {
+					"type": "bool",
+					"value": true
+				},
+				"Completed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe150b73163ded"
+					],
+					"postInit": true
+				},
+				"UnlockConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe5618a08ae508"
+					],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe150b73163ded": {
+			"parent": "cafef6eb4eb06d3f",
+			"name": "HeroIsBellboy",
+			"factory": "[modules:/zherokeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zherokeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "cafecf0d2c4deaac",
+					"postInit": true
+				}
+			}
+		},
+		"cafe5b12715ae22f": {
+			"parent": "cafe2be598bce596",
+			"name": "OST_DeliverTowels",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/opportunitystagetemp.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/opportunitystagetemp.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0,
+							"z": 169.93471
+						},
+						"position": {
+							"x": 74.182335,
+							"y": -54.696552,
+							"z": 60.936626
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "93b491ff-e7a6-4daa-a9d8-7a7cc958b26a"
+				},
+				"StageObjectiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/1000_frantz/1000_opportunities/opp1001_towels.sweetmenutext?/frantz_opp1001_step_delivertowels.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_bValueShowTracker": {
+					"type": "bool",
+					"value": true
+				},
+				"UnlockConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "cafe12d872f3834c",
+							"externalScene": null,
+							"exposedEntity": "IsCompleted"
+						}
+					]
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe90e799856251": {
+			"parent": "cafed218649da92a",
+			"name": "Keyword_QUESTITEM_TOWELS",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_files.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_raccoon_files.entitytemplate].pc_entityblueprint"
+		},
+		"cafe89b67aff7dca": {
+			"parent": "cafed218649da92a",
+			"name": "ValueBool_Basic",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe78a4fa9f7f1f": {
+			"parent": "cafed218649da92a",
+			"name": "HeroHasTowels",
+			"factory": "[modules:/zherokeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zherokeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe90e799856251"
+				},
+				"m_bCheckInsideContainers": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bIncludeItemHiddenInInventory": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bUseInventory": {
+					"type": "bool",
+					"value": true
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"SetTrue": [
+						"cafe89b67aff7dca"
+					]
+				}
+			}
+		},
+		"cafed218649da92a": {
+			"parent": "cafe2be598bce596",
+			"name": "HeroHasTowels",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe89b67aff7dca"
+					]
+				},
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ANY"
+				},
+				"m_bValueOnNoOperators": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe8f22b6548796": {
+			"parent": "cafee7c11839be32",
+			"name": "VB_Frantz_Died",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafee7c11839be32": {
+			"parent": "cafe2be598bce596",
+			"name": "OpportunityDisabled",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/opportunitydisabled.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/opportunitydisabled.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"UnlockConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe8f22b6548796"
+					]
+				}
+			}
+		},
+		"cafe4e85cb471a91": {
+			"parent": "cafee7c11839be32",
+			"name": "ActorDeath",
+			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+			"events": {
+				"OnDead": {
+					"SetTrue": [
+						"cafe8f22b6548796"
+					]
+				}
+			}
+		},
+		"cafe12d872f3834c": {
+			"parent": "cafe2be598bce596",
+			"name": "OST_GoTo212",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/opportunitystagetemp.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/opportunitystagetemp.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -88.02710617874071
+						},
+						"position": {
+							"x": 116.80660247802734,
+							"y": -14.291041374206545,
+							"z": 45.53048324584961
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "0adcf9d3-76eb-47ed-8f7c-713b0d340d2d"
+				},
+				"StageObjectiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/1000_frantz/1000_opportunities/opp1001_towels.sweetmenutext?/frantz_opp1001_step_goto212.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_bValueShowTracker": {
+					"type": "bool",
+					"value": true
+				},
+				"UnlockConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "cafe4dad88ef407e",
+							"externalScene": null,
+							"exposedEntity": "IsCompleted"
+						}
+					]
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe4c0327a41979": {
+			"parent": "cafe2be598bce596",
+			"name": "ActorBoneAttachEntity_FrantzSentry",
+			"factory": "[modules:/zactorboneattachentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactorboneattachentity.class].pc_entityblueprint",
+			"properties": {
+				"m_spatial": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe12d872f3834c"
+				},
+				"m_BoneName": {
+					"type": "ZString",
+					"value": "Spine2"
+				}
+			}
+		},
+		"cafec61be1253fd1": {
+			"parent": "cafe2be598bce596",
+			"name": "OppFail_CharacterUnavailable",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/opportunityfailure.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/opportunityfailure.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"FailureReason": {
+					"type": "ZString",
+					"value": "\n      "
+				},
+				"FailureReasonResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/opportunities_location/fail_messages_categories.sweetmenutext?/fail_messages_categories_003.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"UnlockConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9b985107dd19"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafefaa8388532d6": {
+			"parent": "cafec61be1253fd1",
+			"name": "ActorDeath",
+			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+			"events": {
+				"OnDead": {
+					"SetTrue": [
+						"cafe9b985107dd19"
+					]
+				},
+				"OnPacified": {
+					"SetTrue": [
+						"cafe9b985107dd19"
+					]
+				}
+			}
+		},
+		"cafe9b985107dd19": {
+			"parent": "cafec61be1253fd1",
+			"name": "ValueBool_Basic",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe4dad88ef407e": {
+			"parent": "cafe2be598bce596",
+			"name": "OST_GetTowels",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/opportunitystagetemp.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/opportunitystagetemp.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -88.02710617874071
+						},
+						"position": {
+							"x": 116.80660247802734,
+							"y": -14.291041374206545,
+							"z": 45.53048324584961
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "41e225b8-a522-46ec-9ae1-56a183feb8dc"
+				},
+				"StageObjectiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/1000_frantz/1000_opportunities/opp1001_towels.sweetmenutext?/frantz_opp1001_step_gettowels.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_bValueShowTracker": {
+					"type": "bool",
+					"value": true
+				},
+				"Completed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafed218649da92a"
+					],
+					"postInit": true
+				},
+				"UnlockConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "cafef6eb4eb06d3f",
+							"externalScene": null,
+							"exposedEntity": "IsCompleted"
+						}
+					]
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafef4cbadb7caea": {
+			"parent": "cafe2be598bce596",
+			"name": "OpportunityFinished",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/opportunityfinished.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/opportunityfinished.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/1000_frantz/1000_opportunities/opp1001_towels.sweetmenutext?/frantz_opp1001_conclusion.sweetline].pc_sweetline",
+						"flag": "5F"
 					}
 				}
 			}

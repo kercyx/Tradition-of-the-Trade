@@ -964,6 +964,58 @@ const budapestChallenges = [
 					}
 				},
 				Tags: ["story", "easy", "feats"]
+			},
+			{
+				"Id": "034eeb3e-35a0-4374-80dd-01f6f9bd8fa2",
+				"Name": "UI_CHALLENGES_TRADITIONS_ROOM_SERVICE_NAME",
+				"ImageName": "images/opportunities/traditions/towels.jpg",
+				"Description": "UI_CHALLENGES_TRADITIONS_ROOM_SERVICE_DESC",
+				"Rewards": {
+					"MasteryXP": 1000
+				},
+				"Drops": [],
+				"IsPlayable": true,
+				"IsLocked": false,
+				"HideProgression": false,
+				"CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				"Icon": "challenge_category_feats",
+				"LocationId": "LOCATION_BUDAPEST",
+				"ParentLocationId": "LOCATION_PARENT_BUDAPEST",
+				"Type": "location",
+				"DifficultyLevels": [],
+				"OrderIndex": 10000,
+				"XpModifier": {},
+				"RuntimeType": "Hit",
+				"Definition": {
+					"Constants": {
+						"Target": "10188f44-6e26-481a-9c1d-bf2b2de017b7"
+					},
+					"Scope": "session",
+					"States": {
+						"Start": {
+							"OpportunityEvents": {
+								"Condition": {
+									"$and": [
+										{
+											"$eq": [
+												"$Value.RepositoryId",
+												"$.Target"
+											]
+										},
+										{
+											"$eq": [
+												"$Value.Event",
+												"Completed"
+											]
+										}
+									]
+								},
+								"Transition": "Success"
+							}
+						}
+					}
+				},
+				"Tags": ["story", "easy", "feats"]
 			}
 		]
 	},
@@ -3176,6 +3228,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 				Level: 1,
 				PreviouslySeenXp: 0
 			}
+			userData.Extensions.gamepersistentdata.PersistentBool["__Full"]["Traditions_opp_Towels"] ??= false;
 			writeUserData(userId, version)
 		}
 	})

@@ -971,7 +971,7 @@ const budapestChallenges = [
 				"ImageName": "images/opportunities/traditions/towels.jpg",
 				"Description": "UI_CHALLENGES_TRADITIONS_ROOM_SERVICE_DESC",
 				"Rewards": {
-					"MasteryXP": 1000
+					"MasteryXP": 2000
 				},
 				"Drops": [],
 				"IsPlayable": true,
@@ -1016,6 +1016,43 @@ const budapestChallenges = [
 					}
 				},
 				"Tags": ["story", "easy", "feats"]
+			},
+			{
+				Id: "22051b01-0fc1-42f0-91ae-e41cd3deca93",
+				Name: "UI_CHALLENGES_TRADITIONS_TOWEL_DELIVERY_NAME",
+				ImageName: "images/challenges/traditions/towel_delivery.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_TOWEL_DELIVERY_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: ["$Value.Event_metricvalue", "Towels_Delivered"]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: ["story", "easy", "feats"]
 			}
 		]
 	},

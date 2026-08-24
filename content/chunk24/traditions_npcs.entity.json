@@ -32630,7 +32630,7 @@
 				"m_aStartConditions": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafeac04d3c9a674"
+						"cafebf9297508517"
 					]
 				},
 				"m_nCooldown": {
@@ -83856,6 +83856,116 @@
 			"name": "Towels Placed",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafebf9297508517": {
+			"parent": "cafe4f539be27a6f",
+			"name": "HM is in either wing",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafedbc22ab4588c"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafee7055a095906": {
+			"parent": "cafedbc22ab4588c",
+			"name": "VolumeBox Right",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 0.242283380094908
+						},
+						"position": {
+							"x": 97.4362564086914,
+							"y": -70.0350570678711,
+							"z": 62.98558044433594
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 63.4119987487793,
+						"y": 36.290000915527344,
+						"z": 21.393999099731445
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafedbc22ab4588c": {
+			"parent": "cafebf9297508517",
+			"name": "VolumeTriggerCharacter",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafee7055a095906",
+						"cafe571468cd78e5"
+					]
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Clear": []
+				},
+				"OnTrue": {
+					"FrantzWetness": []
+				}
+			}
+		},
+		"cafe571468cd78e5": {
+			"parent": "cafedbc22ab4588c",
+			"name": "VolumeBox Left",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 0.242283380094908
+						},
+						"position": {
+							"x": 97.4362564086914,
+							"y": -7.154714584350586,
+							"z": 62.98558044433594
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 63.4119987487793,
+						"y": 36.290000915527344,
+						"z": 21.393999099731445
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
 		}
 	},
 	"propertyOverrides": [

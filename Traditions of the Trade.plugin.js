@@ -3265,7 +3265,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 				Level: 1,
 				PreviouslySeenXp: 0
 			}
-			userData.Extensions.gamepersistentdata.PersistentBool["__Full"]["Traditions_opp_Towels"] ??= false;
+			userData.Extensions.gamepersistentdata.PersistentBool["__Full"]["Traditions_opp_Towels"] = false;
 			writeUserData(userId, version)
 		}
 	})

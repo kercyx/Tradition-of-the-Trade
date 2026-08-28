@@ -1031,9 +1031,9 @@ const budapestChallenges = [
 				HideProgression: false,
 				CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 				Icon: "challenge_category_feats",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
+				Type: "location",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -3031,232 +3031,232 @@ const budapestMastery = {
  * @param {Controller} controller
  */
 module.exports = function TraditionsOfTheTrade(controller) {
-	if (!controller.smf.modIsInstalled("Kercyx.Tradition")) {
-		log(LogLevel.ERROR, "[Traditions of the Trade] Mod currently not deployed, please deploy it in SMF")
-		return
-	}
-
-	controller.configManager.configs.LocationsData["parents"]["LOCATION_PARENT_BUDAPEST"] = {
-		Id: "LOCATION_PARENT_BUDAPEST",
-		Guid: "fda6cdff-4ae0-45d6-8d82-f80e2b4e647d",
-		Type: "location",
-		Subtype: "location",
-		RMTPrice: -1,
-		GamePrice: -1,
-		IsPurchasable: false,
-		IsPublished: true,
-		IsDroppable: false,
-		Capabilities: [],
-		Qualities: {},
-		Properties: {
-			Icon: "images/locations/traditions/tile.jpg",
-			LockedIcon: "images/locations/traditions/tile.jpg",
-			DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
-			DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
-			IsLocked: false,
-			UpcomingContent: false,
-			UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			Background: "images/locations/traditions/background.jpg",
-			Order: 75,
-			LimitedLoadout: false,
-			NormalLoadoutUnlock: "",
-			ProgressionKey: "LOCATION_BUDAPEST",
-			Season: 1,
-			RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
-			Entitlements: ["LOCATION_BANGKOK"]
-		},
-		DisplayNameLocKey: "UI_LOCATION_PARENT_BUDAPEST_CITY"
-	}
-
-	controller.configManager.configs.LocationsData["children"]["LOCATION_BUDAPEST"] = {
-		Id: "LOCATION_BUDAPEST",
-		Guid: "33edd1c0-d327-440f-92b0-f9a251f195d3",
-		Type: "location",
-		Subtype: "sublocation",
-		RMTPrice: -1,
-		GamePrice: -1,
-		IsPurchasable: false,
-		IsPublished: true,
-		IsDroppable: false,
-		Capabilities: [],
-		Qualities: {},
-		Properties: {
-			ParentLocation: "LOCATION_PARENT_BUDAPEST",
-			Icon: "images/locations/traditions/tile.jpg",
-			LockedIcon: "images/locations/traditions/tile.jpg",
-			DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
-			DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
-			IsLocked: false,
-			UpcomingContent: false,
-			UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			Background: "images/locations/traditions/background.jpg",
-			Order: 220,
-			LimitedLoadout: false,
-			ProgressionKey: "LOCATION_BUDAPEST",
-			Season: 1,
-			CreateContractId: "964fd95c-789c-412c-bff5-17d276a92844",
-			HideProgression: false,
-			RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
-			Entitlements: ["H1_LEGACY_EXPANSION"]
-		},
-		DisplayNameLocKey: "UI_LOCATION_BUDAPEST_CITY"
-	}
-
-	controller.configManager.configs.LocationsData["children"]["LOCATION_BUDAPEST_CONVENTION"] = {
-		Id: "LOCATION_BUDAPEST_CONVENTION",
-		Guid: "ea59fe4e-9aed-4667-b59f-695c7e33bf43",
-		Type: "location",
-		Subtype: "sublocation",
-		RMTPrice: -1,
-		GamePrice: -1,
-		IsPurchasable: false,
-		IsPublished: true,
-		IsDroppable: false,
-		Capabilities: [],
-		Qualities: {},
-		Properties: {
-			ParentLocation: "LOCATION_PARENT_BUDAPEST",
-			Icon: "images/locations/traditions/tile_day.jpg",
-			LockedIcon: "images/locations/traditions/tile_day.jpg",
-			DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
-			DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
-			IsLocked: false,
-			UpcomingContent: false,
-			UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			Background: "images/locations/traditions/background_day.jpg",
-			Order: 230,
-			LimitedLoadout: false,
-			ProgressionKey: "LOCATION_BUDAPEST",
-			Season: 1,
-			CreateContractId: "964fd95c-789c-412c-bff5-17d276a92844",
-			HideProgression: false,
-			RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
-			Entitlements: ["H1_LEGACY_EXPANSION"],
-		},
-		DisplayNameLocKey: "UI_LOCATION_BUDAPEST_CITY"
-	};
-
-	controller.configManager.configs.LocationsData["parents"] = Object.entries(
-		controller.configManager.configs.LocationsData["parents"]
-	)
-		.sort((a, b) => a[1]["Properties"]["Order"] - b[1]["Properties"]["Order"])
-		.reduce(
-			(obj, [key, value]) => ({
-				...obj,
-				[key]: value
-			}),
-			{}
-		)
-
-	controller.configManager.configs.LocationsData["children"] = Object.entries(
-		controller.configManager.configs.LocationsData["children"]
-	)
-		.sort((a, b) => a[1]["Properties"]["Order"] - b[1]["Properties"]["Order"])
-		.reduce(
-			(obj, [key, value]) => ({
-				...obj,
-				[key]: value
-			}),
-			{}
-		)
-
-	controller.configManager.configs["Entrances"][
-		"assembly:/_pro/scenes/missions/budapest/scene_traditions_contracts.entity"
-	] = [
-		"f1a49231-137a-4f18-8b77-989e041f7142",
-		"840e1843-6aad-4890-81c0-a1f1d0cfa3d2",
-		"cbf9dce4-04ad-4c6a-bcb7-53feaff40c31",
-		"69336db3-5ba9-41a5-a87b-57958c0eda72",
-		"c79c6204-1bc1-4755-8b8a-e707a6e546c1"
-	]
-
-	controller.configManager.configs["AgencyPickups"][
-		"assembly:/_pro/scenes/missions/budapest/scene_traditions_contracts.entity"
-	] = [
-		"42ba447d-8616-4b9d-baaa-1ac48c15cee1",
-		"404df0c2-fa0a-4bed-99f2-28fd094bd379",
-		"4a15565b-1fca-4c5a-8ed3-a05f508b3606",
-		"b982b3e7-bae8-4ab7-8c54-81db2277d2c9",
-		"15daf48b-ced6-4e1c-b7e1-959ac8ebad1f"
-	]
-
-	controller.configManager.configs["PlayerProfilePage"]["PlayerProfileXp"]["Seasons"][0]["Locations"].push(
-		{
-			"LocationId": "LOCATION_PARENT_BUDAPEST",
-			"Xp": 0,
-			"ActionXp": 0,
-			"LocationProgression": {
-				"Level": 1,
-				"MaxLevel": 15
-			}
-		}
-	);
-
-	// Add area discovered persistentBools to AreaMap
-	const persistentBools = [
-		"77fccd1a-f345-4339-951b-eeecbc431698",
-		"8867e383-ef61-4bb0-bc49-e58f7f20c630",
-		"6ec84d11-fba8-490d-85fe-64bcb26b9afe",
-		"1d163209-6799-4ead-843a-73d4100e289e",
-		"22b19a79-c6a8-4ecd-8f08-1ace1bf4516c",
-		"03308329-300f-4ea0-b13f-546f26596820",
-		"e09d18aa-f11b-4cfa-8ae4-f4832aa99e6c",
-		"3906e8b0-9a95-4f8f-89d3-9e38e4aa1c83",
-		"6dd12404-6d9e-49d9-88dd-442137d5bd28",
-		"74ac4ea5-d5d0-4e94-9c8f-c97551d13e07",
-		"b3a8ed81-0243-463a-9dae-d721a72175de",
-		"02f7aa4a-c6f4-4955-a6d6-24de430e8eaf",
-		"e7b9ecc7-d2fb-40f7-9f80-d88eb05de9bf",
-		"e4c6eb05-2706-4d0b-b92c-13ffcc6013d0",
-		"3f8f4018-74a0-4529-bf8d-764dee6047c2",
-		"ffca6140-4a40-48c6-bffb-54f8cd142e5d",
-		"5cda1e7b-a301-45b9-8ac0-909cf4d1bfd0",
-		"1f9697b9-a785-49a7-adf7-0e2f0b4eebe2",
-		"839c8d25-7a47-4280-b8e3-4c0658331d87",
-		"c62d03fa-1af4-4ec9-9bf8-82b44ca14452",
-		"45e438ea-12c8-4abd-a86b-7e255f56cb77",
-		"10a101b3-e9ef-489f-97f1-64ec6245604a",
-		"e3203608-e9b6-41e3-b324-755fdad4f16b",
-		"c41198bb-19e7-486d-9d03-42dd7d54dd66",
-		"87a8e7b1-07ff-413f-adf1-dd78f8357cba",
-		"a7209998-f6db-45b6-ad63-7ee94c64bf7a",
-		"eb5883ae-872d-475b-86e4-3ba6a5a4efa5",
-		"53a30349-e22b-4c21-862f-6b746f5c3150",
-		"08dd434a-b4a7-41b6-b8fd-ab15d20d5739",
-		"16b8ad6b-bebc-45de-be38-bd1d87d6e360",
-		"839e2e0f-6c8e-4b2f-9974-3c54d41e8281",
-		"7f30e3e3-c512-4de1-bcc2-8d05b13a8db1",
-		"d3f0d073-91c3-4bec-8c7c-a30291c5d58b",
-		"1cc79327-42e4-4b34-b7fe-5b1a1ee0c182",
-		"96f8edde-268b-4781-bc3f-4c2d484ffa7c",
-		"3c46f86f-52e2-4b27-a1a3-ba331281587e",
-		"1c7ee93a-5b02-42a1-b824-722919f5a365",
-		"e4adcb45-85ec-443b-b071-f0a7cc61e147",
-		"5191fd51-73da-4e11-a5b1-5cc4de5dfc17",
-		"c348dabb-a48a-43cc-8ff3-fd4975ca423b",
-		"f9e7b68f-a8ea-4cdd-b2a5-1bdf205aa803",
-		"31eaf07d-f8c6-408d-ae1b-ed14b1ffea83",
-		"54fae473-b7ac-47a2-8424-1a64d7e4ec3b",
-		"abdc2cb0-7529-4acc-b27b-c59b74fbee5b"
-	]
-
-	// area discovered challenge UUID
-	persistentBools.forEach(
-		(bool) => (controller.configManager.configs["AreaMap"][bool] = "32a361a2-df5e-43e4-b009-d417cbabb1ac")
-	)
-
-	for (const group of budapestChallenges) {
-		controller.challengeService.registerGroup(group, "LOCATION_PARENT_BUDAPEST", "h3")
-
-		controller.challengeService.registerChallengeList(
-			group.Challenges,
-			group.CategoryId,
-			"LOCATION_PARENT_BUDAPEST",
-			"h3"
-		)
-	}
-
 	controller.hooks.onUserLogin.tap("Traditions of the Trade", async (version, userId) => {
+		if (!controller.smf.modEnabledForUser(userId, `Kercyx.Tradition@0.23.1`)) {
+			log(LogLevel.ERROR, "[Traditions of the Trade] Mod currently not deployed, please deploy it in SMF")
+			return
+		}
+
+		controller.configManager.configs.LocationsData["parents"]["LOCATION_PARENT_BUDAPEST"] = {
+			Id: "LOCATION_PARENT_BUDAPEST",
+			Guid: "fda6cdff-4ae0-45d6-8d82-f80e2b4e647d",
+			Type: "location",
+			Subtype: "location",
+			RMTPrice: -1,
+			GamePrice: -1,
+			IsPurchasable: false,
+			IsPublished: true,
+			IsDroppable: false,
+			Capabilities: [],
+			Qualities: {},
+			Properties: {
+				Icon: "images/locations/traditions/tile.jpg",
+				LockedIcon: "images/locations/traditions/tile.jpg",
+				DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
+				DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
+				IsLocked: false,
+				UpcomingContent: false,
+				UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
+				Background: "images/locations/traditions/background.jpg",
+				Order: 75,
+				LimitedLoadout: false,
+				NormalLoadoutUnlock: "",
+				ProgressionKey: "LOCATION_BUDAPEST",
+				Season: 1,
+				RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
+				Entitlements: ["LOCATION_BANGKOK"]
+			},
+			DisplayNameLocKey: "UI_LOCATION_PARENT_BUDAPEST_CITY"
+		}
+
+		controller.configManager.configs.LocationsData["children"]["LOCATION_BUDAPEST"] = {
+			Id: "LOCATION_BUDAPEST",
+			Guid: "33edd1c0-d327-440f-92b0-f9a251f195d3",
+			Type: "location",
+			Subtype: "sublocation",
+			RMTPrice: -1,
+			GamePrice: -1,
+			IsPurchasable: false,
+			IsPublished: true,
+			IsDroppable: false,
+			Capabilities: [],
+			Qualities: {},
+			Properties: {
+				ParentLocation: "LOCATION_PARENT_BUDAPEST",
+				Icon: "images/locations/traditions/tile.jpg",
+				LockedIcon: "images/locations/traditions/tile.jpg",
+				DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
+				DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
+				IsLocked: false,
+				UpcomingContent: false,
+				UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
+				Background: "images/locations/traditions/background.jpg",
+				Order: 220,
+				LimitedLoadout: false,
+				ProgressionKey: "LOCATION_BUDAPEST",
+				Season: 1,
+				CreateContractId: "964fd95c-789c-412c-bff5-17d276a92844",
+				HideProgression: false,
+				RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
+				Entitlements: ["H1_LEGACY_EXPANSION"]
+			},
+			DisplayNameLocKey: "UI_LOCATION_BUDAPEST_CITY"
+		}
+
+		controller.configManager.configs.LocationsData["children"]["LOCATION_BUDAPEST_CONVENTION"] = {
+			Id: "LOCATION_BUDAPEST_CONVENTION",
+			Guid: "ea59fe4e-9aed-4667-b59f-695c7e33bf43",
+			Type: "location",
+			Subtype: "sublocation",
+			RMTPrice: -1,
+			GamePrice: -1,
+			IsPurchasable: false,
+			IsPublished: true,
+			IsDroppable: false,
+			Capabilities: [],
+			Qualities: {},
+			Properties: {
+				ParentLocation: "LOCATION_PARENT_BUDAPEST",
+				Icon: "images/locations/traditions/tile_day.jpg",
+				LockedIcon: "images/locations/traditions/tile_day.jpg",
+				DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
+				DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
+				IsLocked: false,
+				UpcomingContent: false,
+				UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
+				Background: "images/locations/traditions/background_day.jpg",
+				Order: 230,
+				LimitedLoadout: false,
+				ProgressionKey: "LOCATION_BUDAPEST",
+				Season: 1,
+				CreateContractId: "964fd95c-789c-412c-bff5-17d276a92844",
+				HideProgression: false,
+				RequiredResources: ["[assembly:/_pro/scenes/missions/bangkok/scene_zika.entity].entitytemplate"],
+				Entitlements: ["H1_LEGACY_EXPANSION"],
+			},
+			DisplayNameLocKey: "UI_LOCATION_BUDAPEST_CITY"
+		};
+
+		controller.configManager.configs.LocationsData["parents"] = Object.entries(
+			controller.configManager.configs.LocationsData["parents"]
+		)
+			.sort((a, b) => a[1]["Properties"]["Order"] - b[1]["Properties"]["Order"])
+			.reduce(
+				(obj, [key, value]) => ({
+					...obj,
+					[key]: value
+				}),
+				{}
+			)
+
+		controller.configManager.configs.LocationsData["children"] = Object.entries(
+			controller.configManager.configs.LocationsData["children"]
+		)
+			.sort((a, b) => a[1]["Properties"]["Order"] - b[1]["Properties"]["Order"])
+			.reduce(
+				(obj, [key, value]) => ({
+					...obj,
+					[key]: value
+				}),
+				{}
+			)
+
+		controller.configManager.configs["Entrances"][
+			"assembly:/_pro/scenes/missions/budapest/scene_traditions_contracts.entity"
+		] = [
+			"f1a49231-137a-4f18-8b77-989e041f7142",
+			"840e1843-6aad-4890-81c0-a1f1d0cfa3d2",
+			"cbf9dce4-04ad-4c6a-bcb7-53feaff40c31",
+			"69336db3-5ba9-41a5-a87b-57958c0eda72",
+			"c79c6204-1bc1-4755-8b8a-e707a6e546c1"
+		]
+
+		controller.configManager.configs["AgencyPickups"][
+			"assembly:/_pro/scenes/missions/budapest/scene_traditions_contracts.entity"
+		] = [
+			"42ba447d-8616-4b9d-baaa-1ac48c15cee1",
+			"404df0c2-fa0a-4bed-99f2-28fd094bd379",
+			"4a15565b-1fca-4c5a-8ed3-a05f508b3606",
+			"b982b3e7-bae8-4ab7-8c54-81db2277d2c9",
+			"15daf48b-ced6-4e1c-b7e1-959ac8ebad1f"
+		]
+
+		controller.configManager.configs["PlayerProfilePage"]["PlayerProfileXp"]["Seasons"][0]["Locations"].push(
+			{
+				"LocationId": "LOCATION_PARENT_BUDAPEST",
+				"Xp": 0,
+				"ActionXp": 0,
+				"LocationProgression": {
+					"Level": 1,
+					"MaxLevel": 15
+				}
+			}
+		);
+
+		// Add area discovered persistentBools to AreaMap
+		const persistentBools = [
+			"77fccd1a-f345-4339-951b-eeecbc431698",
+			"8867e383-ef61-4bb0-bc49-e58f7f20c630",
+			"6ec84d11-fba8-490d-85fe-64bcb26b9afe",
+			"1d163209-6799-4ead-843a-73d4100e289e",
+			"22b19a79-c6a8-4ecd-8f08-1ace1bf4516c",
+			"03308329-300f-4ea0-b13f-546f26596820",
+			"e09d18aa-f11b-4cfa-8ae4-f4832aa99e6c",
+			"3906e8b0-9a95-4f8f-89d3-9e38e4aa1c83",
+			"6dd12404-6d9e-49d9-88dd-442137d5bd28",
+			"74ac4ea5-d5d0-4e94-9c8f-c97551d13e07",
+			"b3a8ed81-0243-463a-9dae-d721a72175de",
+			"02f7aa4a-c6f4-4955-a6d6-24de430e8eaf",
+			"e7b9ecc7-d2fb-40f7-9f80-d88eb05de9bf",
+			"e4c6eb05-2706-4d0b-b92c-13ffcc6013d0",
+			"3f8f4018-74a0-4529-bf8d-764dee6047c2",
+			"ffca6140-4a40-48c6-bffb-54f8cd142e5d",
+			"5cda1e7b-a301-45b9-8ac0-909cf4d1bfd0",
+			"1f9697b9-a785-49a7-adf7-0e2f0b4eebe2",
+			"839c8d25-7a47-4280-b8e3-4c0658331d87",
+			"c62d03fa-1af4-4ec9-9bf8-82b44ca14452",
+			"45e438ea-12c8-4abd-a86b-7e255f56cb77",
+			"10a101b3-e9ef-489f-97f1-64ec6245604a",
+			"e3203608-e9b6-41e3-b324-755fdad4f16b",
+			"c41198bb-19e7-486d-9d03-42dd7d54dd66",
+			"87a8e7b1-07ff-413f-adf1-dd78f8357cba",
+			"a7209998-f6db-45b6-ad63-7ee94c64bf7a",
+			"eb5883ae-872d-475b-86e4-3ba6a5a4efa5",
+			"53a30349-e22b-4c21-862f-6b746f5c3150",
+			"08dd434a-b4a7-41b6-b8fd-ab15d20d5739",
+			"16b8ad6b-bebc-45de-be38-bd1d87d6e360",
+			"839e2e0f-6c8e-4b2f-9974-3c54d41e8281",
+			"7f30e3e3-c512-4de1-bcc2-8d05b13a8db1",
+			"d3f0d073-91c3-4bec-8c7c-a30291c5d58b",
+			"1cc79327-42e4-4b34-b7fe-5b1a1ee0c182",
+			"96f8edde-268b-4781-bc3f-4c2d484ffa7c",
+			"3c46f86f-52e2-4b27-a1a3-ba331281587e",
+			"1c7ee93a-5b02-42a1-b824-722919f5a365",
+			"e4adcb45-85ec-443b-b071-f0a7cc61e147",
+			"5191fd51-73da-4e11-a5b1-5cc4de5dfc17",
+			"c348dabb-a48a-43cc-8ff3-fd4975ca423b",
+			"f9e7b68f-a8ea-4cdd-b2a5-1bdf205aa803",
+			"31eaf07d-f8c6-408d-ae1b-ed14b1ffea83",
+			"54fae473-b7ac-47a2-8424-1a64d7e4ec3b",
+			"abdc2cb0-7529-4acc-b27b-c59b74fbee5b"
+		]
+
+		// area discovered challenge UUID
+		persistentBools.forEach(
+			(bool) => (controller.configManager.configs["AreaMap"][bool] = "32a361a2-df5e-43e4-b009-d417cbabb1ac")
+		)
+
+		for (const group of budapestChallenges) {
+			controller.challengeService.registerGroup(group, "LOCATION_PARENT_BUDAPEST", "h3")
+
+			controller.challengeService.registerChallengeList(
+				group.Challenges,
+				group.CategoryId,
+				"LOCATION_PARENT_BUDAPEST",
+				"h3"
+			)
+		}
+
 		const userData = getUserData(userId, version)
 		if (!userData.Extensions.progression.Locations["LOCATION_PARENT_BUDAPEST"]) {
 			log(LogLevel.INFO, "[Traditions of the Trade] LOCATION_PARENT_BUDAPEST not found in userdata. Creating entry...")
@@ -3268,11 +3268,11 @@ module.exports = function TraditionsOfTheTrade(controller) {
 			userData.Extensions.gamepersistentdata.PersistentBool["__Full"]["Traditions_opp_Towels"] = false;
 			writeUserData(userId, version)
 		}
+
+		controller.masteryService.registerMasteryData(budapestMastery)
+		controller.masteryService.rebuildDropIndexes("h3")
+		defaultSuits["LOCATION_PARENT_BUDAPEST"] = "TOKEN_OUTFIT_TRADITIONS_HERO_STARTINGOUTFIT"
+
+		log(LogLevel.INFO, "[Traditions of the Trade] Plugin active.")
 	})
-
-	controller.masteryService.registerMasteryData(budapestMastery)
-	controller.masteryService.rebuildDropIndexes("h3")
-	defaultSuits["LOCATION_PARENT_BUDAPEST"] = "TOKEN_OUTFIT_TRADITIONS_HERO_STARTINGOUTFIT"
-
-	log(LogLevel.INFO, "[Traditions of the Trade] Plugin active.")
 }

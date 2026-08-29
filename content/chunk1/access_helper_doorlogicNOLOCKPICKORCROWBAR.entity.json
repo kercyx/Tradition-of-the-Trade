@@ -36,40 +36,6 @@
 				}
 			}
 		},
-		"8cbfccb7b45b1c96": {
-			"parent": "96aaa4b84aac2399",
-			"name": "CrowbarSound02",
-			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_vr_enabled_check_timer.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_vr_enabled_check_timer.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"Delayimems": {
-					"type": "int32",
-					"value": 200
-				}
-			},
-			"events": {
-				"PollTruetimeout": {
-					"Send": [
-						"cb91dec5fa85939e"
-					],
-					"In": [
-						"e4fb4f044794e3f9"
-					]
-				}
-			},
-			"outputCopying": {
-				"PollTruetimeout": {
-					"Is_UseCrowbar_eSoundEvent02": [
-						"96aaa4b84aac2399"
-					]
-				},
-				"PollFalse": {
-					"CrowbarCompleted": [
-						"96aaa4b84aac2399"
-					]
-				}
-			}
-		},
 		"46823f6237bf3c17": {
 			"parent": "96aaa4b84aac2399",
 			"name": "VB_OpenFromInside",
@@ -127,35 +93,6 @@
 				"m_rCondition": {
 					"type": "SEntityTemplateReference",
 					"value": "42654d4676d7d773",
-					"postInit": true
-				}
-			}
-		},
-		"23c293135eababdc": {
-			"parent": "96aaa4b84aac2399",
-			"name": "HeroKeywordCondition",
-			"factory": "[modules:/zherokeywordcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zherokeywordcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_bUseInventory": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bIncludeItemHiddenInInventory": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bCheckInsideContainers": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bShouldSubscribeGeneralEvents": {
-					"type": "bool",
-					"value": false
-				},
-				"m_rRequirements": {
-					"type": "SEntityTemplateReference",
-					"value": "38796cdf1581b3e3",
 					"postInit": true
 				}
 			}
@@ -402,12 +339,6 @@
 				}
 			}
 		},
-		"38796cdf1581b3e3": {
-			"parent": "96aaa4b84aac2399",
-			"name": "Keyword_ITEM_CROWBAR",
-			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_crowbar.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_crowbar.entitytemplate].pc_entityblueprint"
-		},
 		"25cd139086c3eecb": {
 			"parent": "96aaa4b84aac2399",
 			"name": "VB_HeroInInsidebox",
@@ -434,35 +365,6 @@
 				},
 				"OnFalse": {
 					"UnlockDoor": [
-						"96aaa4b84aac2399"
-					]
-				}
-			}
-		},
-		"e4fb4f044794e3f9": {
-			"parent": "96aaa4b84aac2399",
-			"name": "TimerSimple 1",
-			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"Delay time (ms)": {
-					"type": "int32",
-					"value": 300
-				}
-			},
-			"events": {
-				"Out": {
-					"SetFalse": [
-						"fcbf4e21905e891b"
-					]
-				}
-			},
-			"outputCopying": {
-				"Out": {
-					"Is_Usecrowbar_eSoundEvent03": [
-						"96aaa4b84aac2399"
-					],
-					"CrowbarCompleted": [
 						"96aaa4b84aac2399"
 					]
 				}
@@ -740,32 +642,6 @@
 				}
 			}
 		},
-		"b69d2f5552e554c4": {
-			"parent": "96aaa4b84aac2399",
-			"name": "TimerSimple",
-			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"Delay time (ms)": {
-					"type": "int32",
-					"value": 300
-				}
-			},
-			"events": {
-				"Out": {
-					"SetFalse": [
-						"fcbf4e21905e891b"
-					]
-				}
-			},
-			"outputCopying": {
-				"Out": {
-					"LockpickCompleted": [
-						"96aaa4b84aac2399"
-					]
-				}
-			}
-		},
 		"132a87de33afe000": {
 			"parent": "96aaa4b84aac2399",
 			"name": "IS_CloseDoor",
@@ -961,40 +837,6 @@
 				"m_bValue": {
 					"type": "bool",
 					"value": true
-				}
-			}
-		},
-		"5ab11a77824a1a9d": {
-			"parent": "96aaa4b84aac2399",
-			"name": "LockpickSound",
-			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_vr_enabled_check_timer.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_vr_enabled_check_timer.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"Delayimems": {
-					"type": "int32",
-					"value": 200
-				}
-			},
-			"events": {
-				"PollTruetimeout": {
-					"Send": [
-						"9306ba211e3a4409"
-					],
-					"In": [
-						"b69d2f5552e554c4"
-					]
-				}
-			},
-			"outputCopying": {
-				"PollFalse": {
-					"LockpickCompleted": [
-						"96aaa4b84aac2399"
-					]
-				},
-				"PollTruetimeout": {
-					"Is_UseLockpick_eSoundEvent02": [
-						"96aaa4b84aac2399"
-					]
 				}
 			}
 		},
@@ -1242,12 +1084,6 @@
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool.entitytemplate].pc_entityblueprint"
 		},
-		"3ac994b9371d5265": {
-			"parent": "96aaa4b84aac2399",
-			"name": "Keyword_ITEM_LOCK_PICK",
-			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_lock_pick.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_lock_pick.entitytemplate].pc_entityblueprint"
-		},
 		"5c26cb92ba706955": {
 			"parent": "96aaa4b84aac2399",
 			"name": "HM5ShotListener",
@@ -1314,34 +1150,6 @@
 				"m_rCondition": {
 					"type": "SEntityTemplateReference",
 					"value": "42654d4676d7d773"
-				}
-			}
-		},
-		"dd5b1ce055041cd9": {
-			"parent": "96aaa4b84aac2399",
-			"name": "HeroKeywordCondition01",
-			"factory": "[modules:/zherokeywordcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zherokeywordcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_rRequirements": {
-					"type": "SEntityTemplateReference",
-					"value": "3ac994b9371d5265"
-				},
-				"m_bIncludeItemHiddenInInventory": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bUseInventory": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bCheckInsideContainers": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bShouldSubscribeGeneralEvents": {
-					"type": "bool",
-					"value": false
 				}
 			}
 		},
@@ -1959,129 +1767,6 @@
 				}
 			}
 		},
-		"554b8f886c4fae39": {
-			"parent": "96aaa4b84aac2399",
-			"name": "play_sfx_item_lockpick_turn_1",
-			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
-			"properties": {
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/animation/foley/environment_interactions/lockpick/play_sfx_item_lockpick_turn_1.wwiseevent].pc_wwisebank",
-						"flag": "5F"
-					}
-				},
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "5da2550a85c3e24a"
-				}
-			},
-			"events": {
-				"MainEventEnded": {
-					"Send": [
-						"f53b4a33d928df3b"
-					]
-				}
-			}
-		},
-		"26d05050e7556982": {
-			"parent": "96aaa4b84aac2399",
-			"name": "play_crowbar_interact_door_01b",
-			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
-			"properties": {
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/animation/foley/environment_interactions/crowbar/play_crowbar_interact_door_01b.wwiseevent].pc_wwisebank",
-						"flag": "5F"
-					}
-				},
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "5da2550a85c3e24a"
-				}
-			},
-			"events": {
-				"MainEventEnded": {
-					"SetFalse": [
-						"fcbf4e21905e891b"
-					]
-				}
-			}
-		},
-		"9306ba211e3a4409": {
-			"parent": "96aaa4b84aac2399",
-			"name": "play_sfx_item_lockpick_start",
-			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
-			"properties": {
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/animation/foley/environment_interactions/lockpick/play_sfx_item_lockpick_start.wwiseevent].pc_wwisebank",
-						"flag": "5F"
-					}
-				},
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "5da2550a85c3e24a"
-				}
-			},
-			"events": {
-				"MainEventEnded": {
-					"Send": [
-						"554b8f886c4fae39"
-					]
-				}
-			}
-		},
-		"f53b4a33d928df3b": {
-			"parent": "96aaa4b84aac2399",
-			"name": "play_sfx_item_lockpick_turn_2",
-			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
-			"properties": {
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/animation/foley/environment_interactions/lockpick/play_sfx_item_lockpick_turn_2.wwiseevent].pc_wwisebank",
-						"flag": "5F"
-					}
-				},
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "5da2550a85c3e24a"
-				}
-			}
-		},
-		"cb91dec5fa85939e": {
-			"parent": "96aaa4b84aac2399",
-			"name": "play_crowbar_interact_door_01a",
-			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
-			"properties": {
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/animation/foley/environment_interactions/crowbar/play_crowbar_interact_door_01a.wwiseevent].pc_wwisebank",
-						"flag": "5F"
-					}
-				},
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "5da2550a85c3e24a"
-				}
-			},
-			"events": {
-				"MainEventEnded": {
-					"Send": [
-						"26d05050e7556982"
-					]
-				}
-			}
-		},
 		"b018819467ff1bb": {
 			"parent": "96aaa4b84aac2399",
 			"name": "IC_Closed",
@@ -2185,479 +1870,6 @@
 				"m_bValue": {
 					"type": "bool",
 					"value": false
-				}
-			}
-		},
-		"97d1531a1317c3fe": {
-			"parent": "96aaa4b84aac2399",
-			"name": "DONT_USE_ON_LEVEL_ItemKey_Tool_Lockpick",
-			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
-			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
-			"properties": {
-				"m_RepositoryId": {
-					"type": "ZGuid",
-					"value": "b39d7a0d-e839-417b-880c-cf9b165d4e11"
-				}
-			}
-		},
-		"6a8ea3ece8fadd40": {
-			"parent": "96aaa4b84aac2399",
-			"name": "IS_UseLockpick",
-			"factory": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction_noinvestigate.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction_noinvestigate.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eActionType": {
-					"type": "EActionType",
-					"value": "AT_USE_NORMAL"
-				},
-				"m_sPromptText": {
-					"type": "ZString",
-					"value": "\n      "
-				},
-				"m_rKeywords": {
-					"type": "SEntityTemplateReference",
-					"value": "3ac994b9371d5265"
-				},
-				"m_ConditionList_Usable": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"dd5b1ce055041cd9"
-					]
-				},
-				"m_bCanBeOperatedWithItemsInHand": {
-					"type": "bool",
-					"value": true
-				},
-				"m_RuntimeNetworkResourceID": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_lockpick_90cm.aln].pc_rtn",
-						"flag": "9F"
-					}
-				},
-				"m_bIsIllegal": {
-					"type": "bool",
-					"value": true
-				},
-				"m_rPromptTextResource": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_picklock.sweetline].pc_sweetline",
-						"flag": "5F"
-					}
-				},
-				"m_rContextLocation": {
-					"type": "SEntityTemplateReference",
-					"value": "2ccc04a736a635eb"
-				},
-				"m_eActionGroupIcon": {
-					"type": "EUIActionGroupIcon",
-					"value": "EUIAGI_Lockpick"
-				},
-				"m_rUsableConditionKeywordsA": {
-					"type": "SEntityTemplateReference",
-					"value": "3ac994b9371d5265"
-				},
-				"m_rNonExecutableDescriptionResource": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "00A69BBAD772555C",
-						"flag": "5F"
-					}
-				},
-				"m_RequiredItem": {
-					"type": "SEntityTemplateReference",
-					"value": "97d1531a1317c3fe"
-				},
-				"m_rPromptDescriptionTextPassiveResource": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "003AB0DF527CCBAB",
-						"flag": "5F"
-					}
-				},
-				"m_bOneItemPerSubaction": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bVRNoAlignment": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bVRForceSwipeAnimation": {
-					"type": "bool",
-					"value": true
-				}
-			},
-			"events": {
-				"AnimEvent_Generic00": {
-					"MUSIC_PLOT_REWARD_GetKeyword": [
-						"852ed8e4243377b7"
-					],
-					"Poll": [
-						"5ab11a77824a1a9d"
-					]
-				},
-				"Started": {
-					"SetTrue": [
-						"fcbf4e21905e891b"
-					]
-				},
-				"Completed": {
-					"Poll": [
-						"fa8616c8c4e92943"
-					]
-				}
-			},
-			"outputCopying": {
-				"AnimEvent_Generic07": {
-					"IS_USeLockPic_AnimEvent_Generic07": [
-						"96aaa4b84aac2399"
-					]
-				},
-				"SoundEvent02": {
-					"Is_UseLockpick_eSoundEvent02": [
-						"96aaa4b84aac2399"
-					]
-				},
-				"Started": {
-					"StartedLockPick": [
-						"96aaa4b84aac2399"
-					]
-				}
-			}
-		},
-		"e1701d44f4b72618": {
-			"parent": "96aaa4b84aac2399",
-			"name": "ItemKey_Tool_Crowbar",
-			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
-			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
-			"properties": {
-				"m_RepositoryId": {
-					"type": "ZGuid",
-					"value": "01ed6d15-e26e-4362-b1a6-363684a7d0fd"
-				}
-			}
-		},
-		"163507e7af6b3b7c": {
-			"parent": "96aaa4b84aac2399",
-			"name": "IS_UseCrowbar_Right",
-			"factory": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eActionType": {
-					"type": "EActionType",
-					"value": "AT_USE_NORMAL"
-				},
-				"m_sPromptText": {
-					"type": "ZString",
-					"value": "\n      "
-				},
-				"m_ConditionList_Visible": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"786ac673999b8da8",
-						"90a83ceca1db3551"
-					]
-				},
-				"m_rKeywords": {
-					"type": "SEntityTemplateReference",
-					"value": "38796cdf1581b3e3"
-				},
-				"m_bCanBeOperatedWithItemsInHand": {
-					"type": "bool",
-					"value": true
-				},
-				"m_RuntimeNetworkResourceID": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_crowbar_90cm_right.aln].pc_rtn",
-						"flag": "9F"
-					}
-				},
-				"m_ConditionList_Usable": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"23c293135eababdc"
-					]
-				},
-				"m_bIsIllegal": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bIsSevere": {
-					"type": "bool",
-					"value": true
-				},
-				"ShouldTriggerAISoundEvent": {
-					"type": "bool",
-					"value": true
-				},
-				"m_rPromptTextResource": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_breakopen.sweetline].pc_sweetline",
-						"flag": "5F"
-					}
-				},
-				"m_rContextLocation": {
-					"type": "SEntityTemplateReference",
-					"value": "3e4b2a943bbba0df"
-				},
-				"m_eActionGroupIcon": {
-					"type": "EUIActionGroupIcon",
-					"value": "EUIAGI_Crowbar"
-				},
-				"m_bCanBeOperatedFromAnyAngle": {
-					"type": "bool",
-					"value": false
-				},
-				"m_rUsableConditionKeywordsA": {
-					"type": "SEntityTemplateReference",
-					"value": "38796cdf1581b3e3"
-				},
-				"m_rNonExecutableDescriptionResource": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "00A69BBAD772555C",
-						"flag": "5F"
-					}
-				},
-				"m_bIsLargeScale": {
-					"type": "bool",
-					"value": true
-				},
-				"m_RequiredItem": {
-					"type": "SEntityTemplateReference",
-					"value": "e1701d44f4b72618"
-				},
-				"m_rPromptDescriptionTextPassiveResource": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "003AB0DF527CCBAB",
-						"flag": "5F"
-					}
-				},
-				"m_bOneItemPerSubaction": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bVRNoAlignment": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bVRForceSwipeAnimation": {
-					"type": "bool",
-					"value": true
-				},
-				"m_pPerceptibleSpatial": {
-					"type": "SEntityTemplateReference",
-					"value": "3e4b2a943bbba0df",
-					"postInit": true
-				}
-			},
-			"events": {
-				"AnimEvent_Generic00": {
-					"SetTrue": [
-						"b386e84cf1fa0302"
-					],
-					"MUSIC_PLOT_REWARD_GetKeyword": [
-						"852ed8e4243377b7"
-					],
-					"Poll": [
-						"8cbfccb7b45b1c96"
-					]
-				},
-				"Started": {
-					"SetTrue": [
-						"fcbf4e21905e891b"
-					]
-				},
-				"Completed": {
-					"Poll": [
-						"fa8616c8c4e92943"
-					]
-				}
-			},
-			"outputCopying": {
-				"AnimEvent_Generic07": {
-					"IS_UseCrowbar_AnimEvent_Generic07": [
-						"96aaa4b84aac2399"
-					]
-				},
-				"SoundEvent02": {
-					"Is_UseCrowbar_eSoundEvent02": [
-						"96aaa4b84aac2399"
-					]
-				},
-				"SoundEvent03": {
-					"Is_Usecrowbar_eSoundEvent03": [
-						"96aaa4b84aac2399"
-					]
-				},
-				"Started": {
-					"StartedCrowbar": [
-						"96aaa4b84aac2399"
-					]
-				}
-			}
-		},
-		"6f6d527afc661114": {
-			"parent": "96aaa4b84aac2399",
-			"name": "IS_UseCrowbar_Left",
-			"factory": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eActionType": {
-					"type": "EActionType",
-					"value": "AT_USE_NORMAL"
-				},
-				"m_sPromptText": {
-					"type": "ZString",
-					"value": "\n      "
-				},
-				"m_ConditionList_Visible": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"786ac673999b8da8",
-						"25cd139086c3eecb"
-					]
-				},
-				"m_rKeywords": {
-					"type": "SEntityTemplateReference",
-					"value": "38796cdf1581b3e3"
-				},
-				"m_bCanBeOperatedWithItemsInHand": {
-					"type": "bool",
-					"value": true
-				},
-				"m_RuntimeNetworkResourceID": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_crowbar_90cm_left.aln].pc_rtn",
-						"flag": "9F"
-					}
-				},
-				"m_ConditionList_Usable": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"23c293135eababdc"
-					]
-				},
-				"m_bIsIllegal": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bIsSevere": {
-					"type": "bool",
-					"value": true
-				},
-				"ShouldTriggerAISoundEvent": {
-					"type": "bool",
-					"value": true
-				},
-				"m_rPromptTextResource": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_breakopen.sweetline].pc_sweetline",
-						"flag": "5F"
-					}
-				},
-				"m_rContextLocation": {
-					"type": "SEntityTemplateReference",
-					"value": "3e4b2a943bbba0df"
-				},
-				"m_eActionGroupIcon": {
-					"type": "EUIActionGroupIcon",
-					"value": "EUIAGI_Crowbar"
-				},
-				"m_rUsableConditionKeywordsA": {
-					"type": "SEntityTemplateReference",
-					"value": "38796cdf1581b3e3"
-				},
-				"m_rNonExecutableDescriptionResource": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "00A69BBAD772555C",
-						"flag": "5F"
-					}
-				},
-				"m_bIsLargeScale": {
-					"type": "bool",
-					"value": true
-				},
-				"m_RequiredItem": {
-					"type": "SEntityTemplateReference",
-					"value": "e1701d44f4b72618"
-				},
-				"m_rPromptDescriptionTextPassiveResource": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "003AB0DF527CCBAB",
-						"flag": "5F"
-					}
-				},
-				"m_bOneItemPerSubaction": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bVRNoAlignment": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bVRForceSwipeAnimation": {
-					"type": "bool",
-					"value": true
-				},
-				"m_pPerceptibleSpatial": {
-					"type": "SEntityTemplateReference",
-					"value": "3e4b2a943bbba0df",
-					"postInit": true
-				}
-			},
-			"events": {
-				"AnimEvent_Generic00": {
-					"SetTrue": [
-						"b386e84cf1fa0302"
-					],
-					"MUSIC_PLOT_REWARD_GetKeyword": [
-						"852ed8e4243377b7"
-					],
-					"Poll": [
-						"8cbfccb7b45b1c96"
-					]
-				},
-				"Started": {
-					"SetTrue": [
-						"fcbf4e21905e891b"
-					]
-				},
-				"Completed": {
-					"Poll": [
-						"fa8616c8c4e92943"
-					]
-				}
-			},
-			"outputCopying": {
-				"AnimEvent_Generic07": {
-					"IS_UseCrowbar_AnimEvent_Generic07": [
-						"96aaa4b84aac2399"
-					]
-				},
-				"SoundEvent02": {
-					"Is_UseCrowbar_eSoundEvent02": [
-						"96aaa4b84aac2399"
-					]
-				},
-				"SoundEvent03": {
-					"Is_Usecrowbar_eSoundEvent03": [
-						"96aaa4b84aac2399"
-					]
-				},
-				"Started": {
-					"StartedCrowbar": [
-						"96aaa4b84aac2399"
-					]
 				}
 			}
 		},
@@ -2768,8 +1980,6 @@
 				"m_aNearHeroEnableConditionListeners": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"23c293135eababdc",
-						"dd5b1ce055041cd9",
 						{
 							"ref": "5f9800a926dae6b6",
 							"externalScene": null,
@@ -2979,19 +2189,7 @@
 				"m_bAlignVertically": [
 					{
 						"originalProperty": "m_bAlignVertically",
-						"originalEntity": "6f6d527afc661114"
-					},
-					{
-						"originalProperty": "m_bAlignVertically",
-						"originalEntity": "163507e7af6b3b7c"
-					},
-					{
-						"originalProperty": "m_bAlignVertically",
 						"originalEntity": "4d33acd44f509e1a"
-					},
-					{
-						"originalProperty": "m_bAlignVertically",
-						"originalEntity": "6a8ea3ece8fadd40"
 					},
 					{
 						"originalProperty": "m_bAlignVertically",
@@ -3002,18 +2200,8 @@
 						"originalEntity": "132a87de33afe000"
 					}
 				],
-				"CrowbarLeftAnim": [
-					{
-						"originalProperty": "m_RuntimeNetworkResourceID",
-						"originalEntity": "163507e7af6b3b7c"
-					}
-				],
-				"CrowbarRightAnim": [
-					{
-						"originalProperty": "m_RuntimeNetworkResourceID",
-						"originalEntity": "6f6d527afc661114"
-					}
-				],
+				"CrowbarLeftAnim": [],
+				"CrowbarRightAnim": [],
 				"HeroPositions_UseKey": [
 					{
 						"originalProperty": "m_aParents",

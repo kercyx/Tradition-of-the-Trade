@@ -504272,7 +504272,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -504299,7 +504299,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -504326,7 +504326,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -504353,7 +504353,7 @@
 					"value": {
 						"rotation": {
 							"x": -3.143923088197416e-7,
-							"y": 1.9802119531865122e-9,
+							"y": 1.980211953186512e-9,
 							"z": -9.273304743142066e-10
 						},
 						"position": {
@@ -1152601,7 +1152601,7 @@
 				"m_Boxes": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafe7a917bf518d6"
+						"cafead872dfcb6a6"
 					]
 				}
 			}
@@ -1256049,6 +1256049,9 @@
 					"Start": [
 						"cafe86b72c1dd108",
 						"cafe7bc937687195"
+					],
+					"Activate": [
+						"cafe845bb73549e8"
 					]
 				},
 				"OnFalse": {
@@ -1256638,54 +1256641,6 @@
 				}
 			}
 		},
-		"cafe1f85d208f682": {
-			"parent": "cafef4ad17a3adfc",
-			"name": "FX_E_UnderWater_Footstep",
-			"factory": "[assembly:/_pro/effects/templates/liquid/fx_liquid.template?/fx_e_underwater_footstep.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/effects/templates/liquid/fx_liquid.template?/fx_e_underwater_footstep.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						},
-						"position": {
-							"x": -0.02766400016844273,
-							"y": -0.1684039980173111,
-							"z": 0.16019000113010406
-						}
-					}
-				},
-				"Water_Clipping_Fade_Length": {
-					"type": "float32",
-					"value": 0.5
-				},
-				"SizeAddMin": {
-					"type": "float32",
-					"value": 25.0
-				},
-				"SizeAddMax": {
-					"type": "float32",
-					"value": 50.0
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "d6ed3028a877d200",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-					},
-					"postInit": true
-				},
-				"WaterSurfaceTransform": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe931d80f671c8",
-					"postInit": true
-				}
-			}
-		},
 		"cafe92f970c3188f": {
 			"parent": "cafef4ad17a3adfc",
 			"name": "FX_E_Water_Splash",
@@ -1256870,7 +1256825,6 @@
 				"PollTrue": {
 					"Activate": [
 						"cafe92f970c3188f",
-						"cafe1f85d208f682",
 						"cafe056d97fea5ec"
 					]
 				}
@@ -1258306,7 +1258260,6 @@
 				"TimeOut": {
 					"Activate": [
 						"cafe92f970c3188f",
-						"cafe1f85d208f682",
 						"cafe056d97fea5ec"
 					]
 				}
@@ -1259414,6 +1259367,41 @@
 					"type": "SEntityTemplateReference",
 					"value": "feed3d1c73b81747",
 					"postInit": true
+				}
+			}
+		},
+		"cafead872dfcb6a6": {
+			"parent": "cafe1c8c3501ff07",
+			"name": "Pool_Cripplebox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0,
+							"z": -0.052339155
+						},
+						"position": {
+							"x": 1.0748825,
+							"y": -0.52657044,
+							"z": -4.0670776
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 14.100000381469728,
+						"y": 22.299999237060547,
+						"z": 2
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feedfd0e641e6216"
 				}
 			}
 		}

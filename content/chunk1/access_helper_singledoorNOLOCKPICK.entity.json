@@ -3,34 +3,6 @@
 	"tbluHash": "00E86B3B3D13D43C",
 	"rootEntity": "3938064ec4785641",
 	"entities": {
-		"c46f2a81e9cf6fb": {
-			"parent": "3938064ec4785641",
-			"name": "Spatial_Action_Crowbar_Center",
-			"factory": "[modules:/zspatialentity.class].pc_entitytype",
-			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": -0.44999998807907104,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "69b82fb0caaa73c8",
-					"postInit": true
-				}
-			}
-		},
 		"26e74680261ad909": {
 			"parent": "3938064ec4785641",
 			"name": "VoidSignalOnce",
@@ -51,60 +23,6 @@
 					"In": [
 						"ee05e351b3c1dcf9"
 					]
-				}
-			}
-		},
-		"e3a920f6013a8a1": {
-			"parent": "3938064ec4785641",
-			"name": "Spatial_Action_Crowbar",
-			"factory": "[modules:/zspatialentity.class].pc_entitytype",
-			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 180
-						},
-						"position": {
-							"x": 0.05000000074505806,
-							"y": -0.6000000238418579,
-							"z": 0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "c46f2a81e9cf6fb"
-				}
-			}
-		},
-		"51e37b876741e02e": {
-			"parent": "3938064ec4785641",
-			"name": "Spatial_Action_Crowbar_OtherSide",
-			"factory": "[modules:/zspatialentity.class].pc_entitytype",
-			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 0.05000000074505806,
-							"y": 0.6000000238418579,
-							"z": 0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "c46f2a81e9cf6fb"
 				}
 			}
 		},
@@ -777,10 +695,6 @@
 						"flag": "5F"
 					}
 				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "c46f2a81e9cf6fb"
-				},
 				"m_eDrawLayer": {
 					"type": "ZDebugGizmoEntity.EDrawLayer",
 					"value": "DL_ALIGNMENT"
@@ -1304,27 +1218,6 @@
 							"y": 0,
 							"z": 1.289823055267334
 						}
-					}
-				},
-				"CrowbarOpen": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_crowbar_wood_break/play_door_crowbar_wood_open_01b.wwiseevent].pc_wwisebank",
-						"flag": "5F"
-					}
-				},
-				"m_pMainEvent54": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_crowbar_wood_break/play_door_crowbar_wood_impact_01a.wwiseevent].pc_wwisebank",
-						"flag": "5F"
-					}
-				},
-				"m_pMainEvent12": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "00CEABFFCDF4E325",
-						"flag": "5F"
 					}
 				},
 				"m_pMainEvent13": {
@@ -1987,20 +1880,6 @@
 			"factory": "00376B0AC9245C87",
 			"blueprint": "00B1F78AD5118A58",
 			"properties": {
-				"CrowbarLeftAnim": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_crowbar_90cm_left.aln].pc_rtn",
-						"flag": "9F"
-					}
-				},
-				"CrowbarRightAnim": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_crowbar_90cm_right.aln].pc_rtn",
-						"flag": "9F"
-					}
-				},
 				"RequireActivation": {
 					"type": "bool",
 					"value": false
@@ -2073,14 +1952,6 @@
 					],
 					"postInit": true
 				},
-				"HeroPositions_UseCrowbar": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"51e37b876741e02e",
-						"e3a920f6013a8a1"
-					],
-					"postInit": true
-				},
 				"m_aPromptPositions": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
@@ -2126,20 +1997,6 @@
 						"26d39a52ccc4135a"
 					]
 				},
-				"LockpickCompleted": {
-					"UnlockDoor": [
-						"305dfd89eba984f3"
-					],
-					"Signal": [
-						"26e74680261ad909"
-					],
-					"Poll": [
-						"26d39a52ccc4135a"
-					],
-					"LockpickCompleted": [
-						"834e1e73a6d5dc3c"
-					]
-				},
 				"OnActivate": {
 					"BurstOpen": [
 						"305dfd89eba984f3"
@@ -2154,24 +2011,6 @@
 					"Send1": [
 						"834e1e73a6d5dc3c"
 					]
-				},
-				"Is_UseLockpick_eSoundEvent02": {
-					"Send2": [
-						"834e1e73a6d5dc3c"
-					]
-				},
-				"Is_Usecrowbar_eSoundEvent03": {
-					"Send4": [
-						"834e1e73a6d5dc3c"
-					]
-				},
-				"CrowbarCompleted": {
-					"Signal": [
-						"26e74680261ad909"
-					],
-					"BurstOpen": [
-						"305dfd89eba984f3"
-					]
 				}
 			},
 			"outputCopying": {
@@ -2185,18 +2024,8 @@
 						"3938064ec4785641"
 					]
 				},
-				"CrowbarCompleted": {
-					"CrowbarCompleted": [
-						"3938064ec4785641"
-					]
-				},
 				"OnActivateHit": {
 					"OnActivateHit": [
-						"3938064ec4785641"
-					]
-				},
-				"LockpickCompleted": {
-					"LockpickCompleted": [
 						"3938064ec4785641"
 					]
 				},
@@ -2207,16 +2036,6 @@
 				},
 				"OnActivate": {
 					"OnActivate": [
-						"3938064ec4785641"
-					]
-				},
-				"StartedCrowbar": {
-					"StartedCrowbar": [
-						"3938064ec4785641"
-					]
-				},
-				"StartedLockPick": {
-					"StartedLockPick": [
 						"3938064ec4785641"
 					]
 				}
@@ -2697,12 +2516,6 @@
 						"originalEntity": "305dfd89eba984f3"
 					}
 				],
-				"m_rPickLockMatPos": [
-					{
-						"originalProperty": "m_rPickLockMatPos",
-						"originalEntity": "305dfd89eba984f3"
-					}
-				],
 				"m_rGateEntity": [
 					{
 						"originalProperty": "m_rGateEntity",
@@ -2946,12 +2759,6 @@
 				"RTPC_Door_InitialClose_Stealth": [
 					{
 						"originalProperty": "RTPC_Door_InitialClose_Stealth",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"CrowbarOpen": [
-					{
-						"originalProperty": "CrowbarOpen",
 						"originalEntity": "834e1e73a6d5dc3c"
 					}
 				],

@@ -3,6 +3,34 @@
 	"tbluHash": "00B1F78AD5118A58",
 	"rootEntity": "96aaa4b84aac2399",
 	"entities": {
+		"0549dbfca135c702": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Default keyhole back",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -180
+						},
+						"position": {
+							"x": -0.30000001192092896,
+							"y": 0.10000000149011612,
+							"z": 0.949999988079071
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "96aaa4b84aac2399",
+					"postInit": true
+				}
+			}
+		},
 		"5a9bedd4a5f74efb": {
 			"parent": "96aaa4b84aac2399",
 			"name": "IsDoorEnabled",
@@ -118,6 +146,41 @@
 				}
 			}
 		},
+		"b219e3a131024a3a": {
+			"parent": "96aaa4b84aac2399",
+			"name": "HM5DamageCounterEntity 2",
+			"factory": "[modules:/zhm5damagecounterentity.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5damagecounterentity.class].pc_entityblueprint",
+			"properties": {
+				"m_nShotsThreshold": {
+					"type": "uint32",
+					"value": 90
+				},
+				"m_bReset": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bDrawGraph": {
+					"type": "bool",
+					"value": false
+				},
+				"m_nMaxNotifications": {
+					"type": "uint32",
+					"value": 90
+				},
+				"m_fDamageThreshold": {
+					"type": "float32",
+					"value": 100
+				}
+			},
+			"outputCopying": {
+				"OnActivate": {
+					"OnActivate": [
+						"96aaa4b84aac2399"
+					]
+				}
+			}
+		},
 		"22baa2cea040d71f": {
 			"parent": "96aaa4b84aac2399",
 			"name": "VB_DoorNotMoving",
@@ -181,6 +244,27 @@
 				}
 			}
 		},
+		"c23b95996e5235f8": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Breaking point parent",
+			"factory": "[modules:/zmultiparentspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zmultiparentspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aParents": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"a827f857e2d8f126",
+						"37a2b6f9a5f29566"
+					],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "37a2b6f9a5f29566",
+					"postInit": true
+				}
+			}
+		},
 		"8ec87febfa2706a0": {
 			"parent": "96aaa4b84aac2399",
 			"name": "ValueBool_Set",
@@ -192,6 +276,19 @@
 					"value": [
 						"316a2531009fd455"
 					]
+				}
+			}
+		},
+		"e4840eb7e57d6643": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Keyhole front",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_keyholegizmo.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_keyholegizmo.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "e862d336174fff66",
+					"postInit": true
 				}
 			}
 		},
@@ -283,11 +380,43 @@
 				}
 			}
 		},
+		"e7b396a7f26c6109": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Can use lockpick",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
 		"6cab2928735b6717": {
 			"parent": "96aaa4b84aac2399",
 			"name": "VB_Open",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool.entitytemplate].pc_entityblueprint"
+		},
+		"cd56fd35a61a754b": {
+			"parent": "96aaa4b84aac2399",
+			"name": "IsNotVR",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			},
+			"platformSpecificProperties": {
+				"VR": {
+					"m_bValue": {
+						"type": "bool",
+						"value": false
+					}
+				}
+			}
 		},
 		"6c24455d33bde39c": {
 			"parent": "96aaa4b84aac2399",
@@ -298,7 +427,7 @@
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"b018819467ff1bb",
+						"0b018819467ff1bb",
 						"42e6c83fbc729889"
 					],
 					"postInit": true
@@ -317,7 +446,7 @@
 				}
 			}
 		},
-		"5913f0b76637c50": {
+		"05913f0b76637c50": {
 			"parent": "96aaa4b84aac2399",
 			"name": "CL_NeedToCheckKeywords",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
@@ -330,7 +459,7 @@
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"b018819467ff1bb",
+						"0b018819467ff1bb",
 						"a034a938ab5b3598"
 					],
 					"postInit": true
@@ -346,6 +475,18 @@
 				"m_rCondition": {
 					"type": "SEntityTemplateReference",
 					"value": "26ab8350d6e63443"
+				}
+			}
+		},
+		"e410b4823fd2d43d": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Keyhole back",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_keyholegizmo.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_keyholegizmo.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "0549dbfca135c702"
 				}
 			}
 		},
@@ -371,7 +512,7 @@
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"b018819467ff1bb"
+						"0b018819467ff1bb"
 					],
 					"postInit": true
 				}
@@ -498,7 +639,7 @@
 						"5317e850c9280781"
 					],
 					"In": [
-						"bf22496d9070c00"
+						"0bf22496d9070c00"
 					]
 				}
 			},
@@ -568,6 +709,39 @@
 				"m_bValue": {
 					"type": "bool",
 					"value": true
+				}
+			}
+		},
+		"e6db8b4d2e90698f": {
+			"parent": "96aaa4b84aac2399",
+			"name": "IsVR",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"platformSpecificProperties": {
+				"VR": {
+					"m_bValue": {
+						"type": "bool",
+						"value": true
+					}
+				}
+			}
+		},
+		"37a2b6f9a5f29566": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Breaking point front",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_fulcrumgizmo.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_fulcrumgizmo.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "78d3e6700a1d6a07",
+					"postInit": true
 				}
 			}
 		},
@@ -727,6 +901,41 @@
 				}
 			}
 		},
+		"f9215c6e92a59f47": {
+			"parent": "96aaa4b84aac2399",
+			"name": "VRHelper_InteractionPackage_Keyhole",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interactionpackage_keyhole.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interactionpackage_keyhole.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_fVRKeyTriggerDistance": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_fVRLockPickTriggerDistance": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "de5357a7312c7b5c",
+					"postInit": true
+				},
+				"m_KeyKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "5f9800a926dae6b6",
+						"externalScene": null,
+						"exposedEntity": "RequiredKey"
+					},
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"96aaa4b84aac2399"
+				]
+			}
+		},
 		"9d8c962b117f19ee": {
 			"parent": "96aaa4b84aac2399",
 			"name": "CurrentPlatform",
@@ -860,7 +1069,7 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -90.00000250447808,
+							"x": -90.00000250447806,
 							"y": 0,
 							"z": -179.99999499104388
 						},
@@ -868,6 +1077,11 @@
 							"x": 0,
 							"y": 0,
 							"z": 0
+						},
+						"scale": {
+							"x": 1.0000000000000075,
+							"y": 1.0000000000000095,
+							"z": 1.000000000000002
 						}
 					}
 				},
@@ -926,7 +1140,7 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": -90.00000250447808,
+							"x": -90.00000250447806,
 							"y": 0,
 							"z": -179.99999499104388
 						},
@@ -934,6 +1148,11 @@
 							"x": 0,
 							"y": 0,
 							"z": 0
+						},
+						"scale": {
+							"x": 1.0000000000000075,
+							"y": 1.0000000000000095,
+							"z": 1.000000000000002
 						}
 					}
 				},
@@ -1087,7 +1306,7 @@
 				}
 			}
 		},
-		"bf22496d9070c00": {
+		"0bf22496d9070c00": {
 			"parent": "96aaa4b84aac2399",
 			"name": "TimerSimple 2",
 			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
@@ -1169,7 +1388,7 @@
 				},
 				"m_Color": {
 					"type": "SColorRGBA",
-					"value": "#ff0000ff"
+					"value": "#ff00ffff"
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -1219,6 +1438,41 @@
 				}
 			}
 		},
+		"1ddc43335fc0ab18": {
+			"parent": "96aaa4b84aac2399",
+			"name": "HM5DamageCounterEntity 3",
+			"factory": "[modules:/zhm5damagecounterentity.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5damagecounterentity.class].pc_entityblueprint",
+			"properties": {
+				"m_nShotsThreshold": {
+					"type": "uint32",
+					"value": 90
+				},
+				"m_bReset": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bDrawGraph": {
+					"type": "bool",
+					"value": false
+				},
+				"m_nMaxNotifications": {
+					"type": "uint32",
+					"value": 90
+				},
+				"m_fDamageThreshold": {
+					"type": "float32",
+					"value": 76
+				}
+			},
+			"outputCopying": {
+				"OnActivate": {
+					"OnActivate": [
+						"96aaa4b84aac2399"
+					]
+				}
+			}
+		},
 		"e9b21e66fab7db7e": {
 			"parent": "96aaa4b84aac2399",
 			"name": "InvertedCondition",
@@ -1241,6 +1495,43 @@
 			"name": "VB_DoorBurst",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool.entitytemplate].pc_entityblueprint"
+		},
+		"c0978625d8442292": {
+			"parent": "96aaa4b84aac2399",
+			"name": "VRHelper_Interaction_PryWithCrowbar",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interaction_prywithcrowbar.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interaction_prywithcrowbar.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "c23b95996e5235f8"
+				},
+				"m_fTriggerDistance": {
+					"type": "float32",
+					"value": 0
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"96aaa4b84aac2399"
+				]
+			}
+		},
+		"1f6a203581751fd7": {
+			"parent": "96aaa4b84aac2399",
+			"name": "ValueBool_Operation_02",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"23c293135eababdc",
+						"e18bd4505b69a88a"
+					],
+					"postInit": true
+				}
+			}
 		},
 		"3ac994b9371d5265": {
 			"parent": "96aaa4b84aac2399",
@@ -1390,6 +1681,18 @@
 				}
 			}
 		},
+		"e18bd4505b69a88a": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Can use crowbar",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
 		"c4ab2461548050b5": {
 			"parent": "96aaa4b84aac2399",
 			"name": "DisableDoorShootAndExplode",
@@ -1416,7 +1719,7 @@
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"5913f0b76637c50"
+						"05913f0b76637c50"
 					],
 					"postInit": true
 				}
@@ -1461,6 +1764,62 @@
 				}
 			}
 		},
+		"285be23c74fdef7e": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Default breaking point back",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 180,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -0.44999998807907104,
+							"y": 0.10000000149011612,
+							"z": 1.100000023841858
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "96aaa4b84aac2399",
+					"postInit": true
+				}
+			}
+		},
+		"e862d336174fff66": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Default keyhole front",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -0.30000001192092896,
+							"y": -0.10000000149011612,
+							"z": 0.949999988079071
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "96aaa4b84aac2399",
+					"postInit": true
+				}
+			}
+		},
 		"e8145ce6369fbc38": {
 			"parent": "96aaa4b84aac2399",
 			"name": "IS_OpenDoor",
@@ -1498,7 +1857,7 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
 						"fa22f0af2f291cf5",
-						"b018819467ff1bb",
+						"0b018819467ff1bb",
 						"e394caab6960dfbe",
 						"42e6c83fbc729889",
 						"26ab8350d6e63443"
@@ -1524,6 +1883,9 @@
 			},
 			"events": {
 				"TimeOut": {
+					"Reset": [
+						"b219e3a131024a3a"
+					],
 					"Stop": [
 						"554bd365d794ec48"
 					]
@@ -1548,7 +1910,8 @@
 							"externalScene": null,
 							"exposedEntity": "KeyRequiredAndHitmanHasKey"
 						},
-						"13b1dc7aeb14068e"
+						"13b1dc7aeb14068e",
+						"cd56fd35a61a754b"
 					]
 				},
 				"m_ConditionList_Usable": {
@@ -1558,7 +1921,8 @@
 							"ref": "5f9800a926dae6b6",
 							"externalScene": null,
 							"exposedEntity": "KeyRequiredAndHitmanHasKey"
-						}
+						},
+						"cd56fd35a61a754b"
 					]
 				},
 				"m_sPromptText": {
@@ -1602,7 +1966,7 @@
 				"m_rNonExecutableDescriptionResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "006219C1015B51A5",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/hud.sweetmenutext?/ui_actions_doorkeys_missing.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -1613,7 +1977,7 @@
 				"m_rPromptDescriptionTextPassiveResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "00C66ACEABD28F48",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_key.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -1628,7 +1992,7 @@
 				"m_rPromptDescriptionTextResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "00CB7F0EA5AB6018",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_door.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -1643,6 +2007,22 @@
 				"m_bVRForceSwipeAnimation": {
 					"type": "bool",
 					"value": true
+				},
+				"m_rVrPromptLocationOverride": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f9215c6e92a59f47",
+						"externalScene": null,
+						"exposedEntity": "KeyInteraction"
+					}
+				},
+				"m_vrMotionProgress": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f9215c6e92a59f47",
+						"externalScene": null,
+						"exposedEntity": "KeyInteraction"
+					}
 				},
 				"m_rContextLocation": {
 					"type": "SEntityTemplateReference",
@@ -1746,7 +2126,7 @@
 				"m_rNonExecutableDescriptionResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "006219C1015B51A5",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/hud.sweetmenutext?/ui_actions_doorkeys_missing.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -1757,7 +2137,7 @@
 				"m_rPromptDescriptionTextPassiveResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "00C66ACEABD28F48",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_key.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -1776,6 +2156,22 @@
 				"m_bVRForceSwipeAnimation": {
 					"type": "bool",
 					"value": true
+				},
+				"m_rVrPromptLocationOverride": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f9215c6e92a59f47",
+						"externalScene": null,
+						"exposedEntity": "KeyInteraction"
+					}
+				},
+				"m_vrMotionProgress": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f9215c6e92a59f47",
+						"externalScene": null,
+						"exposedEntity": "KeyInteraction"
+					}
 				},
 				"m_rContextLocation": {
 					"type": "SEntityTemplateReference",
@@ -1808,6 +2204,40 @@
 				}
 			}
 		},
+		"de5357a7312c7b5c": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Keyhole parent",
+			"factory": "[modules:/zmultiparentspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zmultiparentspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aParents": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"e410b4823fd2d43d",
+						"e4840eb7e57d6643"
+					]
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "e4840eb7e57d6643"
+				}
+			}
+		},
+		"58a4448bb2e85dbf": {
+			"parent": "96aaa4b84aac2399",
+			"name": "ValueBool_Operation_01",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"dd5b1ce055041cd9",
+						"e7b396a7f26c6109"
+					]
+				}
+			}
+		},
 		"3bc42bb3d654e41c": {
 			"parent": "96aaa4b84aac2399",
 			"name": "IC_NotActivatable",
@@ -1822,25 +2252,10 @@
 		},
 		"3eda19687e66aa69": {
 			"parent": "96aaa4b84aac2399",
-			"name": "VolumeBox",
+			"name": "DoorlockVolume",
 			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
 			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
 			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
 				"m_vGlobalSize": {
 					"type": "SVector3",
 					"value": {
@@ -1875,6 +2290,9 @@
 				"OnShotVolumeIntersection": {
 					"Variant": [
 						"945e8307d0a3a4f4"
+					],
+					"Shot": [
+						"b219e3a131024a3a"
 					]
 				}
 			}
@@ -1892,6 +2310,40 @@
 				"m_rVolume": {
 					"type": "SEntityTemplateReference",
 					"value": "3eda19687e66aa69"
+				}
+			},
+			"events": {
+				"OnShotVolumeIntersection": {
+					"Shot": [
+						"1ddc43335fc0ab18"
+					]
+				}
+			}
+		},
+		"6db61fb8be694260": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Key prompt usable",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "5f71af70c4751362",
+							"externalScene": null,
+							"exposedEntity": "Usable"
+						},
+						{
+							"ref": "4d33acd44f509e1a",
+							"externalScene": null,
+							"exposedEntity": "Usable"
+						}
+					]
+				},
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ANY"
 				}
 			}
 		},
@@ -2082,7 +2534,7 @@
 				}
 			}
 		},
-		"b018819467ff1bb": {
+		"0b018819467ff1bb": {
 			"parent": "96aaa4b84aac2399",
 			"name": "IC_Closed",
 			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
@@ -2094,7 +2546,7 @@
 				}
 			}
 		},
-		"2ec9363583956bc": {
+		"02ec9363583956bc": {
 			"parent": "96aaa4b84aac2399",
 			"name": "InteactionGroupVisible",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
@@ -2104,8 +2556,56 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
 						"13b1dc7aeb14068e",
-						"e9b21e66fab7db7e"
+						"a4ba515c83f8a584"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"78d3e6700a1d6a07": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Default breaking point front",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -0.44999998807907104,
+							"y": -0.10000000149011612,
+							"z": 1.100000023841858
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "96aaa4b84aac2399",
+					"postInit": true
+				}
+			}
+		},
+		"a4ba515c83f8a584": {
+			"parent": "96aaa4b84aac2399",
+			"name": "HasNoKeyOrIsVR",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"e9b21e66fab7db7e",
+						"e6db8b4d2e90698f"
 					]
+				},
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ANY"
 				}
 			}
 		},
@@ -2117,7 +2617,7 @@
 			"properties": {
 				"m_nShotsThreshold": {
 					"type": "uint32",
-					"value": 1
+					"value": 2
 				},
 				"m_bReset": {
 					"type": "bool",
@@ -2137,7 +2637,7 @@
 				},
 				"m_fDamageThreshold": {
 					"type": "float32",
-					"value": 100
+					"value": 5
 				}
 			},
 			"outputCopying": {
@@ -2221,7 +2721,7 @@
 				"m_ConditionList_Usable": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"dd5b1ce055041cd9"
+						"58a4448bb2e85dbf"
 					]
 				},
 				"m_bCanBeOperatedWithItemsInHand": {
@@ -2261,7 +2761,7 @@
 				"m_rNonExecutableDescriptionResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "00A69BBAD772555C",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/hud.sweetmenutext?/ui_actions_missing_general.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -2272,7 +2772,7 @@
 				"m_rPromptDescriptionTextPassiveResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "003AB0DF527CCBAB",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_itemname.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -2287,6 +2787,28 @@
 				"m_bVRForceSwipeAnimation": {
 					"type": "bool",
 					"value": true
+				},
+				"m_vrMotionProgress": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f9215c6e92a59f47",
+						"externalScene": null,
+						"exposedEntity": "LockpickInteraction"
+					}
+				},
+				"m_rVrPromptLocationOverride": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f9215c6e92a59f47",
+						"externalScene": null,
+						"exposedEntity": "LockpickInteraction"
+					}
+				},
+				"m_ConditionList_Visible": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"e7b396a7f26c6109"
+					]
 				}
 			},
 			"events": {
@@ -2357,7 +2879,8 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
 						"786ac673999b8da8",
-						"90a83ceca1db3551"
+						"90a83ceca1db3551",
+						"e18bd4505b69a88a"
 					]
 				},
 				"m_rKeywords": {
@@ -2378,7 +2901,7 @@
 				"m_ConditionList_Usable": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"23c293135eababdc"
+						"1f6a203581751fd7"
 					]
 				},
 				"m_bIsIllegal": {
@@ -2419,7 +2942,7 @@
 				"m_rNonExecutableDescriptionResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "00A69BBAD772555C",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/hud.sweetmenutext?/ui_actions_missing_general.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -2434,7 +2957,7 @@
 				"m_rPromptDescriptionTextPassiveResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "003AB0DF527CCBAB",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_itemname.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -2449,6 +2972,14 @@
 				"m_bVRForceSwipeAnimation": {
 					"type": "bool",
 					"value": true
+				},
+				"m_vrMotionProgress": {
+					"type": "SEntityTemplateReference",
+					"value": "c0978625d8442292"
+				},
+				"m_rVrPromptLocationOverride": {
+					"type": "SEntityTemplateReference",
+					"value": "c0978625d8442292"
 				},
 				"m_pPerceptibleSpatial": {
 					"type": "SEntityTemplateReference",
@@ -2541,7 +3072,7 @@
 				"m_ConditionList_Usable": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"23c293135eababdc"
+						"1f6a203581751fd7"
 					]
 				},
 				"m_bIsIllegal": {
@@ -2578,7 +3109,7 @@
 				"m_rNonExecutableDescriptionResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "00A69BBAD772555C",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/hud.sweetmenutext?/ui_actions_missing_general.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -2593,7 +3124,7 @@
 				"m_rPromptDescriptionTextPassiveResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "003AB0DF527CCBAB",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_itemname.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -2608,6 +3139,14 @@
 				"m_bVRForceSwipeAnimation": {
 					"type": "bool",
 					"value": true
+				},
+				"m_vrMotionProgress": {
+					"type": "SEntityTemplateReference",
+					"value": "c0978625d8442292"
+				},
+				"m_rVrPromptLocationOverride": {
+					"type": "SEntityTemplateReference",
+					"value": "c0978625d8442292"
 				},
 				"m_pPerceptibleSpatial": {
 					"type": "SEntityTemplateReference",
@@ -2663,7 +3202,7 @@
 		},
 		"5b51167e20a6ed53": {
 			"parent": "96aaa4b84aac2399",
-			"name": "Subaction",
+			"name": "DoorSubaction",
 			"factory": "[modules:/zsubaction.class].pc_entitytype",
 			"blueprint": "[modules:/zsubaction.class].pc_entityblueprint",
 			"properties": {
@@ -2674,12 +3213,15 @@
 				"m_aSubactions": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"4d33acd44f509e1a"
+						"4d33acd44f509e1a",
+						"6a8ea3ece8fadd40",
+						"6f6d527afc661114",
+						"163507e7af6b3b7c"
 					]
 				},
 				"m_rVisibleCondition": {
 					"type": "SEntityTemplateReference",
-					"value": "2ec9363583956bc"
+					"value": "02ec9363583956bc"
 				},
 				"m_sPromptText": {
 					"type": "ZString",
@@ -2703,7 +3245,7 @@
 				"m_rPromptDescriptionTextResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "00CB7F0EA5AB6018",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_door.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -2800,8 +3342,22 @@
 						"3e4b2a943bbba0df"
 					],
 					"SetIndexReparent": [
-						"2ccc04a736a635eb"
+						"2ccc04a736a635eb",
+						"de5357a7312c7b5c",
+						"c23b95996e5235f8"
 					]
+				}
+			}
+		},
+		"a827f857e2d8f126": {
+			"parent": "96aaa4b84aac2399",
+			"name": "Breaking point back",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_fulcrumgizmo.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_fulcrumgizmo.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "285be23c74fdef7e"
 				}
 			}
 		},
@@ -2844,14 +3400,46 @@
 				}
 			},
 			"propertyAliases": {
-				"m_bIsLocked": [
+				"BreakDoorOnExplosion": [
 					{
-						"originalProperty": "m_Value",
-						"originalEntity": "a034a938ab5b3598"
-					},
+						"originalProperty": "m_bEnabledImpulseListener",
+						"originalEntity": "aecb1b53470ce6ea"
+					}
+				],
+				"CrowbarLeftAnim": [
+					{
+						"originalProperty": "m_RuntimeNetworkResourceID",
+						"originalEntity": "163507e7af6b3b7c"
+					}
+				],
+				"CrowbarRightAnim": [
+					{
+						"originalProperty": "m_RuntimeNetworkResourceID",
+						"originalEntity": "6f6d527afc661114"
+					}
+				],
+				"HeroPositions_UseCrowbar": [
+					{
+						"originalProperty": "m_aParents",
+						"originalEntity": "3e4b2a943bbba0df"
+					}
+				],
+				"HeroPositions_UseKey": [
+					{
+						"originalProperty": "m_aParents",
+						"originalEntity": "2ccc04a736a635eb"
+					}
+				],
+				"IsSlidingDoor": [
 					{
 						"originalProperty": "m_bValue",
-						"originalEntity": "a034a938ab5b3598"
+						"originalEntity": "4d98b65815fa9f21"
+					}
+				],
+				"PermanentUnlocked": [
+					{
+						"originalProperty": "m_aValues",
+						"originalEntity": "b1519ea1a4a68062"
 					}
 				],
 				"Reinforced": [
@@ -2866,22 +3454,44 @@
 						"originalEntity": "7dc27ce3cffebca5"
 					}
 				],
-				"m_bPathfindingObstacleEnabled": [
+				"ShotVolumeIntersection": [
 					{
-						"originalProperty": "m_bValue",
-						"originalEntity": "989f0e97a1a4072b"
+						"originalProperty": "m_eidParent",
+						"originalEntity": "3eda19687e66aa69"
+					},
+					{
+						"originalProperty": "m_eidParent",
+						"originalEntity": "5da2550a85c3e24a"
 					}
 				],
-				"m_bAutoClose": [
+				"VRKeyInteractionSpatialBack": [
 					{
-						"originalProperty": "m_bValue",
-						"originalEntity": "ecef7d35e80125df"
+						"originalProperty": "m_eidParent",
+						"originalEntity": "e410b4823fd2d43d"
 					}
 				],
-				"m_bManualClose": [
+				"VRKeyInteractionSpatialFront": [
+					{
+						"originalProperty": "m_eidParent",
+						"originalEntity": "e4840eb7e57d6643"
+					}
+				],
+				"closeprompts": [
+					{
+						"originalProperty": "m_aPromptPositions",
+						"originalEntity": "23e8e94206a20fc8"
+					}
+				],
+				"m_CanUseCrowbar": [
 					{
 						"originalProperty": "m_bValue",
-						"originalEntity": "b1ce993daba449c5"
+						"originalEntity": "e18bd4505b69a88a"
+					}
+				],
+				"m_CanUseLockpick": [
+					{
+						"originalProperty": "m_bValue",
+						"originalEntity": "e7b396a7f26c6109"
 					}
 				],
 				"m_Object": [
@@ -2898,10 +3508,34 @@
 						"originalEntity": "1f1ff84a6236d129"
 					}
 				],
+				"m_UIHighlightGeom": [
+					{
+						"originalProperty": "m_UIHighlightGeom",
+						"originalEntity": "3ab1525ca1b6978b"
+					}
+				],
+				"m_VRCrowbarSpatialBack": [
+					{
+						"originalProperty": "m_eidParent",
+						"originalEntity": "a827f857e2d8f126"
+					}
+				],
+				"m_VRCrowbarSpatialFront": [
+					{
+						"originalProperty": "m_eidParent",
+						"originalEntity": "37a2b6f9a5f29566"
+					}
+				],
 				"m_aPromptPositions": [
 					{
 						"originalProperty": "m_aPromptPositions",
 						"originalEntity": "3ab1525ca1b6978b"
+					}
+				],
+				"m_aPromptPositionsCloseOuter": [
+					{
+						"originalProperty": "m_aPromptPositions",
+						"originalEntity": "1f1ff84a6236d129"
 					}
 				],
 				"m_aUIHighlightGeom": [
@@ -2930,52 +3564,6 @@
 						"originalEntity": "2f301e5c527b2810"
 					}
 				],
-				"m_fOverrideInteractionRangeValue_CloseDoor": [
-					{
-						"originalProperty": "m_fOverrideInteractionRangeValue",
-						"originalEntity": "132a87de33afe000"
-					}
-				],
-				"m_bValueOpenFromInside": [
-					{
-						"originalProperty": "m_bValue",
-						"originalEntity": "46823f6237bf3c17"
-					}
-				],
-				"m_bValueOpenFromOutside": [
-					{
-						"originalProperty": "m_bValue",
-						"originalEntity": "e17b34138978539c"
-					}
-				],
-				"m_fOverrideInteractionRangeValue_OpenDoor": [
-					{
-						"originalProperty": "m_fOverrideInteractionRangeValue",
-						"originalEntity": "e8145ce6369fbc38"
-					}
-				],
-				"BreakDoorOnExplosion": [
-					{
-						"originalProperty": "m_bEnabledImpulseListener",
-						"originalEntity": "aecb1b53470ce6ea"
-					}
-				],
-				"m_bEnabled": [
-					{
-						"originalProperty": "m_bValue",
-						"originalEntity": "10499292d3a6b180"
-					}
-				],
-				"m_rPromptDescriptionTextResource": [
-					{
-						"originalProperty": "m_rPromptDescriptionTextResource",
-						"originalEntity": "5b51167e20a6ed53"
-					},
-					{
-						"originalProperty": "m_rPromptDescriptionTextResource",
-						"originalEntity": "5f71af70c4751362"
-					}
-				],
 				"m_bAlignVertically": [
 					{
 						"originalProperty": "m_bAlignVertically",
@@ -3002,68 +3590,90 @@
 						"originalEntity": "132a87de33afe000"
 					}
 				],
-				"CrowbarLeftAnim": [
-					{
-						"originalProperty": "m_RuntimeNetworkResourceID",
-						"originalEntity": "163507e7af6b3b7c"
-					}
-				],
-				"CrowbarRightAnim": [
-					{
-						"originalProperty": "m_RuntimeNetworkResourceID",
-						"originalEntity": "6f6d527afc661114"
-					}
-				],
-				"HeroPositions_UseKey": [
-					{
-						"originalProperty": "m_aParents",
-						"originalEntity": "2ccc04a736a635eb"
-					}
-				],
-				"HeroPositions_UseCrowbar": [
-					{
-						"originalProperty": "m_aParents",
-						"originalEntity": "3e4b2a943bbba0df"
-					}
-				],
-				"m_UIHighlightGeom": [
-					{
-						"originalProperty": "m_UIHighlightGeom",
-						"originalEntity": "3ab1525ca1b6978b"
-					}
-				],
-				"closeprompts": [
-					{
-						"originalProperty": "m_aPromptPositions",
-						"originalEntity": "23e8e94206a20fc8"
-					}
-				],
-				"m_aPromptPositionsCloseOuter": [
-					{
-						"originalProperty": "m_aPromptPositions",
-						"originalEntity": "1f1ff84a6236d129"
-					}
-				],
-				"IsSlidingDoor": [
+				"m_bAutoClose": [
 					{
 						"originalProperty": "m_bValue",
-						"originalEntity": "4d98b65815fa9f21"
+						"originalEntity": "ecef7d35e80125df"
 					}
 				],
-				"ShotVolumeIntersection": [
+				"m_bEnabled": [
 					{
-						"originalProperty": "m_eidParent",
-						"originalEntity": "3eda19687e66aa69"
+						"originalProperty": "m_bValue",
+						"originalEntity": "10499292d3a6b180"
+					}
+				],
+				"m_bIsLocked": [
+					{
+						"originalProperty": "m_Value",
+						"originalEntity": "a034a938ab5b3598"
 					},
 					{
-						"originalProperty": "m_eidParent",
-						"originalEntity": "5da2550a85c3e24a"
+						"originalProperty": "m_bValue",
+						"originalEntity": "a034a938ab5b3598"
 					}
 				],
-				"PermanentUnlocked": [
+				"m_bManualClose": [
 					{
-						"originalProperty": "m_aValues",
-						"originalEntity": "b1519ea1a4a68062"
+						"originalProperty": "m_bValue",
+						"originalEntity": "b1ce993daba449c5"
+					}
+				],
+				"m_bPathfindingObstacleEnabled": [
+					{
+						"originalProperty": "m_bValue",
+						"originalEntity": "989f0e97a1a4072b"
+					}
+				],
+				"m_bValueOpenFromInside": [
+					{
+						"originalProperty": "m_bValue",
+						"originalEntity": "46823f6237bf3c17"
+					}
+				],
+				"m_bValueOpenFromOutside": [
+					{
+						"originalProperty": "m_bValue",
+						"originalEntity": "e17b34138978539c"
+					}
+				],
+				"m_fOverrideInteractionRangeValue_CloseDoor": [
+					{
+						"originalProperty": "m_fOverrideInteractionRangeValue",
+						"originalEntity": "132a87de33afe000"
+					}
+				],
+				"m_fOverrideInteractionRangeValue_OpenDoor": [
+					{
+						"originalProperty": "m_fOverrideInteractionRangeValue",
+						"originalEntity": "e8145ce6369fbc38"
+					}
+				],
+				"m_fVRCrowbarTriggerDistance": [
+					{
+						"originalProperty": "m_fTriggerDistance",
+						"originalEntity": "c0978625d8442292"
+					}
+				],
+				"m_fVRKeyTriggerDistance": [
+					{
+						"originalProperty": "m_fVRKeyTriggerDistance",
+						"originalEntity": "f9215c6e92a59f47"
+					}
+				],
+				"m_fVRLockPickTriggerDistance": [
+					{
+						"originalProperty": "m_fVRLockPickTriggerDistance",
+						"originalEntity": "f9215c6e92a59f47"
+					}
+				],
+				"m_rPromptDescriptionTextResource": [
+					{
+						"originalProperty": "m_rPromptDescriptionTextResource",
+						"originalEntity": "5b51167e20a6ed53"
+					},
+					{
+						"originalProperty": "m_rPromptDescriptionTextResource",
+						"originalEntity": "5f71af70c4751362"
 					}
 				]
 			},
@@ -3185,6 +3795,26 @@
 					"refersTo": [
 						"7dc27ce3cffebca5"
 					]
+				},
+				"OpenHasMotion": {
+					"isArray": false,
+					"refersTo": [
+						{
+							"ref": "e8145ce6369fbc38",
+							"externalScene": null,
+							"exposedEntity": "Has Motion Progress"
+						}
+					]
+				},
+				"CloseHasMotion": {
+					"isArray": false,
+					"refersTo": [
+						{
+							"ref": "132a87de33afe000",
+							"externalScene": null,
+							"exposedEntity": "Has Motion Progress"
+						}
+					]
 				}
 			}
 		}
@@ -3196,7 +3826,16 @@
 	"externalScenes": [],
 	"subType": "template",
 	"quickEntityVersion": 3.1,
-	"extraFactoryDependencies": [],
+	"extraFactoryDependencies": [
+		{
+			"resource": "[assembly:/animationnetworks/hitman01/contextactions/elevatorpushbutton.aln].pc_rtn",
+			"flag": "9F"
+		},
+		{
+			"resource": "[assembly:/geometry/g2/gizmos.wl2?/gizmo_trigger_01.prim].pc_prim",
+			"flag": "5F"
+		}
+	],
 	"extraBlueprintDependencies": [],
 	"comments": []
 }

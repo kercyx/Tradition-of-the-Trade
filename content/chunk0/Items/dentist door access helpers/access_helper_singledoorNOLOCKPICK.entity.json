@@ -3,6 +3,34 @@
 	"tbluHash": "00E86B3B3D13D43C",
 	"rootEntity": "3938064ec4785641",
 	"entities": {
+		"0c46f2a81e9cf6fb": {
+			"parent": "3938064ec4785641",
+			"name": "Spatial_Action_Crowbar_Center",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -0.44999998807907104,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "69b82fb0caaa73c8",
+					"postInit": true
+				}
+			}
+		},
 		"26e74680261ad909": {
 			"parent": "3938064ec4785641",
 			"name": "VoidSignalOnce",
@@ -26,6 +54,60 @@
 				}
 			}
 		},
+		"0e3a920f6013a8a1": {
+			"parent": "3938064ec4785641",
+			"name": "Spatial_Action_Crowbar",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 0.05000000074505806,
+							"y": -0.6000000238418579,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "0c46f2a81e9cf6fb"
+				}
+			}
+		},
+		"51e37b876741e02e": {
+			"parent": "3938064ec4785641",
+			"name": "Spatial_Action_Crowbar_OtherSide",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0.05000000074505806,
+							"y": 0.6000000238418579,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "0c46f2a81e9cf6fb"
+				}
+			}
+		},
 		"93ffda221987b5b4": {
 			"parent": "3938064ec4785641",
 			"name": "Spatial_Action_Key",
@@ -38,12 +120,17 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 179.99998474121097
+							"z": 179.99999499104388
 						},
 						"position": {
 							"x": 0,
 							"y": -0.550000011920929,
 							"z": 0
+						},
+						"scale": {
+							"x": 1.0000000000000075,
+							"y": 1.0000000000000075,
+							"z": 1
 						}
 					}
 				},
@@ -79,10 +166,10 @@
 							[
 								0,
 								0.5150308609008789,
-								-2.316069867447368e-6,
-								6.062651209504111e-6,
-								-7.0844412221049424e-6,
-								4.291534423828125e-6,
+								-0.000002316069867447368,
+								0.000006062651209504111,
+								-0.0000070844412221049424,
+								0.000004291534423828125,
 								0,
 								0.5150308609008789
 							],
@@ -227,7 +314,7 @@
 							[
 								0,
 								0.029989000409841537,
-								1.071813464164734,
+								1.0718134641647339,
 								-1.3579119443893433,
 								0.2860984802246094,
 								0,
@@ -264,7 +351,7 @@
 							[
 								0,
 								0,
-								242.8575134277344,
+								242.85751342773438,
 								-635.7150268554688,
 								742.8575439453125,
 								-450,
@@ -274,7 +361,7 @@
 							[
 								0.7857150435447693,
 								-100,
-								-24.28575134277344,
+								-24.285751342773438,
 								57.85725402832031,
 								-62.85725402832031,
 								39.28575134277344,
@@ -347,12 +434,17 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 179.99998474121097
+							"z": 179.99999499104388
 						},
 						"position": {
 							"x": 0,
 							"y": -0.20000000298023224,
 							"z": 1.2000000476837158
+						},
+						"scale": {
+							"x": 1.0000000000000075,
+							"y": 1.0000000000000075,
+							"z": 1
 						}
 					}
 				},
@@ -467,7 +559,7 @@
 				"m_aItems": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"2223b369471e8d2"
+						"02223b369471e8d2"
 					],
 					"postInit": true
 				}
@@ -484,7 +576,7 @@
 					"value": {
 						"rotation": {
 							"x": 0,
-							"y": -89.99999879258172,
+							"y": -90,
 							"z": 0
 						},
 						"position": {
@@ -555,7 +647,7 @@
 							"z": 0
 						},
 						"position": {
-							"x": -2.9802320611338473e-8,
+							"x": -0.000000029802320611338473,
 							"y": 0.07000000029802322,
 							"z": -0.06999999284744263
 						}
@@ -677,14 +769,19 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 179.99998474121097,
-							"y": -90,
+							"x": 179.99999499104388,
+							"y": -89.9999963777452,
 							"z": 0
 						},
 						"position": {
 							"x": 0,
 							"y": 0,
 							"z": 1
+						},
+						"scale": {
+							"x": 1.0000000000000095,
+							"y": 1.0000000000000075,
+							"z": 1.000000000000002
 						}
 					}
 				},
@@ -694,6 +791,10 @@
 						"resource": "[assembly:/geometry/g2/actspecific_gizmos.wl2?/debug_misc_horiz_20x20.prim].pc_prim",
 						"flag": "5F"
 					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "0c46f2a81e9cf6fb"
 				},
 				"m_eDrawLayer": {
 					"type": "ZDebugGizmoEntity.EDrawLayer",
@@ -782,7 +883,7 @@
 				]
 			}
 		},
-		"a6e206a4d3b7c07": {
+		"0a6e206a4d3b7c07": {
 			"parent": "3938064ec4785641",
 			"name": "GameEventListener 1",
 			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
@@ -881,7 +982,7 @@
 				}
 			}
 		},
-		"2223b369471e8d2": {
+		"02223b369471e8d2": {
 			"parent": "13494a7b0493c36a",
 			"name": "CurveTrajectoryItem",
 			"factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
@@ -906,10 +1007,10 @@
 							[
 								0,
 								0.5150308609008789,
-								-2.316069867447368e-6,
-								6.062651209504111e-6,
-								-7.0844412221049424e-6,
-								4.291534423828125e-6,
+								-0.000002316069867447368,
+								0.000006062651209504111,
+								-0.0000070844412221049424,
+								0.000004291534423828125,
 								0,
 								0.5150308609008789
 							],
@@ -1054,7 +1155,7 @@
 							[
 								0,
 								0.029989000409841537,
-								1.071813464164734,
+								1.0718134641647339,
 								-1.3579119443893433,
 								0.2860984802246094,
 								0,
@@ -1091,7 +1192,7 @@
 							[
 								0,
 								0,
-								-242.8575134277344,
+								-242.85751342773438,
 								635.7150268554688,
 								-742.8575439453125,
 								450,
@@ -1101,7 +1202,7 @@
 							[
 								0.7857150435447693,
 								100,
-								24.28575134277344,
+								24.285751342773438,
 								-57.85725402832031,
 								62.85725402832031,
 								-39.28575134277344,
@@ -1147,7 +1248,7 @@
 				"m_aParents": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"c3ece4945c5deb7",
+						"0c3ece4945c5deb7",
 						"59b6f9b35b7f963c"
 					],
 					"postInit": true
@@ -1220,6 +1321,27 @@
 						}
 					}
 				},
+				"CrowbarOpen": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_crowbar_wood_break/play_door_crowbar_wood_open_01b.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_pMainEvent54": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_crowbar_wood_break/play_door_crowbar_wood_impact_01a.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_pMainEvent12": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_lockpick_action/play_door_lockpick_unlock_01a.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
 				"m_pMainEvent13": {
 					"type": "ZRuntimeResourceID",
 					"value": {
@@ -1249,14 +1371,14 @@
 				"A_AudioOpenInitial": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "0071BCE8A5B2FDF4",
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_woodhandle_initial.wwiseevent].pc_wwisebank",
 						"flag": "5F"
 					}
 				},
 				"B_AudioOpenMovement": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "00EBD71303AD03BD",
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_subtlecarpet_squeak.wwiseevent].pc_wwisebank",
 						"flag": "5F"
 					}
 				},
@@ -1267,21 +1389,21 @@
 				"A_AudioCloseInitial": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "006B0BA39166D69F",
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_woodregular_close.wwiseevent].pc_wwisebank",
 						"flag": "5F"
 					}
 				},
 				"B_AudioCloseMovement": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "002B3FBD161A3774",
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_regularclose_closesqueak.wwiseevent].pc_wwisebank",
 						"flag": "5F"
 					}
 				},
 				"C_AudioCloseComplete": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "00951F94519F4247",
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_slamframe_slam.wwiseevent].pc_wwisebank",
 						"flag": "5F"
 					}
 				},
@@ -1323,6 +1445,18 @@
 							"z": 0
 						}
 					}
+				},
+				"m_GateFlags": {
+					"type": "ESoundGateFlags",
+					"value": "SOUNDGATE_FLAGS_ALL"
+				},
+				"m_fOcclusionMinDistance": {
+					"type": "float32",
+					"value": 2
+				},
+				"m_fLateralMargin": {
+					"type": "float32",
+					"value": 0
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -1389,12 +1523,17 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 179.99998474121097
+							"z": 179.99999499104388
 						},
 						"position": {
-							"x": -2.9802320611338473e-8,
+							"x": -0.000000029802320611338473,
 							"y": -0.07000000029802322,
 							"z": -0.06999999284744263
+						},
+						"scale": {
+							"x": 1.0000000000000075,
+							"y": 1.0000000000000075,
+							"z": 1
 						}
 					}
 				},
@@ -1418,7 +1557,7 @@
 				}
 			}
 		},
-		"c3ece4945c5deb7": {
+		"0c3ece4945c5deb7": {
 			"parent": "3938064ec4785641",
 			"name": "Spatial_Prompt_OneSide_Door_Close_01",
 			"factory": "[modules:/zspatialentity.class].pc_entitytype",
@@ -1608,7 +1747,7 @@
 				}
 			}
 		},
-		"990615ce3c9d813": {
+		"0990615ce3c9d813": {
 			"parent": "3938064ec4785641",
 			"name": "PSS_OpenDoorIn",
 			"factory": "[modules:/zpinsignalsync.class].pc_entitytype",
@@ -1650,7 +1789,7 @@
 							"z": 0
 						},
 						"position": {
-							"x": -2.9802320611338473e-8,
+							"x": -0.000000029802320611338473,
 							"y": 0,
 							"z": 0.8999999761581421
 						}
@@ -1880,6 +2019,20 @@
 			"factory": "00376B0AC9245C87",
 			"blueprint": "00B1F78AD5118A58",
 			"properties": {
+				"CrowbarLeftAnim": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_crowbar_90cm_left.aln].pc_rtn",
+						"flag": "9F"
+					}
+				},
+				"CrowbarRightAnim": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_crowbar_90cm_right.aln].pc_rtn",
+						"flag": "9F"
+					}
+				},
 				"RequireActivation": {
 					"type": "bool",
 					"value": false
@@ -1927,7 +2080,7 @@
 				"m_rPromptDescriptionTextResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "00CB7F0EA5AB6018",
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_door.sweetline].pc_sweetline",
 						"flag": "5F"
 					}
 				},
@@ -1939,6 +2092,26 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": []
 				},
+				"m_fVRKeyTriggerDistance": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_fVRLockPickTriggerDistance": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_fVRCrowbarTriggerDistance": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_CanUseLockpick": {
+					"type": "bool",
+					"value": true
+				},
+				"m_CanUseCrowbar": {
+					"type": "bool",
+					"value": true
+				},
 				"m_Object": {
 					"type": "SEntityTemplateReference",
 					"value": "305dfd89eba984f3",
@@ -1949,6 +2122,14 @@
 					"value": [
 						"ad3697b58a630ade",
 						"93ffda221987b5b4"
+					],
+					"postInit": true
+				},
+				"HeroPositions_UseCrowbar": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"51e37b876741e02e",
+						"0e3a920f6013a8a1"
 					],
 					"postInit": true
 				},
@@ -1997,6 +2178,20 @@
 						"26d39a52ccc4135a"
 					]
 				},
+				"LockpickCompleted": {
+					"UnlockDoor": [
+						"305dfd89eba984f3"
+					],
+					"Signal": [
+						"26e74680261ad909"
+					],
+					"Poll": [
+						"26d39a52ccc4135a"
+					],
+					"LockpickCompleted": [
+						"834e1e73a6d5dc3c"
+					]
+				},
 				"OnActivate": {
 					"BurstOpen": [
 						"305dfd89eba984f3"
@@ -2011,6 +2206,24 @@
 					"Send1": [
 						"834e1e73a6d5dc3c"
 					]
+				},
+				"Is_UseLockpick_eSoundEvent02": {
+					"Send2": [
+						"834e1e73a6d5dc3c"
+					]
+				},
+				"Is_Usecrowbar_eSoundEvent03": {
+					"Send4": [
+						"834e1e73a6d5dc3c"
+					]
+				},
+				"CrowbarCompleted": {
+					"Signal": [
+						"26e74680261ad909"
+					],
+					"BurstOpen": [
+						"305dfd89eba984f3"
+					]
 				}
 			},
 			"outputCopying": {
@@ -2024,8 +2237,18 @@
 						"3938064ec4785641"
 					]
 				},
+				"CrowbarCompleted": {
+					"CrowbarCompleted": [
+						"3938064ec4785641"
+					]
+				},
 				"OnActivateHit": {
 					"OnActivateHit": [
+						"3938064ec4785641"
+					]
+				},
+				"LockpickCompleted": {
+					"LockpickCompleted": [
 						"3938064ec4785641"
 					]
 				},
@@ -2036,6 +2259,16 @@
 				},
 				"OnActivate": {
 					"OnActivate": [
+						"3938064ec4785641"
+					]
+				},
+				"StartedCrowbar": {
+					"StartedCrowbar": [
+						"3938064ec4785641"
+					]
+				},
+				"StartedLockPick": {
+					"StartedLockPick": [
 						"3938064ec4785641"
 					]
 				}
@@ -2164,20 +2397,28 @@
 						"exposedEntity": "VB_OpenFromOutside"
 					}
 				},
-				"m_rRequiresActivation": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "efe1e8027df71005",
-						"externalScene": null,
-						"exposedEntity": "Bool_IsActivatable"
-					}
-				},
 				"m_rEnabled": {
 					"type": "SEntityTemplateReference",
 					"value": {
 						"ref": "efe1e8027df71005",
 						"externalScene": null,
 						"exposedEntity": "VB_Enabled"
+					}
+				},
+				"m_rOpenHasMotion": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "efe1e8027df71005",
+						"externalScene": null,
+						"exposedEntity": "OpenHasMotion"
+					}
+				},
+				"m_rCloseHasMotion": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "efe1e8027df71005",
+						"externalScene": null,
+						"exposedEntity": "CloseHasMotion"
 					}
 				},
 				"m_rDoorFrame1": {
@@ -2228,6 +2469,14 @@
 					"type": "bool",
 					"value": false
 				},
+				"m_bInvertVRHandPushInsideCondition": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bRailPathOperable": {
+					"type": "bool",
+					"value": true
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "3938064ec4785641",
@@ -2250,7 +2499,7 @@
 				},
 				"DoorOpenByAnyIn": {
 					"In": [
-						"990615ce3c9d813"
+						"0990615ce3c9d813"
 					],
 					"SetIndexReparent": [
 						{
@@ -2302,6 +2551,11 @@
 				},
 				"DoorCloseByAny": {
 					"SetTrue1": [
+						"834e1e73a6d5dc3c"
+					]
+				},
+				"VrDoorInteraction": {
+					"Trigger_VR_DoorInteraction_Hands": [
 						"834e1e73a6d5dc3c"
 					]
 				},
@@ -2424,11 +2678,6 @@
 						"305dfd89eba984f3"
 					]
 				},
-				"CloseDoor": {
-					"CloseDoor": [
-						"305dfd89eba984f3"
-					]
-				},
 				"BreakDoor": {
 					"DoorBroken": [
 						"305dfd89eba984f3"
@@ -2453,6 +2702,11 @@
 					"SetOccClosed": [
 						"834e1e73a6d5dc3c"
 					]
+				},
+				"CloseDoor": {
+					"CloseDoor": [
+						"305dfd89eba984f3"
+					]
 				}
 			},
 			"propertyAliases": {
@@ -2462,9 +2716,287 @@
 						"originalEntity": "efe1e8027df71005"
 					}
 				],
+				"A_AudioCloseInitial": [
+					{
+						"originalProperty": "A_AudioCloseInitial",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"A_AudioOpenInitial": [
+					{
+						"originalProperty": "A_AudioOpenInitial",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"B_AudioCloseMovement": [
+					{
+						"originalProperty": "B_AudioCloseMovement",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"B_AudioOpenMovement": [
+					{
+						"originalProperty": "B_AudioOpenMovement",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"C_AudioCloseComplete": [
+					{
+						"originalProperty": "C_AudioCloseComplete",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"C_AudioOpenComplete": [
+					{
+						"originalProperty": "C_AudioOpenComplete",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"CrowbarOpen": [
+					{
+						"originalProperty": "CrowbarOpen",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"DoorPFBlockerSize": [
+					{
+						"originalProperty": "m_vGlobalSize",
+						"originalEntity": "4b54274b0fde1c58"
+					}
+				],
+				"NormalDoorRotationOrientation": [
+					{
+						"originalProperty": "m_bValue",
+						"originalEntity": "13f21b3cd48e8f2c"
+					}
+				],
+				"OverAll_Vol_InteractiveProps_ATT": [
+					{
+						"originalProperty": "OverAll_Vol_InteractiveProps_ATT",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"PermanentUnlocked": [
+					{
+						"originalProperty": "PermanentUnlocked",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"PfBlockerPos": [
+					{
+						"originalProperty": "m_mTransform",
+						"originalEntity": "4b54274b0fde1c58"
+					}
+				],
+				"RTPC_Door_InitialClose": [
+					{
+						"originalProperty": "RTPC_Door_InitialClose",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"RTPC_Door_InitialClose_Stealth": [
+					{
+						"originalProperty": "RTPC_Door_InitialClose_Stealth",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"RTPC_Door_InitialOpen": [
+					{
+						"originalProperty": "RTPC_Door_InitialOpen",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"RTPC_Door_InitialOpen_Stealth": [
+					{
+						"originalProperty": "RTPC_Door_InitialOpen_Stealth",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"RTPC_Door_SlamVolume": [
+					{
+						"originalProperty": "RTPC_Door_SlamVolume",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"RTPC_Door_SlamVolume_Stealth": [
+					{
+						"originalProperty": "RTPC_Door_SlamVolume_Stealth",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"RTPC_Door_SqueakVolume_Close": [
+					{
+						"originalProperty": "RTPC_Door_SqueakVolume_Close",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"RTPC_Door_SqueakVolume_Close_Stealth": [
+					{
+						"originalProperty": "RTPC_Door_SqueakVolume_Close_Stealth",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"RTPC_Door_SqueakVolume_Open": [
+					{
+						"originalProperty": "RTPC_Door_SqueakVolume_Open",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"RTPC_Door_SqueakVolume_Open_Stealth": [
+					{
+						"originalProperty": "RTPC_Door_SqueakVolume_Open_Stealth",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"Reinforced": [
+					{
+						"originalProperty": "Reinforced",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
 				"RequireActivation": [
 					{
 						"originalProperty": "RequireActivation",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"SFX_CloseEvent": [
+					{
+						"originalProperty": "SFX_CloseEvent",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"SFX_OpenEvent": [
+					{
+						"originalProperty": "SFX_OpenEvent",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"SoundGateOpenCloseChangeTime": [
+					{
+						"originalProperty": "m_fOpenCloseChangeTime",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"VRKeyInteractionSpatialBack": [
+					{
+						"originalProperty": "VRKeyInteractionSpatialBack",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"VRKeyInteractionSpatialFront": [
+					{
+						"originalProperty": "VRKeyInteractionSpatialFront",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_CanUseCrowbar": [
+					{
+						"originalProperty": "m_CanUseCrowbar",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_CanUseLockpick": [
+					{
+						"originalProperty": "m_CanUseLockpick",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_CloseMode": [
+					{
+						"originalProperty": "m_CloseMode",
+						"originalEntity": "305dfd89eba984f3"
+					}
+				],
+				"m_GateFlags": [
+					{
+						"originalProperty": "m_GateFlags",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_InitialState": [
+					{
+						"originalProperty": "m_InitialState",
+						"originalEntity": "305dfd89eba984f3"
+					}
+				],
+				"m_OpenDir": [
+					{
+						"originalProperty": "m_OpenDir",
+						"originalEntity": "305dfd89eba984f3"
+					}
+				],
+				"m_OpenMode": [
+					{
+						"originalProperty": "m_OpenMode",
+						"originalEntity": "305dfd89eba984f3"
+					}
+				],
+				"m_UIHighlightGeom": [
+					{
+						"originalProperty": "m_UIHighlightGeom",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_VRCrowbarSpatialBack": [
+					{
+						"originalProperty": "m_VRCrowbarSpatialBack",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_VRCrowbarSpatialFront": [
+					{
+						"originalProperty": "m_VRCrowbarSpatialFront",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_aUIHighlightGeom": [
+					{
+						"originalProperty": "m_aUIHighlightGeom",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_bActionHasValidDisguise": [
+					{
+						"originalProperty": "m_bActionHasValidDisguise",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_bAutoClose": [
+					{
+						"originalProperty": "m_bAutoClose",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_bEnabled": [
+					{
+						"originalProperty": "m_bEnabled",
+						"originalEntity": "efe1e8027df71005"
+					},
+					{
+						"originalProperty": "m_bEnabled",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_bIgnoreCovers": [
+					{
+						"originalProperty": "m_bIgnoreCovers",
+						"originalEntity": "305dfd89eba984f3"
+					},
+					{
+						"originalProperty": "IsSlidingDoor",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_bInvertVRHandPushInsideCondition": [
+					{
+						"originalProperty": "m_bInvertVRHandPushInsideCondition",
+						"originalEntity": "305dfd89eba984f3"
+					}
+				],
+				"m_bIsLocked": [
+					{
+						"originalProperty": "m_bIsLocked",
 						"originalEntity": "efe1e8027df71005"
 					}
 				],
@@ -2474,10 +3006,246 @@
 						"originalEntity": "efe1e8027df71005"
 					}
 				],
-				"m_bIsLocked": [
+				"m_bNPCUseEnable": [
 					{
-						"originalProperty": "m_bIsLocked",
+						"originalProperty": "m_bNPCUseEnable",
+						"originalEntity": "305dfd89eba984f3"
+					}
+				],
+				"m_bNeverCloseGate": [
+					{
+						"originalProperty": "m_bNeverCloseGate",
+						"originalEntity": "305dfd89eba984f3"
+					}
+				],
+				"m_bPathfindingObstacleEnabled": [
+					{
+						"originalProperty": "m_bPathfindingObstacleEnabled",
 						"originalEntity": "efe1e8027df71005"
+					},
+					{
+						"originalProperty": "m_bEnabled",
+						"originalEntity": "4b54274b0fde1c58"
+					}
+				],
+				"m_bRailPathOperable": [
+					{
+						"originalProperty": "m_bRailPathOperable",
+						"originalEntity": "305dfd89eba984f3"
+					}
+				],
+				"m_bValueOpenFromInside": [
+					{
+						"originalProperty": "m_bValueOpenFromInside",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_bValueOpenFromOutside": [
+					{
+						"originalProperty": "m_bValueOpenFromOutside",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_bValueUnlockIfOpened": [
+					{
+						"originalProperty": "m_bValue",
+						"originalEntity": "8f053c1820892953"
+					}
+				],
+				"m_fAISoundModifierValue": [
+					{
+						"originalProperty": "m_fAISoundModifierValue",
+						"originalEntity": "305dfd89eba984f3"
+					}
+				],
+				"m_fCloseTime": [
+					{
+						"originalProperty": "m_fCloseTime",
+						"originalEntity": "305dfd89eba984f3"
+					},
+					{
+						"originalProperty": "m_fValue",
+						"originalEntity": "3deeddd67958adb6"
+					}
+				],
+				"m_fLateralMargin": [
+					{
+						"originalProperty": "m_fLateralMargin",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_fOcclusionFactorClosed": [
+					{
+						"originalProperty": "m_fOcclusionFactorClosed",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_fOcclusionFactorOpen": [
+					{
+						"originalProperty": "m_fOcclusionFactorOpen",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_fOcclusionMaxDistance": [
+					{
+						"originalProperty": "m_fOcclusionMaxDistance",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_fOcclusionMinDistance": [
+					{
+						"originalProperty": "m_fOcclusionMinDistance",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_fOverrideInteractionRangeValue_CloseDoor": [
+					{
+						"originalProperty": "m_fOverrideInteractionRangeValue_CloseDoor",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_fRotAngle": [
+					{
+						"originalProperty": "m_fRotAngle",
+						"originalEntity": "305dfd89eba984f3"
+					}
+				],
+				"m_fThicknessDestination": [
+					{
+						"originalProperty": "m_fThicknessDestination",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_fThicknessSource": [
+					{
+						"originalProperty": "m_fThicknessSource",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_fVRCrowbarTriggerDistance": [
+					{
+						"originalProperty": "m_fVRCrowbarTriggerDistance",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_fVRKeyTriggerDistance": [
+					{
+						"originalProperty": "m_fVRKeyTriggerDistance",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_fVRLockPickTriggerDistance": [
+					{
+						"originalProperty": "m_fVRLockPickTriggerDistance",
+						"originalEntity": "efe1e8027df71005"
+					}
+				],
+				"m_mSoundGateTransform": [
+					{
+						"originalProperty": "m_mSoundGateTransform",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_nOcclusionMaxAngleDeg": [
+					{
+						"originalProperty": "m_nOcclusionMaxAngleDeg",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pConditionCanUnlock": [
+					{
+						"originalProperty": "m_pConditionCanUnlock",
+						"originalEntity": "305dfd89eba984f3"
+					}
+				],
+				"m_pDoorAnimator": [
+					{
+						"originalProperty": "m_pDoorAnimator",
+						"originalEntity": "305dfd89eba984f3"
+					}
+				],
+				"m_pMainEvent1": [
+					{
+						"originalProperty": "m_pMainEvent1",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent10": [
+					{
+						"originalProperty": "m_pMainEvent10",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent11": [
+					{
+						"originalProperty": "m_pMainEvent11",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent12": [
+					{
+						"originalProperty": "m_pMainEvent12",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent13": [
+					{
+						"originalProperty": "m_pMainEvent13",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent2": [
+					{
+						"originalProperty": "m_pMainEvent2",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent3": [
+					{
+						"originalProperty": "m_pMainEvent3",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent345": [
+					{
+						"originalProperty": "m_pMainEvent345",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent4": [
+					{
+						"originalProperty": "m_pMainEvent4",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent54": [
+					{
+						"originalProperty": "m_pMainEvent54",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent6": [
+					{
+						"originalProperty": "m_pMainEvent6",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent7": [
+					{
+						"originalProperty": "m_pMainEvent7",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent8": [
+					{
+						"originalProperty": "m_pMainEvent8",
+						"originalEntity": "834e1e73a6d5dc3c"
+					}
+				],
+				"m_pMainEvent9": [
+					{
+						"originalProperty": "m_pMainEvent9",
+						"originalEntity": "834e1e73a6d5dc3c"
 					}
 				],
 				"m_rDoorFrame1": [
@@ -2503,17 +3271,11 @@
 					},
 					{
 						"originalProperty": "m_eidParent",
-						"originalEntity": "c3ece4945c5deb7"
+						"originalEntity": "0c3ece4945c5deb7"
 					},
 					{
 						"originalProperty": "m_eidParent",
 						"originalEntity": "59b6f9b35b7f963c"
-					}
-				],
-				"m_pDoorAnimator": [
-					{
-						"originalProperty": "m_pDoorAnimator",
-						"originalEntity": "305dfd89eba984f3"
 					}
 				],
 				"m_rGateEntity": [
@@ -2522,77 +3284,15 @@
 						"originalEntity": "305dfd89eba984f3"
 					}
 				],
-				"m_pConditionCanUnlock": [
+				"m_rPickLockMatPos": [
 					{
-						"originalProperty": "m_pConditionCanUnlock",
+						"originalProperty": "m_rPickLockMatPos",
 						"originalEntity": "305dfd89eba984f3"
 					}
 				],
-				"m_bPathfindingObstacleEnabled": [
+				"m_rPromptDescriptionTextResource": [
 					{
-						"originalProperty": "m_bPathfindingObstacleEnabled",
-						"originalEntity": "efe1e8027df71005"
-					},
-					{
-						"originalProperty": "m_bEnabled",
-						"originalEntity": "4b54274b0fde1c58"
-					}
-				],
-				"Reinforced": [
-					{
-						"originalProperty": "Reinforced",
-						"originalEntity": "efe1e8027df71005"
-					}
-				],
-				"m_InitialState": [
-					{
-						"originalProperty": "m_InitialState",
-						"originalEntity": "305dfd89eba984f3"
-					}
-				],
-				"m_CloseMode": [
-					{
-						"originalProperty": "m_CloseMode",
-						"originalEntity": "305dfd89eba984f3"
-					}
-				],
-				"m_OpenDir": [
-					{
-						"originalProperty": "m_OpenDir",
-						"originalEntity": "305dfd89eba984f3"
-					}
-				],
-				"m_fRotAngle": [
-					{
-						"originalProperty": "m_fRotAngle",
-						"originalEntity": "305dfd89eba984f3"
-					}
-				],
-				"m_OpenMode": [
-					{
-						"originalProperty": "m_OpenMode",
-						"originalEntity": "305dfd89eba984f3"
-					}
-				],
-				"m_fCloseTime": [
-					{
-						"originalProperty": "m_fCloseTime",
-						"originalEntity": "305dfd89eba984f3"
-					},
-					{
-						"originalProperty": "m_fValue",
-						"originalEntity": "3deeddd67958adb6"
-					}
-				],
-				"m_bNPCUseEnable": [
-					{
-						"originalProperty": "m_bNPCUseEnable",
-						"originalEntity": "305dfd89eba984f3"
-					}
-				],
-				"m_bAutoClose": [
-					{
-						"originalProperty": "m_bAutoClose",
+						"originalProperty": "m_rPromptDescriptionTextResource",
 						"originalEntity": "efe1e8027df71005"
 					}
 				],
@@ -2602,359 +3302,9 @@
 						"originalEntity": "305dfd89eba984f3"
 					}
 				],
-				"SFX_OpenEvent": [
-					{
-						"originalProperty": "SFX_OpenEvent",
-						"originalEntity": "efe1e8027df71005"
-					}
-				],
-				"SFX_CloseEvent": [
-					{
-						"originalProperty": "SFX_CloseEvent",
-						"originalEntity": "efe1e8027df71005"
-					}
-				],
-				"RTPC_Door_InitialClose": [
-					{
-						"originalProperty": "RTPC_Door_InitialClose",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent13": [
-					{
-						"originalProperty": "m_pMainEvent13",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent11": [
-					{
-						"originalProperty": "m_pMainEvent11",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"RTPC_Door_SlamVolume": [
-					{
-						"originalProperty": "RTPC_Door_SlamVolume",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"RTPC_Door_SqueakVolume_Open": [
-					{
-						"originalProperty": "RTPC_Door_SqueakVolume_Open",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent54": [
-					{
-						"originalProperty": "m_pMainEvent54",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"RTPC_Door_SlamVolume_Stealth": [
-					{
-						"originalProperty": "RTPC_Door_SlamVolume_Stealth",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent12": [
-					{
-						"originalProperty": "m_pMainEvent12",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_UIHighlightGeom": [
-					{
-						"originalProperty": "m_UIHighlightGeom",
-						"originalEntity": "efe1e8027df71005"
-					}
-				],
-				"m_aUIHighlightGeom": [
-					{
-						"originalProperty": "m_aUIHighlightGeom",
-						"originalEntity": "efe1e8027df71005"
-					}
-				],
-				"m_fOverrideInteractionRangeValue_CloseDoor": [
-					{
-						"originalProperty": "m_fOverrideInteractionRangeValue_CloseDoor",
-						"originalEntity": "efe1e8027df71005"
-					}
-				],
-				"m_bActionHasValidDisguise": [
-					{
-						"originalProperty": "m_bActionHasValidDisguise",
-						"originalEntity": "efe1e8027df71005"
-					}
-				],
-				"m_bValueOpenFromInside": [
-					{
-						"originalProperty": "m_bValueOpenFromInside",
-						"originalEntity": "efe1e8027df71005"
-					}
-				],
-				"m_bValueOpenFromOutside": [
-					{
-						"originalProperty": "m_bValueOpenFromOutside",
-						"originalEntity": "efe1e8027df71005"
-					}
-				],
-				"m_bValueUnlockIfOpened": [
-					{
-						"originalProperty": "m_bValue",
-						"originalEntity": "8f053c1820892953"
-					}
-				],
-				"RTPC_Door_SqueakVolume_Close_Stealth": [
-					{
-						"originalProperty": "RTPC_Door_SqueakVolume_Close_Stealth",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"RTPC_Door_InitialOpen": [
-					{
-						"originalProperty": "RTPC_Door_InitialOpen",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_fAISoundModifierValue": [
-					{
-						"originalProperty": "m_fAISoundModifierValue",
-						"originalEntity": "305dfd89eba984f3"
-					}
-				],
-				"m_bEnabled": [
-					{
-						"originalProperty": "m_bEnabled",
-						"originalEntity": "efe1e8027df71005"
-					},
-					{
-						"originalProperty": "m_bEnabled",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_rPromptDescriptionTextResource": [
-					{
-						"originalProperty": "m_rPromptDescriptionTextResource",
-						"originalEntity": "efe1e8027df71005"
-					}
-				],
-				"m_bNeverCloseGate": [
-					{
-						"originalProperty": "m_bNeverCloseGate",
-						"originalEntity": "305dfd89eba984f3"
-					}
-				],
-				"RTPC_Door_InitialOpen_Stealth": [
-					{
-						"originalProperty": "RTPC_Door_InitialOpen_Stealth",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"RTPC_Door_SqueakVolume_Close": [
-					{
-						"originalProperty": "RTPC_Door_SqueakVolume_Close",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"RTPC_Door_InitialClose_Stealth": [
-					{
-						"originalProperty": "RTPC_Door_InitialClose_Stealth",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_bIgnoreCovers": [
-					{
-						"originalProperty": "m_bIgnoreCovers",
-						"originalEntity": "305dfd89eba984f3"
-					},
-					{
-						"originalProperty": "IsSlidingDoor",
-						"originalEntity": "efe1e8027df71005"
-					}
-				],
-				"RTPC_Door_SqueakVolume_Open_Stealth": [
-					{
-						"originalProperty": "RTPC_Door_SqueakVolume_Open_Stealth",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent10": [
-					{
-						"originalProperty": "m_pMainEvent10",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent9": [
-					{
-						"originalProperty": "m_pMainEvent9",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent8": [
-					{
-						"originalProperty": "m_pMainEvent8",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent7": [
-					{
-						"originalProperty": "m_pMainEvent7",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent6": [
-					{
-						"originalProperty": "m_pMainEvent6",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent4": [
-					{
-						"originalProperty": "m_pMainEvent4",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent3": [
-					{
-						"originalProperty": "m_pMainEvent3",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent2": [
-					{
-						"originalProperty": "m_pMainEvent2",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent1": [
-					{
-						"originalProperty": "m_pMainEvent1",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_pMainEvent345": [
-					{
-						"originalProperty": "m_pMainEvent345",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
 				"m_vLocalSize": [
 					{
 						"originalProperty": "m_vLocalSize",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_fThicknessSource": [
-					{
-						"originalProperty": "m_fThicknessSource",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_fThicknessDestination": [
-					{
-						"originalProperty": "m_fThicknessDestination",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"DoorPFBlockerSize": [
-					{
-						"originalProperty": "m_vGlobalSize",
-						"originalEntity": "4b54274b0fde1c58"
-					}
-				],
-				"A_AudioOpenInitial": [
-					{
-						"originalProperty": "A_AudioOpenInitial",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"B_AudioOpenMovement": [
-					{
-						"originalProperty": "B_AudioOpenMovement",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"C_AudioOpenComplete": [
-					{
-						"originalProperty": "C_AudioOpenComplete",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"A_AudioCloseInitial": [
-					{
-						"originalProperty": "A_AudioCloseInitial",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"B_AudioCloseMovement": [
-					{
-						"originalProperty": "B_AudioCloseMovement",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"C_AudioCloseComplete": [
-					{
-						"originalProperty": "C_AudioCloseComplete",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"OverAll_Vol_InteractiveProps_ATT": [
-					{
-						"originalProperty": "OverAll_Vol_InteractiveProps_ATT",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"NormalDoorRotationOrientation": [
-					{
-						"originalProperty": "m_bValue",
-						"originalEntity": "13f21b3cd48e8f2c"
-					}
-				],
-				"PfBlockerPos": [
-					{
-						"originalProperty": "m_mTransform",
-						"originalEntity": "4b54274b0fde1c58"
-					}
-				],
-				"m_fOcclusionFactorOpen": [
-					{
-						"originalProperty": "m_fOcclusionFactorOpen",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_fOcclusionFactorClosed": [
-					{
-						"originalProperty": "m_fOcclusionFactorClosed",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_nOcclusionMaxAngleDeg": [
-					{
-						"originalProperty": "m_nOcclusionMaxAngleDeg",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_fOcclusionMaxDistance": [
-					{
-						"originalProperty": "m_fOcclusionMaxDistance",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"PermanentUnlocked": [
-					{
-						"originalProperty": "PermanentUnlocked",
-						"originalEntity": "efe1e8027df71005"
-					}
-				],
-				"SoundGateOpenCloseChangeTime": [
-					{
-						"originalProperty": "m_fOpenCloseChangeTime",
-						"originalEntity": "834e1e73a6d5dc3c"
-					}
-				],
-				"m_mSoundGateTransform": [
-					{
-						"originalProperty": "m_mSoundGateTransform",
 						"originalEntity": "834e1e73a6d5dc3c"
 					}
 				]
@@ -3029,16 +3379,6 @@
 							"exposedEntity": "VB_Locked"
 						}
 					]
-				},
-				"IsDoorBurst": {
-					"isArray": false,
-					"refersTo": [
-						{
-							"ref": "efe1e8027df71005",
-							"externalScene": null,
-							"exposedEntity": "VB_DoorBurst"
-						}
-					]
 				}
 			},
 			"exposedInterfaces": {
@@ -3083,7 +3423,12 @@
 	"externalScenes": [],
 	"subType": "template",
 	"quickEntityVersion": 3.1,
-	"extraFactoryDependencies": [],
+	"extraFactoryDependencies": [
+		{
+			"resource": "[assembly:/geometry/g2/gizmos.wl2?/gizmo_trigger_01.prim].pc_prim",
+			"flag": "5F"
+		}
+	],
 	"extraBlueprintDependencies": [],
 	"comments": []
 }

@@ -1,0 +1,1437 @@
+{
+	"tempHash": "004C1282884A5151",
+	"tbluHash": "0009E1037866AAB6",
+	"rootEntity": "e10d2dcf0cd27af6",
+	"entities": {
+		"fdbae3cb93a36756": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "Interaction_Retrieve",
+			"factory": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bIsIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_sPromptText": {
+					"type": "ZString",
+					"value": "Retrieve Sniper"
+				},
+				"m_eActionType": {
+					"type": "EActionType",
+					"value": "AT_ITEM_INTERACTION"
+				},
+				"m_bCanBeOperatedWithItemsInHand": {
+					"type": "bool",
+					"value": true
+				},
+				"m_RuntimeNetworkResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/items_s2.sweetmenutext?/ui_prop_prompt_container_retrieve.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_rPromptTextPassiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_aPromptText": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_aPromptDescriptionText": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_eInputAction": {
+					"type": "EHM5GameInputFlag",
+					"value": "eGameInputConcealRetrieve"
+				},
+				"m_ConditionList_Usable": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"97f80c219fb0ae8a"
+					],
+					"postInit": true
+				},
+				"m_ConditionList_Visible": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"97f80c219fb0ae8a"
+					],
+					"postInit": true
+				},
+				"m_Object": {
+					"type": "SEntityTemplateReference",
+					"value": "d59fe1d7506dfe30",
+					"postInit": true
+				}
+			},
+			"events": {
+				"Started": {
+					"EquipContainedItem": [
+						"47c9e020ed64689a"
+					],
+					"StartDelay": [
+						"55074b78f50f2037"
+					]
+				}
+			}
+		},
+		"55074b78f50f2037": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "SetpieceHelper_InteractionDelay",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelper_interactiondelay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelper_interactiondelay.entitytemplate].pc_entityblueprint"
+		},
+		"1dd7f19634111aea": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_KATANA",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_katana.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_katana.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"c0a7ba709bf19e73": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "InvertedCondition",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "42006e72eaaccc6a",
+					"postInit": true
+				}
+			}
+		},
+		"a60f65948cca83a7": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "Itemart_archetype_container_noanim",
+			"factory": "[assembly:/_pro/items/templates/containers/suitcases.template?/itemart_container_small_flower_bouquet.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/items/templates/containers/suitcases.template?/itemart_container_small_flower_bouquet.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 0.8964980244636536,
+							"y": 0.0,
+							"z": 0.30370599031448364
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": null,
+					"postInit": true
+				}
+			}
+		},
+		"5f14c2def7823a68": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "EventToken_HUD_Inventory_Close",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventtokens_hudcontrol.template?/eventtoken_hud_inventory_close.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventtokens_hudcontrol.template?/eventtoken_hud_inventory_close.entitytemplate].pc_entityblueprint"
+		},
+		"371443904f5ec207": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "Keyword_WEAPON_EXPLOSIVE",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordweapondescriptors.template?/keyword_weapon_explosive.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordweapondescriptors.template?/keyword_weapon_explosive.entitytemplate].pc_entityblueprint"
+		},
+		"fcdd7ffa268eb87a": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_RAKE",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_rake.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_rake.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"73ae35771f6a5ca7": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_DIDGERIDOO",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_didgeridoo.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_didgeridoo.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"0eedb4d00de71514": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_BASEBALLBAT_CLOWN",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_baseballbat_clown.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_baseballbat_clown.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"ea7340cd6e0fef17": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "ValueBool_EntityProperty_01",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_entityproperty.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_entityproperty.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_sPropertyName": {
+					"type": "ZString",
+					"value": "m_bShowPromptInWorld"
+				},
+				"m_rEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "ab37f2064a7f27e0",
+					"postInit": true
+				}
+			}
+		},
+		"516b9292b7652b6a": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_GOLFCLUB",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_golfclub.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_golfclub.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"20ddd62fe759716e": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "ValueBool_Set_01",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValueEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"ea7340cd6e0fef17",
+						"1aa5329ab589a4c6",
+						"bcb472d449a6d1ce"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"757eab222abcbe06": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "NothingStored",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "d59fe1d7506dfe30",
+					"postInit": true
+				}
+			}
+		},
+		"a35f6a1cfffd9db4": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "VB_InventoryOpen",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"e60bb8c735a7ccf0": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_LONG_SWORD",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_long_sword.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_long_sword.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"1dfc8b8da73c7977": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "Keyword_ITEM_SUITCASE",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_suitcase.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_suitcase.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"a60f65948cca83a7"
+					]
+				}
+			}
+		},
+		"d135ba38fe7c2953": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_WOODENPADDLE",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_woodenpaddle.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_woodenpaddle.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"edcb5397b4ee8073": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_RADIO",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_radio.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_radio.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"1aa5329ab589a4c6": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "ValueBool_EntityProperty_02",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_entityproperty.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_entityproperty.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "fdbae3cb93a36756"
+				},
+				"m_sPropertyName": {
+					"type": "ZString",
+					"value": "m_bShowPromptInWorld"
+				}
+			}
+		},
+		"8901a57c213fba36": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "ItemKeywordProxy",
+			"factory": "[modules:/zitemkeywordproxyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemkeywordproxyentity.class].pc_entityblueprint"
+		},
+		"cbe4c822b1a3b903": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_SHOVEL",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_shovel.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_shovel.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"de3b75ad171231fb": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_STATE_FIRE",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordstates.template?/keyword_state_fire.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordstates.template?/keyword_state_fire.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"0d7378ed45acbd45": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_BASEBALLBAT",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_baseballbat.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_baseballbat.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"4639e0ca29f6854f": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_BRANDINGIRON",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_brandingiron.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_brandingiron.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"e59d784f577aa3fe": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "ALL 2",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"757eab222abcbe06",
+						"1fd226f98e795b56",
+						"55074b78f50f2037",
+						"b382f678702049c7"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"f2b1c42672ee4edc": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "EventChannelReceiver_void",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rChannelToken": {
+					"type": "SEntityTemplateReference",
+					"value": "2622d1770ad58dda",
+					"postInit": true
+				}
+			},
+			"events": {
+				"EventReceived": {
+					"SetTrue": [
+						"a35f6a1cfffd9db4"
+					]
+				}
+			}
+		},
+		"7a46e2ca5dd15328": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_VIKING_AXE_A",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_viking_axe_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_viking_axe_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"47c9e020ed64689a": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "HeroContainerItemAction",
+			"factory": "[modules:/zherocontaineritemaction.class].pc_entitytype",
+			"blueprint": "[modules:/zherocontaineritemaction.class].pc_entityblueprint",
+			"properties": {
+				"m_rContainerItem": {
+					"type": "SEntityTemplateReference",
+					"value": "345b764c06b97dc0",
+					"postInit": true
+				}
+			}
+		},
+		"3e5173180ea6ce7b": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "ValueBool_Basic",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bAlwaysSignalOnSet": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bSignalsInEditMode": {
+					"type": "bool",
+					"value": true
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"SetFalse": [
+						"20ddd62fe759716e"
+					]
+				},
+				"OnFalse": {
+					"SetTrue": [
+						"20ddd62fe759716e"
+					]
+				}
+			}
+		},
+		"334ba920092d0a8a": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "ValueBool_Poll",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "3e5173180ea6ce7b"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"SetFalse": [
+						"20ddd62fe759716e"
+					]
+				},
+				"PollFalse": {
+					"SetTrue": [
+						"20ddd62fe759716e"
+					]
+				}
+			}
+		},
+		"55b8515647c87c28": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_DRIFTWOOD_LOG",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_driftwood_log.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_driftwood_log.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"bcb472d449a6d1ce": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "ValueBool_EntityProperty_03",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_entityproperty.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_entityproperty.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_sPropertyName": {
+					"type": "ZString",
+					"value": "m_bShowPromptInWorld"
+				},
+				"m_rEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "76c76b126efe2cdf",
+					"postInit": true
+				}
+			}
+		},
+		"ab37f2064a7f27e0": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "Interaction_Conceal",
+			"factory": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bIsIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_sPromptText": {
+					"type": "ZString",
+					"value": "Conceal sniper"
+				},
+				"m_eActionType": {
+					"type": "EActionType",
+					"value": "AT_ITEM_INTERACTION"
+				},
+				"m_bCanBeOperatedWithItemsInHand": {
+					"type": "bool",
+					"value": true
+				},
+				"m_RuntimeNetworkResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/items_s2.sweetmenutext?/ui_prop_prompt_container_conceal.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_bShowPromptInWorld": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rPromptTextPassiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_aPromptText": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_aPromptDescriptionText": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_bUsableConditionUseAllEquippableItems": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eUsableConditionKeywordsBehaviorA": {
+					"type": "EKeywordSetBehavior",
+					"value": "EKWSB_No"
+				},
+				"m_bUseItemIllegalityInInventorySubactionGroup": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eInputAction": {
+					"type": "EHM5GameInputFlag",
+					"value": "eGameInputConcealRetrieve"
+				},
+				"m_ConditionList_Usable": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"7aebfc556081dfb4"
+					],
+					"postInit": true
+				},
+				"m_ConditionList_Visible": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"7aebfc556081dfb4"
+					],
+					"postInit": true
+				},
+				"m_Object": {
+					"type": "SEntityTemplateReference",
+					"value": "d59fe1d7506dfe30",
+					"postInit": true
+				},
+				"m_rUsableConditionKeywordsA": {
+					"type": "SEntityTemplateReference",
+					"value": "c69a38ad5d01eb2d",
+					"postInit": true
+				}
+			},
+			"events": {
+				"ItemUsed": {
+					"PlaceIntoContainerItem": [
+						"47c9e020ed64689a"
+					],
+					"SetItem": [
+						"8901a57c213fba36"
+					]
+				},
+				"Started": {
+					"StartDelay": [
+						"55074b78f50f2037"
+					]
+				}
+			}
+		},
+		"76c76b126efe2cdf": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "Subaction",
+			"factory": "[modules:/zsubaction.class].pc_entitytype",
+			"blueprint": "[modules:/zsubaction.class].pc_entityblueprint",
+			"properties": {
+				"m_eActionType": {
+					"type": "EActionType",
+					"value": "AT_INTERACTION_GROUP"
+				},
+				"m_aSubactions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"ab37f2064a7f27e0"
+					]
+				},
+				"m_sPromptText": {
+					"type": "ZString",
+					"value": "Interact"
+				},
+				"m_sPromptTextPassive": {
+					"type": "ZString",
+					"value": "Interact"
+				},
+				"m_rUsableCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "e59d784f577aa3fe"
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_concealitem.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_bApplyPromptDescriptionText": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIsInventorySubactionGroup": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rVisibleCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "e59d784f577aa3fe"
+				},
+				"m_bShowUnusableAsGrayedInteraction": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rPromptTextPassiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_concealitem.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_rPromptDescriptionTextPassiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_missingconcealableitem.sweetline].pc_sweetline",
+						"flag": "5F"
+					}
+				},
+				"m_bShowPromptInWorld": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eInputAction": {
+					"type": "EHM5GameInputFlag",
+					"value": "eGameInputConcealRetrieve"
+				},
+				"m_eUsableConditionKeywordsBehaviorA": {
+					"type": "EKeywordSetBehavior",
+					"value": "EKWSB_No"
+				},
+				"m_bUsableConditionUseAllEquippableItems": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rUsableConditionKeywordsA": {
+					"type": "SEntityTemplateReference",
+					"value": "c69a38ad5d01eb2d",
+					"postInit": true
+				}
+			}
+		},
+		"b382f678702049c7": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "FreeOrOwnerByHitman 2",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c0a7ba709bf19e73",
+						"a35f6a1cfffd9db4"
+					]
+				},
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ANY"
+				}
+			}
+		},
+		"2622d1770ad58dda": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "EventToken_HUD_Inventory_Open",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventtokens_hudcontrol.template?/eventtoken_hud_inventory_open.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventtokens_hudcontrol.template?/eventtoken_hud_inventory_open.entitytemplate].pc_entityblueprint"
+		},
+		"d59fe1d7506dfe30": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "ItemStorage01",
+			"factory": "[modules:/zitemstorageentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemstorageentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rContainerGeom": {
+					"type": "SEntityTemplateReference",
+					"value": "a60f65948cca83a7"
+				},
+				"m_rContainsItem": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec10d0364a80f"
+				},
+				"m_rStorage": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec10d0364a80f"
+				}
+			},
+			"events": {
+				"ContainedItemDestroyed": {
+					"Get": [
+						"04b98966eeec3d06"
+					]
+				}
+			}
+		},
+		"df5d8b8a9a14b1ba": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "VBP_Stored_Item_Sweetener",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "d59fe1d7506dfe30"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"ItemPlaced": [
+						"8f9d644bab4b93bb"
+					]
+				}
+			}
+		},
+		"c69a38ad5d01eb2d": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "UnconcealableItems",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"42006e72eaaccc6a": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "VBO_IsEquipped",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "345b764c06b97dc0",
+							"externalScene": null,
+							"exposedEntity": "IsEquipped"
+						}
+					],
+					"postInit": true
+				}
+			}
+		},
+		"7aebfc556081dfb4": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "ALL",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"757eab222abcbe06",
+						"1fd226f98e795b56",
+						"55074b78f50f2037"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"8f9d644bab4b93bb": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "SoundSetup_Item",
+			"factory": "[assembly:/templates/itemtemplates/item_soundsetup.template?/soundsetup_item.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/itemtemplates/item_soundsetup.template?/soundsetup_item.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "a60f65948cca83a7"
+				},
+				"Equipped_Foley_Keyword": {
+					"type": "ZString",
+					"value": "FOLEY_ITEM_NO_SOUND"
+				},
+				"m_rHolder": {
+					"type": "SEntityTemplateReference",
+					"value": "a60f65948cca83a7"
+				},
+				"PropEquipped_Sound": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_equip_unequip/equip/play_fol_item_equip_generic_solid.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"Prop_Placed_Sound": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_flowers/play_items_flowers_placed.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"PropUnEquipped_Sound": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_equip_unequip/unequip/play_fol_item_unequip_generic_solid.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"CloseCombatImpact_Sound": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_featherduster/play_fol_item_featherduster_closecombatimpact.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"DeadlyThrowImpact_Sound": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_suitcase_metal/sfx_melee_suitcase_impact_metal_01.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"ItemImpactLow": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"Close_Comba_Impact_Back_Soundt": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_featherduster/play_fol_item_featherduster_closecombatimpact_low.wwiseevent].pc_wwisebank",
+						"flag": "5F"
+					}
+				},
+				"m_eidParent1": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "a60f65948cca83a7",
+						"externalScene": null,
+						"exposedEntity": "ItemPlacement"
+					},
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"e10d2dcf0cd27af6"
+				]
+			}
+		},
+		"c4b4b4851e5c97c3": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_MAORI_PADDLE",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_maori_paddle.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_maori_paddle.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					]
+				}
+			}
+		},
+		"1758609bde50f047": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "Prop_Suitcase",
+			"factory": "[modules:/zvariationresourceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvariationresourceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_VariationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/animationdatabases/hm5_weapons.aset?/prop_suitcase.asva].pc_asva",
+						"flag": "5F"
+					}
+				}
+			}
+		},
+		"345b764c06b97dc0": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "ContainerHelper_OneHand",
+			"factory": "[assembly:/_pro/design/gamecore/itemhelpers.template?/containerhelper_onehand.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/itemhelpers.template?/containerhelper_onehand.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rGeomentity": {
+					"type": "SEntityTemplateReference",
+					"value": "a60f65948cca83a7"
+				},
+				"m_PosHandAttach": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "a60f65948cca83a7",
+						"externalScene": null,
+						"exposedEntity": "HandAttacherSpatial"
+					}
+				},
+				"m_PosFreeBoneAttach": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "a60f65948cca83a7",
+						"externalScene": null,
+						"exposedEntity": "HandAttacherSpatial"
+					}
+				},
+				"m_pVariationResource": {
+					"type": "SEntityTemplateReference",
+					"value": "1758609bde50f047"
+				},
+				"m_PosPlacementAttach": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "a60f65948cca83a7",
+						"externalScene": null,
+						"exposedEntity": "ItemPlacement"
+					}
+				},
+				"m_aSubactions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"76c76b126efe2cdf",
+						"fdbae3cb93a36756"
+					]
+				},
+				"m_rItemContainer": {
+					"type": "SEntityTemplateReference",
+					"value": "d59fe1d7506dfe30"
+				},
+				"m_PlacementVolume": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "a60f65948cca83a7",
+						"externalScene": null,
+						"exposedEntity": "PlacementVolume"
+					}
+				},
+				"m_Object": {
+					"type": "SEntityTemplateReference",
+					"value": "e10d2dcf0cd27af6",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnAttach": {
+					"Item_Equipped": [
+						"8f9d644bab4b93bb"
+					]
+				},
+				"OnPlaced": {
+					"ItemPlaced": [
+						"8f9d644bab4b93bb"
+					],
+					"SetFalse": [
+						"3e5173180ea6ce7b"
+					]
+				},
+				"OwnedByHitman": {
+					"Item_Equipped": [
+						"8f9d644bab4b93bb"
+					],
+					"SetTrue": [
+						"3e5173180ea6ce7b"
+					]
+				},
+				"OnDrop": {
+					"Item_UnEquipped": [
+						"8f9d644bab4b93bb"
+					],
+					"OnDrop_MixingEvent": [
+						"8f9d644bab4b93bb"
+					],
+					"SetFalse": [
+						"3e5173180ea6ce7b"
+					]
+				},
+				"OnRelease": {
+					"SetFalse": [
+						"3e5173180ea6ce7b"
+					]
+				},
+				"OnRequestPutInContainer": {
+					"Execute": [
+						"76c76b126efe2cdf"
+					]
+				},
+				"ImpactFrontSide": {
+					"Impact": [
+						"8f9d644bab4b93bb"
+					],
+					"Poll": [
+						"df5d8b8a9a14b1ba"
+					]
+				},
+				"ImpactBack": {
+					"Impact_Back": [
+						"8f9d644bab4b93bb"
+					],
+					"Poll": [
+						"df5d8b8a9a14b1ba"
+					]
+				},
+				"DeadlyThrowImpact": {
+					"DeadlyThrowImpact": [
+						"8f9d644bab4b93bb"
+					],
+					"Poll": [
+						"df5d8b8a9a14b1ba"
+					]
+				},
+				"ThrowImpact": {
+					"ItemPlaced": [
+						"8f9d644bab4b93bb"
+					]
+				},
+				"OnThrown": {
+					"OnThrown_MixingEvent": [
+						"8f9d644bab4b93bb"
+					]
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"e10d2dcf0cd27af6"
+				]
+			}
+		},
+		"e10d2dcf0cd27af6": {
+			"parent": null,
+			"name": "Prop_Container_Small_Base",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						},
+						"position": {
+							"x": 0.8964980244636536,
+							"y": 0.0,
+							"z": 0.30370599031448364
+						}
+					}
+				}
+			},
+			"propertyAliases": {
+				"m_eidParent": [
+					{
+						"originalProperty": "m_eidParent",
+						"originalEntity": "a60f65948cca83a7"
+					}
+				],
+				"m_mTransform": [
+					{
+						"originalProperty": "m_mTransform",
+						"originalEntity": "a60f65948cca83a7"
+					}
+				]
+			},
+			"exposedInterfaces": {
+				"IItem": "345b764c06b97dc0",
+				"ZHM5Item": "345b764c06b97dc0",
+				"IItemBase": "345b764c06b97dc0",
+				"IDynamicPhysics": "a60f65948cca83a7",
+				"ZSpatialEntity": "a60f65948cca83a7",
+				"ZGeomEntity": "a60f65948cca83a7",
+				"IPhysicsAccessor": "a60f65948cca83a7",
+				"ZHM5ItemCCWeapon": "345b764c06b97dc0",
+				"IItemWeapon": "345b764c06b97dc0"
+			}
+		},
+		"bff2fec049365d16": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "EventChannelReceiver_void_01",
+			"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rChannelToken": {
+					"type": "SEntityTemplateReference",
+					"value": "5f14c2def7823a68"
+				}
+			},
+			"events": {
+				"EventReceived": {
+					"SetFalse": [
+						"a35f6a1cfffd9db4"
+					]
+				}
+			}
+		},
+		"e84c57fcb70e8c6e": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "Keyword_ITEM_DESC_ONEHANDED_CONTAINER",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditemdescriptors.template?/keyword_item_desc_onehanded_container.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditemdescriptors.template?/keyword_item_desc_onehanded_container.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"a60f65948cca83a7"
+					]
+				}
+			}
+		},
+		"11b1212cafff440f": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "GameEventListener",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eEvent": {
+					"type": "EGameEventType",
+					"value": "GET_SavegameRestored"
+				}
+			},
+			"events": {
+				"EventOccurred": {
+					"Poll": [
+						"334ba920092d0a8a"
+					]
+				}
+			}
+		},
+		"90b69f5adef9a484": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_BATTLEAXE",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_battleaxe.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_battleaxe.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					]
+				}
+			}
+		},
+		"1fd226f98e795b56": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "FreeOrOwnerByHitman",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "345b764c06b97dc0",
+							"externalScene": null,
+							"exposedEntity": "ItemPickupEnabled"
+						},
+						"3e5173180ea6ce7b"
+					]
+				},
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ANY"
+				}
+			}
+		},
+		"04b98966eeec3d06": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "KeywordCondition",
+			"factory": "[modules:/zkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "8901a57c213fba36"
+				},
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "371443904f5ec207"
+				},
+				"m_bSubscribe": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eEvaluation": {
+					"type": "ZKeywordCondition.EEvaluationType",
+					"value": "ALL"
+				},
+				"m_bSignalOnActivate": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"DestroyItem": [
+						"345b764c06b97dc0"
+					],
+					"DisablePickup": [
+						"345b764c06b97dc0"
+					],
+					"TurnOff": [
+						"345b764c06b97dc0"
+					],
+					"DisableAIPerceptible": [
+						"345b764c06b97dc0"
+					],
+					"WeaponBroken": [
+						"345b764c06b97dc0"
+					],
+					"SetInPhysicsWorld": [
+						{
+							"ref": "a60f65948cca83a7",
+							"value": {
+								"type": "bool",
+								"value": false
+							}
+						}
+					],
+					"SetVisible": [
+						{
+							"ref": "a60f65948cca83a7",
+							"value": {
+								"type": "bool",
+								"value": false
+							}
+						}
+					]
+				}
+			}
+		},
+		"97f80c219fb0ae8a": {
+			"parent": "e10d2dcf0cd27af6",
+			"name": "ValueBool_Operation_01",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"d59fe1d7506dfe30",
+						"1fd226f98e795b56",
+						"55074b78f50f2037",
+						"b382f678702049c7"
+					]
+				}
+			}
+		},
+		"cd3d142f74563399": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_SUITCASE",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_suitcase.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_suitcase.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					]
+				}
+			}
+		},
+		"cafee7abb4dd0af7": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_2H_FIREARM",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordweapondescriptors.template?/keyword_weapon_firearm_2h.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordweapondescriptors.template?/keyword_weapon_firearm_2h.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"c69a38ad5d01eb2d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe4d8202556faa": {
+			"parent": "c69a38ad5d01eb2d",
+			"name": "Keyword_ITEM_LARGE",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordweapondescriptors.template?/keyword_weapon_large.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordweapondescriptors.template?/keyword_weapon_large.entitytemplate].pc_entityblueprint"
+		},
+		"cafec10d0364a80f": {
+			"parent": "d59fe1d7506dfe30",
+			"name": "Bouquet",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "c716ebb8-cc0e-4e60-9335-844a0d7e645d"
+				}
+			}
+		},
+		"cafe145bd04efb6c": {
+			"parent": "cafec10d0364a80f",
+			"name": "ItemSpawner 25",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 68.94125212996741
+						},
+						"position": {
+							"x": 2.9636142253875732,
+							"y": -92.43605041503906,
+							"z": 12.917963027954102
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec10d0364a80f",
+					"postInit": true
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.1,
+	"extraFactoryDependencies": [
+		{
+			"resource": "[assembly:/_pro/items/geometry/quest/funeralflower_b.wl2?/funeralflower_b.prim].pc_prim",
+			"flag": "5F"
+		}
+	],
+	"extraBlueprintDependencies": [],
+	"comments": []
+}

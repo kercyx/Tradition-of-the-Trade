@@ -4,7 +4,7 @@
 006B6C3EBA149658.TBLU,[assembly:/_pro/design/items/firearm_runtimes.template?/firearms_hero_revolver_44mag_runtime.entitytemplate].pc_entityblueprint
 0022A8FF34F741AE.TEMP,[assembly:/_pro/items/templates/firearms/revolver_hero_44mag.template?/body.entitytemplate].pc_entitytype
 00A07001F1A87C33.TBLU,[assembly:/_pro/items/templates/firearms/revolver_hero_44mag.template?/body.entitytemplate].pc_entityblueprint
-00F2641B1A753672.TEMP,[assembly:/_pro/items/templates/firearms/revolver_hero_44mag.template?/cylinder.entitytemplate].pc_entitytype
+[assembly:/_pro/items/templates/firearms/revolver_hero_44mag.template?/cylinder.entitytemplate].pc_entitytype.TEMP,[assembly:/_pro/items/templates/firearms/revolver_hero_44mag.template?/cylinder.entitytemplate].pc_entitytype
 00472218A8CD052E.TBLU,[assembly:/_pro/items/templates/firearms/revolver_hero_44mag.template?/cylinder.entitytemplate].pc_entityblueprint
 00F1F824AFA3B226.TEMP,[assembly:/_pro/items/templates/firearms/revolver_hero_44mag.template?/bullets.entitytemplate].pc_entitytype
 005A52040B782752.TBLU,[assembly:/_pro/items/templates/firearms/revolver_hero_44mag.template?/bullets.entitytemplate].pc_entityblueprint

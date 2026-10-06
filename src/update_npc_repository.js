@@ -3,11 +3,11 @@ const { readFile, writeFile } = require("fs-extra")
 const { randomUUID } = require("crypto")
 const LosslessJSON = require("lossless-json")
 
-const UNIQUE_NPCS_PATH = "content/chunk0/traditions_unique_npcs.repository.json"
-const NPCS_PATH = "content/chunk0/traditions_npcs.repository.json"
+const UNIQUE_NPCS_PATH = "content/super/traditions_unique_npcs.repository.json"
+const NPCS_PATH = "content/super/traditions_npcs.repository.json"
 
 async function main() {
-	const paths = await fg("content/**/*.entity.json")
+	const paths = await fg("content/**/+([!.]).entity.json")
 	const uniques = JSON.parse(await readFile(UNIQUE_NPCS_PATH))
 	const npcs = JSON.parse(await readFile(NPCS_PATH))
 
@@ -15,7 +15,7 @@ async function main() {
 
 	for (const path of paths) {
 		const file = LosslessJSON.parse((await readFile(path)).toString())
-		const ents = file["entities"]
+		const ents = file["subEntities"]
 
 		const newIds = {}
 		let shouldWrite = false
@@ -50,7 +50,7 @@ async function main() {
 		}
 
 		if (shouldWrite) {
-			file["entities"] = ents
+			file["subEntities"] = ents
 			await writeFile(path, LosslessJSON.stringify(file, null, 4))
 
 			console.log(

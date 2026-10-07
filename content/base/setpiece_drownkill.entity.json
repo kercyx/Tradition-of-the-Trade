@@ -1,1 +1,1656 @@
-{"factory":"[assembly:/_pro/design/setpieces/unique/setpiece_unique.template?/setpiece_drownkill.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/design/setpieces/unique/setpiece_unique.template?/setpiece_drownkill.entitytemplate].pc_entityblueprint","subType":"template","rootEntity":"7626d6889b53b904","subEntities":{"5cfa115c48d17239":{"parent":"7626d6889b53b904","name":"VB_SkipEnable","factory":"[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint","properties":{"m_bValue":{"type":"bool","value":false}}},"9a3ff56dc9d3e8a2":{"parent":"7626d6889b53b904","name":"TargetDead","factory":"[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint","outputForwardings":{"OnTrue":{"OnRightTargetKilled":["7626d6889b53b904"]}}},"e0882609c728ce5b":{"parent":"e8be85047f972ef7","name":"BoneResourceItem 1","factory":"[modules:/zmorphemebonesource.class].pc_entitytype","blueprint":"[modules:/zmorphemebonesource.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":2970965}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":3145728}},"m_animationResourceID":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_hitman_sh02.xmdtake](cutsequence).pc_animation","type":"normal"}},"m_fBlendIn":{"type":"float32","value":0},"m_fBlendOut":{"type":"float32","value":0},"m_bCrop":{"type":"bool","value":false},"m_SkipFromEnd":{"type":"ZGameTime","value":{"m_nTicks":0}}}},"dd71bcb16eb8b546":{"parent":"7626d6889b53b904","name":"Setpiece","factory":"[modules:/zsetpieceentity.class].pc_entitytype","blueprint":"[modules:/zsetpieceentity.class].pc_entityblueprint","properties":{"m_sId":{"type":"ZGuid","value":"cc785fd5-8a76-42d2-b036-9ba8396c2078"},"m_rSetpiece":{"type":"SEntityTemplateReference","value":"7626d6889b53b904","postInit":true}}},"24ac3f05c9dab8e4":{"parent":"782e1b54ecb795e5","name":"TrajectoryResourceItem 2","factory":"[modules:/zmorphemetrajectorysource.class].pc_entitytype","blueprint":"[modules:/zmorphemetrajectorysource.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":6116693}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":5172974}},"m_eCoordinateSpace":{"type":"ECoordinateSpace","value":"CSPACE_SEQUENCE_ORIGIN"},"m_animationResourceID":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_orson_sh03.xmdtake](cutsequence).pc_animation","type":"normal"}}}},"9d7d631356520147":{"parent":"7626d6889b53b904","name":"ActorStandIn","factory":"[modules:/zactorstandin.class].pc_entitytype","blueprint":"[modules:/zactorstandin.class].pc_entityblueprint","properties":{"m_rActor":{"type":"SEntityTemplateReference","value":null}}},"c8c2d231eef4a04c":{"parent":"e22b9b8ae348c978","name":"Event Track","factory":"[modules:/zeventtrack.class].pc_entitytype","blueprint":"[modules:/zeventtrack.class].pc_entityblueprint","properties":{"m_aItems":{"type":"TArray<SEntityTemplateReference>","value":["3dbc4c18ff10b2a6","788cb0d76d1fa672","34c93d1827f1bdc1","2a73a63bcf8c0221","b8842ec18931be1d","2b475125006b480b","a124091ad05e2c44"],"postInit":true}},"outputForwardings":{"Death_Fired":{"Death_Fired":["e22b9b8ae348c978"]},"Event_Fired":{"Detach_Pillow":["e22b9b8ae348c978"]},"Pillow_Detach_Fired":{"Event_Track_Pillow_Detach_Fired":["e22b9b8ae348c978"]},"StartChoking":{"Event_Track_StartChoking":["e22b9b8ae348c978"]},"QuitChoking":{"Event_Track_QuitChoking":["e22b9b8ae348c978"]},"DisableWrinkles":{"Event_Track_DisableWrinkles":["e22b9b8ae348c978"]},"Last_Shot_Fired":{"Event_Track_Last_Shot_Fired":["e22b9b8ae348c978"]}}},"782e1b54ecb795e5":{"parent":"2db1638ae6496c0a","name":"MorphemeTrajectoryTrack","factory":"[modules:/zmorphemetrajectorytrack.class].pc_entitytype","blueprint":"[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint","properties":{"m_bRestoreValueAfterEnd":{"type":"bool","value":false},"m_bRunAIInGaps":{"type":"bool","value":false},"m_entityGroup":{"type":"SEntityTemplateReference","value":"2db1638ae6496c0a","postInit":true},"m_aItems":{"type":"TArray<SEntityTemplateReference>","value":["96b811bfa92ed2f3","5f723804002f316a","24ac3f05c9dab8e4"],"postInit":true}}},"e22b9b8ae348c978":{"parent":"7626d6889b53b904","name":"Seq_Hero","factory":"[modules:/zsequenceentity.class].pc_entitytype","blueprint":"[modules:/zsequenceentity.class].pc_entityblueprint","properties":{"m_duration":{"type":"ZGameTime","value":{"m_nTicks":11289667}},"m_bLetterbox":{"type":"bool","value":true},"m_eLetterBoxAspect":{"type":"ZSequenceEntity.ELetterBoxAspect","value":"LETTERBOXASPECT_CINEMASCOPE"},"m_letterboxFadeOut":{"type":"ZGameTime","value":{"m_nTicks":1572864}},"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":0}},"m_bCanBeInterrupted":{"type":"bool","value":false},"m_aTracksAndGroups":{"type":"TArray<SEntityTemplateReference>","value":["11af4c259089e2bf","c8c2d231eef4a04c","0fbeacd455dbb33a"],"postInit":true},"m_sequenceOrigin":{"type":"SEntityTemplateReference","value":"95d30ec948c7c870","postInit":true}},"events":{"OnStart":{"Start":["cef00e634d7c105e"],"ContextKillStart":["9d81d24b719a45a2"]},"Stopped":{"Stop":["cef00e634d7c105e"],"ContextKillEnd":["9d81d24b719a45a2"]},"OnPause":{"Pause":["cef00e634d7c105e"]},"OnUnpause":{"Unpause":["cef00e634d7c105e"]},"OnAbort":{"Abort":["cef00e634d7c105e"]},"Death_Fired":{"In":["ba48add27d8df135"]}},"outputForwardings":{"Death_Fired":{"OnRightTargetKilled":["7626d6889b53b904"]},"OnStart":{"RightOnStart":["7626d6889b53b904"]},"Stopped":{"RightStopped":["7626d6889b53b904"]},"Event_Track_Last_Shot_Fired":{"Event_Track_Last_Shot_Fired":["7626d6889b53b904"]}}},"3dbc4c18ff10b2a6":{"parent":"c8c2d231eef4a04c","name":"StartChoking","factory":"[modules:/zeventtrackitem.class].pc_entitytype","blueprint":"[modules:/zeventtrackitem.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":1223338}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":167772}}},"outputForwardings":{"Fired":{"StartChoking":["c8c2d231eef4a04c"]}}},"96b811bfa92ed2f3":{"parent":"782e1b54ecb795e5","name":"TrajectoryResourceItem","factory":"[modules:/zmorphemetrajectorysource.class].pc_entitytype","blueprint":"[modules:/zmorphemetrajectorysource.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":0}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":2970965}},"m_eCoordinateSpace":{"type":"ECoordinateSpace","value":"CSPACE_SEQUENCE_ORIGIN"},"m_animationResourceID":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_orson.xmdtake](cutsequence).pc_animation","type":"normal"}}}},"e3cc860a641d805b":{"parent":"2db1638ae6496c0a","name":"MorphemeBoneTrack","factory":"[modules:/zmorphemebonetrack.class].pc_entitytype","blueprint":"[modules:/zmorphemebonetrack.class].pc_entityblueprint","properties":{"m_sSlotName":{"type":"ZString","value":"FullBody"},"m_bUpperBody":{"type":"bool","value":false},"m_bRunAIInGaps":{"type":"bool","value":true},"m_entityGroup":{"type":"SEntityTemplateReference","value":"2db1638ae6496c0a","postInit":true},"m_aItems":{"type":"TArray<SEntityTemplateReference>","value":["905b6e0188499a1d","fdf519a60ca539a1","06f173257dac2549"],"postInit":true}}},"78e5197425a1eb83":{"parent":"0fbeacd455dbb33a","name":"End_Smother","factory":"[modules:/zeventtrackitem.class].pc_entitytype","blueprint":"[modules:/zeventtrackitem.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":9192517}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":262144}}},"outputForwardings":{"Fired":{"End_Smother_Fired":["0fbeacd455dbb33a"]}}},"cd17c667036767bd":{"parent":"e8be85047f972ef7","name":"BoneResourceItem","factory":"[modules:/zmorphemebonesource.class].pc_entitytype","blueprint":"[modules:/zmorphemebonesource.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":0}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":2970965}},"m_animationResourceID":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_hitman.xmdtake](cutsequence).pc_animation","type":"normal"}},"m_fBlendIn":{"type":"float32","value":0},"m_fBlendOut":{"type":"float32","value":0}}},"851ddc4c5cc0c16f":{"parent":"00ebd3d05b72a26e","name":"TrajectoryResourceItem 2","factory":"[modules:/zmorphemetrajectorysource.class].pc_entitytype","blueprint":"[modules:/zmorphemetrajectorysource.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":6116693}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":5172974}},"m_eCoordinateSpace":{"type":"ECoordinateSpace","value":"CSPACE_SEQUENCE_ORIGIN"},"m_animationResourceID":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_hitman_sh03.xmdtake](cutsequence).pc_animation","type":"normal"}},"m_bCrop":{"type":"bool","value":false},"m_SkipFromEnd":{"type":"ZGameTime","value":{"m_nTicks":0}}}},"00ebd3d05b72a26e":{"parent":"11af4c259089e2bf","name":"MorphemeTrajectoryTrack","factory":"[modules:/zmorphemetrajectorytrack.class].pc_entitytype","blueprint":"[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint","properties":{"m_bRestoreValueAfterEnd":{"type":"bool","value":false},"m_bRunAIInGaps":{"type":"bool","value":true},"m_entityGroup":{"type":"SEntityTemplateReference","value":"11af4c259089e2bf","postInit":true},"m_aItems":{"type":"TArray<SEntityTemplateReference>","value":["1d3a4877193770ec","4b79d626f67820dd","851ddc4c5cc0c16f"],"postInit":true}}},"df60888bb85c8137":{"parent":"7626d6889b53b904","name":"HeroStandIn","factory":"[modules:/zherostandin.class].pc_entitytype","blueprint":"[modules:/zherostandin.class].pc_entityblueprint"},"2a73a63bcf8c0221":{"parent":"c8c2d231eef4a04c","name":"QuitChoking","factory":"[modules:/zeventtrackitem.class].pc_entitytype","blueprint":"[modules:/zeventtrackitem.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":9192517}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":115344}}},"outputForwardings":{"Fired":{"QuitChoking":["c8c2d231eef4a04c"]}}},"5f723804002f316a":{"parent":"782e1b54ecb795e5","name":"TrajectoryResourceItem 1","factory":"[modules:/zmorphemetrajectorysource.class].pc_entitytype","blueprint":"[modules:/zmorphemetrajectorysource.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":2970965}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":3145728}},"m_eCoordinateSpace":{"type":"ECoordinateSpace","value":"CSPACE_SEQUENCE_ORIGIN"},"m_animationResourceID":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_orson_sh02.xmdtake](cutsequence).pc_animation","type":"normal"}},"m_bCrop":{"type":"bool","value":false},"m_SkipFromEnd":{"type":"ZGameTime","value":{"m_nTicks":0}}}},"9d81d24b719a45a2":{"parent":"7626d6889b53b904","name":"ActorProxy","factory":"[modules:/zactorproxyentity.class].pc_entitytype","blueprint":"[modules:/zactorproxyentity.class].pc_entityblueprint","properties":{"m_eDamageEvent":{"type":"EDamageEvent","value":"eDE_Drown"},"m_eDeathBehavior":{"type":"EDeathBehavior","value":"eDB_NO_RAGDOLL"},"m_rSetpiece":{"type":"SEntityTemplateReference","value":"dd71bcb16eb8b546"},"m_rActor":{"type":"SEntityTemplateReference","value":"9d7d631356520147"}}},"a26a0a47cdaaeed2":{"parent":"7626d6889b53b904","name":"SignalPipe_Kill","factory":"[modules:/zsignalpipeentity_void.class].pc_entitytype","blueprint":"[modules:/zsignalpipeentity_void.class].pc_entityblueprint","events":{"Out":{"KillByAccident":["9d81d24b719a45a2"]}},"outputForwardings":{"Out":{"FritzWasKilled":["7626d6889b53b904"]}}},"e8be85047f972ef7":{"parent":"11af4c259089e2bf","name":"MorphemeBoneTrack","factory":"[modules:/zmorphemebonetrack.class].pc_entitytype","blueprint":"[modules:/zmorphemebonetrack.class].pc_entityblueprint","properties":{"m_sSlotName":{"type":"ZString","value":"FullBody"},"m_bUpperBody":{"type":"bool","value":false},"m_bRunAIInGaps":{"type":"bool","value":true},"m_entityGroup":{"type":"SEntityTemplateReference","value":"11af4c259089e2bf","postInit":true},"m_aItems":{"type":"TArray<SEntityTemplateReference>","value":["cd17c667036767bd","e0882609c728ce5b","2cdcc4ec47df7f5f"],"postInit":true}}},"0fbeacd455dbb33a":{"parent":"e22b9b8ae348c978","name":"Sound","factory":"[modules:/zeventtrack.class].pc_entitytype","blueprint":"[modules:/zeventtrack.class].pc_entityblueprint","properties":{"m_aItems":{"type":"TArray<SEntityTemplateReference>","value":["3384661db25c3fad","78e5197425a1eb83"],"postInit":true}},"outputForwardings":{"Sound_StartSmother_Fired":{"Event_Track01_Sound_StartSmother_Fired":["e22b9b8ae348c978"]},"End_Smother_Fired":{"Event_Track01_End_Smother_Fired":["e22b9b8ae348c978"]}}},"2b475125006b480b":{"parent":"c8c2d231eef4a04c","name":"Death","factory":"[modules:/zeventtrackitem.class].pc_entitytype","blueprint":"[modules:/zeventtrackitem.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":11114906}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":34952}}},"outputForwardings":{"Fired":{"Death_Fired":["c8c2d231eef4a04c"]}}},"905b6e0188499a1d":{"parent":"e3cc860a641d805b","name":"BoneResourceItem","factory":"[modules:/zmorphemebonesource.class].pc_entitytype","blueprint":"[modules:/zmorphemebonesource.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":0}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":2970965}},"m_animationResourceID":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_orson.xmdtake](cutsequence).pc_animation","type":"normal"}},"m_fBlendIn":{"type":"float32","value":0.5},"m_fBlendOut":{"type":"float32","value":0}}},"1d3a4877193770ec":{"parent":"00ebd3d05b72a26e","name":"TrajectoryResourceItem","factory":"[modules:/zmorphemetrajectorysource.class].pc_entitytype","blueprint":"[modules:/zmorphemetrajectorysource.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":0}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":2970965}},"m_eCoordinateSpace":{"type":"ECoordinateSpace","value":"CSPACE_SEQUENCE_ORIGIN"},"m_animationResourceID":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_hitman.xmdtake](cutsequence).pc_animation","type":"normal"}}}},"3384661db25c3fad":{"parent":"0fbeacd455dbb33a","name":"Sound_StartSmother","factory":"[modules:/zeventtrackitem.class].pc_entitytype","blueprint":"[modules:/zeventtrackitem.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":1223338}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":262144}}},"outputForwardings":{"Fired":{"Sound_StartSmother_Fired":["0fbeacd455dbb33a"]}}},"ba48add27d8df135":{"parent":"7626d6889b53b904","name":"SignalPipe_Kill2","factory":"[modules:/zsignalpipeentity_void.class].pc_entitytype","blueprint":"[modules:/zsignalpipeentity_void.class].pc_entityblueprint","events":{"Out":{"In":["a26a0a47cdaaeed2"],"SetTrue":["9a3ff56dc9d3e8a2"]}}},"fdf519a60ca539a1":{"parent":"e3cc860a641d805b","name":"BoneResourceItem 1","factory":"[modules:/zmorphemebonesource.class].pc_entitytype","blueprint":"[modules:/zmorphemebonesource.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":2970965}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":3145728}},"m_animationResourceID":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_orson_sh02.xmdtake](cutsequence).pc_animation","type":"normal"}},"m_fBlendIn":{"type":"float32","value":0},"m_fBlendOut":{"type":"float32","value":0},"m_bCrop":{"type":"bool","value":false},"m_SkipFromEnd":{"type":"ZGameTime","value":{"m_nTicks":0}}}},"2db1638ae6496c0a":{"parent":"cef00e634d7c105e","name":"EntityTrack_ NPCActor","factory":"[modules:/zentitygroup.class].pc_entitytype","blueprint":"[modules:/zentitygroup.class].pc_entityblueprint","properties":{"m_targetEntity":{"type":"SEntityTemplateReference","value":"9d7d631356520147"},"m_aTracksAndGroups":{"type":"TArray<SEntityTemplateReference>","value":["782e1b54ecb795e5","e3cc860a641d805b"]}}},"a124091ad05e2c44":{"parent":"c8c2d231eef4a04c","name":"Event","factory":"[modules:/zeventtrackitem.class].pc_entitytype","blueprint":"[modules:/zeventtrackitem.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":11254716}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":262144}}},"outputForwardings":{"Fired":{"Event_Fired":["c8c2d231eef4a04c"]}}},"047b339f151cfb04":{"parent":"7626d6889b53b904","name":"2DAudioEmitter","factory":"[assembly:/templates/sound/wwise/soundentities.template?/2daudioemitter.entitytemplate].pc_entitytype","blueprint":"[assembly:/templates/sound/wwise/soundentities.template?/2daudioemitter.entitytemplate].pc_entityblueprint","subsets":{"AudioEmitters":["7626d6889b53b904"]}},"a2f101178d66bb2e":{"parent":"7626d6889b53b904","name":"play_sfx_cin_sheep_pillowsmother_orson_01","factory":"[modules:/zaudioevententity.class].pc_entitytype","blueprint":"[modules:/zaudioevententity.class].pc_entityblueprint","properties":{"m_pEmitter":{"type":"SEntityTemplateReference","value":"047b339f151cfb04"},"m_pMainEvent":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/stingray/play_sfx_jacuzzi_doublekill_01.wwiseevent].pc_wwisebank","type":"normal"}}}},"b8842ec18931be1d":{"parent":"c8c2d231eef4a04c","name":"Pillow_Detach","factory":"[modules:/zeventtrackitem.class].pc_entitytype","blueprint":"[modules:/zeventtrackitem.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":10940143}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":69905}}},"outputForwardings":{"Fired":{"Pillow_Detach_Fired":["c8c2d231eef4a04c"]}}},"cef00e634d7c105e":{"parent":"7626d6889b53b904","name":"Seq_Target","factory":"[modules:/zsequenceentity.class].pc_entitytype","blueprint":"[modules:/zsequenceentity.class].pc_entityblueprint","properties":{"m_aTracksAndGroups":{"type":"TArray<SEntityTemplateReference>","value":["2db1638ae6496c0a"]},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":11289667}},"m_bLetterbox":{"type":"bool","value":false},"m_eLetterBoxAspect":{"type":"ZSequenceEntity.ELetterBoxAspect","value":"LETTERBOXASPECT_CINEMASCOPE"},"m_letterboxFadeOut":{"type":"ZGameTime","value":{"m_nTicks":1572864}},"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":0}},"m_bCanBeInterrupted":{"type":"bool","value":false},"m_sequenceOrigin":{"type":"SEntityTemplateReference","value":"95d30ec948c7c870","postInit":true}}},"06f173257dac2549":{"parent":"e3cc860a641d805b","name":"BoneResourceItem 2","factory":"[modules:/zmorphemebonesource.class].pc_entitytype","blueprint":"[modules:/zmorphemebonesource.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":6116693}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":5172974}},"m_animationResourceID":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_orson_sh03.xmdtake](cutsequence).pc_animation","type":"normal"}},"m_fBlendIn":{"type":"float32","value":0},"m_fBlendOut":{"type":"float32","value":0}}},"788cb0d76d1fa672":{"parent":"c8c2d231eef4a04c","name":"DisableWrinkles","factory":"[modules:/zeventtrackitem.class].pc_entitytype","blueprint":"[modules:/zeventtrackitem.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":3879731}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":262144}}},"outputForwardings":{"Fired":{"DisableWrinkles":["c8c2d231eef4a04c"]}}},"c6bef96dfb1546cd":{"parent":"7626d6889b53b904","name":"SeqDir_PillowSmothering","factory":"[assembly:/_pro/design/screenplay/sequence.template?/sequencedirector.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/design/screenplay/sequence.template?/sequencedirector.entitytemplate].pc_entityblueprint","properties":{"m_aSequences":{"type":"TArray<SEntityTemplateReference>","value":["e22b9b8ae348c978"]},"m_rEnableCondition":{"type":"SEntityTemplateReference","value":"5cfa115c48d17239"},"m_bHolsterWeaponOnStart":{"type":"bool","value":true},"m_bValue_UseCrippleBox":{"type":"bool","value":true}},"events":{"OnPlay":{"Send":["a2f101178d66bb2e"]},"OnStop":{"Stop":["a2f101178d66bb2e"]},"OnSkip":{"Stop":["a2f101178d66bb2e"]}}},"34c93d1827f1bdc1":{"parent":"c8c2d231eef4a04c","name":"Last_Shot","factory":"[modules:/zeventtrackitem.class].pc_entitytype","blueprint":"[modules:/zeventtrackitem.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":6116693}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":262144}}},"outputForwardings":{"Fired":{"Last_Shot_Fired":["c8c2d231eef4a04c"]}}},"7626d6889b53b904":{"parent":null,"name":"Setpiece_DrownKill","factory":"[modules:/zspatialentity.class].pc_entitytype","blueprint":"[modules:/zspatialentity.class].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":0,"y":0,"z":0},"rotation":{"x":-0,"y":0,"z":-0}}}},"inputForwardings":{"MakeActivatorVisible":{"SetTrue":["feedead5cfdc1382"]},"MakeActivatorInvisible":{"SetFalse":["feedead5cfdc1382"]}},"propertyAliases":{"ActorToKill":[{"originalProperty":"m_rActor","originalEntity":"9d7d631356520147"}]}},"95d30ec948c7c870":{"parent":"7626d6889b53b904","name":"Seq_Orig_Kill","factory":"[modules:/zspatialentity.class].pc_entitytype","blueprint":"[modules:/zspatialentity.class].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":0,"y":0,"z":0},"rotation":{"x":-0,"y":0,"z":-0}}},"m_eidParent":{"type":"SEntityTemplateReference","value":"7626d6889b53b904"}}},"2cdcc4ec47df7f5f":{"parent":"e8be85047f972ef7","name":"BoneResourceItem 2","factory":"[modules:/zmorphemebonesource.class].pc_entitytype","blueprint":"[modules:/zmorphemebonesource.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":6116693}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":5172974}},"m_animationResourceID":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_hitman_sh03.xmdtake](cutsequence).pc_animation","type":"normal"}},"m_bCrop":{"type":"bool","value":false},"m_SkipFromEnd":{"type":"ZGameTime","value":{"m_nTicks":0}},"m_fBlendIn":{"type":"float32","value":0},"m_fBlendOut":{"type":"float32","value":0.4000000059604645}}},"4b79d626f67820dd":{"parent":"00ebd3d05b72a26e","name":"TrajectoryResourceItem 1","factory":"[modules:/zmorphemetrajectorysource.class].pc_entitytype","blueprint":"[modules:/zmorphemetrajectorysource.class].pc_entityblueprint","properties":{"m_startTime":{"type":"ZGameTime","value":{"m_nTicks":2970965}},"m_duration":{"type":"ZGameTime","value":{"m_nTicks":3145728}},"m_eCoordinateSpace":{"type":"ECoordinateSpace","value":"CSPACE_SEQUENCE_ORIGIN"},"m_animationResourceID":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_hitman_sh02.xmdtake](cutsequence).pc_animation","type":"normal"}},"m_bCrop":{"type":"bool","value":false},"m_SkipFromEnd":{"type":"ZGameTime","value":{"m_nTicks":0}}}},"11af4c259089e2bf":{"parent":"e22b9b8ae348c978","name":"EntityTrack_ Agent47_Default","factory":"[modules:/zentitygroup.class].pc_entitytype","blueprint":"[modules:/zentitygroup.class].pc_entityblueprint","properties":{"m_targetEntity":{"type":"SEntityTemplateReference","value":"df60888bb85c8137"},"m_aTracksAndGroups":{"type":"TArray<SEntityTemplateReference>","value":["00ebd3d05b72a26e","e8be85047f972ef7"]}}},"feedf5029dbee5a5":{"parent":"7626d6889b53b904","name":"Kill The Target Activator","factory":"[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_singlepress.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_singlepress.entitytemplate].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":0,"y":0,"z":0},"rotation":{"x":-0,"y":0,"z":-0}}},"m_sId":{"type":"ZGuid","value":"50222536-cf5f-4958-b41c-6f071fef34ae"},"name_metricvalue":{"type":"ZString","value":"47_Dialog_Activated"},"m_bApplyPromptDescriptionText":{"type":"bool","value":true},"m_bRequiresHitmanFacing":{"type":"bool","value":false},"m_bActionHasValidDisguise":{"type":"bool","value":false},"m_bValueuseonce":{"type":"bool","value":false},"m_eidParent":{"type":"SEntityTemplateReference","value":"7626d6889b53b904"},"m_aValuesusable":{"type":"TArray<SEntityTemplateReference>","value":["feedead5cfdc1382"]},"m_bIsIllegal":{"type":"bool","value":false},"m_rPromptTextPassiveResource":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_toobusy.sweetline].pc_sweetline","type":"normal"}},"m_fOverrideInteractionRangeValue":{"type":"float32","value":2},"m_bOverrideInteractionRange":{"type":"bool","value":true},"m_sPromptDescriptionText":{"type":"ZString","value":""},"m_rPromptTextResource":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_drown.sweetline].pc_sweetline","type":"normal"}},"m_rPromptDescriptionTextResource":{"type":"ZRuntimeResourceID","value":null},"m_bRequiresHitmanInFront":{"type":"bool","value":false},"m_aPromptPositions":{"type":"TArray<SEntityTemplateReference>","value":[{"ref":"feedaa7ad3698038","exposedEntity":"PromptSpatial"}],"postInit":true},"m_aValuesvisible":{"type":"TArray<SEntityTemplateReference>","value":["feedead5cfdc1382"],"postInit":true}},"events":{"Completed":{"SetFalse":["feedead5cfdc1382"],"Play":["c6bef96dfb1546cd"]}}},"feedaa7ad3698038":{"parent":"7626d6889b53b904","name":"Interaction Spatials And Gizmos","factory":"[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":0,"y":0,"z":0},"rotation":{"x":-0,"y":0,"z":-0}}},"InteractionPoint":{"type":"SMatrix43","value":{"position":{"x":0.8,"y":0,"z":1.25},"rotation":{"x":-0,"y":0,"z":-0}}},"PromptPoint":{"type":"SMatrix43","value":{"position":{"x":0,"y":0,"z":0},"rotation":{"x":-0,"y":0,"z":-0}}},"m_eidParent":{"type":"SEntityTemplateReference","value":"7626d6889b53b904"}}},"feedead5cfdc1382":{"parent":"7626d6889b53b904","name":"Kill The Target Visible","factory":"[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint","properties":{"m_bValue":{"type":"bool","value":false}}}},"propertyOverrides":[],"overrideDeletes":[],"pinConnectionOverrides":[],"pinConnectionOverrideDeletes":[],"externalScenes":[],"quickEntityVersion":3.2,"extraFactoryReferences":[{"resource":"[assembly:/geometry/g2/gizmos.wl2?/gizmo_camera_01.prim].pc_prim","type":"normal"},{"resource":"[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_gestroom_a.wl2?/bed_penthouse_gestroom_b_noblanket.prim].pc_prim","type":"normal"},{"resource":"[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_gestroom_a.wl2?/bed_penthouse_gestroom_b_noblanket.prim].pc_coll","type":"normal"},{"resource":"[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_a.wl2?/bed_penthouse_clean_a_mattress.prim].pc_prim","type":"normal"},{"resource":"[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_a.wl2?/bed_penthouse_clean_a_mattress.prim].pc_coll","type":"normal"},{"resource":"[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_a_clean.texture?/diffuse_a.tex](ascolormap).pc_tex","type":"normal"},{"resource":"[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_a_clean.texture?/normal_a.tex](asnormalmap).pc_tex","type":"normal"},{"resource":"[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_a_clean.texture?/specular_a.tex](ascolormap).pc_tex","type":"normal"},{"resource":"[assembly:/_pro/environment/textures/constants/color_black.texture?/diffuse_a.tex](ascolormap).pc_tex","type":"normal"},{"resource":"[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_gestroom_a_bedsheet.wl2?/bed_penthouse_gestroom_a_bedsheet.prim].pc_prim","type":"normal"},{"resource":"[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_gestroom_a_bedsheet.wl2?/bed_penthouse_gestroom_a_bedsheet.prim].pc_coll","type":"normal"},{"resource":"[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_guestroom_a_bedsheet.texture?/diffuse_a.tex](ascolormap).pc_tex","type":"normal"},{"resource":"[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_guestroom_a_bedsheet.texture?/normal_a.tex](asnormalmap).pc_tex","type":"normal"},{"resource":"[assembly:/_pro/environment/textures/detailmaps/fabric/fabric_a.texture?/detail_a.tex](ascompoundnormal).pc_tex","type":"normal"},{"resource":"[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_guestroom_a_bedsheet.texture?/specular_a.tex](ascolormap).pc_tex","type":"normal"},{"resource":"[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_gestroom_a_00.texture?/diffuse_c.tex](ascolormap).pc_tex","type":"normal"},{"resource":"[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_gestroom_a_00.texture?/normal_a.tex](asnormalmap).pc_tex","type":"normal"},{"resource":"[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_gestroom_a_00.texture?/specular_a.tex](ascolormap).pc_tex","type":"normal"}],"extraBlueprintReferences":[],"comments":[]}
+{
+	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_unique.template?/setpiece_drownkill.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_unique.template?/setpiece_drownkill.entitytemplate].pc_entityblueprint",
+	"subType": "template",
+	"rootEntity": "7626d6889b53b904",
+	"subEntities": {
+		"5cfa115c48d17239": {
+			"parent": "7626d6889b53b904",
+			"name": "VB_SkipEnable",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"9a3ff56dc9d3e8a2": {
+			"parent": "7626d6889b53b904",
+			"name": "TargetDead",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"outputForwardings": {
+				"OnTrue": {
+					"OnRightTargetKilled": [
+						"7626d6889b53b904"
+					]
+				}
+			}
+		},
+		"e0882609c728ce5b": {
+			"parent": "e8be85047f972ef7",
+			"name": "BoneResourceItem 1",
+			"factory": "[modules:/zmorphemebonesource.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemebonesource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 2970965
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 3145728
+					}
+				},
+				"m_animationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_hitman_sh02.xmdtake](cutsequence).pc_animation",
+						"type": "normal"
+					}
+				},
+				"m_fBlendIn": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_fBlendOut": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_bCrop": {
+					"type": "bool",
+					"value": false
+				},
+				"m_SkipFromEnd": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				}
+			}
+		},
+		"dd71bcb16eb8b546": {
+			"parent": "7626d6889b53b904",
+			"name": "Setpiece",
+			"factory": "[modules:/zsetpieceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsetpieceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "cc785fd5-8a76-42d2-b036-9ba8396c2078"
+				},
+				"m_rSetpiece": {
+					"type": "SEntityTemplateReference",
+					"value": "7626d6889b53b904",
+					"postInit": true
+				}
+			}
+		},
+		"24ac3f05c9dab8e4": {
+			"parent": "782e1b54ecb795e5",
+			"name": "TrajectoryResourceItem 2",
+			"factory": "[modules:/zmorphemetrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 6116693
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 5172974
+					}
+				},
+				"m_eCoordinateSpace": {
+					"type": "ECoordinateSpace",
+					"value": "CSPACE_SEQUENCE_ORIGIN"
+				},
+				"m_animationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_orson_sh03.xmdtake](cutsequence).pc_animation",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"9d7d631356520147": {
+			"parent": "7626d6889b53b904",
+			"name": "ActorStandIn",
+			"factory": "[modules:/zactorstandin.class].pc_entitytype",
+			"blueprint": "[modules:/zactorstandin.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"c8c2d231eef4a04c": {
+			"parent": "e22b9b8ae348c978",
+			"name": "Event Track",
+			"factory": "[modules:/zeventtrack.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtrack.class].pc_entityblueprint",
+			"properties": {
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"3dbc4c18ff10b2a6",
+						"788cb0d76d1fa672",
+						"34c93d1827f1bdc1",
+						"2a73a63bcf8c0221",
+						"b8842ec18931be1d",
+						"2b475125006b480b",
+						"a124091ad05e2c44"
+					],
+					"postInit": true
+				}
+			},
+			"outputForwardings": {
+				"Death_Fired": {
+					"Death_Fired": [
+						"e22b9b8ae348c978"
+					]
+				},
+				"Event_Fired": {
+					"Detach_Pillow": [
+						"e22b9b8ae348c978"
+					]
+				},
+				"Pillow_Detach_Fired": {
+					"Event_Track_Pillow_Detach_Fired": [
+						"e22b9b8ae348c978"
+					]
+				},
+				"StartChoking": {
+					"Event_Track_StartChoking": [
+						"e22b9b8ae348c978"
+					]
+				},
+				"QuitChoking": {
+					"Event_Track_QuitChoking": [
+						"e22b9b8ae348c978"
+					]
+				},
+				"DisableWrinkles": {
+					"Event_Track_DisableWrinkles": [
+						"e22b9b8ae348c978"
+					]
+				},
+				"Last_Shot_Fired": {
+					"Event_Track_Last_Shot_Fired": [
+						"e22b9b8ae348c978"
+					]
+				}
+			}
+		},
+		"782e1b54ecb795e5": {
+			"parent": "2db1638ae6496c0a",
+			"name": "MorphemeTrajectoryTrack",
+			"factory": "[modules:/zmorphemetrajectorytrack.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint",
+			"properties": {
+				"m_bRestoreValueAfterEnd": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bRunAIInGaps": {
+					"type": "bool",
+					"value": false
+				},
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "2db1638ae6496c0a",
+					"postInit": true
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"96b811bfa92ed2f3",
+						"5f723804002f316a",
+						"24ac3f05c9dab8e4"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"e22b9b8ae348c978": {
+			"parent": "7626d6889b53b904",
+			"name": "Seq_Hero",
+			"factory": "[modules:/zsequenceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 11289667
+					}
+				},
+				"m_bLetterbox": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eLetterBoxAspect": {
+					"type": "ZSequenceEntity.ELetterBoxAspect",
+					"value": "LETTERBOXASPECT_CINEMASCOPE"
+				},
+				"m_letterboxFadeOut": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 1572864
+					}
+				},
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_bCanBeInterrupted": {
+					"type": "bool",
+					"value": false
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"11af4c259089e2bf",
+						"c8c2d231eef4a04c",
+						"0fbeacd455dbb33a"
+					],
+					"postInit": true
+				},
+				"m_sequenceOrigin": {
+					"type": "SEntityTemplateReference",
+					"value": "95d30ec948c7c870",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cef00e634d7c105e"
+					],
+					"ContextKillStart": [
+						"9d81d24b719a45a2"
+					]
+				},
+				"Stopped": {
+					"Stop": [
+						"cef00e634d7c105e"
+					],
+					"ContextKillEnd": [
+						"9d81d24b719a45a2"
+					]
+				},
+				"OnPause": {
+					"Pause": [
+						"cef00e634d7c105e"
+					]
+				},
+				"OnUnpause": {
+					"Unpause": [
+						"cef00e634d7c105e"
+					]
+				},
+				"OnAbort": {
+					"Abort": [
+						"cef00e634d7c105e"
+					]
+				},
+				"Death_Fired": {
+					"In": [
+						"ba48add27d8df135"
+					]
+				}
+			},
+			"outputForwardings": {
+				"Death_Fired": {
+					"OnRightTargetKilled": [
+						"7626d6889b53b904"
+					]
+				},
+				"OnStart": {
+					"RightOnStart": [
+						"7626d6889b53b904"
+					]
+				},
+				"Stopped": {
+					"RightStopped": [
+						"7626d6889b53b904"
+					]
+				},
+				"Event_Track_Last_Shot_Fired": {
+					"Event_Track_Last_Shot_Fired": [
+						"7626d6889b53b904"
+					]
+				}
+			}
+		},
+		"3dbc4c18ff10b2a6": {
+			"parent": "c8c2d231eef4a04c",
+			"name": "StartChoking",
+			"factory": "[modules:/zeventtrackitem.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtrackitem.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 1223338
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 167772
+					}
+				}
+			},
+			"outputForwardings": {
+				"Fired": {
+					"StartChoking": [
+						"c8c2d231eef4a04c"
+					]
+				}
+			}
+		},
+		"96b811bfa92ed2f3": {
+			"parent": "782e1b54ecb795e5",
+			"name": "TrajectoryResourceItem",
+			"factory": "[modules:/zmorphemetrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 2970965
+					}
+				},
+				"m_eCoordinateSpace": {
+					"type": "ECoordinateSpace",
+					"value": "CSPACE_SEQUENCE_ORIGIN"
+				},
+				"m_animationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_orson.xmdtake](cutsequence).pc_animation",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"e3cc860a641d805b": {
+			"parent": "2db1638ae6496c0a",
+			"name": "MorphemeBoneTrack",
+			"factory": "[modules:/zmorphemebonetrack.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemebonetrack.class].pc_entityblueprint",
+			"properties": {
+				"m_sSlotName": {
+					"type": "ZString",
+					"value": "FullBody"
+				},
+				"m_bUpperBody": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bRunAIInGaps": {
+					"type": "bool",
+					"value": true
+				},
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "2db1638ae6496c0a",
+					"postInit": true
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"905b6e0188499a1d",
+						"fdf519a60ca539a1",
+						"06f173257dac2549"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"78e5197425a1eb83": {
+			"parent": "0fbeacd455dbb33a",
+			"name": "End_Smother",
+			"factory": "[modules:/zeventtrackitem.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtrackitem.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 9192517
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 262144
+					}
+				}
+			},
+			"outputForwardings": {
+				"Fired": {
+					"End_Smother_Fired": [
+						"0fbeacd455dbb33a"
+					]
+				}
+			}
+		},
+		"cd17c667036767bd": {
+			"parent": "e8be85047f972ef7",
+			"name": "BoneResourceItem",
+			"factory": "[modules:/zmorphemebonesource.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemebonesource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 2970965
+					}
+				},
+				"m_animationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_hitman.xmdtake](cutsequence).pc_animation",
+						"type": "normal"
+					}
+				},
+				"m_fBlendIn": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_fBlendOut": {
+					"type": "float32",
+					"value": 0
+				}
+			}
+		},
+		"851ddc4c5cc0c16f": {
+			"parent": "00ebd3d05b72a26e",
+			"name": "TrajectoryResourceItem 2",
+			"factory": "[modules:/zmorphemetrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 6116693
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 5172974
+					}
+				},
+				"m_eCoordinateSpace": {
+					"type": "ECoordinateSpace",
+					"value": "CSPACE_SEQUENCE_ORIGIN"
+				},
+				"m_animationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_hitman_sh03.xmdtake](cutsequence).pc_animation",
+						"type": "normal"
+					}
+				},
+				"m_bCrop": {
+					"type": "bool",
+					"value": false
+				},
+				"m_SkipFromEnd": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				}
+			}
+		},
+		"00ebd3d05b72a26e": {
+			"parent": "11af4c259089e2bf",
+			"name": "MorphemeTrajectoryTrack",
+			"factory": "[modules:/zmorphemetrajectorytrack.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint",
+			"properties": {
+				"m_bRestoreValueAfterEnd": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bRunAIInGaps": {
+					"type": "bool",
+					"value": true
+				},
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "11af4c259089e2bf",
+					"postInit": true
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"1d3a4877193770ec",
+						"4b79d626f67820dd",
+						"851ddc4c5cc0c16f"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"df60888bb85c8137": {
+			"parent": "7626d6889b53b904",
+			"name": "HeroStandIn",
+			"factory": "[modules:/zherostandin.class].pc_entitytype",
+			"blueprint": "[modules:/zherostandin.class].pc_entityblueprint"
+		},
+		"2a73a63bcf8c0221": {
+			"parent": "c8c2d231eef4a04c",
+			"name": "QuitChoking",
+			"factory": "[modules:/zeventtrackitem.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtrackitem.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 9192517
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 115344
+					}
+				}
+			},
+			"outputForwardings": {
+				"Fired": {
+					"QuitChoking": [
+						"c8c2d231eef4a04c"
+					]
+				}
+			}
+		},
+		"5f723804002f316a": {
+			"parent": "782e1b54ecb795e5",
+			"name": "TrajectoryResourceItem 1",
+			"factory": "[modules:/zmorphemetrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 2970965
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 3145728
+					}
+				},
+				"m_eCoordinateSpace": {
+					"type": "ECoordinateSpace",
+					"value": "CSPACE_SEQUENCE_ORIGIN"
+				},
+				"m_animationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_orson_sh02.xmdtake](cutsequence).pc_animation",
+						"type": "normal"
+					}
+				},
+				"m_bCrop": {
+					"type": "bool",
+					"value": false
+				},
+				"m_SkipFromEnd": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				}
+			}
+		},
+		"9d81d24b719a45a2": {
+			"parent": "7626d6889b53b904",
+			"name": "ActorProxy",
+			"factory": "[modules:/zactorproxyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactorproxyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eDamageEvent": {
+					"type": "EDamageEvent",
+					"value": "eDE_Drown"
+				},
+				"m_eDeathBehavior": {
+					"type": "EDeathBehavior",
+					"value": "eDB_NO_RAGDOLL"
+				},
+				"m_rSetpiece": {
+					"type": "SEntityTemplateReference",
+					"value": "dd71bcb16eb8b546"
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "9d7d631356520147"
+				}
+			}
+		},
+		"a26a0a47cdaaeed2": {
+			"parent": "7626d6889b53b904",
+			"name": "SignalPipe_Kill",
+			"factory": "[modules:/zsignalpipeentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalpipeentity_void.class].pc_entityblueprint",
+			"events": {
+				"Out": {
+					"KillByAccident": [
+						"9d81d24b719a45a2"
+					]
+				}
+			},
+			"outputForwardings": {
+				"Out": {
+					"FritzWasKilled": [
+						"7626d6889b53b904"
+					]
+				}
+			}
+		},
+		"e8be85047f972ef7": {
+			"parent": "11af4c259089e2bf",
+			"name": "MorphemeBoneTrack",
+			"factory": "[modules:/zmorphemebonetrack.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemebonetrack.class].pc_entityblueprint",
+			"properties": {
+				"m_sSlotName": {
+					"type": "ZString",
+					"value": "FullBody"
+				},
+				"m_bUpperBody": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bRunAIInGaps": {
+					"type": "bool",
+					"value": true
+				},
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "11af4c259089e2bf",
+					"postInit": true
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cd17c667036767bd",
+						"e0882609c728ce5b",
+						"2cdcc4ec47df7f5f"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"0fbeacd455dbb33a": {
+			"parent": "e22b9b8ae348c978",
+			"name": "Sound",
+			"factory": "[modules:/zeventtrack.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtrack.class].pc_entityblueprint",
+			"properties": {
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"3384661db25c3fad",
+						"78e5197425a1eb83"
+					],
+					"postInit": true
+				}
+			},
+			"outputForwardings": {
+				"Sound_StartSmother_Fired": {
+					"Event_Track01_Sound_StartSmother_Fired": [
+						"e22b9b8ae348c978"
+					]
+				},
+				"End_Smother_Fired": {
+					"Event_Track01_End_Smother_Fired": [
+						"e22b9b8ae348c978"
+					]
+				}
+			}
+		},
+		"2b475125006b480b": {
+			"parent": "c8c2d231eef4a04c",
+			"name": "Death",
+			"factory": "[modules:/zeventtrackitem.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtrackitem.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 11114906
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 34952
+					}
+				}
+			},
+			"outputForwardings": {
+				"Fired": {
+					"Death_Fired": [
+						"c8c2d231eef4a04c"
+					]
+				}
+			}
+		},
+		"905b6e0188499a1d": {
+			"parent": "e3cc860a641d805b",
+			"name": "BoneResourceItem",
+			"factory": "[modules:/zmorphemebonesource.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemebonesource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 2970965
+					}
+				},
+				"m_animationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_orson.xmdtake](cutsequence).pc_animation",
+						"type": "normal"
+					}
+				},
+				"m_fBlendIn": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"m_fBlendOut": {
+					"type": "float32",
+					"value": 0
+				}
+			}
+		},
+		"1d3a4877193770ec": {
+			"parent": "00ebd3d05b72a26e",
+			"name": "TrajectoryResourceItem",
+			"factory": "[modules:/zmorphemetrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 2970965
+					}
+				},
+				"m_eCoordinateSpace": {
+					"type": "ECoordinateSpace",
+					"value": "CSPACE_SEQUENCE_ORIGIN"
+				},
+				"m_animationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_hitman.xmdtake](cutsequence).pc_animation",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"3384661db25c3fad": {
+			"parent": "0fbeacd455dbb33a",
+			"name": "Sound_StartSmother",
+			"factory": "[modules:/zeventtrackitem.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtrackitem.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 1223338
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 262144
+					}
+				}
+			},
+			"outputForwardings": {
+				"Fired": {
+					"Sound_StartSmother_Fired": [
+						"0fbeacd455dbb33a"
+					]
+				}
+			}
+		},
+		"ba48add27d8df135": {
+			"parent": "7626d6889b53b904",
+			"name": "SignalPipe_Kill2",
+			"factory": "[modules:/zsignalpipeentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalpipeentity_void.class].pc_entityblueprint",
+			"events": {
+				"Out": {
+					"In": [
+						"a26a0a47cdaaeed2"
+					],
+					"SetTrue": [
+						"9a3ff56dc9d3e8a2"
+					]
+				}
+			}
+		},
+		"fdf519a60ca539a1": {
+			"parent": "e3cc860a641d805b",
+			"name": "BoneResourceItem 1",
+			"factory": "[modules:/zmorphemebonesource.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemebonesource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 2970965
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 3145728
+					}
+				},
+				"m_animationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_orson_sh02.xmdtake](cutsequence).pc_animation",
+						"type": "normal"
+					}
+				},
+				"m_fBlendIn": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_fBlendOut": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_bCrop": {
+					"type": "bool",
+					"value": false
+				},
+				"m_SkipFromEnd": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				}
+			}
+		},
+		"2db1638ae6496c0a": {
+			"parent": "cef00e634d7c105e",
+			"name": "EntityTrack_ NPCActor",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+			"properties": {
+				"m_targetEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "9d7d631356520147"
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"782e1b54ecb795e5",
+						"e3cc860a641d805b"
+					]
+				}
+			}
+		},
+		"a124091ad05e2c44": {
+			"parent": "c8c2d231eef4a04c",
+			"name": "Event",
+			"factory": "[modules:/zeventtrackitem.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtrackitem.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 11254716
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 262144
+					}
+				}
+			},
+			"outputForwardings": {
+				"Fired": {
+					"Event_Fired": [
+						"c8c2d231eef4a04c"
+					]
+				}
+			}
+		},
+		"047b339f151cfb04": {
+			"parent": "7626d6889b53b904",
+			"name": "2DAudioEmitter",
+			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/2daudioemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/2daudioemitter.entitytemplate].pc_entityblueprint",
+			"subsets": {
+				"AudioEmitters": [
+					"7626d6889b53b904"
+				]
+			}
+		},
+		"a2f101178d66bb2e": {
+			"parent": "7626d6889b53b904",
+			"name": "play_sfx_cin_sheep_pillowsmother_orson_01",
+			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_pEmitter": {
+					"type": "SEntityTemplateReference",
+					"value": "047b339f151cfb04"
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/stingray/play_sfx_jacuzzi_doublekill_01.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"b8842ec18931be1d": {
+			"parent": "c8c2d231eef4a04c",
+			"name": "Pillow_Detach",
+			"factory": "[modules:/zeventtrackitem.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtrackitem.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 10940143
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 69905
+					}
+				}
+			},
+			"outputForwardings": {
+				"Fired": {
+					"Pillow_Detach_Fired": [
+						"c8c2d231eef4a04c"
+					]
+				}
+			}
+		},
+		"cef00e634d7c105e": {
+			"parent": "7626d6889b53b904",
+			"name": "Seq_Target",
+			"factory": "[modules:/zsequenceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"2db1638ae6496c0a"
+					]
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 11289667
+					}
+				},
+				"m_bLetterbox": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eLetterBoxAspect": {
+					"type": "ZSequenceEntity.ELetterBoxAspect",
+					"value": "LETTERBOXASPECT_CINEMASCOPE"
+				},
+				"m_letterboxFadeOut": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 1572864
+					}
+				},
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_bCanBeInterrupted": {
+					"type": "bool",
+					"value": false
+				},
+				"m_sequenceOrigin": {
+					"type": "SEntityTemplateReference",
+					"value": "95d30ec948c7c870",
+					"postInit": true
+				}
+			}
+		},
+		"06f173257dac2549": {
+			"parent": "e3cc860a641d805b",
+			"name": "BoneResourceItem 2",
+			"factory": "[modules:/zmorphemebonesource.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemebonesource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 6116693
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 5172974
+					}
+				},
+				"m_animationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_orson_sh03.xmdtake](cutsequence).pc_animation",
+						"type": "normal"
+					}
+				},
+				"m_fBlendIn": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_fBlendOut": {
+					"type": "float32",
+					"value": 0
+				}
+			}
+		},
+		"788cb0d76d1fa672": {
+			"parent": "c8c2d231eef4a04c",
+			"name": "DisableWrinkles",
+			"factory": "[modules:/zeventtrackitem.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtrackitem.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 3879731
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 262144
+					}
+				}
+			},
+			"outputForwardings": {
+				"Fired": {
+					"DisableWrinkles": [
+						"c8c2d231eef4a04c"
+					]
+				}
+			}
+		},
+		"c6bef96dfb1546cd": {
+			"parent": "7626d6889b53b904",
+			"name": "SeqDir_PillowSmothering",
+			"factory": "[assembly:/_pro/design/screenplay/sequence.template?/sequencedirector.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/screenplay/sequence.template?/sequencedirector.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aSequences": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"e22b9b8ae348c978"
+					]
+				},
+				"m_rEnableCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "5cfa115c48d17239"
+				},
+				"m_bHolsterWeaponOnStart": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bValue_UseCrippleBox": {
+					"type": "bool",
+					"value": true
+				}
+			},
+			"events": {
+				"OnPlay": {
+					"Send": [
+						"a2f101178d66bb2e"
+					]
+				},
+				"OnStop": {
+					"Stop": [
+						"a2f101178d66bb2e"
+					]
+				},
+				"OnSkip": {
+					"Stop": [
+						"a2f101178d66bb2e"
+					]
+				}
+			}
+		},
+		"34c93d1827f1bdc1": {
+			"parent": "c8c2d231eef4a04c",
+			"name": "Last_Shot",
+			"factory": "[modules:/zeventtrackitem.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtrackitem.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 6116693
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 262144
+					}
+				}
+			},
+			"outputForwardings": {
+				"Fired": {
+					"Last_Shot_Fired": [
+						"c8c2d231eef4a04c"
+					]
+				}
+			}
+		},
+		"7626d6889b53b904": {
+			"parent": null,
+			"name": "Setpiece_DrownKill",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				}
+			},
+			"inputForwardings": {
+				"MakeActivatorVisible": {
+					"SetTrue": [
+						"feedead5cfdc1382"
+					]
+				},
+				"MakeActivatorInvisible": {
+					"SetFalse": [
+						"feedead5cfdc1382"
+					]
+				}
+			},
+			"propertyAliases": {
+				"ActorToKill": [
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "9d7d631356520147"
+					}
+				]
+			}
+		},
+		"95d30ec948c7c870": {
+			"parent": "7626d6889b53b904",
+			"name": "Seq_Orig_Kill",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "7626d6889b53b904"
+				}
+			}
+		},
+		"2cdcc4ec47df7f5f": {
+			"parent": "e8be85047f972ef7",
+			"name": "BoneResourceItem 2",
+			"factory": "[modules:/zmorphemebonesource.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemebonesource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 6116693
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 5172974
+					}
+				},
+				"m_animationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_hitman_sh03.xmdtake](cutsequence).pc_animation",
+						"type": "normal"
+					}
+				},
+				"m_bCrop": {
+					"type": "bool",
+					"value": false
+				},
+				"m_SkipFromEnd": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_fBlendIn": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_fBlendOut": {
+					"type": "float32",
+					"value": 0.4000000059604645
+				}
+			}
+		},
+		"4b79d626f67820dd": {
+			"parent": "00ebd3d05b72a26e",
+			"name": "TrajectoryResourceItem 1",
+			"factory": "[modules:/zmorphemetrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 2970965
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 3145728
+					}
+				},
+				"m_eCoordinateSpace": {
+					"type": "ECoordinateSpace",
+					"value": "CSPACE_SEQUENCE_ORIGIN"
+				},
+				"m_animationResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animations/world/levels/s02_l00_sheep/sequences/seq_pillow_smother_orson.xmd?/seq_pillow_smother_mr_new_hitman_sh02.xmdtake](cutsequence).pc_animation",
+						"type": "normal"
+					}
+				},
+				"m_bCrop": {
+					"type": "bool",
+					"value": false
+				},
+				"m_SkipFromEnd": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				}
+			}
+		},
+		"11af4c259089e2bf": {
+			"parent": "e22b9b8ae348c978",
+			"name": "EntityTrack_ Agent47_Default",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+			"properties": {
+				"m_targetEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "df60888bb85c8137"
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"00ebd3d05b72a26e",
+						"e8be85047f972ef7"
+					]
+				}
+			}
+		},
+		"feedf5029dbee5a5": {
+			"parent": "7626d6889b53b904",
+			"name": "Kill The Target Activator",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_singlepress.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_singlepress.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "50222536-cf5f-4958-b41c-6f071fef34ae"
+				},
+				"name_metricvalue": {
+					"type": "ZString",
+					"value": "47_Dialog_Activated"
+				},
+				"m_bApplyPromptDescriptionText": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bRequiresHitmanFacing": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bActionHasValidDisguise": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bValueuseonce": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "7626d6889b53b904"
+				},
+				"m_aValuesusable": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"feedead5cfdc1382"
+					]
+				},
+				"m_bIsIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_rPromptTextPassiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_toobusy.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_fOverrideInteractionRangeValue": {
+					"type": "float32",
+					"value": 2
+				},
+				"m_bOverrideInteractionRange": {
+					"type": "bool",
+					"value": true
+				},
+				"m_sPromptDescriptionText": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_drown.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_bRequiresHitmanInFront": {
+					"type": "bool",
+					"value": false
+				},
+				"m_aPromptPositions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "feedaa7ad3698038",
+							"exposedEntity": "PromptSpatial"
+						}
+					],
+					"postInit": true
+				},
+				"m_aValuesvisible": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"feedead5cfdc1382"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"Completed": {
+					"SetFalse": [
+						"feedead5cfdc1382"
+					],
+					"Play": [
+						"c6bef96dfb1546cd"
+					]
+				}
+			}
+		},
+		"feedaa7ad3698038": {
+			"parent": "7626d6889b53b904",
+			"name": "Interaction Spatials And Gizmos",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				},
+				"InteractionPoint": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.8,
+							"y": 0,
+							"z": 1.25
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				},
+				"PromptPoint": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "7626d6889b53b904"
+				}
+			}
+		},
+		"feedead5cfdc1382": {
+			"parent": "7626d6889b53b904",
+			"name": "Kill The Target Visible",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [
+		{
+			"resource": "[assembly:/geometry/g2/gizmos.wl2?/gizmo_camera_01.prim].pc_prim",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_gestroom_a.wl2?/bed_penthouse_gestroom_b_noblanket.prim].pc_prim",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_gestroom_a.wl2?/bed_penthouse_gestroom_b_noblanket.prim].pc_coll",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_a.wl2?/bed_penthouse_clean_a_mattress.prim].pc_prim",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_a.wl2?/bed_penthouse_clean_a_mattress.prim].pc_coll",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_a_clean.texture?/diffuse_a.tex](ascolormap).pc_tex",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_a_clean.texture?/normal_a.tex](asnormalmap).pc_tex",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_a_clean.texture?/specular_a.tex](ascolormap).pc_tex",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/constants/color_black.texture?/diffuse_a.tex](ascolormap).pc_tex",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_gestroom_a_bedsheet.wl2?/bed_penthouse_gestroom_a_bedsheet.prim].pc_prim",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_gestroom_a_bedsheet.wl2?/bed_penthouse_gestroom_a_bedsheet.prim].pc_coll",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_guestroom_a_bedsheet.texture?/diffuse_a.tex](ascolormap).pc_tex",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_guestroom_a_bedsheet.texture?/normal_a.tex](asnormalmap).pc_tex",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/detailmaps/fabric/fabric_a.texture?/detail_a.tex](ascompoundnormal).pc_tex",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_guestroom_a_bedsheet.texture?/specular_a.tex](ascolormap).pc_tex",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_gestroom_a_00.texture?/diffuse_c.tex](ascolormap).pc_tex",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_gestroom_a_00.texture?/normal_a.tex](asnormalmap).pc_tex",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/textures/props/furniture/bed_penthouse_gestroom_a_00.texture?/specular_a.tex](ascolormap).pc_tex",
+			"type": "normal"
+		}
+	],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

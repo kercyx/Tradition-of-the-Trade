@@ -1,1 +1,152 @@
-{"factory":"[assembly:/_pro/items/templates/firearms/revolver_hero_44mag.template?/body.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/items/templates/firearms/revolver_hero_44mag.template?/body.entitytemplate].pc_entityblueprint","subType":"template","rootEntity":"bb95a0483c501b73","subEntities":{"41efba80cf73425e":{"parent":"bb95a0483c501b73","name":"FX_E_MuzzleFlash_Pistol_Big","factory":"[assembly:/_pro/effects/templates/weapons/fx_muzzleflashes.template?/fx_e_muzzleflash_pistol_big.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/effects/templates/weapons/fx_muzzleflashes.template?/fx_e_muzzleflash_pistol_big.entitytemplate].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":0,"y":0.21,"z":0.05},"rotation":{"x":-0,"y":0,"z":-0}}},"m_eidParent":{"type":"SEntityTemplateReference","value":"bb95a0483c501b73","postInit":true}}},"9211c86a5c056639":{"parent":"bb95a0483c501b73","name":"ModularFirearmConfigurator","factory":"[modules:/zmodularfirearmconfigurator.class].pc_entitytype","blueprint":"[modules:/zmodularfirearmconfigurator.class].pc_entityblueprint","properties":{"m_rFallbackMuzzleEffect":{"type":"SEntityTemplateReference","value":"41efba80cf73425e"}}},"12f1e093da8a3ee1":{"parent":"bb95a0483c501b73","name":"FX_E_MuzzleFlash_ChamberSmoke_01","factory":"[assembly:/_pro/effects/templates/weapons/fx_muzzleflashes.template?/fx_e_muzzleflash_chambersmoke.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/effects/templates/weapons/fx_muzzleflashes.template?/fx_e_muzzleflash_chambersmoke.entitytemplate].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":0.001043,"y":0.015297,"z":0.045806},"rotation":{"x":-0,"y":0,"z":-0}}},"m_eidParent":{"type":"SEntityTemplateReference","value":"bb95a0483c501b73","postInit":true}}},"bb95a0483c501b73":{"parent":null,"name":"revolver_hero_44mag","factory":"[assembly:/_pro/items/geometry/firearms/frames/revolver_hero_44mag/revolver_hero_44mag.wl2?/revolver_hero_44mag.linkedprim].pc_entitytype","blueprint":"[assembly:/templates/linkedtemplatenocoll.template?/compositeentity01.entitytemplate].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":0,"y":1,"z":0.5},"rotation":{"x":-0,"y":0,"z":-0}}}},"inputForwardings":{"ActivateShellFX":{"Activate":["12f1e093da8a3ee1"]}},"exposedInterfaces":{"ZModularFirearmConfigurator":"9211c86a5c056639"}},"abcd9ee9e1e378d8":{"parent":null,"name":"zmultiparentspatialentity","factory":"[modules:/zmultiparentspatialentity.class].pc_entitytype","blueprint":"[modules:/zmultiparentspatialentity.class].pc_entityblueprint","properties":{"m_aParents":{"type":"TArray<SEntityTemplateReference>","value":["12f1e093da8a3ee1","41efba80cf73425e"]}}},"abcde4de636cf026":{"parent":"abcd9ee9e1e378d8","name":"gameeventlistener","factory":"[modules:/zgameeventlistenerentity.class].pc_entitytype","blueprint":"[modules:/zgameeventlistenerentity.class].pc_entityblueprint","events":{"EventOccurred":{"GetIndex":["abcd9ee9e1e378d8"]}}}},"propertyOverrides":[],"overrideDeletes":[],"pinConnectionOverrides":[],"pinConnectionOverrideDeletes":[],"externalScenes":[],"quickEntityVersion":3.2,"extraFactoryReferences":[],"extraBlueprintReferences":[],"comments":[{"parent":"abcd16b1ef2909f3","name":"with this i can be lazy","text":"the hammer simply moves fast enough that it doesnt need an animation for moving forwards, only backwards"}]}
+{
+	"factory": "[assembly:/_pro/items/templates/firearms/revolver_hero_44mag.template?/body.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/items/templates/firearms/revolver_hero_44mag.template?/body.entitytemplate].pc_entityblueprint",
+	"subType": "template",
+	"rootEntity": "bb95a0483c501b73",
+	"subEntities": {
+		"41efba80cf73425e": {
+			"parent": "bb95a0483c501b73",
+			"name": "FX_E_MuzzleFlash_Pistol_Big",
+			"factory": "[assembly:/_pro/effects/templates/weapons/fx_muzzleflashes.template?/fx_e_muzzleflash_pistol_big.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/templates/weapons/fx_muzzleflashes.template?/fx_e_muzzleflash_pistol_big.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 0.21,
+							"z": 0.05
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "bb95a0483c501b73",
+					"postInit": true
+				}
+			}
+		},
+		"9211c86a5c056639": {
+			"parent": "bb95a0483c501b73",
+			"name": "ModularFirearmConfigurator",
+			"factory": "[modules:/zmodularfirearmconfigurator.class].pc_entitytype",
+			"blueprint": "[modules:/zmodularfirearmconfigurator.class].pc_entityblueprint",
+			"properties": {
+				"m_rFallbackMuzzleEffect": {
+					"type": "SEntityTemplateReference",
+					"value": "41efba80cf73425e"
+				}
+			}
+		},
+		"12f1e093da8a3ee1": {
+			"parent": "bb95a0483c501b73",
+			"name": "FX_E_MuzzleFlash_ChamberSmoke_01",
+			"factory": "[assembly:/_pro/effects/templates/weapons/fx_muzzleflashes.template?/fx_e_muzzleflash_chambersmoke.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/templates/weapons/fx_muzzleflashes.template?/fx_e_muzzleflash_chambersmoke.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.001043,
+							"y": 0.015297,
+							"z": 0.045806
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "bb95a0483c501b73",
+					"postInit": true
+				}
+			}
+		},
+		"bb95a0483c501b73": {
+			"parent": null,
+			"name": "revolver_hero_44mag",
+			"factory": "[assembly:/_pro/items/geometry/firearms/frames/revolver_hero_44mag/revolver_hero_44mag.wl2?/revolver_hero_44mag.linkedprim].pc_entitytype",
+			"blueprint": "[assembly:/templates/linkedtemplatenocoll.template?/compositeentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 1,
+							"z": 0.5
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				}
+			},
+			"inputForwardings": {
+				"ActivateShellFX": {
+					"Activate": [
+						"12f1e093da8a3ee1"
+					]
+				}
+			},
+			"exposedInterfaces": {
+				"ZModularFirearmConfigurator": "9211c86a5c056639"
+			}
+		},
+		"abcd9ee9e1e378d8": {
+			"parent": null,
+			"name": "zmultiparentspatialentity",
+			"factory": "[modules:/zmultiparentspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zmultiparentspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_aParents": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"12f1e093da8a3ee1",
+						"41efba80cf73425e"
+					]
+				}
+			}
+		},
+		"abcde4de636cf026": {
+			"parent": "abcd9ee9e1e378d8",
+			"name": "gameeventlistener",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"events": {
+				"EventOccurred": {
+					"GetIndex": [
+						"abcd9ee9e1e378d8"
+					]
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [],
+	"extraBlueprintReferences": [],
+	"comments": [
+		{
+			"parent": "abcd16b1ef2909f3",
+			"name": "with this i can be lazy",
+			"text": "the hammer simply moves fast enough that it doesnt need an animation for moving forwards, only backwards"
+		}
+	]
+}

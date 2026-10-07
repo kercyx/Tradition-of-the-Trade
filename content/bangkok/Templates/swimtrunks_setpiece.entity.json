@@ -1,1 +1,403 @@
-{"factory":"[assembly:/_pro/design/setpiece_swimtrunks].pc_entitytype","blueprint":"[assembly:/_pro/design/setpiece_swimtrunks].pc_entityblueprint","subType":"template","rootEntity":"d60fef459f457ba9","subEntities":{"8fe2471d2280ff40":{"parent":"d60fef459f457ba9","name":"Prof_Traditions_Swimwear","factory":"[assembly:/_pro/design/actor/profession.template?/prof_traditions_swimwear.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/design/actor/profession.template?/prof_traditions_swimwear.entitytemplate].pc_entityblueprint"},"14b89569eea33b16":{"parent":"d60fef459f457ba9","name":"DisguiseTaken","factory":"[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint","events":{"OnTrue":{"GiveOutfit":["afca4477a0c18a64"],"MakeInvisible":["b60f35954442d7f5"]}}},"bf835dd348c4208b":{"parent":"d60fef459f457ba9","name":"HeroKeywordCondition01","factory":"[modules:/zherokeywordcondition.class].pc_entitytype","blueprint":"[modules:/zherokeywordcondition.class].pc_entityblueprint","properties":{"m_rRequirements":{"type":"SEntityTemplateReference","value":"8fe2471d2280ff40"},"m_eEvaluation":{"type":"ZHeroKeywordCondition.EEvaluationType","value":"ANY"}}},"387ec28a316703fa":{"parent":"d60fef459f457ba9","name":"SetPieceHelpers_InteractionSpatialsAndGizmos","factory":"[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":0,"y":0,"z":0},"rotation":{"x":-0,"y":0,"z":-0}}},"InteractionPoint":{"type":"SMatrix43","value":{"position":{"x":0,"y":0,"z":0},"rotation":{"x":-0,"y":0,"z":-0}}},"m_eidParent":{"type":"SEntityTemplateReference","value":"d60fef459f457ba9","postInit":true}}},"7c3c911ca8966a7b":{"parent":"d60fef459f457ba9","name":"SetPieceHelpers_Activator_NoTool","factory":"[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_notool.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_notool.entitytemplate].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":0,"y":0,"z":0},"rotation":{"x":-0,"y":0,"z":-0}}},"m_sId":{"type":"ZGuid","value":"0e286bd5-c561-43d3-b278-1d953210f059"},"m_bUseOnlyOnce":{"type":"bool","value":true},"m_bIsToggleAction":{"type":"bool","value":false},"m_bIsIllegal":{"type":"bool","value":false},"m_eidParent":{"type":"SEntityTemplateReference","value":"387ec28a316703fa"},"m_aPromptPositions":{"type":"TArray<SEntityTemplateReference>","value":[{"ref":"387ec28a316703fa","exposedEntity":"PromptSpatial"}]},"m_bCanBeOperatedFromAnyAngle":{"type":"bool","value":true},"m_bTurnOnCanOperateWithItemInHand":{"type":"bool","value":false},"m_bTurnOffCanOperateWithItemInHand":{"type":"bool","value":false},"m_sTurnOnPromptText":{"type":"ZString","value":"Disguise"},"ONm_sPromptDescriptionText":{"type":"ZString","value":"Biosuit"},"m_eTurnOnActionType":{"type":"EActionType","value":"AT_USE_DOWN"},"m_rPromptTextResource":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_disguise.sweetline].pc_sweetline","type":"normal"}},"m_bApplyPromptDescriptionText":{"type":"bool","value":true},"m_TurnOnAnim":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/animationnetworks/hitman01/tampering/hm_interact_take_disguise_high.aln].pc_rtn","type":"weak"}},"Onm_rPromptDescriptionTextResource":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_hero.sweetmenutext?/char_traditions_swimtrunks_m_name_00df8c42-2f8f-492f-b03c-23257b4adc2c.sweetline].pc_sweetline","type":"normal"}},"ONm_rPromptDescriptionTextPassiveResource":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/localization/hitman6/conversations/ui/actionprompts.sweetmenutext?/eui_text_button_disguise_already_worn.sweetline].pc_sweetline","type":"normal"}},"OFFm_rPromptDescriptionTextPassiveResource":{"type":"ZRuntimeResourceID","value":{"resource":"[assembly:/localization/hitman6/conversations/ui/actionprompts.sweetmenutext?/eui_text_button_disguise_already_worn.sweetline].pc_sweetline","type":"normal"}},"m_bVRNoAlignmentON":{"type":"bool","value":true},"m_bVRHideAnimationON":{"type":"bool","value":true},"m_rContextObjectSpatial":{"type":"SEntityTemplateReference","value":{"ref":"387ec28a316703fa","exposedEntity":"InteractionPointSpatial"},"postInit":true},"VisibilityConditions":{"type":"TArray<SEntityTemplateReference>","value":[],"postInit":true},"OnActionAvaliability":{"type":"TArray<SEntityTemplateReference>","value":["a4b639559259201f"],"postInit":true},"OffActionAvaliability":{"type":"TArray<SEntityTemplateReference>","value":["a4b639559259201f"],"postInit":true},"m_aUIHighlightGeom":{"type":"TArray<SEntityTemplateReference>","value":["b60f35954442d7f5"],"postInit":true}},"events":{"OnTurnOn":{"SetTrue":["14b89569eea33b16"]},"Started":{"Trigger":["cdd35691308ddcb2"]}}},"cdd35691308ddcb2":{"parent":"d60fef459f457ba9","name":"VRConfig_Trigger","factory":"[assembly:/_pro/design/gamecore/vrhelpers.template?/vrconfig_trigger.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/design/gamecore/vrhelpers.template?/vrconfig_trigger.entitytemplate].pc_entityblueprint","properties":{"m_eFadeType":{"type":"eVRFadeType","value":"FadeToBlack"},"m_fSpeedMultiplier":{"type":"float32","value":10}}},"b60f35954442d7f5":{"parent":"d60fef459f457ba9","name":"clothbundle_01","factory":"[assembly:/geometry/characters/rigged_props/clothbundle/clothbundle_01.wl2?/clothbundle_01.prim].pc_entitytype","blueprint":"[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":0,"y":0,"z":0},"rotation":{"x":-0,"y":0,"z":-0}}},"m_bVisible":{"type":"bool","value":true},"m_eidParent":{"type":"SEntityTemplateReference","value":"d60fef459f457ba9","postInit":true}}},"d60fef459f457ba9":{"parent":null,"name":"SetPiece_Traditions_Swimtrunks","factory":"[modules:/zcompositeentity.class].pc_entitytype","blueprint":"[modules:/zcompositeentity.class].pc_entityblueprint","properties":{"m_mTransform":{"type":"SMatrix43","value":{"position":{"x":0,"y":0,"z":0},"rotation":{"x":-0,"y":0,"z":-0}}},"m_sId":{"type":"ZGuid","value":"0e286bd5-c561-43d3-b278-1d953210f059"}},"propertyAliases":{"m_sId":[{"originalProperty":"m_sId","originalEntity":"7c3c911ca8966a7b"}]}},"a4b639559259201f":{"parent":"d60fef459f457ba9","name":"InvertedCondition01","factory":"[modules:/zinvertedcondition.class].pc_entitytype","blueprint":"[modules:/zinvertedcondition.class].pc_entityblueprint","properties":{"m_rCondition":{"type":"SEntityTemplateReference","value":"bf835dd348c4208b"}}},"afca4477a0c18a64":{"parent":"d60fef459f457ba9","name":"HeroOutiftModifier","factory":"[modules:/zherooutfitmodifier.class].pc_entitytype","blueprint":"[modules:/zherooutfitmodifier.class].pc_entityblueprint","properties":{"m_rBundlePosition":{"type":"SEntityTemplateReference","value":"387ec28a316703fa"},"m_RepositoryId":{"type":"ZGuid","value":"00df8c42-2f8f-492f-b03c-23257b4adc2c"}}}},"propertyOverrides":[],"overrideDeletes":[],"pinConnectionOverrides":[],"pinConnectionOverrideDeletes":[],"externalScenes":[],"quickEntityVersion":3.2,"extraFactoryReferences":[{"resource":"[assembly:/animationnetworks/hitman01/contextactions/elevatorpushbutton.aln].pc_rtn","type":"weak"},{"resource":"[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_turnoff.sweetline].pc_sweetline","type":"normal"},{"resource":"[assembly:/_pro/environment/geometry/props/clothing/suit_hanging.wl2?/suit_hanging.prim].pc_prim","type":"normal"},{"resource":"[assembly:/_pro/environment/geometry/props/clothing/suit_hanging.wl2?/suit_hanging.prim].pc_coll","type":"normal"},{"resource":"[assembly:/_pro/environment/geometry/props/furniture/wardrobe_furniture_a.wl2?/hanger_cloth_a_00.prim].pc_prim","type":"normal"},{"resource":"[assembly:/_pro/environment/geometry/props/furniture/wardrobe_furniture_a.wl2?/hanger_cloth_a_00.prim].pc_coll","type":"normal"}],"extraBlueprintReferences":[],"comments":[]}
+{
+	"factory": "[assembly:/_pro/design/setpiece_swimtrunks].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpiece_swimtrunks].pc_entityblueprint",
+	"subType": "template",
+	"rootEntity": "d60fef459f457ba9",
+	"subEntities": {
+		"8fe2471d2280ff40": {
+			"parent": "d60fef459f457ba9",
+			"name": "Prof_Traditions_Swimwear",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_traditions_swimwear.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_traditions_swimwear.entitytemplate].pc_entityblueprint"
+		},
+		"14b89569eea33b16": {
+			"parent": "d60fef459f457ba9",
+			"name": "DisguiseTaken",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": {
+					"GiveOutfit": [
+						"afca4477a0c18a64"
+					],
+					"MakeInvisible": [
+						"b60f35954442d7f5"
+					]
+				}
+			}
+		},
+		"bf835dd348c4208b": {
+			"parent": "d60fef459f457ba9",
+			"name": "HeroKeywordCondition01",
+			"factory": "[modules:/zherokeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zherokeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "8fe2471d2280ff40"
+				},
+				"m_eEvaluation": {
+					"type": "ZHeroKeywordCondition.EEvaluationType",
+					"value": "ANY"
+				}
+			}
+		},
+		"387ec28a316703fa": {
+			"parent": "d60fef459f457ba9",
+			"name": "SetPieceHelpers_InteractionSpatialsAndGizmos",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				},
+				"InteractionPoint": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "d60fef459f457ba9",
+					"postInit": true
+				}
+			}
+		},
+		"7c3c911ca8966a7b": {
+			"parent": "d60fef459f457ba9",
+			"name": "SetPieceHelpers_Activator_NoTool",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_notool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_notool.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "0e286bd5-c561-43d3-b278-1d953210f059"
+				},
+				"m_bUseOnlyOnce": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bIsToggleAction": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIsIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "387ec28a316703fa"
+				},
+				"m_aPromptPositions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "387ec28a316703fa",
+							"exposedEntity": "PromptSpatial"
+						}
+					]
+				},
+				"m_bCanBeOperatedFromAnyAngle": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bTurnOnCanOperateWithItemInHand": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bTurnOffCanOperateWithItemInHand": {
+					"type": "bool",
+					"value": false
+				},
+				"m_sTurnOnPromptText": {
+					"type": "ZString",
+					"value": "Disguise"
+				},
+				"ONm_sPromptDescriptionText": {
+					"type": "ZString",
+					"value": "Biosuit"
+				},
+				"m_eTurnOnActionType": {
+					"type": "EActionType",
+					"value": "AT_USE_DOWN"
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_disguise.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_bApplyPromptDescriptionText": {
+					"type": "bool",
+					"value": true
+				},
+				"m_TurnOnAnim": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_take_disguise_high.aln].pc_rtn",
+						"type": "weak"
+					}
+				},
+				"Onm_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_hero.sweetmenutext?/char_traditions_swimtrunks_m_name_00df8c42-2f8f-492f-b03c-23257b4adc2c.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"ONm_rPromptDescriptionTextPassiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/actionprompts.sweetmenutext?/eui_text_button_disguise_already_worn.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"OFFm_rPromptDescriptionTextPassiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/actionprompts.sweetmenutext?/eui_text_button_disguise_already_worn.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_bVRNoAlignmentON": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bVRHideAnimationON": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rContextObjectSpatial": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "387ec28a316703fa",
+						"exposedEntity": "InteractionPointSpatial"
+					},
+					"postInit": true
+				},
+				"VisibilityConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				},
+				"OnActionAvaliability": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"a4b639559259201f"
+					],
+					"postInit": true
+				},
+				"OffActionAvaliability": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"a4b639559259201f"
+					],
+					"postInit": true
+				},
+				"m_aUIHighlightGeom": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"b60f35954442d7f5"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTurnOn": {
+					"SetTrue": [
+						"14b89569eea33b16"
+					]
+				},
+				"Started": {
+					"Trigger": [
+						"cdd35691308ddcb2"
+					]
+				}
+			}
+		},
+		"cdd35691308ddcb2": {
+			"parent": "d60fef459f457ba9",
+			"name": "VRConfig_Trigger",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrconfig_trigger.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrconfig_trigger.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eFadeType": {
+					"type": "eVRFadeType",
+					"value": "FadeToBlack"
+				},
+				"m_fSpeedMultiplier": {
+					"type": "float32",
+					"value": 10
+				}
+			}
+		},
+		"b60f35954442d7f5": {
+			"parent": "d60fef459f457ba9",
+			"name": "clothbundle_01",
+			"factory": "[assembly:/geometry/characters/rigged_props/clothbundle/clothbundle_01.wl2?/clothbundle_01.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "d60fef459f457ba9",
+					"postInit": true
+				}
+			}
+		},
+		"d60fef459f457ba9": {
+			"parent": null,
+			"name": "SetPiece_Traditions_Swimtrunks",
+			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -0
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "0e286bd5-c561-43d3-b278-1d953210f059"
+				}
+			},
+			"propertyAliases": {
+				"m_sId": [
+					{
+						"originalProperty": "m_sId",
+						"originalEntity": "7c3c911ca8966a7b"
+					}
+				]
+			}
+		},
+		"a4b639559259201f": {
+			"parent": "d60fef459f457ba9",
+			"name": "InvertedCondition01",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "bf835dd348c4208b"
+				}
+			}
+		},
+		"afca4477a0c18a64": {
+			"parent": "d60fef459f457ba9",
+			"name": "HeroOutiftModifier",
+			"factory": "[modules:/zherooutfitmodifier.class].pc_entitytype",
+			"blueprint": "[modules:/zherooutfitmodifier.class].pc_entityblueprint",
+			"properties": {
+				"m_rBundlePosition": {
+					"type": "SEntityTemplateReference",
+					"value": "387ec28a316703fa"
+				},
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "00df8c42-2f8f-492f-b03c-23257b4adc2c"
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [
+		{
+			"resource": "[assembly:/animationnetworks/hitman01/contextactions/elevatorpushbutton.aln].pc_rtn",
+			"type": "weak"
+		},
+		{
+			"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_turnoff.sweetline].pc_sweetline",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/clothing/suit_hanging.wl2?/suit_hanging.prim].pc_prim",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/clothing/suit_hanging.wl2?/suit_hanging.prim].pc_coll",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/furniture/wardrobe_furniture_a.wl2?/hanger_cloth_a_00.prim].pc_prim",
+			"type": "normal"
+		},
+		{
+			"resource": "[assembly:/_pro/environment/geometry/props/furniture/wardrobe_furniture_a.wl2?/hanger_cloth_a_00.prim].pc_coll",
+			"type": "normal"
+		}
+	],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

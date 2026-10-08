@@ -28,6 +28,19 @@ if exist ".git\hooks\pre-commit.cmd" del /f /q ".git\hooks\pre-commit.cmd"
 	echo git update-index --again
 ) > ".git\hooks\pre-commit"
 
+(
+	echo @echo off
+	echo setlocal EnableExtensions
+	echo pushd "%%~dp0..\.."
+	echo if errorlevel 1 exit /b 1
+	echo .github\biome.exe format --write --config-path .github\biome.json
+	echo if errorlevel 1 exit /b 1
+	echo git update-index --again
+	echo set "EXITCODE=%%errorlevel%%"
+	echo popd
+	echo exit /b %%EXITCODE%%
+) > ".git\hooks\pre-commit.cmd"
+
 echo Done!
 popd
 exit /b 0

@@ -180,7 +180,7 @@ jobs:
               if: ${{ steps.newVersion.outputs.new-release-version }}
               continue-on-error: true
               run: |
-                  rm -r .releaserc node_modules package.json package-lock.json
+                  rm -r .releaserc node_modules package.json package-lock.json ".github/Simple Mod Framework" ".github/qnjs"
                   git restore package.json package-lock.json
 
             - name: Commit changes

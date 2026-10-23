@@ -30,6 +30,12 @@ module.exports = {
 		},
 		{
 			types: [
+				"l10n"
+			],
+			label: "Localisation"
+		},
+		{
+			types: [
 				"build",
 				"ci"
 			],

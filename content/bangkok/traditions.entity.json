@@ -806312,34 +806312,6 @@
 				}
 			}
 		},
-		"feed9c1cc0c917ac": {
-			"parent": "feed042450747eda",
-			"name": "Surveillance_camera_control_box",
-			"factory": "[assembly:/_pro/environment/templates/props/electronics/surveillance_cameras.template?/surveillance_camera_control_box.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/surveillance_cameras.template?/surveillance_camera_control_box.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -1.359451,
-							"y": -5.564034,
-							"z": -0.171649
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 90.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "feed941abcc541a2",
-					"postInit": true
-				}
-			}
-		},
 		"feed4c217256a56d": {
 			"parent": "feed042450747eda",
 			"name": "Ventilation Pipes",
@@ -1148942,18 +1148914,6 @@
 				}
 			}
 		},
-		"cafeb674815c601a": {
-			"parent": "cafe1c9e1c28fce5",
-			"name": "VB_Locked",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": false
-				}
-			}
-		},
 		"cafe9568763ba449": {
 			"parent": "cafee281b0a6970d",
 			"name": "CallElevatorButton",
@@ -1149039,7 +1148999,7 @@
 				},
 				"IsLocked": {
 					"type": "SEntityTemplateReference",
-					"value": "cafeb674815c601a",
+					"value": "cafea653df176064",
 					"postInit": true
 				}
 			},
@@ -1149060,25 +1149020,6 @@
 				"AudioEmitters": [
 					"fffffffffffffffe"
 				]
-			}
-		},
-		"cafe0fc238cc3b0f": {
-			"parent": "cafe1c9e1c28fce5",
-			"name": "TimerSimple",
-			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"Delay time (ms)": {
-					"type": "int32",
-					"value": 5000
-				}
-			},
-			"events": {
-				"Out": {
-					"Poll": [
-						"cafee5b1218af81f"
-					]
-				}
 			}
 		},
 		"cafe5c86f80f0c62": {
@@ -1149112,18 +1149053,6 @@
 				}
 			}
 		},
-		"cafe0f65a2c70d21": {
-			"parent": "cafe1c9e1c28fce5",
-			"name": "VB_Hacked",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": false
-				}
-			}
-		},
 		"cafef4854d43d552": {
 			"parent": "cafee281b0a6970d",
 			"name": "Poll_WasHacked",
@@ -1149139,25 +1149068,6 @@
 				"PollFalse": {
 					"SetTrue": [
 						"cafe956da19bddf4"
-					]
-				}
-			}
-		},
-		"cafee5b1218af81f": {
-			"parent": "cafe1c9e1c28fce5",
-			"name": "Poll_WasHacked",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rValueEntity": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe0f65a2c70d21"
-				}
-			},
-			"events": {
-				"PollFalse": {
-					"SetTrue": [
-						"cafeb674815c601a"
 					]
 				}
 			}
@@ -1341973,6 +1341883,116 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe56c42412c665": {
+			"parent": "cafe320d93e4f785",
+			"name": "Power",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe957818641bd7": {
+			"parent": "cafe56c42412c665",
+			"name": "Setpiece_General_Removedable_Fusebox",
+			"factory": "[assembly:/_pro/design/setpieces/setpiece_general_removeable_fusebox.template?/setpiece_general_removedable_fusebox.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_general_removeable_fusebox.template?/setpiece_general_removedable_fusebox.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -1.35,
+							"y": -5.29,
+							"z": -0.99
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed941abcc541a2",
+					"postInit": true
+				}
+			}
+		},
+		"cafea653df176064": {
+			"parent": "cafe56c42412c665",
+			"name": "VB_FuseNotPresent",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafe957818641bd7",
+						"exposedEntity": "FusePresent"
+					},
+					"postInit": true
+				}
+			}
+		},
+		"cafef0d0729dfbb7": {
+			"parent": "cafe957818641bd7",
+			"name": "fusebox_cabine_a",
+			"factory": "[assembly:/_pro/environment/geometry/props/electronics/fusebox_a.wl2?/fusebox_cabine_a.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.262,
+							"y": -0.066,
+							"z": 1.102
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe957818641bd7",
+					"postInit": true
+				}
+			}
+		},
+		"cafec73eacb85552": {
+			"parent": "cafe957818641bd7",
+			"name": "a_ext_detail_fusebox_a",
+			"factory": "[assembly:/_pro/environment/geometry/kits/vehicles/train_cargo_a.wl2?/a_ext_detail_fusebox_a.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.262,
+							"y": -0.066,
+							"z": 1.102
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -180.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe957818641bd7",
+					"postInit": true
 				}
 			}
 		}

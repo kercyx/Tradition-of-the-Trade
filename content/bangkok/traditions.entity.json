@@ -1150584,7 +1150584,11 @@
 				},
 				"m_fColorIntensity": {
 					"type": "float32",
-					"value": 1
+					"value": 0.15
+				},
+				"m_Color": {
+					"type": "SColorRGB",
+					"value": "#cfa8dd"
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -1342159,6 +1342163,1425 @@
 						"y": 4,
 						"z": 10
 					}
+				}
+			}
+		},
+		"cafe6b2a92b2fdd1": {
+			"parent": "cafec3c6c12156f6",
+			"name": "Projector",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe07c7ff7c2c9b": {
+			"parent": "cafe6b2a92b2fdd1",
+			"name": "Projector_Modern_A_Tamagozake",
+			"factory": "[assembly:/_pro/environment/templates/props/electronics/computers_a.template?/projector_modern_a_tamagozake.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/computers_a.template?/projector_modern_a_tamagozake.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 7.510971,
+							"y": -7.1442323,
+							"z": 0.61167526
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.05595291
+						}
+					}
+				},
+				"On": {
+					"type": "bool",
+					"value": true
+				},
+				"m_diffuseColor": {
+					"type": "SColorRGB",
+					"value": "#ffcccc"
+				},
+				"LitDustIntensity": {
+					"type": "float32",
+					"value": 5.0
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 25
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_STATIC"
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 12.0,
+						"y": 15.0
+					}
+				},
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.39800000190734863,
+						"y": 0.4075379967689514
+					}
+				},
+				"m_fLightFadeDistance": {
+					"type": "float32",
+					"value": 30.0
+				},
+				"m_ProjectorMap": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/environment/textures/props/electronic/projector_pictures_traditions.texture?/emissive_devroom.tex](ascolormap).pc_tex",
+						"type": "normal"
+					}
+				},
+				"GlowPower": {
+					"type": "float32",
+					"value": 200.0
+				},
+				"m_fAspectXByY": {
+					"type": "float32",
+					"value": 0.30000001192092896
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6"
+				},
+				"LightTransformParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1d0400dfb4e7",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnBroken": {
+					"MakeInvisible": [
+						"cafe77e0422e193c"
+					]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe1d0400dfb4e7": {
+			"parent": "cafe6b2a92b2fdd1",
+			"name": "Composite",
+			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 7.5208893,
+							"y": -7.174994,
+							"z": 0.62828445
+						},
+						"rotation": {
+							"x": -2.5877905,
+							"y": 0.9082697,
+							"z": 2.879751
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6"
+				}
+			}
+		},
+		"cafe4c135321fb45": {
+			"parent": "cafe6b2a92b2fdd1",
+			"name": "LightTransform",
+			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1d0400dfb4e7"
+				}
+			}
+		},
+		"cafe77e0422e193c": {
+			"parent": "cafe6b2a92b2fdd1",
+			"name": "Light_Projector_HighPrio",
+			"factory": "[modules:/zlightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.00002551079,
+							"y": -0.2007714,
+							"z": 0.093161
+						},
+						"rotation": {
+							"x": -100.16189,
+							"y": 0.0,
+							"z": -180.0
+						}
+					}
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 12.0,
+						"y": 15.0
+					}
+				},
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.39800000190734863,
+						"y": 0.4075379967689514
+					}
+				},
+				"m_fDiffusePower": {
+					"type": "float32",
+					"value": 7.0
+				},
+				"m_ProjectorMap": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/environment/textures/props/electronic/projector_pictures_tamagozake.texture?/emissive_c.tex](ascolormap).pc_tex",
+						"type": "normal"
+					}
+				},
+				"m_fAspectXByY": {
+					"type": "float32",
+					"value": 0.30000001192092896
+				},
+				"m_eLightType": {
+					"type": "ILightEntity.ELightType",
+					"value": "LT_SQUARESPOT"
+				},
+				"m_vProjectorMapUVVelocity": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.0,
+						"y": 0.0
+					}
+				},
+				"m_vProjectorMapTiling": {
+					"type": "SVector2",
+					"value": {
+						"x": 1.0,
+						"y": 1.0
+					}
+				},
+				"m_bCastShadows": {
+					"type": "bool",
+					"value": true
+				},
+				"m_vProjectorMapOffset": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.0,
+						"y": 0.0
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bEnableLightFade": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eRoomLightFlow": {
+					"type": "ILightEntity.ERoomLightFlow",
+					"value": "LOCAL"
+				},
+				"m_bHighShadowPriority": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bCrowdCastShadows": {
+					"type": "bool",
+					"value": false
+				},
+				"m_fShadowFadeDistance": {
+					"type": "float32",
+					"value": 50.0
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4c135321fb45",
+					"postInit": true
+				}
+			}
+		},
+		"cafe73bce4b01053": {
+			"parent": "cafec3c6c12156f6",
+			"name": "Props",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafeffa342859568": {
+			"parent": "cafeb5138474a6ce",
+			"name": "bar_fridge_e_Empty",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_marrakesh_a.template?/bar_fridge_e_empty.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_marrakesh_a.template?/bar_fridge_e_empty.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.008669,
+							"y": 0.375381,
+							"z": 0.235366
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.94402
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.2274999618530271,
+						"y": 1.0,
+						"z": 1.0
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb5138474a6ce",
+					"postInit": true
+				}
+			}
+		},
+		"cafeba6ac7a5f2f3": {
+			"parent": "cafeb5138474a6ce",
+			"name": "fence_metal_dirty_a",
+			"factory": "[assembly:/_pro/environment/templates/props/industrial/scaffolds_a.template?/fence_metal_dirty_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/industrial/scaffolds_a.template?/fence_metal_dirty_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.008656,
+							"y": -0.406982,
+							"z": -0.014102
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.0,
+						"y": 0.9968379735946656,
+						"z": 0.9729160070419312
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb5138474a6ce",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb5138474a6ce": {
+			"parent": "cafe73bce4b01053",
+			"name": "stand_3x1_a00",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/levels/miami/mobilehome_modules_a.wl2?/stand_3x1_b.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/levels/miami/mobilehome_modules_a.wl2?/stand_3x1_b.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 3.3817291,
+							"y": -6.0351315,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.2701499462127686,
+						"y": 0.7804520130157471,
+						"z": 1.0
+					}
+				},
+				"assembly:/_pro/environment/materials/generic/plastic/resin_white_c.mi": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/environment/materials/generic/metal/metal_galvanized_weathered_b.mi].pc_mi",
+						"type": "normal"
+					}
+				},
+				"m_fLODScale": {
+					"type": "float32",
+					"value": 2.0
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6"
+				}
+			}
+		},
+		"cafea721895f17dc": {
+			"parent": "cafeb5138474a6ce",
+			"name": "Medium_Glass_breadsticks_A",
+			"factory": "[assembly:/_pro/environment/templates/props/food/food_bakery_a.template?/medium_glass_breadsticks_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/food/food_bakery_a.template?/medium_glass_breadsticks_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 1.473891,
+							"y": -0.158051,
+							"z": 1.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.94402
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb5138474a6ce"
+				}
+			}
+		},
+		"cafee46ed99f48e9": {
+			"parent": "cafe73bce4b01053",
+			"name": "pool_table_modern_a",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/leisure/pool_table_modern_a.wl2?/pool_table_modern_a.prim].entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 6.934723,
+							"y": -2.6247315,
+							"z": -0.0001373291
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.05595291
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6"
+				}
+			}
+		},
+		"cafe031bd0c2d4bf": {
+			"parent": "cafe73bce4b01053",
+			"name": "pool_table_fixture_a",
+			"factory": "[assembly:/_pro/environment/templates/levels/fox/assets_fox_a.template?/pool_table_fixture_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/levels/fox/assets_fox_a.template?/pool_table_fixture_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 6.9333496,
+							"y": -2.7200837,
+							"z": 2.7682762
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 25.0
+				},
+				"GlowPower": {
+					"type": "float32",
+					"value": 1500.0
+				},
+				"m_diffuseColor": {
+					"type": "SColorRGB",
+					"value": "#bf90d1"
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 5.179999828338623,
+						"y": 7.03000020980835
+					}
+				},
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.6299999952316284,
+						"y": 1.3841099739074707
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe9ad58a5fbe2e": {
+			"parent": "cafe73bce4b01053",
+			"name": "table_low_livingroom_a",
+			"factory": "[assembly:/_pro/environment/geometry/props/furniture/hokkaido_coffee_table_a.wl2?/table_low_livingroom_a.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 7.720108,
+							"y": -7.180304,
+							"z": 0.000049591064
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.05595291
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.6491770148277283,
+						"y": 0.9143949747085572,
+						"z": 1.0
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			}
+		},
+		"cafe42e4ec763496": {
+			"parent": "cafe198fb200ae18",
+			"name": "Cups_Plastic_B_Blue",
+			"factory": "[assembly:/_pro/environment/templates/props/utensils/kitchen_utensils_a.template?/cups_plastic_b_blue.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/utensils/kitchen_utensils_a.template?/cups_plastic_b_blue.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.11853,
+							"y": 0.119579,
+							"z": 1.000255
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.01977
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe198fb200ae18",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe198fb200ae18": {
+			"parent": "cafe73bce4b01053",
+			"name": "Beer_Tap_Mobile_A_00",
+			"factory": "[assembly:/_pro/environment/templates/levels/miami/cocktails_miami_a.template?/beer_tap_mobile_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/levels/miami/cocktails_miami_a.template?/beer_tap_mobile_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 3.568222,
+							"y": -5.5140896,
+							"z": 0.0008239746
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8b212d6afdf8": {
+			"parent": "cafe198fb200ae18",
+			"name": "Cups_Plastic_A_Blue",
+			"factory": "[assembly:/_pro/environment/templates/props/utensils/kitchen_utensils_a.template?/cups_plastic_a_blue.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/utensils/kitchen_utensils_a.template?/cups_plastic_a_blue.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.242199,
+							"y": 0.182093,
+							"z": 1.000255
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.01977
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe198fb200ae18",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe0327edcda387": {
+			"parent": "cafe73bce4b01053",
+			"name": "Container_Beer_A_00",
+			"factory": "[assembly:/_pro/environment/templates/props/containers/kitchen_containers_a.template?/container_beer_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/containers/kitchen_containers_a.template?/container_beer_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 2.6237183,
+							"y": -7.5809383,
+							"z": 0.0009498596
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.05595291
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.1024999618530271,
+						"y": 1.1024999618530271,
+						"z": 1.1024999618530271
+					}
+				},
+				"Darklight": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8dadbc3eb927": {
+			"parent": "cafe73bce4b01053",
+			"name": "Fan_Ceiling_A_00",
+			"factory": "[assembly:/_pro/environment/templates/props/electronics/electronics_fans_a.template?/fan_ceiling_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/electronics_fans_a.template?/fan_ceiling_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 7.351639,
+							"y": -7.078055,
+							"z": 2.9991302
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.05595291
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafeea39d7de8e0e": {
+			"parent": "cafe73bce4b01053",
+			"name": "rubber_floor_cover_a_00",
+			"factory": "[assembly:/_pro/environment/templates/props/street_props/miami_street_food_vendor_a.template?/rubber_floor_cover_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/street_props/miami_street_food_vendor_a.template?/rubber_floor_cover_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 3.3691711,
+							"y": -6.9643917,
+							"z": 0.99144363
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.41519099473953247,
+						"y": 0.3959839940071106,
+						"z": 3.0
+					}
+				},
+				"m_fLODScale": {
+					"type": "float32",
+					"value": 2.0
+				},
+				"m_bCastShadows": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			}
+		},
+		"cafe4df5ed8e7498": {
+			"parent": "cafe73bce4b01053",
+			"name": "Restaurant_Bar_Stool_A_00",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/restaurant_furniture_a.template?/restaurant_bar_stool_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/restaurant_furniture_a.template?/restaurant_bar_stool_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4.2062073,
+							"y": -7.443426,
+							"z": 0.0008506775
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.05595291
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			}
+		},
+		"cafe451aafe36f3a": {
+			"parent": "cafe8f064056b5df",
+			"name": "FlightCase_Sticker_D_00",
+			"factory": "[assembly:/_pro/environment/geometry/props/containers/flightcases_b.wl2?/flightcase_sticker_d_00.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.488151,
+							"y": 0.093008,
+							"z": 1.575841
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8f064056b5df",
+					"postInit": true
+				}
+			}
+		},
+		"cafef18385f76d91": {
+			"parent": "cafe8f064056b5df",
+			"name": "FlightCase_Sticker_D_00_01",
+			"factory": "[assembly:/_pro/environment/geometry/props/containers/flightcases_b.wl2?/flightcase_sticker_d_00.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.487101,
+							"y": 0.093008,
+							"z": 1.575841
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8f064056b5df",
+					"postInit": true
+				}
+			}
+		},
+		"cafeeb4343e90274": {
+			"parent": "cafe8f064056b5df",
+			"name": "DarkLight15",
+			"factory": "[modules:/zdarklightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdarklightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.02256,
+							"y": 0.098378,
+							"z": 0.718503
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"m_eLightType": {
+					"type": "ILightEntity.ELightType",
+					"value": "LT_ENVIRONMENT"
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.375059962272644,
+						"y": 1.4783600568771362,
+						"z": 1.6920100450515747
+					}
+				},
+				"m_vBoxFadeNeg": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.5292750000953674,
+						"y": 0.3718590140342712,
+						"z": 0.0
+					}
+				},
+				"m_vBoxFadePos": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.3915880024433136,
+						"y": 0.314983993768692,
+						"z": 1.583940029144287
+					}
+				},
+				"m_fDiffusePower": {
+					"type": "float32",
+					"value": 0.699999988079071
+				},
+				"m_bEnableLightFade": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8f064056b5df",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8f064056b5df": {
+			"parent": "cafe73bce4b01053",
+			"name": "Loudspeaker_A_00",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/electronics/loudspeaker_a.wl2?/loudspeaker_a_00.prim].entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4.2963715,
+							"y": -11.833044,
+							"z": 0.10777664
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -172.44772
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6"
+				}
+			},
+			"propertyAliases": {
+				"Dark_Light": [
+					{
+						"originalProperty": "m_bVisible",
+						"originalEntity": "cafeeb4343e90274"
+					}
+				]
+			}
+		},
+		"cafe6f0dd0ce8fed": {
+			"parent": "cafe32f78265be6e",
+			"name": "FlightCase_Sticker_D_00",
+			"factory": "[assembly:/_pro/environment/geometry/props/containers/flightcases_b.wl2?/flightcase_sticker_d_00.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.488151,
+							"y": 0.093008,
+							"z": 1.575841
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe32f78265be6e",
+					"postInit": true
+				}
+			}
+		},
+		"cafec01790c89a85": {
+			"parent": "cafe32f78265be6e",
+			"name": "FlightCase_Sticker_D_00_01",
+			"factory": "[assembly:/_pro/environment/geometry/props/containers/flightcases_b.wl2?/flightcase_sticker_d_00.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.487101,
+							"y": 0.093008,
+							"z": 1.575841
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe32f78265be6e",
+					"postInit": true
+				}
+			}
+		},
+		"cafe23cb31b88e0c": {
+			"parent": "cafe32f78265be6e",
+			"name": "DarkLight15",
+			"factory": "[modules:/zdarklightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdarklightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.02256,
+							"y": 0.098378,
+							"z": 0.718503
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"m_eLightType": {
+					"type": "ILightEntity.ELightType",
+					"value": "LT_ENVIRONMENT"
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.375059962272644,
+						"y": 1.4783600568771362,
+						"z": 1.6920100450515747
+					}
+				},
+				"m_vBoxFadeNeg": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.5292750000953674,
+						"y": 0.3718590140342712,
+						"z": 0.0
+					}
+				},
+				"m_vBoxFadePos": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.3915880024433136,
+						"y": 0.314983993768692,
+						"z": 1.583940029144287
+					}
+				},
+				"m_fDiffusePower": {
+					"type": "float32",
+					"value": 0.699999988079071
+				},
+				"m_bEnableLightFade": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe32f78265be6e",
+					"postInit": true
+				}
+			}
+		},
+		"cafe32f78265be6e": {
+			"parent": "cafe73bce4b01053",
+			"name": "Loudspeaker_A_00_01",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/electronics/loudspeaker_a.wl2?/loudspeaker_a_00.prim].entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 9.158646,
+							"y": -5.298926,
+							"z": 0.12239075
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 77.51159
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6"
+				}
+			},
+			"propertyAliases": {
+				"Dark_Light": [
+					{
+						"originalProperty": "m_bVisible",
+						"originalEntity": "cafe23cb31b88e0c"
+					}
+				]
+			}
+		},
+		"cafe60e6ee733a07": {
+			"parent": "cafe73bce4b01053",
+			"name": "Sofa_Leather_Antique_A_HIPS",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/sofa_leather_antique_a_hips.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/sofa_leather_antique_a_hips.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 7.443634,
+							"y": -5.473639,
+							"z": -0.0001373291
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.05595291
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.8999999761581421,
+						"y": 0.8999999761581421,
+						"z": 0.9700000286102296
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb86974c03ad6": {
+			"parent": "cafe73bce4b01053",
+			"name": "Sofa_Leather_Antique_A_HIPS_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/sofa_leather_antique_a_hips.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/sofa_leather_antique_a_hips.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 9.174866,
+							"y": -7.294989,
+							"z": 0.0008163452
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.8999999761581421,
+						"y": 0.8999999761581421,
+						"z": 0.9700000286102296
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			}
+		},
+		"cafe82748de8826d": {
+			"parent": "cafe73bce4b01053",
+			"name": "Restaurant_Bar_Stool_A_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/restaurant_furniture_a.template?/restaurant_bar_stool_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/restaurant_furniture_a.template?/restaurant_bar_stool_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4.205368,
+							"y": -6.689245,
+							"z": 0.0008506775
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.05595291
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			}
+		},
+		"cafe0f2037a194e8": {
+			"parent": "cafe73bce4b01053",
+			"name": "Restaurant_Bar_Stool_A_02",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/restaurant_furniture_a.template?/restaurant_bar_stool_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/restaurant_furniture_a.template?/restaurant_bar_stool_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4.204834,
+							"y": -5.941305,
+							"z": 0.0008506775
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.05595291
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			}
+		},
+		"cafecc021eaa8073": {
+			"parent": "cafe73bce4b01053",
+			"name": "Restaurant_Bar_Stool_A_03",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/restaurant_furniture_a.template?/restaurant_bar_stool_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/restaurant_furniture_a.template?/restaurant_bar_stool_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4.2043,
+							"y": -5.195532,
+							"z": 0.0008506775
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.05595291
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			}
+		},
+		"cafea71c232851ef": {
+			"parent": "cafe73bce4b01053",
+			"name": "Restaurant_Bar_Stool_A_04",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/restaurant_furniture_a.template?/restaurant_bar_stool_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/restaurant_furniture_a.template?/restaurant_bar_stool_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4.2036285,
+							"y": -4.4678555,
+							"z": 0.0008506775
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.05595291
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			}
+		},
+		"cafe29722334c396": {
+			"parent": "cafe73bce4b01053",
+			"name": "club_security_building_a_interior_neon_Flash_yellow_B",
+			"factory": "[assembly:/_pro/environment/templates/levels/fox/rave_light_elements_fox_a.template?/club_security_building_a_interior_neon_flash_yellow_b.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/levels/fox/rave_light_elements_fox_a.template?/club_security_building_a_interior_neon_flash_yellow_b.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 9.752426,
+							"y": -8.8160925,
+							"z": 1.6066513
+						},
+						"rotation": {
+							"x": -0.00023874902,
+							"y": 9.870996,
+							"z": 90.000015
+						}
+					}
+				},
+				"365420694": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/environment/materials/generic/misc/fox_glowing_h.mi].pc_mi",
+						"type": "normal"
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.975000023841858,
+						"y": 0.975000023841858,
+						"z": 0.975000023841858
+					}
+				},
+				"m_bVisibleInBoxReflection": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec3c6c12156f6",
+					"postInit": true
+				}
+			}
+		},
+		"cafe9d9d0ffbeac5": {
+			"parent": "cafe29722334c396",
+			"name": "HM5ShotListener",
+			"factory": "[modules:/zhm5shotlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zhm5shotlistenerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_Listener": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe29722334c396"
+					]
+				}
+			},
+			"events": {
+				"OnHit": {
+					"Disable": [
+						"cafe9d9d0ffbeac5"
+					],
+					"DiffusePower": [
+						{
+							"ref": "cafef2640cc3d6fb",
+							"value": {
+								"type": "float32",
+								"value": 0.0
+							}
+						}
+					]
+				}
+			}
+		},
+		"cafef2640cc3d6fb": {
+			"parent": "cafe29722334c396",
+			"name": "neon_yellow_04",
+			"factory": "[modules:/zlightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -1.143939,
+							"y": -0.3370781,
+							"z": 0.3713133
+						},
+						"rotation": {
+							"x": -65.24472,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"m_eLightType": {
+					"type": "ILightEntity.ELightType",
+					"value": "LT_CAPSULE"
+				},
+				"m_bCastShadows": {
+					"type": "bool",
+					"value": false
+				},
+				"m_fDiffusePower": {
+					"type": "float32",
+					"value": 9.0
+				},
+				"m_diffuseColor": {
+					"type": "SColorRGB",
+					"value": "#f5ed58"
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.6442530155181885,
+						"y": 2.0
+					}
+				},
+				"m_vAreaQuadSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.25,
+						"y": 1.5499999523162842
+					}
+				},
+				"m_fCapsuleHeight": {
+					"type": "float32",
+					"value": 2.672187089920044
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bEnableLightFade": {
+					"type": "bool",
+					"value": true
+				},
+				"m_vNearAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.1109910011291504,
+						"y": 0.6342530250549316
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe29722334c396"
 				}
 			}
 		}

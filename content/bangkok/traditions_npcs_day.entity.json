@@ -16703,18 +16703,6 @@
 				}
 			}
 		},
-		"cafece76b1f7565c": {
-			"parent": "cafed8ffdbb9c74d",
-			"name": "Actor Conscious",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
 		"cafeaa417b93f2aa": {
 			"parent": "cafe969e74a560b1",
 			"name": "Jogger",
@@ -16802,7 +16790,7 @@
 			}
 		},
 		"cafed8ffdbb9c74d": {
-			"parent": "cafe7afaf35a3c5a",
+			"parent": "cafed8c4a60d316e",
 			"name": "Jogger",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
@@ -16884,18 +16872,6 @@
 						"cafe969e74a560b1"
 					],
 					"postInit": true
-				}
-			}
-		},
-		"cafec51338112447": {
-			"parent": "cafed8ffdbb9c74d",
-			"name": "Actor alive",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": true
 				}
 			}
 		},
@@ -17038,22 +17014,7 @@
 				}
 			},
 			"events": {
-				"OnDead": {
-					"SetFalse": [
-						"cafec51338112447",
-						"cafece76b1f7565c"
-					]
-				},
-				"OnPacified": {
-					"SetFalse": [
-						"cafece76b1f7565c"
-					]
-				},
 				"OnAlive": {
-					"SetTrue": [
-						"cafece76b1f7565c",
-						"cafec51338112447"
-					],
 					"Set": [
 						"cafe631236312dca"
 					]
@@ -17217,18 +17178,6 @@
 				}
 			}
 		},
-		"cafe54a06e348631": {
-			"parent": "cafe7afaf35a3c5a",
-			"name": "Inside Shops",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafec1741afeaba6": {
-			"parent": "cafe54a06e348631",
-			"name": "Sommelier",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
 		"cafe735738ccd9e3": {
 			"parent": "cafe6da34c186525",
 			"name": "ActorDeath",
@@ -17243,7 +17192,7 @@
 			}
 		},
 		"cafe6da34c186525": {
-			"parent": "cafec1741afeaba6",
+			"parent": "cafe329e09b3a820",
 			"name": "CHAR_Civilian_Sommelier",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
@@ -17389,12 +17338,6 @@
 				}
 			}
 		},
-		"cafe52a176dac53f": {
-			"parent": "cafe54a06e348631",
-			"name": "Butcher",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
 		"cafe015863201ad0": {
 			"parent": "cafeb6b0b5d8b53a",
 			"name": "ActorDeath",
@@ -17409,7 +17352,7 @@
 			}
 		},
 		"cafeb6b0b5d8b53a": {
-			"parent": "cafe52a176dac53f",
+			"parent": "cafe329e09b3a820",
 			"name": "CHAR_Civilian_Butcher",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
@@ -17688,79 +17631,6 @@
 				"Replicable": [
 					"fffffffffffffffe"
 				]
-			}
-		},
-		"cafea9db1e6b8221": {
-			"parent": "cafe2af038cc635e",
-			"name": "ActorDeath",
-			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
-			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
-			"properties": {
-				"m_rActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe2af038cc635e"
-				}
-			},
-			"events": {
-				"OnDead": {
-					"SetFalse": [
-						"cafe7fdbd84a74b8",
-						"cafef57402c22152"
-					]
-				},
-				"OnPacified": {
-					"SetFalse": [
-						"cafef57402c22152"
-					]
-				},
-				"OnAlive": {
-					"SetTrue": [
-						"cafef57402c22152",
-						"cafe7fdbd84a74b8"
-					]
-				}
-			}
-		},
-		"cafe459efab8ff34": {
-			"parent": "cafe2af038cc635e",
-			"name": "Values",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe6a2036482a6f": {
-			"parent": "cafe2af038cc635e",
-			"name": "ActorProxy",
-			"factory": "[modules:/zactorproxyentity.class].pc_entitytype",
-			"blueprint": "[modules:/zactorproxyentity.class].pc_entityblueprint",
-			"properties": {
-				"m_rActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe2af038cc635e"
-				}
-			}
-		},
-		"cafe7fdbd84a74b8": {
-			"parent": "cafe459efab8ff34",
-			"name": "Alive",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
-		"cafef57402c22152": {
-			"parent": "cafe459efab8ff34",
-			"name": "Conscious",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": true
-				}
 			}
 		},
 		"cafe580a843a085f": {
@@ -18128,79 +17998,6 @@
 				]
 			}
 		},
-		"cafe5412ebd77f31": {
-			"parent": "cafe50fe96179539",
-			"name": "ActorDeath",
-			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
-			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
-			"properties": {
-				"m_rActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe50fe96179539"
-				}
-			},
-			"events": {
-				"OnDead": {
-					"SetFalse": [
-						"cafe95296f785b43",
-						"cafe770083727bca"
-					]
-				},
-				"OnPacified": {
-					"SetFalse": [
-						"cafe770083727bca"
-					]
-				},
-				"OnAlive": {
-					"SetTrue": [
-						"cafe770083727bca",
-						"cafe95296f785b43"
-					]
-				}
-			}
-		},
-		"cafe82e82366af0c": {
-			"parent": "cafe50fe96179539",
-			"name": "Values",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafef0c53790dc8c": {
-			"parent": "cafe50fe96179539",
-			"name": "ActorProxy",
-			"factory": "[modules:/zactorproxyentity.class].pc_entitytype",
-			"blueprint": "[modules:/zactorproxyentity.class].pc_entityblueprint",
-			"properties": {
-				"m_rActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe50fe96179539"
-				}
-			}
-		},
-		"cafe95296f785b43": {
-			"parent": "cafe82e82366af0c",
-			"name": "Alive",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
-		"cafe770083727bca": {
-			"parent": "cafe82e82366af0c",
-			"name": "Conscious",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
 		"cafe5cc6f09d2271": {
 			"parent": "cafe50fe96179539",
 			"name": "DramaSituation",
@@ -18247,12 +18044,6 @@
 				}
 			}
 		},
-		"cafe46110300ab46": {
-			"parent": "cafe54a06e348631",
-			"name": "Restaurant",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
 		"cafe56df8e8e573f": {
 			"parent": "cafe806edc62d506",
 			"name": "ActorDeath",
@@ -18267,7 +18058,7 @@
 			}
 		},
 		"cafe806edc62d506": {
-			"parent": "cafe46110300ab46",
+			"parent": "cafe329e09b3a820",
 			"name": "CHAR_Civilian_Waiter",
 			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
@@ -18519,79 +18310,6 @@
 				]
 			}
 		},
-		"cafef56f98b3cef0": {
-			"parent": "cafed2bbfe92db3c",
-			"name": "ActorDeath",
-			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
-			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
-			"properties": {
-				"m_rActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafed2bbfe92db3c"
-				}
-			},
-			"events": {
-				"OnDead": {
-					"SetFalse": [
-						"cafeeace7012df82",
-						"cafe50338f4e971b"
-					]
-				},
-				"OnPacified": {
-					"SetFalse": [
-						"cafe50338f4e971b"
-					]
-				},
-				"OnAlive": {
-					"SetTrue": [
-						"cafe50338f4e971b",
-						"cafeeace7012df82"
-					]
-				}
-			}
-		},
-		"cafecfa76f71da7a": {
-			"parent": "cafed2bbfe92db3c",
-			"name": "Values",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe1dae2254fa44": {
-			"parent": "cafed2bbfe92db3c",
-			"name": "ActorProxy",
-			"factory": "[modules:/zactorproxyentity.class].pc_entitytype",
-			"blueprint": "[modules:/zactorproxyentity.class].pc_entityblueprint",
-			"properties": {
-				"m_rActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafed2bbfe92db3c"
-				}
-			}
-		},
-		"cafeeace7012df82": {
-			"parent": "cafecfa76f71da7a",
-			"name": "Alive",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
-		"cafe50338f4e971b": {
-			"parent": "cafecfa76f71da7a",
-			"name": "Conscious",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
 		"cafe0eb9c083e143": {
 			"parent": "cafed2bbfe92db3c",
 			"name": "DramaSituation",
@@ -18648,14 +18366,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 132.0121,
-							"y": -142.9261,
-							"z": 49.688866
+							"x": 131.58769,
+							"y": -144.92053,
+							"z": 49.688858
 						},
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 87.84659
+							"z": -145.5616
 						}
 					}
 				},
@@ -18973,79 +18691,6 @@
 				"Replicable": [
 					"fffffffffffffffe"
 				]
-			}
-		},
-		"cafebc3c435e7768": {
-			"parent": "cafe19f4697406dc",
-			"name": "ActorDeath",
-			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
-			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
-			"properties": {
-				"m_rActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe19f4697406dc"
-				}
-			},
-			"events": {
-				"OnDead": {
-					"SetFalse": [
-						"cafecd21dff079f0",
-						"cafe4b5f6af209e7"
-					]
-				},
-				"OnPacified": {
-					"SetFalse": [
-						"cafe4b5f6af209e7"
-					]
-				},
-				"OnAlive": {
-					"SetTrue": [
-						"cafe4b5f6af209e7",
-						"cafecd21dff079f0"
-					]
-				}
-			}
-		},
-		"cafe1d5f8b6ad493": {
-			"parent": "cafe19f4697406dc",
-			"name": "Values",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe5a574d6e274e": {
-			"parent": "cafe19f4697406dc",
-			"name": "ActorProxy",
-			"factory": "[modules:/zactorproxyentity.class].pc_entitytype",
-			"blueprint": "[modules:/zactorproxyentity.class].pc_entityblueprint",
-			"properties": {
-				"m_rActor": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe19f4697406dc"
-				}
-			}
-		},
-		"cafecd21dff079f0": {
-			"parent": "cafe1d5f8b6ad493",
-			"name": "Alive",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
-		"cafe4b5f6af209e7": {
-			"parent": "cafe1d5f8b6ad493",
-			"name": "Conscious",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": true
-				}
 			}
 		},
 		"cafe0881a19a9703": {
@@ -21337,14 +20982,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 97.22374,
-							"y": -162.11635,
-							"z": 44.496593
+							"x": 69.1115,
+							"y": -151.00586,
+							"z": 44.701103
 						},
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -18.687986
+							"z": -58.208466
 						}
 					}
 				},

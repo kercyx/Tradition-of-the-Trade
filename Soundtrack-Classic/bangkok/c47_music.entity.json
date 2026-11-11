@@ -1,0 +1,109 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/bangkok/c47_music.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/bangkok/c47_music.brick].pc_entityblueprint",
+	"subType": "brick",
+	"rootEntity": "fffffffffffffffe",
+	"subEntities": {
+		"fffffffffffffffe": {
+			"parent": null,
+			"name": "C47_Music",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafee521757402c1": {
+			"parent": "fffffffffffffffe",
+			"name": "Classic Soundtrack",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafef1edfeaa848e": {
+			"parent": "cafee521757402c1",
+			"name": "Trigger Ave Maria",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eEvent": {
+					"type": "EGameEventType",
+					"value": "GET_GameplayStart"
+				}
+			},
+			"events": {
+				"EventOccurred": {
+					"Start": [
+						"cafe7c8be12b095c"
+					]
+				}
+			}
+		},
+		"cafeb77ea4334d72": {
+			"parent": "cafee521757402c1",
+			"name": "HandlerStandIn",
+			"factory": "[modules:/zhandlerstandin.class].pc_entitytype",
+			"blueprint": "[modules:/zhandlerstandin.class].pc_entityblueprint"
+		},
+		"cafe7c8be12b095c": {
+			"parent": "cafee521757402c1",
+			"name": "CharacterSpeak",
+			"factory": "[modules:/zcharacterspeakentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcharacterspeakentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/sound/wwise/originals/music/c47_hotel_themes.sweetdialogitem].pc_dialogevent"
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb77ea4334d72",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnCompleted": {
+					"In": [
+						"cafea9b91f78f741"
+					]
+				}
+			}
+		},
+		"cafea9b91f78f741": {
+			"parent": "cafee521757402c1",
+			"name": "TimerSimple",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 50
+				}
+			},
+			"events": {
+				"Out": {
+					"Start": [
+						"cafe7c8be12b095c"
+					]
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [
+		{
+			"ref": "cafe4a5e488bdd78",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+		}
+	],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [
+		"[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+	],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [
+		{
+			"resource": "00C685B9D370F045",
+			"type": "normal"
+		}
+	],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

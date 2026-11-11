@@ -1,0 +1,328 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/bangkok/contracts_music.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/bangkok/contracts_music.brick].pc_entityblueprint",
+	"subType": "brick",
+	"rootEntity": "fffffffffffffffe",
+	"subEntities": {
+		"fffffffffffffffe": {
+			"parent": null,
+			"name": "Contracts_Music",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafea347cd9b00bd": {
+			"parent": "cafed4ca967ea60c",
+			"name": "GameTensionCondition",
+			"factory": "[modules:/zgametensioncondition.class].pc_entitytype",
+			"blueprint": "[modules:/zgametensioncondition.class].pc_entityblueprint",
+			"properties": {
+				"m_eMaxTension": {
+					"type": "EGameTension",
+					"value": "EGT_Combat"
+				},
+				"m_eMinTension": {
+					"type": "EGameTension",
+					"value": "EGT_AlertedHigh"
+				},
+				"m_bGuardToHitman": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe0a75343a2973": {
+			"parent": "cafea347cd9b00bd",
+			"name": "ValueBool_Operation",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafea347cd9b00bd"
+					]
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"In": [
+						"cafeae787e12e25d"
+					],
+					"Abort": [
+						"cafea6ad5b539345"
+					]
+				},
+				"OnFalse": {
+					"In": [
+						"cafea6ad5b539345"
+					]
+				}
+			}
+		},
+		"cafe01fd9ca8aa7e": {
+			"parent": "fffffffffffffffe",
+			"name": "Classic Soundtrack",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe490afde2b7be": {
+			"parent": "cafe01fd9ca8aa7e",
+			"name": "Trigger Ave Maria",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eEvent": {
+					"type": "EGameEventType",
+					"value": "GET_GameplayStart"
+				}
+			},
+			"events": {
+				"EventOccurred": {
+					"Start": [
+						"cafe10523961d031"
+					]
+				}
+			}
+		},
+		"cafe8d9d625fa7ff": {
+			"parent": "cafe01fd9ca8aa7e",
+			"name": "HandlerStandIn",
+			"factory": "[modules:/zhandlerstandin.class].pc_entitytype",
+			"blueprint": "[modules:/zhandlerstandin.class].pc_entityblueprint"
+		},
+		"cafe10523961d031": {
+			"parent": "cafeae810cb15475",
+			"name": "BudapestBathHotel",
+			"factory": "[modules:/zcharacterspeakentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcharacterspeakentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/sound/wwise/originals/music/budapestbathhotel.sweetdialogitem].pc_dialogevent"
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8d9d625fa7ff",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnCompleted": {
+					"In": [
+						"cafedcefc845b34d"
+					]
+				}
+			}
+		},
+		"cafedcefc845b34d": {
+			"parent": "cafe8838091d071d",
+			"name": "TimerforSlaughterhouse",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 50
+				}
+			},
+			"events": {
+				"Out": {
+					"Start": [
+						"cafe8838091d071d"
+					]
+				}
+			}
+		},
+		"cafe8838091d071d": {
+			"parent": "cafeae810cb15475",
+			"name": "Slaughterhouse",
+			"factory": "[modules:/zcharacterspeakentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcharacterspeakentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/sound/wwise/originals/music/slaughterhouse.sweetdialogitem].pc_dialogevent"
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8d9d625fa7ff",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnCompleted": {
+					"In": [
+						"cafef312a10ae62f"
+					]
+				}
+			}
+		},
+		"cafed4ca967ea60c": {
+			"parent": "cafeae810cb15475",
+			"name": "Combat Music",
+			"factory": "[modules:/zcharacterspeakentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcharacterspeakentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/sound/wwise/originals/music/sanitariumcombat.sweetdialogitem].pc_dialogevent"
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8d9d625fa7ff",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnCompleted": {
+					"In": [
+						"cafeae787e12e25d"
+					]
+				}
+			}
+		},
+		"cafeae810cb15475": {
+			"parent": "cafe01fd9ca8aa7e",
+			"name": "Tracks",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafef312a10ae62f": {
+			"parent": "cafe10523961d031",
+			"name": "TimerforBudapestBath",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 50
+				}
+			},
+			"events": {
+				"Out": {
+					"Start": [
+						"cafe10523961d031"
+					]
+				}
+			}
+		},
+		"cafeae787e12e25d": {
+			"parent": "cafed4ca967ea60c",
+			"name": "TimerforCombatMusic",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 50
+				}
+			},
+			"events": {
+				"Out": {
+					"Start": [
+						"cafed4ca967ea60c"
+					],
+					"Stop": [
+						"cafe8838091d071d",
+						"cafe10523961d031"
+					]
+				}
+			}
+		},
+		"cafea6ad5b539345": {
+			"parent": "cafe01fd9ca8aa7e",
+			"name": "TimerforExitingCombat",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 600
+				}
+			},
+			"events": {
+				"Out": {
+					"In": [
+						"cafeb03c153e3635"
+					],
+					"Stop": [
+						"cafed4ca967ea60c"
+					]
+				}
+			}
+		},
+		"cafeb03c153e3635": {
+			"parent": "cafea6ad5b539345",
+			"name": "Pick Ambient Track",
+			"factory": "[modules:/zsignalrandomrouteentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalrandomrouteentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_nMaxOutPinNum": {
+					"type": "int32",
+					"value": 2
+				},
+				"m_bShuffleOnEachLoop": {
+					"type": "bool",
+					"value": true
+				}
+			},
+			"events": {
+				"Out1": {
+					"Start": [
+						"cafe10523961d031"
+					]
+				},
+				"Out2": {
+					"Start": [
+						"cafe8838091d071d"
+					]
+				}
+			}
+		},
+		"cafe145308a078b8": {
+			"parent": "cafeae810cb15475",
+			"name": "Swat Team - Exfiltration",
+			"factory": "[modules:/zcharacterspeakentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcharacterspeakentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/sound/wwise/originals/music/swatteam.sweetdialogitem].pc_dialogevent"
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8d9d625fa7ff",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnCompleted": {
+					"In": [
+						"cafeae787e12e25d"
+					]
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [
+		{
+			"ref": "cafe4a5e488bdd78",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+		}
+	],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [
+		"[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+	],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [
+		{
+			"resource": "00C685B9D370F045",
+			"type": "normal"
+		}
+	],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

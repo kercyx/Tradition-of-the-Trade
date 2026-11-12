@@ -3429,7 +3429,7 @@
 					"value": {
 						"position": {
 							"x": 61.635952,
-							"y": -169.65207,
+							"y": -169.31972,
 							"z": 44.764683
 						},
 						"rotation": {
@@ -25093,6 +25093,12 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafe6054a1b42824",
 					"postInit": true
+				},
+				"m_aApproachPath": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafed63198265108"
+					]
 				}
 			},
 			"events": {
@@ -29809,14 +29815,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 97.13815,
-							"y": -46.238922,
-							"z": 54.981
+							"x": 74.139565,
+							"y": -180.82646,
+							"z": 44.701187
 						},
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 75.263565
+							"z": -92.34037
 						}
 					}
 				},
@@ -33962,12 +33968,6 @@
 				}
 			}
 		},
-		"cafe46372ebbd0e1": {
-			"parent": "cafe6054a1b42824",
-			"name": "Florist",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
 		"cafe7f7bece4550f": {
 			"parent": "cafecf0504fc2613",
 			"name": "DramaSituation2Proxy",
@@ -34575,6 +34575,279 @@
 			"events": {
 				"Done": {
 					"PacifyActor": []
+				}
+			}
+		},
+		"cafef5fd8bb5a41b": {
+			"parent": "fffffffffffffffe",
+			"name": "Overrides",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe1ffbd4d8f38a": {
+			"parent": "cafea08336671854",
+			"name": "Act_MR_Staff_Stand_Inspect_Cleaning_100cm",
+			"factory": "[assembly:/_pro/design/actor/acts/levels/bangkok.template?/act_mr_staff_stand_inspect_cleaning_100cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/levels/bangkok.template?/act_mr_staff_stand_inspect_cleaning_100cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 106.41257,
+							"y": -7.4947114,
+							"z": 54.89811
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -177.49423
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 30
+				},
+				"m_aApproachPath": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafea2e9013bba56",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+					},
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafe41d86457683e"
+					]
+				}
+			}
+		},
+		"cafefa4e5b94eb75": {
+			"parent": "cafea08336671854",
+			"name": "Act_MR_Crouch_Clean_Surface_000cm_01",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/004_mr_crouch.template?/act_mr_crouch_clean_surface_000cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/004_mr_crouch.template?/act_mr_crouch_clean_surface_000cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 102.46136,
+							"y": -7.217182,
+							"z": 54.913734
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 139.29665
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 25
+				},
+				"m_aApproachPath": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafea2e9013bba56",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+					},
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafe1ffbd4d8f38a"
+					]
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafed9a412ae1b3c": {
+			"parent": "cafe93eb73ed20c1",
+			"name": "Room 002 Act_MR_Stand_Clipboard",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_clipboard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_clipboard.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 110.00267,
+							"y": -11.618333,
+							"z": 54.906326
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 88.21274
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 5
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafea2e9013bba56",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+					},
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Poll": [
+						"cafea08336671854"
+					]
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafea08336671854": {
+			"parent": "cafed9a412ae1b3c",
+			"name": "ValueBool_Poll Says Please Service",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec904ddcc027a"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"Start": [
+						"cafefa4e5b94eb75"
+					]
+				},
+				"PollFalse": {
+					"Start": []
+				}
+			}
+		},
+		"cafec904ddcc027a": {
+			"parent": "cafea08336671854",
+			"name": "ValueBool_Basic Service Sign 002",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe41d86457683e": {
+			"parent": "cafea08336671854",
+			"name": "Act_MR_Stand_MakeBed_90cm",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_makebed_90cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_makebed_90cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 103.99322,
+							"y": -12.159815,
+							"z": 54.906487
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -91.24432
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 26
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafea2e9013bba56",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+					},
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": []
+				}
+			}
+		},
+		"cafe93eb73ed20c1": {
+			"parent": "cafef5fd8bb5a41b",
+			"name": "Room Cleaner",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafed63198265108": {
+			"parent": "cafe1371c32648fe",
+			"name": "Waypoint 1",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 118.26096,
+							"y": -22.991938,
+							"z": 57.494595
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 112.00285
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6054a1b42824",
+					"postInit": true
 				}
 			}
 		}

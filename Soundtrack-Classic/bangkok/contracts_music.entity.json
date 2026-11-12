@@ -10,55 +10,6 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
-		"cafea347cd9b00bd": {
-			"parent": "cafed4ca967ea60c",
-			"name": "GameTensionCondition",
-			"factory": "[modules:/zgametensioncondition.class].pc_entitytype",
-			"blueprint": "[modules:/zgametensioncondition.class].pc_entityblueprint",
-			"properties": {
-				"m_eMaxTension": {
-					"type": "EGameTension",
-					"value": "EGT_Combat"
-				},
-				"m_eMinTension": {
-					"type": "EGameTension",
-					"value": "EGT_AlertedHigh"
-				},
-				"m_bGuardToHitman": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
-		"cafe0a75343a2973": {
-			"parent": "cafea347cd9b00bd",
-			"name": "ValueBool_Operation",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafea347cd9b00bd"
-					]
-				}
-			},
-			"events": {
-				"OnTrue": {
-					"In": [
-						"cafeae787e12e25d"
-					],
-					"Abort": [
-						"cafea6ad5b539345"
-					]
-				},
-				"OnFalse": {
-					"In": [
-						"cafea6ad5b539345"
-					]
-				}
-			}
-		},
 		"cafe01fd9ca8aa7e": {
 			"parent": "fffffffffffffffe",
 			"name": "Classic Soundtrack",
@@ -622,6 +573,33 @@
 				},
 				"PollFalse": {
 					"SetTrue": []
+				}
+			}
+		},
+		"cafe153073cde782": {
+			"parent": "cafed4ca967ea60c",
+			"name": "MusicCore_S2_Rules_Combat",
+			"factory": "[assembly:/templates/sound/musiccontrollers.template?/musiccore_s2_rules_combat.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/musiccontrollers.template?/musiccore_s2_rules_combat.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"DefineAmbient_As_LocalAmbient": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"events": {
+				"Start_Combat": {
+					"In": [
+						"cafeae787e12e25d"
+					],
+					"Abort": [
+						"cafea6ad5b539345"
+					]
+				},
+				"Stop_Combat": {
+					"In": [
+						"cafea6ad5b539345"
+					]
 				}
 			}
 		}

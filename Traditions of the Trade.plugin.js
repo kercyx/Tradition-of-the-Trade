@@ -1314,6 +1314,51 @@ const budapestChallenges = [
 					"easy",
 					"feats"
 				]
+			},
+			{
+				Id: "060f4f53-d908-47ee-8d07-218eebfc8f99",
+				Name: "UI_CHALLENGES_TRADITIONS_DEVROOM_NAME",
+				ImageName: "images/challenges/traditions/devroom.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_DEVROOM_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: [
+										"$Value.Event_metricvalue",
+										"Devroom"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"feats"
+				]
 			}
 		]
 	},

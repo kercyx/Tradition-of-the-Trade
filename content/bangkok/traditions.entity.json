@@ -44957,8 +44957,8 @@
 		"feedeec99e71b79e": {
 			"parent": "feedf95267489cd3",
 			"name": "Door_Classical_Double_A_00_02",
-			"factory": "0004E29F36E6959D",
-			"blueprint": "0012026FA7A7EC6B",
+			"factory": "[assembly:/_pro/design/setpieces/unique/custom_double_doors_switch_signs].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/custom_double_doors_switch_signs].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -44975,13 +44975,17 @@
 						}
 					}
 				},
-				"m_bEnabled": {
+				"m_bIsLocked": {
 					"type": "bool",
 					"value": true
 				},
-				"m_rGateEntity": {
-					"type": "SEntityTemplateReference",
-					"value": "feed5bdbaf8638cc"
+				"RequireActivation": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bManualClose": {
+					"type": "bool",
+					"value": true
 				},
 				"m_InitialState": {
 					"type": "IHM5Door.EInitialState",
@@ -44989,33 +44993,29 @@
 				},
 				"m_bAutoClose": {
 					"type": "bool",
-					"value": false
+					"value": true
 				},
-				"m_OpenDir": {
-					"type": "IHM5Door.EOpenDir",
-					"value": "OD_IN"
-				},
-				"Visible_Sign_dnd_hotel": {
-					"type": "bool",
-					"value": false
+				"m_rGateEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "feed5bdbaf8638cc"
 				},
 				"m_bValueUnlockIfOpened": {
 					"type": "bool",
-					"value": false
+					"value": true
 				},
 				"m_bValueOpenFromInside": {
 					"type": "bool",
 					"value": true
 				},
-				"m_eRoomBehaviour": {
-					"type": "ZSpatialEntity.ERoomBehaviour",
-					"value": "ROOM_DYNAMIC"
-				},
-				"RequireActivation": {
+				"Visible_Sign_clean_hotel": {
 					"type": "bool",
 					"value": true
 				},
-				"m_bIsLocked": {
+				"Reinforced": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bDoNotDisturb": {
 					"type": "bool",
 					"value": true
 				},

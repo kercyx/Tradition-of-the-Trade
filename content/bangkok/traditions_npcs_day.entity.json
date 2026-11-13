@@ -3429,7 +3429,7 @@
 					"value": {
 						"position": {
 							"x": 61.635952,
-							"y": -169.65207,
+							"y": -169.31972,
 							"z": 44.764683
 						},
 						"rotation": {
@@ -25093,6 +25093,12 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafe6054a1b42824",
 					"postInit": true
+				},
+				"m_aApproachPath": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafed63198265108"
+					]
 				}
 			},
 			"events": {
@@ -29809,14 +29815,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 97.13815,
-							"y": -46.238922,
-							"z": 54.981
+							"x": 74.139565,
+							"y": -180.82646,
+							"z": 44.701187
 						},
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": 75.263565
+							"z": -92.34037
 						}
 					}
 				},
@@ -33962,12 +33968,6 @@
 				}
 			}
 		},
-		"cafe46372ebbd0e1": {
-			"parent": "cafe6054a1b42824",
-			"name": "Florist",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
 		"cafe7f7bece4550f": {
 			"parent": "cafecf0504fc2613",
 			"name": "DramaSituation2Proxy",
@@ -34577,6 +34577,295 @@
 					"PacifyActor": []
 				}
 			}
+		},
+		"cafef5fd8bb5a41b": {
+			"parent": "fffffffffffffffe",
+			"name": "Overrides",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe1ffbd4d8f38a": {
+			"parent": "cafea08336671854",
+			"name": "Act_MR_Staff_Stand_Inspect_Cleaning_100cm",
+			"factory": "[assembly:/_pro/design/actor/acts/levels/bangkok.template?/act_mr_staff_stand_inspect_cleaning_100cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/levels/bangkok.template?/act_mr_staff_stand_inspect_cleaning_100cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 101.23138,
+							"y": 2.2349222,
+							"z": 49.6936
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -87.93077
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 30
+				},
+				"m_aApproachPath": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafea2e9013bba56",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+					},
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafe41d86457683e"
+					]
+				}
+			}
+		},
+		"cafefa4e5b94eb75": {
+			"parent": "cafea08336671854",
+			"name": "act_mr_stand_sweep_broom_000cm",
+			"factory": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_sweep_broom_000cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/world/acts_generic/mr/001_mr_stand.template?/act_mr_stand_sweep_broom_000cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 90.96999,
+							"y": 4.396402,
+							"z": 49.73002
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 129.67786
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 20
+				},
+				"m_aApproachPath": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafea2e9013bba56",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+					},
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafe1ffbd4d8f38a"
+					],
+					"MakeInvisible": [
+						{
+							"ref": "feedec8da6ae4bbc",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					]
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafed9a412ae1b3c": {
+			"parent": "cafe93eb73ed20c1",
+			"name": "Room 002 Act_MR_Stand_Clipboard",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_clipboard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_clipboard.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 92.58834,
+							"y": -2.410524,
+							"z": 49.7004
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.16444
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 5
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafea2e9013bba56",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+					},
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Poll": [
+						"cafea08336671854"
+					]
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafea08336671854": {
+			"parent": "cafed9a412ae1b3c",
+			"name": "ValueBool_Poll Says Please Service",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec904ddcc027a"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"Start": [
+						"cafefa4e5b94eb75"
+					]
+				},
+				"PollFalse": {
+					"Done": [
+						{
+							"ref": "cafed48639e7ef48",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		"cafec904ddcc027a": {
+			"parent": "cafea08336671854",
+			"name": "ValueBool_Basic Service Sign 002",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe41d86457683e": {
+			"parent": "cafea08336671854",
+			"name": "Act_MR_Stand_MakeBed_90cm",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_makebed_90cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_makebed_90cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 86.383156,
+							"y": 0.7245605,
+							"z": 49.727894
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 85.26203
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 26
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafea2e9013bba56",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+					},
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Done": [
+						{
+							"ref": "cafed48639e7ef48",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		"cafe93eb73ed20c1": {
+			"parent": "cafef5fd8bb5a41b",
+			"name": "Room Cleaner",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafed63198265108": {
+			"parent": "cafe1371c32648fe",
+			"name": "Waypoint 1",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 118.26096,
+							"y": -22.991938,
+							"z": 57.494595
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 112.00285
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6054a1b42824",
+					"postInit": true
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
@@ -34775,8 +35064,70 @@
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 		}
 	],
-	"pinConnectionOverrides": [],
-	"pinConnectionOverrideDeletes": [],
+	"pinConnectionOverrides": [
+		{
+			"fromEntity": {
+				"ref": "cafeb523cdd498b5",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+			},
+			"fromPin": "PollFalse",
+			"toEntity": "cafed9a412ae1b3c",
+			"toPin": "Start"
+		},
+		{
+			"fromEntity": {
+				"ref": "cafefa1fabb0056e",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+			},
+			"fromPin": "OnActTimeout",
+			"toEntity": "cafed9a412ae1b3c",
+			"toPin": "Start"
+		},
+		{
+			"fromEntity": {
+				"ref": "cafe641a0394f074",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+			},
+			"fromPin": "DoNotDisturbSignTaken",
+			"toEntity": "cafec904ddcc027a",
+			"toPin": "SetTrue"
+		},
+		{
+			"fromEntity": {
+				"ref": "cafe641a0394f074",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+			},
+			"fromPin": "CleanSignTaken",
+			"toEntity": "cafec904ddcc027a",
+			"toPin": "SetFalse"
+		}
+	],
+	"pinConnectionOverrideDeletes": [
+		{
+			"fromEntity": {
+				"ref": "cafeb523cdd498b5",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+			},
+			"fromPin": "PollFalse",
+			"toEntity": {
+				"ref": "cafed48639e7ef48",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+			},
+			"toPin": "Done"
+		},
+		{
+			"fromEntity": {
+				"ref": "cafefa1fabb0056e",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+			},
+			"fromPin": "OnActTimeout",
+			"toEntity": {
+				"ref": "cafed48639e7ef48",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+			},
+			"toPin": "Done"
+		}
+	],
 	"externalScenes": [
 		"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype",

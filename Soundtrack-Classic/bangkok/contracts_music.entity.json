@@ -10,55 +10,6 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
-		"cafea347cd9b00bd": {
-			"parent": "cafed4ca967ea60c",
-			"name": "GameTensionCondition",
-			"factory": "[modules:/zgametensioncondition.class].pc_entitytype",
-			"blueprint": "[modules:/zgametensioncondition.class].pc_entityblueprint",
-			"properties": {
-				"m_eMaxTension": {
-					"type": "EGameTension",
-					"value": "EGT_Combat"
-				},
-				"m_eMinTension": {
-					"type": "EGameTension",
-					"value": "EGT_AlertedHigh"
-				},
-				"m_bGuardToHitman": {
-					"type": "bool",
-					"value": true
-				}
-			}
-		},
-		"cafe0a75343a2973": {
-			"parent": "cafea347cd9b00bd",
-			"name": "ValueBool_Operation",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafea347cd9b00bd"
-					]
-				}
-			},
-			"events": {
-				"OnTrue": {
-					"In": [
-						"cafeae787e12e25d"
-					],
-					"Abort": [
-						"cafea6ad5b539345"
-					]
-				},
-				"OnFalse": {
-					"In": [
-						"cafea6ad5b539345"
-					]
-				}
-			}
-		},
 		"cafe01fd9ca8aa7e": {
 			"parent": "fffffffffffffffe",
 			"name": "Classic Soundtrack",
@@ -77,11 +28,7 @@
 				}
 			},
 			"events": {
-				"EventOccurred": {
-					"Start": [
-						"cafe10523961d031"
-					]
-				}
+				"EventOccurred": {}
 			}
 		},
 		"cafe8d9d625fa7ff": {
@@ -219,8 +166,8 @@
 			},
 			"events": {
 				"Out": {
-					"Start": [
-						"cafed4ca967ea60c"
+					"Poll": [
+						"cafe8f7ef8f7c267"
 					],
 					"Stop": [
 						"cafe8838091d071d",
@@ -230,7 +177,7 @@
 			}
 		},
 		"cafea6ad5b539345": {
-			"parent": "cafe01fd9ca8aa7e",
+			"parent": "cafed4ca967ea60c",
 			"name": "TimerforExitingCombat",
 			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
@@ -242,11 +189,14 @@
 			},
 			"events": {
 				"Out": {
-					"In": [
-						"cafeb03c153e3635"
+					"Poll": [
+						"cafe6765046f250e"
 					],
 					"Stop": [
 						"cafed4ca967ea60c"
+					],
+					"SetFalse": [
+						"cafec1e536487623"
 					]
 				}
 			}
@@ -298,7 +248,7 @@
 			"events": {
 				"OnCompleted": {
 					"In": [
-						"cafeae787e12e25d"
+						"cafea4afff3ddf4e"
 					]
 				}
 			}
@@ -313,12 +263,341 @@
 					"Start": [
 						"cafe145308a078b8"
 					],
+					"SetTrue": [
+						"cafe1f68f7e312b5"
+					],
+					"SetFalse": [
+						"cafec1e536487623"
+					],
 					"Stop": [
 						"cafe8838091d071d",
 						"cafed4ca967ea60c",
 						"cafe10523961d031"
 					],
 					"Abort": [
+						"cafea6ad5b539345"
+					]
+				}
+			}
+		},
+		"cafe8f24afd73fab": {
+			"parent": "cafe63f3d3174cdd",
+			"name": "Right Wing",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 95.40052,
+							"y": -70.79773,
+							"z": 42.653976
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.0
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 36.70000076293945,
+						"y": 60.0,
+						"z": 80.29399871826172
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe63f3d3174cdd": {
+			"parent": "cafe1b4dac78a695",
+			"name": "VolumeTriggerCharacter HM is in Hotel",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe8f24afd73fab",
+						"cafe62dcc4057844",
+						"cafe329a15581653"
+					]
+				}
+			}
+		},
+		"cafe62dcc4057844": {
+			"parent": "cafe63f3d3174cdd",
+			"name": "Atrium",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 111.25357,
+							"y": -38.868896,
+							"z": 42.653976
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.0
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 38.8120002746582,
+						"y": 80.38999938964844,
+						"z": 33.29399871826172
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe1b4dac78a695": {
+			"parent": "cafe2137e378f450",
+			"name": "HM in Hotel",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe63f3d3174cdd"
+					]
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Poll": [
+						"cafea3800bc9f683"
+					]
+				},
+				"OnFalse": {
+					"Stop": [
+						"cafe8838091d071d",
+						"cafe10523961d031"
+					]
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"OnTrue": []
+				}
+			}
+		},
+		"cafe2137e378f450": {
+			"parent": "cafe01fd9ca8aa7e",
+			"name": "Polls",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafea3800bc9f683": {
+			"parent": "cafe2137e378f450",
+			"name": "ValueBool_Poll Is Combat or Exfil Playing",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed78a2cb869d6"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"In": []
+				},
+				"PollFalse": {
+					"Start": [
+						"cafe10523961d031"
+					]
+				}
+			}
+		},
+		"cafe1f68f7e312b5": {
+			"parent": "cafea3800bc9f683",
+			"name": "Exfil Music is Playing",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafec1e536487623": {
+			"parent": "cafea3800bc9f683",
+			"name": "Combat Music is Playing",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafed78a2cb869d6": {
+			"parent": "cafea3800bc9f683",
+			"name": "Combat or Exfil Music Is Playing",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafec1e536487623",
+						"cafe1f68f7e312b5"
+					]
+				},
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ANY"
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Trigger": []
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"OnTrue": []
+				}
+			}
+		},
+		"cafe8f7ef8f7c267": {
+			"parent": "cafe2137e378f450",
+			"name": "ValueBool_Poll Is Exfil Playing",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1f68f7e312b5"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"In": []
+				},
+				"PollFalse": {
+					"Start": [
+						"cafed4ca967ea60c"
+					],
+					"SetTrue": [
+						"cafec1e536487623"
+					]
+				}
+			}
+		},
+		"cafea4afff3ddf4e": {
+			"parent": "cafe145308a078b8",
+			"name": "TimerforExfilLoop",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 50
+				}
+			},
+			"events": {
+				"Out": {
+					"Start": [
+						"cafe145308a078b8"
+					],
+					"Stop": [
+						"cafe8838091d071d",
+						"cafe10523961d031"
+					]
+				}
+			}
+		},
+		"cafe329a15581653": {
+			"parent": "cafe63f3d3174cdd",
+			"name": "Left Wing",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 95.40052,
+							"y": -6.926558,
+							"z": 42.653976
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.0
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 38.0,
+						"y": 60.0,
+						"z": 80.29399871826172
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6765046f250e": {
+			"parent": "cafe2137e378f450",
+			"name": "ValueBool_Poll HM In Hotel",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1b4dac78a695"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"Start": [
+						"cafe8838091d071d"
+					],
+					"In": []
+				},
+				"PollFalse": {
+					"SetTrue": []
+				}
+			}
+		},
+		"cafe153073cde782": {
+			"parent": "cafed4ca967ea60c",
+			"name": "MusicCore_S2_Rules_Combat",
+			"factory": "[assembly:/templates/sound/musiccontrollers.template?/musiccore_s2_rules_combat.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/musiccontrollers.template?/musiccore_s2_rules_combat.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"DefineAmbient_As_LocalAmbient": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"events": {
+				"Start_Combat": {
+					"In": [
+						"cafeae787e12e25d"
+					],
+					"Abort": [
+						"cafea6ad5b539345"
+					]
+				},
+				"Stop_Combat": {
+					"In": [
 						"cafea6ad5b539345"
 					]
 				}

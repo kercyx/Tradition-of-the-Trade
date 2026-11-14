@@ -79,6 +79,7 @@ jobs:
               with:
                 commit_message: 'chore: perform repository migration'
                 file_pattern: '*.json'
+                disable_globbing: true
 
             - name: Create tag
               if: ${{ steps.checkTag.outputs.exists == 'false' }}

@@ -47,14 +47,26 @@ async function main() {
 				)
 			}
 
-			if (
-				Object.values(actors).some(
-					(entry) => entry["id"] == data["id"]
-				)
-			) {
-				const old = data["id"]
-				ent["properties"]["RepositoryId"]["value"] = data["id"] =
-					randomUUID()
+			const isDuplicate = Object.values(actors).some(
+				(entry) => entry["id"] == data["id"]
+			)
+			// IDs not registered in either repository file are copied from
+			// elsewhere (e.g. the base game) and need a fresh UUID.
+			const isUnregistered =
+				data["id"] == null ||
+				(!(data["id"] in uniques) && !(data["id"] in npcs))
+
+			if (isDuplicate || isUnregistered) {
+				const old = data["id"] ?? "<none>"
+				data["id"] = randomUUID()
+				if (ent["properties"]["RepositoryId"]) {
+					ent["properties"]["RepositoryId"]["value"] = data["id"]
+				} else {
+					ent["properties"]["RepositoryId"] = {
+						type: "ZGuid",
+						value: data["id"]
+					}
+				}
 				shouldWrite = true
 				newIds[id] = [
 					old,

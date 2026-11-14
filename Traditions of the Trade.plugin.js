@@ -253,6 +253,60 @@ const budapestChallenges = [
 				]
 			},
 			{
+				Id: "febce660-883b-4fa1-a772-8201d634af43",
+				Name: "UI_CHALLENGES_BUDAPEST_DAY_ELIMINATE_ONLY_FRANTZ_NAME",
+				ImageName:
+					"images/challenges/traditions/day_only_frantz.jpg",
+				Description:
+					"UI_CHALLENGES_BUDAPEST_DAY_ELIMINATE_ONLY_FRANTZ_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "contract",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$eq: [
+										"$Value.RepositoryId",
+										"4678f98b-8bb9-483c-882d-338349a94123"
+									]
+								},
+								Transition: "Failure"
+							},
+							exit_gate: {
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"hard",
+					"assassination"
+				],
+				InclusionData: {
+					ContractIds: [
+						"8ca492f0-f5c0-4d8f-8f3d-414604464428"
+					]
+				}
+			},
+			{
 				Id: "e827c221-37b0-4e27-865b-d2e771a3a27c",
 				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_FIBER_NAME",
 				ImageName:
@@ -974,6 +1028,598 @@ const budapestChallenges = [
 					"story",
 					"easy",
 					"assassination"
+				]
+			}
+		]
+	},
+	{
+		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+		Image: "images/challenges/categories/discovery/tile.jpg",
+		Icon: "challenge_category_discovery",
+		CategoryId: "discovery",
+		Description:
+			"UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_EXPLORATION",
+		OrderIndex: 1,
+		Challenges: [
+			{
+				Id: "bf1d5d72-31bd-4fe7-bcd7-aff7713b5b7b",
+				Name: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_DISGUISE_NAME",
+				ImageName:
+					"images/challenges/profile_challenges/generic_location_47_chameleon.jpg",
+				Description:
+					"UI_CHALLENGES_BUDAPEST_47_MASTER_OF_DISGUISE_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						EligibleDisguises: chameleonOutfits
+					},
+					Context: {
+						DisguiseEquipped: []
+					},
+					ContextListeners: {
+						DisguiseEquipped: {
+							count: "($.DisguiseEquipped).Count",
+							total: "($.EligibleDisguises).Count",
+							type: "challengecounter"
+						}
+					},
+					Scope: "hit",
+					States: {
+						Start: {
+							Disguise: [
+								{
+									Condition: {
+										$any: {
+											"?": {
+												$eq: [
+													"$.#",
+													"$Value"
+												]
+											},
+											in: "$.EligibleDisguises"
+										}
+									},
+									Actions: {
+										$pushunique: [
+											"DisguiseEquipped",
+											"$Value"
+										]
+									}
+								},
+								{
+									Condition: {
+										$all: {
+											"?": {
+												$any: {
+													"?": {
+														$eq: [
+															"$.#",
+															"$.##"
+														]
+													},
+													in: "$.DisguiseEquipped"
+												}
+											},
+											in: "$.EligibleDisguises"
+										}
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"hard",
+					"discovery"
+				]
+			},
+			{
+				Id: "7ffe038e-89eb-4dc8-8ad7-6ee1668c2e47",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_FUCHS_BODYGUARD_NAME",
+				ImageName:
+					"images/challenges/traditions/budapest_opp_disguise_fuchs_bodyguard.jpg",
+				Description:
+					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_FUCHS_BODYGUARD_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: [
+										"$Value",
+										"4c8941af-541c-4bb9-a8e3-8b8e61b0a789"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"discovery",
+					"easy"
+				]
+			},
+			{
+				Id: "6ade59bf-22f8-4f72-af0d-481ac3e0d191",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_BELLBOY_NAME",
+				ImageName:
+					"images/challenges/traditions/budapest_opp_disguise_bellboy.jpg",
+				Description:
+					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_BELLBOY_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: [
+										"$Value",
+										"57669117-fbf3-4630-80e3-53e5420a8f30"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"discovery",
+					"easy"
+				]
+			},
+			{
+				Id: "7242c27c-9e3b-4814-9d67-29c114d42726",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_HOTEL_STAFF_NAME",
+				ImageName:
+					"images/challenges/traditions/budapest_opp_disguise_hotel_staff.jpg",
+				Description:
+					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_HOTEL_STAFF_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: [
+										"$Value",
+										"c96f9796-0194-47c6-836c-102473cc6c3c"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"discovery",
+					"easy"
+				]
+			},
+			{
+				Id: "f3ef610a-8ed5-492d-b4d9-0669b452440c",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_SHEIKH_BODYGUARD_NAME",
+				ImageName:
+					"images/challenges/traditions/budapest_opp_disguise_sheikh_bodyguard.jpg",
+				Description:
+					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_SHEIKH_BODYGUARD_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: [
+										"$Value",
+										"f0a52fef-608a-4fa8-9fd6-bd5c15506188"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"discovery",
+					"easy"
+				]
+			},
+			{
+				Id: "dbf27cf3-705c-453c-af99-e33904c31a77",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_CASINO_STAFF_NAME",
+				ImageName:
+					"images/challenges/traditions/budapest_opp_disguise_casino_staff.jpg",
+				Description:
+					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_CASINO_STAFF_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: [
+										"$Value",
+										"5edcef70-c4bb-4856-9124-de3d39fa814a"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"discovery",
+					"easy"
+				]
+			},
+			{
+				Id: "4ace641d-2fc8-4a09-bd40-d4f79f7ef4bd",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_GUARD_NAME",
+				ImageName:
+					"images/challenges/traditions/budapest_opp_disguise_guard.jpg",
+				Description:
+					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_GUARD_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: [
+										"$Value",
+										"07f3479a-29fc-45e0-bb80-e49a41c0c410"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"discovery",
+					"easy"
+				]
+			},
+			{
+				Id: "42c65c59-ca9a-490b-8df2-28550d74ccf8",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_KITCHEN_STAFF_NAME",
+				ImageName:
+					"images/challenges/traditions/budapest_opp_disguise_kitchen_staff.jpg",
+				Description:
+					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_KITCHEN_STAFF_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: [
+										"$Value",
+										"85971c2e-34ae-423f-9653-bc32c5f3e4f7"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"discovery",
+					"easy"
+				]
+			},
+			{
+				Id: "97ac57ae-0f09-486a-b8f7-ea8f3f614523",
+				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_POLICE_NAME",
+				ImageName:
+					"images/challenges/traditions/budapest_opp_disguise_police.jpg",
+				Description:
+					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_POLICE_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Disguise: {
+								Condition: {
+									$eq: [
+										"$Value",
+										"090b6cfd-0335-4ad5-8139-5c17388a1910"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"discovery",
+					"easy"
+				]
+			},
+			{
+				Id: "8ab159f2-9f0e-4d3b-b39d-e02855c209f7",
+				Name: "UI_CHALLENGES_BUDAPEST_CHEMICAL_BOMB_NAME",
+				ImageName:
+					"images/challenges/traditions/budapest_chemical_bomb.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_CHEMICAL_BOMB_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							ItemPickedUp: {
+								Condition: {
+									$eq: [
+										"$Value.RepositoryId",
+										"7f90421c-fd20-499e-8821-0950cc8995ba"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"discovery",
+					"easy"
+				]
+			},
+			{
+				Id: "32a361a2-df5e-43e4-b009-d417cbabb1ac",
+				Name: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_NAME",
+				ImageName:
+					"images/challenges/traditions/area_discovered.jpg",
+				Description: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						Goal: 44
+					},
+					Context: {
+						AreaIDs: []
+					},
+					ContextListeners: {
+						AreaIDs: {
+							type: "challengecounter",
+							count: "($.AreaIDs).Count",
+							total: "$.Goal",
+							text: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_NAME"
+						}
+					},
+					Scope: "profile",
+					States: {
+						Start: {
+							AreaDiscovered: [
+								{
+									Actions: {
+										$pushunique: [
+											"AreaIDs",
+											"$Value.RepositoryId"
+										]
+									}
+								},
+								{
+									Condition: {
+										$eq: [
+											"($.AreaIDs).Count",
+											"$.Goal"
+										]
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"discovery"
 				]
 			}
 		]
@@ -3300,598 +3946,6 @@ const budapestChallenges = [
 					"suitonly",
 					"classic",
 					"difficulty_easy"
-				]
-			}
-		]
-	},
-	{
-		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-		Image: "images/challenges/categories/discovery/tile.jpg",
-		Icon: "challenge_category_discovery",
-		CategoryId: "discovery",
-		Description:
-			"UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_EXPLORATION",
-		OrderIndex: 1,
-		Challenges: [
-			{
-				Id: "bf1d5d72-31bd-4fe7-bcd7-aff7713b5b7b",
-				Name: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_DISGUISE_NAME",
-				ImageName:
-					"images/challenges/profile_challenges/generic_location_47_chameleon.jpg",
-				Description:
-					"UI_CHALLENGES_BUDAPEST_47_MASTER_OF_DISGUISE_DESC",
-				Rewards: {
-					MasteryXP: 4000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Constants: {
-						EligibleDisguises: chameleonOutfits
-					},
-					Context: {
-						DisguiseEquipped: []
-					},
-					ContextListeners: {
-						DisguiseEquipped: {
-							count: "($.DisguiseEquipped).Count",
-							total: "($.EligibleDisguises).Count",
-							type: "challengecounter"
-						}
-					},
-					Scope: "hit",
-					States: {
-						Start: {
-							Disguise: [
-								{
-									Condition: {
-										$any: {
-											"?": {
-												$eq: [
-													"$.#",
-													"$Value"
-												]
-											},
-											in: "$.EligibleDisguises"
-										}
-									},
-									Actions: {
-										$pushunique: [
-											"DisguiseEquipped",
-											"$Value"
-										]
-									}
-								},
-								{
-									Condition: {
-										$all: {
-											"?": {
-												$any: {
-													"?": {
-														$eq: [
-															"$.#",
-															"$.##"
-														]
-													},
-													in: "$.DisguiseEquipped"
-												}
-											},
-											in: "$.EligibleDisguises"
-										}
-									},
-									Transition: "Success"
-								}
-							]
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"hard",
-					"discovery"
-				]
-			},
-			{
-				Id: "7ffe038e-89eb-4dc8-8ad7-6ee1668c2e47",
-				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_FUCHS_BODYGUARD_NAME",
-				ImageName:
-					"images/challenges/traditions/budapest_opp_disguise_fuchs_bodyguard.jpg",
-				Description:
-					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_FUCHS_BODYGUARD_DESC",
-				Rewards: {
-					MasteryXP: 1000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Context: {},
-					Scope: "session",
-					States: {
-						Start: {
-							Disguise: {
-								Condition: {
-									$eq: [
-										"$Value",
-										"4c8941af-541c-4bb9-a8e3-8b8e61b0a789"
-									]
-								},
-								Transition: "Success"
-							}
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"discovery",
-					"easy"
-				]
-			},
-			{
-				Id: "6ade59bf-22f8-4f72-af0d-481ac3e0d191",
-				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_BELLBOY_NAME",
-				ImageName:
-					"images/challenges/traditions/budapest_opp_disguise_bellboy.jpg",
-				Description:
-					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_BELLBOY_DESC",
-				Rewards: {
-					MasteryXP: 1000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Context: {},
-					Scope: "session",
-					States: {
-						Start: {
-							Disguise: {
-								Condition: {
-									$eq: [
-										"$Value",
-										"57669117-fbf3-4630-80e3-53e5420a8f30"
-									]
-								},
-								Transition: "Success"
-							}
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"discovery",
-					"easy"
-				]
-			},
-			{
-				Id: "7242c27c-9e3b-4814-9d67-29c114d42726",
-				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_HOTEL_STAFF_NAME",
-				ImageName:
-					"images/challenges/traditions/budapest_opp_disguise_hotel_staff.jpg",
-				Description:
-					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_HOTEL_STAFF_DESC",
-				Rewards: {
-					MasteryXP: 1000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Context: {},
-					Scope: "session",
-					States: {
-						Start: {
-							Disguise: {
-								Condition: {
-									$eq: [
-										"$Value",
-										"c96f9796-0194-47c6-836c-102473cc6c3c"
-									]
-								},
-								Transition: "Success"
-							}
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"discovery",
-					"easy"
-				]
-			},
-			{
-				Id: "f3ef610a-8ed5-492d-b4d9-0669b452440c",
-				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_SHEIKH_BODYGUARD_NAME",
-				ImageName:
-					"images/challenges/traditions/budapest_opp_disguise_sheikh_bodyguard.jpg",
-				Description:
-					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_SHEIKH_BODYGUARD_DESC",
-				Rewards: {
-					MasteryXP: 1000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Context: {},
-					Scope: "session",
-					States: {
-						Start: {
-							Disguise: {
-								Condition: {
-									$eq: [
-										"$Value",
-										"f0a52fef-608a-4fa8-9fd6-bd5c15506188"
-									]
-								},
-								Transition: "Success"
-							}
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"discovery",
-					"easy"
-				]
-			},
-			{
-				Id: "dbf27cf3-705c-453c-af99-e33904c31a77",
-				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_CASINO_STAFF_NAME",
-				ImageName:
-					"images/challenges/traditions/budapest_opp_disguise_casino_staff.jpg",
-				Description:
-					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_CASINO_STAFF_DESC",
-				Rewards: {
-					MasteryXP: 1000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Context: {},
-					Scope: "session",
-					States: {
-						Start: {
-							Disguise: {
-								Condition: {
-									$eq: [
-										"$Value",
-										"5edcef70-c4bb-4856-9124-de3d39fa814a"
-									]
-								},
-								Transition: "Success"
-							}
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"discovery",
-					"easy"
-				]
-			},
-			{
-				Id: "4ace641d-2fc8-4a09-bd40-d4f79f7ef4bd",
-				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_GUARD_NAME",
-				ImageName:
-					"images/challenges/traditions/budapest_opp_disguise_guard.jpg",
-				Description:
-					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_GUARD_DESC",
-				Rewards: {
-					MasteryXP: 1000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Context: {},
-					Scope: "session",
-					States: {
-						Start: {
-							Disguise: {
-								Condition: {
-									$eq: [
-										"$Value",
-										"07f3479a-29fc-45e0-bb80-e49a41c0c410"
-									]
-								},
-								Transition: "Success"
-							}
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"discovery",
-					"easy"
-				]
-			},
-			{
-				Id: "42c65c59-ca9a-490b-8df2-28550d74ccf8",
-				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_KITCHEN_STAFF_NAME",
-				ImageName:
-					"images/challenges/traditions/budapest_opp_disguise_kitchen_staff.jpg",
-				Description:
-					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_KITCHEN_STAFF_DESC",
-				Rewards: {
-					MasteryXP: 1000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Context: {},
-					Scope: "session",
-					States: {
-						Start: {
-							Disguise: {
-								Condition: {
-									$eq: [
-										"$Value",
-										"85971c2e-34ae-423f-9653-bc32c5f3e4f7"
-									]
-								},
-								Transition: "Success"
-							}
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"discovery",
-					"easy"
-				]
-			},
-			{
-				Id: "97ac57ae-0f09-486a-b8f7-ea8f3f614523",
-				Name: "UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_POLICE_NAME",
-				ImageName:
-					"images/challenges/traditions/budapest_opp_disguise_police.jpg",
-				Description:
-					"UI_CHALLENGES_BUDAPEST_OPP_DISGUISE_POLICE_DESC",
-				Rewards: {
-					MasteryXP: 1000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Context: {},
-					Scope: "session",
-					States: {
-						Start: {
-							Disguise: {
-								Condition: {
-									$eq: [
-										"$Value",
-										"090b6cfd-0335-4ad5-8139-5c17388a1910"
-									]
-								},
-								Transition: "Success"
-							}
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"discovery",
-					"easy"
-				]
-			},
-			{
-				Id: "8ab159f2-9f0e-4d3b-b39d-e02855c209f7",
-				Name: "UI_CHALLENGES_BUDAPEST_CHEMICAL_BOMB_NAME",
-				ImageName:
-					"images/challenges/traditions/budapest_chemical_bomb.jpg",
-				Description: "UI_CHALLENGES_BUDAPEST_CHEMICAL_BOMB_DESC",
-				Rewards: {
-					MasteryXP: 2000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Context: {},
-					Scope: "session",
-					States: {
-						Start: {
-							ItemPickedUp: {
-								Condition: {
-									$eq: [
-										"$Value.RepositoryId",
-										"7f90421c-fd20-499e-8821-0950cc8995ba"
-									]
-								},
-								Transition: "Success"
-							}
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"discovery",
-					"easy"
-				]
-			},
-			{
-				Id: "32a361a2-df5e-43e4-b009-d417cbabb1ac",
-				Name: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_NAME",
-				ImageName:
-					"images/challenges/traditions/area_discovered.jpg",
-				Description: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_DESC",
-				Rewards: {
-					MasteryXP: 2000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Constants: {
-						Goal: 44
-					},
-					Context: {
-						AreaIDs: []
-					},
-					ContextListeners: {
-						AreaIDs: {
-							type: "challengecounter",
-							count: "($.AreaIDs).Count",
-							total: "$.Goal",
-							text: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_NAME"
-						}
-					},
-					Scope: "profile",
-					States: {
-						Start: {
-							AreaDiscovered: [
-								{
-									Actions: {
-										$pushunique: [
-											"AreaIDs",
-											"$Value.RepositoryId"
-										]
-									}
-								},
-								{
-									Condition: {
-										$eq: [
-											"($.AreaIDs).Count",
-											"$.Goal"
-										]
-									},
-									Transition: "Success"
-								}
-							]
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"easy",
-					"discovery"
 				]
 			}
 		]

@@ -74,6 +74,9 @@ jobs:
             - name: Perform Repository Migration
               run: node ./src/update_npc_repository.js
 
+            - name: Format Repository Migration
+              run: git diff --name-only --diff-filter=AM -z -- 'content/**/*.json' | xargs -0 -r npx @biomejs/biome format --write
+
             - name: Commit Repository Migration
               uses: stefanzweifel/git-auto-commit-action@v7
               with:

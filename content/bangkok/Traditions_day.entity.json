@@ -114646,6 +114646,820 @@
 					}
 				}
 			}
+		},
+		"cafe308e93aa7a17": {
+			"parent": {
+				"ref": "feed1f67b48645b2",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+			},
+			"name": "Default - Entrance Street",
+			"factory": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 48.870327,
+							"y": -103.184456,
+							"z": 49.487694
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -164.38896
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "f1a49231-137a-4f18-8b77-989e041f7142"
+				},
+				"m_bDefaultHeroSpawn": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafec56c8abdbf8c": {
+			"parent": "cafe308e93aa7a17",
+			"name": "HeroSpawnDirector",
+			"factory": "[assembly:/_pro/design/screenplay/sequence.template?/herospawndirector.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/screenplay/sequence.template?/herospawndirector.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aSequences": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe8932f7eb6ab7",
+						"cafe617f8a559920"
+					]
+				},
+				"m_rSpawner": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe308e93aa7a17"
+				},
+				"EnableWorldSFX": {
+					"type": "bool",
+					"value": true
+				}
+			},
+			"events": {
+				"OnSkip": {
+					"Show": [
+						{
+							"ref": "cafe3cce92acf5a8",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					]
+				},
+				"OnStop": {
+					"Show": [
+						{
+							"ref": "cafe3cce92acf5a8",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					]
+				},
+				"OnPlay": {
+					"PickupIntoPocket": [
+						"cafe012887db92da"
+					]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe8932f7eb6ab7": {
+			"parent": "cafe308e93aa7a17",
+			"name": "Flyby0",
+			"factory": "[modules:/zsequenceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 5242880
+					}
+				},
+				"m_bLetterbox": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eLetterBoxAspect": {
+					"type": "ZSequenceEntity.ELetterBoxAspect",
+					"value": "LETTERBOXASPECT_CINEMASCOPE"
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe1ed29817cc7f",
+						"cafead18bf35e611",
+						"cafe7f47d2c60ab4"
+					],
+					"postInit": true
+				},
+				"m_sequenceOrigin": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe308e93aa7a17",
+					"postInit": true
+				}
+			}
+		},
+		"cafead18bf35e611": {
+			"parent": "cafe8932f7eb6ab7",
+			"name": "EntityTrack_ FX_PF_PostfilterController",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+			"properties": {
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe2c1548191a0c"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe1ed29817cc7f": {
+			"parent": "cafe8932f7eb6ab7",
+			"name": "EntityTrack_ Camera",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+			"properties": {
+				"m_targetEntity": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "CameraEntity01"
+					}
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe969d60eeec50"
+					]
+				}
+			}
+		},
+		"cafe7f47d2c60ab4": {
+			"parent": "cafe8932f7eb6ab7",
+			"name": "Active Camera Track",
+			"factory": "[modules:/zrenderdestinationtrack.class].pc_entitytype",
+			"blueprint": "[modules:/zrenderdestinationtrack.class].pc_entityblueprint",
+			"properties": {
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe218739a7de59"
+					]
+				}
+			}
+		},
+		"cafe2c1548191a0c": {
+			"parent": "cafead18bf35e611",
+			"name": " Track",
+			"factory": "[modules:/zentitypropertytrack.class].pc_entitytype",
+			"blueprint": "[modules:/zentitypropertytrack.class].pc_entityblueprint",
+			"properties": {
+				"m_sPropertyName": {
+					"type": "ZString",
+					"value": "BlackWeight"
+				},
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "cafead18bf35e611"
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe83d68cc6f904"
+					]
+				}
+			}
+		},
+		"cafe83d68cc6f904": {
+			"parent": "cafe2c1548191a0c",
+			"name": "CurveItem",
+			"factory": "[modules:/zfloatcurvesource.class].pc_entitytype",
+			"blueprint": "[modules:/zfloatcurvesource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 5242880
+					}
+				},
+				"m_curve": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0,
+								1,
+								0,
+								0,
+								0.21460182964801788,
+								-0.7146018147468567,
+								-4.8090179775077144e-17,
+								1
+							],
+							[
+								0.5,
+								0.5,
+								0,
+								0,
+								0.21460182964801788,
+								0.07079632580280304,
+								-0.7853981852531433,
+								0.5
+							],
+							[
+								1,
+								0,
+								0,
+								0,
+								0,
+								0,
+								0,
+								0
+							]
+						]
+					}
+				}
+			}
+		},
+		"cafe969d60eeec50": {
+			"parent": "cafe1ed29817cc7f",
+			"name": "TrajectoryTrack",
+			"factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
+			"blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
+			"properties": {
+				"m_bRestoreValueAfterEnd": {
+					"type": "bool",
+					"value": false
+				},
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1ed29817cc7f",
+					"postInit": true
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe934319d379c9"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe934319d379c9": {
+			"parent": "cafe969d60eeec50",
+			"name": "CurveTrajectoryItem",
+			"factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 5242880
+					}
+				},
+				"m_CurveX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.0,
+								39.74577,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								-0.20998399999999864,
+								39.74577
+							],
+							[
+								1.0,
+								39.535786,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								39.535786
+							]
+						]
+					}
+				},
+				"m_CurveRotX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.0,
+								-95.7526405404622,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								-95.7526405404622
+							],
+							[
+								1.0,
+								-95.7526405404622,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								-95.7526405404622
+							]
+						]
+					}
+				},
+				"m_CurveY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.0,
+								-32.396843,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								-1.045143000000003,
+								-32.396843
+							],
+							[
+								1.0,
+								-33.441986,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								-33.441986
+							]
+						]
+					}
+				},
+				"m_CurveRotY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.0,
+								0.0002219811480254144,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0002219811480254144
+							],
+							[
+								1.0,
+								0.0002219811480254144,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0002219811480254144
+							]
+						]
+					}
+				},
+				"m_CurveZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.0,
+								50.550007,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								50.550007
+							],
+							[
+								1.0,
+								50.550007,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								50.550007
+							]
+						]
+					}
+				},
+				"m_CurveRotZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.0,
+								101.3611957359048,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								101.3611957359048
+							],
+							[
+								1.0,
+								101.3611957359048,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								101.3611957359048
+							]
+						]
+					}
+				},
+				"m_eCoordinateSpace": {
+					"type": "ECoordinateSpace",
+					"value": "CSPACE_OBJECT_TO_WORLD"
+				}
+			}
+		},
+		"cafe218739a7de59": {
+			"parent": "cafe7f47d2c60ab4",
+			"name": "ActiveCameraItem",
+			"factory": "[modules:/zsingleactivecamerasource.class].pc_entitytype",
+			"blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 5242880
+					}
+				},
+				"m_pCamera": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "CameraEntity01"
+					}
+				}
+			}
+		},
+		"cafe0a53aa104179": {
+			"parent": "cafedbafadd4d1bb",
+			"name": "CurveTrajectoryItem",
+			"factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 6291456
+					}
+				},
+				"m_eCoordinateSpace": {
+					"type": "ECoordinateSpace",
+					"value": "CSPACE_OBJECT_TO_WORLD"
+				},
+				"m_CurveX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.0,
+								46.1349,
+								0.0,
+								0.0,
+								-2.885855999999997,
+								2.885855999999997,
+								2.885855999999997,
+								46.1349
+							],
+							[
+								1.0,
+								49.020756,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								49.020756
+							]
+						]
+					}
+				},
+				"m_CurveRotX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.0,
+								-90.12530232480204,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								-90.12530232480204
+							],
+							[
+								1.0,
+								-90.12530232480204,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								-90.12530232480204
+							]
+						]
+					}
+				},
+				"m_CurveY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.0,
+								-104.48581,
+								0.0,
+								0.0,
+								0.08786999999999523,
+								-0.08786999999999523,
+								-0.08786999999999523,
+								-104.48581
+							],
+							[
+								1.0,
+								-104.57368,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								-104.57368
+							]
+						]
+					}
+				},
+				"m_CurveRotY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.0,
+								0.00044839124684075896,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.00044839124684075896
+							],
+							[
+								1.0,
+								0.00044839124684075896,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.00044839124684075896
+							]
+						]
+					}
+				},
+				"m_CurveZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.0,
+								51.069595,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								51.069595
+							],
+							[
+								1.0,
+								51.069595,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								51.069595
+							]
+						]
+					}
+				},
+				"m_CurveRotZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.0,
+								1.7443942420847025,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								1.7443942420847025
+							],
+							[
+								1.0,
+								1.7443942420847025,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								0.0,
+								1.7443942420847025
+							]
+						]
+					}
+				}
+			}
+		},
+		"cafe617f8a559920": {
+			"parent": "cafe308e93aa7a17",
+			"name": "Flyby1",
+			"factory": "[modules:/zsequenceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 6291456
+					}
+				},
+				"m_bLetterbox": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eLetterBoxAspect": {
+					"type": "ZSequenceEntity.ELetterBoxAspect",
+					"value": "LETTERBOXASPECT_CINEMASCOPE"
+				},
+				"m_letterboxFadeOut": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 5242880
+					}
+				},
+				"m_bFadeOutBeforeEnd": {
+					"type": "bool",
+					"value": true
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeb290daa7391b",
+						"cafe477d0700672b"
+					],
+					"postInit": true
+				},
+				"m_sequenceOrigin": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe308e93aa7a17",
+					"postInit": true
+				}
+			}
+		},
+		"cafe477d0700672b": {
+			"parent": "cafe617f8a559920",
+			"name": "Active Camera Track",
+			"factory": "[modules:/zrenderdestinationtrack.class].pc_entitytype",
+			"blueprint": "[modules:/zrenderdestinationtrack.class].pc_entityblueprint",
+			"properties": {
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9fc14e576678"
+					]
+				}
+			}
+		},
+		"cafe9fc14e576678": {
+			"parent": "cafe477d0700672b",
+			"name": "ActiveCameraItem",
+			"factory": "[modules:/zsingleactivecamerasource.class].pc_entitytype",
+			"blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 6291456
+					}
+				},
+				"m_pCamera": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "CameraEntity01"
+					}
+				}
+			}
+		},
+		"cafeb290daa7391b": {
+			"parent": "cafe617f8a559920",
+			"name": "EntityTrack_ Camera",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+			"properties": {
+				"m_targetEntity": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+						"exposedEntity": "CameraEntity01"
+					}
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafedbafadd4d1bb"
+					]
+				}
+			}
+		},
+		"cafedbafadd4d1bb": {
+			"parent": "cafeb290daa7391b",
+			"name": "TrajectoryTrack",
+			"factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
+			"blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
+			"properties": {
+				"m_bRestoreValueAfterEnd": {
+					"type": "bool",
+					"value": false
+				},
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb290daa7391b",
+					"postInit": true
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe0a53aa104179"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe012887db92da": {
+			"parent": "cafe308e93aa7a17",
+			"name": "HeroItemAction_Invite",
+			"factory": "[modules:/zheroitemaction.class].pc_entitytype",
+			"blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint"
 		}
 	},
 	"propertyOverrides": [
@@ -119664,9 +120478,23 @@
 		{
 			"ref": "feed19dca0d3fa98",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+		},
+		{
+			"ref": "cafe5757ac86e86e",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 		}
 	],
-	"pinConnectionOverrides": [],
+	"pinConnectionOverrides": [
+		{
+			"fromEntity": {
+				"ref": "cafe02af17b273e0",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+			},
+			"fromPin": "Item",
+			"toEntity": "cafe012887db92da",
+			"toPin": "SetItem"
+		}
+	],
 	"pinConnectionOverrideDeletes": [],
 	"externalScenes": [
 		"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",

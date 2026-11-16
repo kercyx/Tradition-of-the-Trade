@@ -1,0 +1,557 @@
+{
+	"factory": "[assembly:/templates/weapontemplates/weaponsoundsetup_all.template?/weaponsoundmodularsetup_wwise.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/templates/weapontemplates/weaponsoundsetup_all.template?/weaponsoundmodularsetup_wwise.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d23",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalGate_Family_Heavy_HitmanOnly",
+					"factory": "[modules:/zsignalgateentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalgateentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out": {
+							"Heavy": [
+								"281a7bc60da84313"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d24",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalGate_Family_Light_HitmanOnly",
+					"factory": "[modules:/zsignalgateentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalgateentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out": {
+							"Light": [
+								"281a7bc60da84313"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d25",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalGate_Family_Standard_HitmanOnly",
+					"factory": "[modules:/zsignalgateentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalgateentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out": {
+							"Standard": [
+								"281a7bc60da84313"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d26",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalGate_Family_ForceNPC_NPCOnly",
+					"factory": "[modules:/zsignalgateentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalgateentity_void.class].pc_entityblueprint",
+					"properties": {
+						"m_bEnabled": {
+							"type": "bool",
+							"value": false
+						}
+					},
+					"events": {
+						"Out": {
+							"In": [
+								"cafe5a1e0f9b7d29"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d21",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalFork_OwnedByNPC_GatesThenApply",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": {
+							"Disable": [
+								"cafe5a1e0f9b7d23",
+								"cafe5a1e0f9b7d24",
+								"cafe5a1e0f9b7d25",
+								"cafe5a1e0f9b7d28",
+								"cafe5a1e0f9b7d2d"
+							],
+							"Enable": [
+								"cafe5a1e0f9b7d26",
+								"cafe5a1e0f9b7d27",
+								"cafe5a1e0f9b7d2c"
+							]
+						},
+						"Out02": {
+							"In": [
+								"33716a2955043e37"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d22",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalFork_OwnedByHitman_GatesThenApply",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": {
+							"Enable": [
+								"cafe5a1e0f9b7d23",
+								"cafe5a1e0f9b7d24",
+								"cafe5a1e0f9b7d25",
+								"cafe5a1e0f9b7d27",
+								"cafe5a1e0f9b7d2c"
+							],
+							"Disable": [
+								"cafe5a1e0f9b7d26",
+								"cafe5a1e0f9b7d28",
+								"cafe5a1e0f9b7d2d"
+							]
+						},
+						"Out02": {
+							"In": [
+								"33716a2955043e37"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d27",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalGate_Head_SilencedSweetener_Pass",
+					"factory": "[modules:/zsignalgateentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalgateentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out": {
+							"SilencedSweetener": [
+								"5d35c0623ffc09dc"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d28",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalGate_Head_SilencedSweetener_RemapToNormal",
+					"factory": "[modules:/zsignalgateentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalgateentity_void.class].pc_entityblueprint",
+					"properties": {
+						"m_bEnabled": {
+							"type": "bool",
+							"value": false
+						}
+					},
+					"events": {
+						"Out": {
+							"Normal": [
+								"5d35c0623ffc09dc"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d29",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalFork_HeroFamilyOwnedByNPC",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": {
+							"NPC": [
+								"281a7bc60da84313"
+							],
+							"Disable": [
+								"cafe5a1e0f9b7d27"
+							],
+							"Enable": [
+								"cafe5a1e0f9b7d28"
+							],
+							"In": [
+								"cafe5a1e0f9b7d2a"
+							]
+						},
+						"Out02": {
+							"In": [
+								"14195c68af358a26"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d2a",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalGate_NPCForceShotgunClass_Flag",
+					"factory": "[modules:/zsignalgateentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalgateentity_void.class].pc_entityblueprint",
+					"properties": {
+						"m_bEnabled": {
+							"type": "bool",
+							"value": false
+						}
+					},
+					"events": {
+						"Out": {
+							"In": [
+								"cafe5a1e0f9b7d2b"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d2b",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalFork_NPCForceShotgunClass",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": {
+							"Disable": [
+								"cafe5a1e0f9b7d2c"
+							],
+							"Enable": [
+								"cafe5a1e0f9b7d2d"
+							]
+						},
+						"Out02": {
+							"In": [
+								"a52aaf4230e266bc"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d2c",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalGate_Class_Pistol_Pass",
+					"factory": "[modules:/zsignalgateentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalgateentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out": {
+							"Pistol": [
+								"c349d2ff7f632753"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5a1e0f9b7d2d",
+				{
+					"parent": "982df20da81aace9",
+					"name": "SignalGate_Class_Pistol_RemapToShotgun",
+					"factory": "[modules:/zsignalgateentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalgateentity_void.class].pc_entityblueprint",
+					"properties": {
+						"m_bEnabled": {
+							"type": "bool",
+							"value": false
+						}
+					},
+					"events": {
+						"Out": {
+							"Shotgun": [
+								"c349d2ff7f632753"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8a7c7e594f4fc55a",
+				{
+					"RemoveEventConnection": [
+						"OwnedByNPC",
+						"In",
+						"33716a2955043e37"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8a7c7e594f4fc55a",
+				{
+					"AddEventConnection": [
+						"OwnedByNPC",
+						"In",
+						"cafe5a1e0f9b7d21"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8a7c7e594f4fc55a",
+				{
+					"RemoveEventConnection": [
+						"OwnedByHitman",
+						"In",
+						"33716a2955043e37"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8a7c7e594f4fc55a",
+				{
+					"AddEventConnection": [
+						"OwnedByHitman",
+						"In",
+						"cafe5a1e0f9b7d22"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"051c9a499275434a",
+				{
+					"RemoveEventConnection": [
+						"Heavy",
+						"Heavy",
+						"281a7bc60da84313"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"051c9a499275434a",
+				{
+					"RemoveEventConnection": [
+						"Light",
+						"Light",
+						"281a7bc60da84313"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"051c9a499275434a",
+				{
+					"RemoveEventConnection": [
+						"Standard",
+						"Standard",
+						"281a7bc60da84313"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"051c9a499275434a",
+				{
+					"AddEventConnection": [
+						"Heavy",
+						"In",
+						"cafe5a1e0f9b7d23"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"051c9a499275434a",
+				{
+					"AddEventConnection": [
+						"Light",
+						"In",
+						"cafe5a1e0f9b7d24"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"051c9a499275434a",
+				{
+					"AddEventConnection": [
+						"Standard",
+						"In",
+						"cafe5a1e0f9b7d25"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"051c9a499275434a",
+				{
+					"AddEventConnection": [
+						"Heavy",
+						"In",
+						"cafe5a1e0f9b7d26"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"051c9a499275434a",
+				{
+					"AddEventConnection": [
+						"Light",
+						"In",
+						"cafe5a1e0f9b7d26"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"051c9a499275434a",
+				{
+					"AddEventConnection": [
+						"Standard",
+						"In",
+						"cafe5a1e0f9b7d26"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"14195c68af358a26",
+				{
+					"RemoveEventConnection": [
+						"SilencedSweetener",
+						"SilencedSweetener",
+						"5d35c0623ffc09dc"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"14195c68af358a26",
+				{
+					"AddEventConnection": [
+						"SilencedSweetener",
+						"In",
+						"cafe5a1e0f9b7d27"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"14195c68af358a26",
+				{
+					"AddEventConnection": [
+						"SilencedSweetener",
+						"In",
+						"cafe5a1e0f9b7d28"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"982df20da81aace9",
+				{
+					"AddPropertyAlias": [
+						"NPCForceShotgunClass",
+						{
+							"originalProperty": "m_bEnabled",
+							"originalEntity": "cafe5a1e0f9b7d2a"
+						}
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a52aaf4230e266bc",
+				{
+					"RemoveEventConnection": [
+						"Pistol",
+						"Pistol",
+						"c349d2ff7f632753"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a52aaf4230e266bc",
+				{
+					"AddEventConnection": [
+						"Pistol",
+						"In",
+						"cafe5a1e0f9b7d2c"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a52aaf4230e266bc",
+				{
+					"AddEventConnection": [
+						"Pistol",
+						"In",
+						"cafe5a1e0f9b7d2d"
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

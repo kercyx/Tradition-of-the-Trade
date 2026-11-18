@@ -34,11 +34,11 @@
 				"m_bVisible": { "type": "bool", "value": true },
 				"ConstantVector1D_02_Value": {
 					"type": "float32",
-					"value": 0.10000000149011612
+					"value": 0.5
 				},
 				"ConstantVector1D_07_Value": {
 					"type": "float32",
-					"value": 150.0
+					"value": 2.0
 				},
 				"ConstantColorRGB_02_Value": {
 					"type": "SColorRGB",
@@ -88,18 +88,18 @@
 					"value": "fffffffffffffffe",
 					"postInit": true
 				},
-				"m_fWorldScale": { "type": "float32", "value": 40.0 },
+				"m_fWorldScale": { "type": "float32", "value": 50.0 },
 				"m_fRayleighHeightScale": {
 					"type": "float32",
 					"value": 6000.0
 				},
 				"m_fInscatterIntensity": {
 					"type": "float32",
-					"value": 1.5
+					"value": 3.5
 				},
 				"m_fShadowedMieDepthScale": {
 					"type": "float32",
-					"value": 2.0
+					"value": 10.0
 				},
 				"m_fFakeMultipleScattering": {
 					"type": "float32",
@@ -109,7 +109,7 @@
 					"type": "float32",
 					"value": 2200.0
 				},
-				"m_fShadowedRange": { "type": "float32", "value": 15.0 },
+				"m_fShadowedRange": { "type": "float32", "value": 100.0 },
 				"m_RayleighColor": {
 					"type": "SColorRGB",
 					"value": "#79addb"
@@ -117,11 +117,15 @@
 				"m_fMieDepthScale": { "type": "float32", "value": 1.0 },
 				"m_fRayleighDepthScale": {
 					"type": "float32",
-					"value": 2.0
+					"value": 1.0
 				},
 				"m_fShadowedRayleighDepthScale": {
 					"type": "float32",
 					"value": 10.0
+				},
+				"m_fHeightAboveSeaLevel": {
+					"type": "float32",
+					"value": 10000.0
 				}
 			}
 		},
@@ -8676,6 +8680,102 @@
 				},
 				"m_fHDRWhitePoint": { "type": "float32", "value": 20.0 }
 			}
+		},
+		"cafe35b9ab198e8a": {
+			"parent": "fffffffffffffffe",
+			"name": "BusStop_Lights",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe12b195345e4a": {
+			"parent": "cafe35b9ab198e8a",
+			"name": "Stop27_A",
+			"factory": "[modules:/zlightentity.class].pc_entitytype",
+			"blueprint": "[modules:/zlightentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -1.9000359,
+							"y": -0.046128035,
+							"z": 0.8
+						},
+						"rotation": {
+							"x": -89.99999,
+							"y": 0.00019124542,
+							"z": -89.99992
+						}
+					}
+				},
+				"m_ProjectorMap": {
+					"type": "ZRuntimeResourceID",
+					"value": "005CB08F3B00D581"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feede6fc54d2324e",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+					}
+				},
+				"m_bVisible": { "type": "bool", "value": true },
+				"m_fDiffusePower": { "type": "float32", "value": 90.0 },
+				"m_eLightType": {
+					"type": "ILightEntity.ELightType",
+					"value": "LT_SQUARESPOT"
+				},
+				"m_vNearAttenuation": {
+					"type": "SVector2",
+					"value": { "x": 0.009999999776482582, "y": 2.0 }
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": { "x": 2.009999990463257, "y": 9.0 }
+				},
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.0010000000474974513,
+						"y": 0.699999988079071
+					}
+				},
+				"m_bHighShadowPriority": { "type": "bool", "value": true },
+				"m_fLightFadeLength": {
+					"type": "float32",
+					"value": 500.0
+				},
+				"m_fLightFadeDistance": {
+					"type": "float32",
+					"value": 500.0
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_vProjectorMapUVVelocity": {
+					"type": "SVector2",
+					"value": { "x": 0.0, "y": 0.0 }
+				},
+				"m_vProjectorMapOffset": {
+					"type": "SVector2",
+					"value": { "x": 0.0, "y": 0.0 }
+				},
+				"m_vProjectorMapTiling": {
+					"type": "SVector2",
+					"value": { "x": 1.0, "y": 1.0 }
+				},
+				"m_diffuseColor": {
+					"type": "SColorRGB",
+					"value": "#ffffff"
+				},
+				"m_fAspectXByY": { "type": "float32", "value": 4.0 },
+				"m_vAreaQuadSize": {
+					"type": "SVector2",
+					"value": { "x": 5.0, "y": 5.0 }
+				},
+				"m_fCapsuleHeight": { "type": "float32", "value": 1.0 }
+			}
 		}
 	},
 	"propertyOverrides": [
@@ -8912,21 +9012,20 @@
 			"properties": {
 				"m_diffuseColor": {
 					"type": "SColorRGB",
-					"value": "#cdc89b"
+					"value": "#cdcdcd"
 				},
-				"m_fDiffusePower": { "type": "float32", "value": 3 },
+				"m_fDiffusePower": { "type": "float32", "value": 1 },
 				"m_vCSMCascadeRadii": {
 					"type": "SVector3",
-					"value": {
-						"x": 67,
-						"y": 11.800000190734863,
-						"z": 4.800000190734863
-					}
+					"value": { "x": 67, "y": 11.8, "z": 4.8 }
 				},
-				"m_bCastOmniShadows": { "type": "bool", "value": true },
+				"m_vCSMSplitFades": {
+					"type": "SVector3",
+					"value": { "x": -1, "y": -1, "z": 20 }
+				},
 				"m_fShadowFadeDistance": {
 					"type": "float32",
-					"value": 21.399999618530273
+					"value": 21.4
 				},
 				"m_vBoxSize": {
 					"type": "SVector3",
@@ -8989,7 +9088,7 @@
 				},
 				"m_vLuminanceMinMax": {
 					"type": "SVector2",
-					"value": { "x": 0.1, "y": 100 }
+					"value": { "x": 0.2, "y": 100 }
 				}
 			}
 		},
@@ -9124,6 +9223,14 @@
 				{
 					"ref": "feed08690313663e",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed783f13252614",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed31ff65807eba",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 				}
 			],
 			"properties": {
@@ -9140,7 +9247,8 @@
 				"m_bVisibleInBoxReflection": {
 					"type": "bool",
 					"value": false
-				}
+				},
+				"LightCastShadows": { "type": "bool", "value": true }
 			}
 		},
 		{
@@ -9266,6 +9374,106 @@
 					"type": "bool",
 					"value": false
 				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "feedc1d5b48f9dca",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed6eb7d3927e04",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feedabc49465cf60",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed657a1ecaa666",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feedd1eef4c97d7d",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feede47b77c8117b",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed2e3fd95d797c",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed9e66d7957178",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feedceaf9e81528b",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed1018c094fe2f",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feeda0c058789db9",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed8e75fe4c6b99",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feedcc0be2444c44",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed817068fc1318",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed8aba43f00fcb",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed330c48ab4bc9",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feeda9e4cdb3338f",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feedf6ef30e49878",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feedbeb8589dd514",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				},
+				{
+					"ref": "feed80d86daedd0c",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": { "x": 2.0, "y": 12.0 }
+				},
+				"DiffusePower": { "type": "float32", "value": 100.0 },
+				"m_fShadowFadeDistance": {
+					"type": "float32",
+					"value": 300.0
+				},
+				"m_fLightFadeDistance": {
+					"type": "float32",
+					"value": 300.0
+				},
+				"GlowPower": { "type": "float32", "value": 2500.0 }
 			}
 		}
 	],

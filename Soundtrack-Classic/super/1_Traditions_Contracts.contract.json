@@ -91,10 +91,7 @@
 								"display": {
 									"$loc": {
 										"key": "UI_CONTRACT_FRENCHMARTINI_OBJ_CURRENCY",
-										"data": [
-											"$formatint $.Balance",
-											"$.Other"
-										]
+										"data": ["$formatint $.Balance", "$.Other"]
 									}
 								}
 							}
@@ -109,16 +106,10 @@
 						"Success": {
 							"SetBalance": {
 								"Condition": {
-									"$gt": [
-										"$Value.Chips",
-										0
-									]
+									"$gt": ["$Value.Chips", 0]
 								},
 								"Actions": {
-									"$set": [
-										"Balance",
-										"$Value.Chips"
-									]
+									"$set": ["Balance", "$Value.Chips"]
 								},
 								"Transition": "Active"
 							}
@@ -127,18 +118,12 @@
 							"SetBalance": [
 								{
 									"Actions": {
-										"$set": [
-											"Balance",
-											"$Value.Chips"
-										]
+										"$set": ["Balance", "$Value.Chips"]
 									}
 								},
 								{
 									"Condition": {
-										"$eq": [
-											"$.Balance",
-											0
-										]
+										"$eq": ["$.Balance", 0]
 									},
 									"Transition": "Success"
 								}
@@ -172,15 +157,11 @@
 		"VR": [
 			{
 				"Quality": "base",
-				"Bricks": [
-					"assembly:/_pro/Scenes/Bricks/vr_setup.brick"
-				]
+				"Bricks": ["assembly:/_pro/Scenes/Bricks/vr_setup.brick"]
 			},
 			{
 				"Quality": "better",
-				"Bricks": [
-					"assembly:/_pro/Scenes/Bricks/vr_setup.brick"
-				]
+				"Bricks": ["assembly:/_pro/Scenes/Bricks/vr_setup.brick"]
 			}
 		],
 		"GameChangers": [],

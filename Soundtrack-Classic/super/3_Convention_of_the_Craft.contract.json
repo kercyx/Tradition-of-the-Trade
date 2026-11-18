@@ -40,10 +40,7 @@
 			},
 			{
 				"Activation": {
-					"$eq": [
-						"$0c5eb0aa-6b87-4006-a80a-074612c9e782",
-						"Completed"
-					]
+					"$eq": ["$0c5eb0aa-6b87-4006-a80a-074612c9e782", "Completed"]
 				},
 				"Comment": "--- Eliminate the Targets ---",
 				"Id": "9b045f92-a4fe-4252-a593-bc1983e3219ef",
@@ -82,20 +79,14 @@
 								{
 									"Actions": {
 										"$inc": "TargetsCounter",
-										"$pushunique": [
-											"Targets",
-											"$Value.RepositoryId"
-										]
+										"$pushunique": ["Targets", "$Value.RepositoryId"]
 									}
 								}
 							],
 							"Kill": [
 								{
 									"Actions": {
-										"$pushunique": [
-											"KilledActors",
-											"$Value.RepositoryId"
-										]
+										"$pushunique": ["KilledActors", "$Value.RepositoryId"]
 									}
 								},
 								{
@@ -106,10 +97,7 @@
 										"$inarray": {
 											"in": "$.Targets",
 											"?": {
-												"$eq": [
-													"$.#",
-													"$Value.RepositoryId"
-												]
+												"$eq": ["$.#", "$Value.RepositoryId"]
 											}
 										}
 									}
@@ -125,10 +113,7 @@
 									"Condition": {
 										"$and": [
 											{
-												"$gt": [
-													"$.TargetsCounter",
-													0
-												]
+												"$gt": ["$.TargetsCounter", 0]
 											},
 											{
 												"$all": {
@@ -137,10 +122,7 @@
 														"$any": {
 															"in": "$.KilledActors",
 															"?": {
-																"$eq": [
-																	"$.#",
-																	"$.##"
-																]
+																"$eq": ["$.#", "$.##"]
 															}
 														}
 													}
@@ -180,15 +162,11 @@
 		"VR": [
 			{
 				"Quality": "base",
-				"Bricks": [
-					"assembly:/_pro/Scenes/Bricks/vr_setup.brick"
-				]
+				"Bricks": ["assembly:/_pro/Scenes/Bricks/vr_setup.brick"]
 			},
 			{
 				"Quality": "better",
-				"Bricks": [
-					"assembly:/_pro/Scenes/Bricks/vr_setup.brick"
-				]
+				"Bricks": ["assembly:/_pro/Scenes/Bricks/vr_setup.brick"]
 			}
 		],
 		"GameChangers": [],

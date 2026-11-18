@@ -75,7 +75,7 @@ jobs:
               run: node ./src/update_npc_repository.js
 
             - name: Format Repository Migration
-              run: git diff --name-only --diff-filter=AM -z -- 'content/**/*.json' | xargs -0 -r npx @biomejs/biome format --write
+              run: git diff --name-only --diff-filter=AM -z -- 'content/**/*.json' | xargs -0 -r npx @biomejs/biome format --write --config-path .github/biome.json
 
             - name: Commit Repository Migration
               uses: stefanzweifel/git-auto-commit-action@v7
@@ -188,7 +188,7 @@ jobs:
 
             - name: Format
               if: ${{ steps.newVersion.outputs.new-release-version }}
-              run: npx @biomejs/biome format --write
+              run: npx @biomejs/biome format --write --config-path .github/biome.json
 
             - name: Remove unnecessary files
               if: ${{ steps.newVersion.outputs.new-release-version }}

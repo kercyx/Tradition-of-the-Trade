@@ -1,0 +1,3088 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/budapest/difficulty_traditions.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/budapest/difficulty_traditions.brick].pc_entityblueprint",
+	"subType": "brick",
+	"rootEntity": "fffffffffffffffe",
+	"subEntities": {
+		"1bd4233130ee4844": {
+			"parent": "ce9e388f3c9f441a",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"bb77c60d3badfa49"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"f418ea46fe75e06b": {
+			"parent": "79f89b0efea6ccea",
+			"name": "VolumeTriggerKeyword",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerkeyword.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggerkeyword.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": "202e7310a952a74a",
+					"postInit": true
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"656e21e784e83ef3"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Welcome_Left": [
+						"d31985af9d1086d9"
+					]
+				}
+			}
+		},
+		"e451c6c843487e9d": {
+			"parent": "4a4b5742c4aa4813",
+			"name": "Act_MR_Guard_Stand_ArmsBack",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 87.551414,
+							"y": 4.5840015,
+							"z": 65.29159
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -142.41107
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 45.0
+				},
+				"m_ePerceptionSensitivity": {
+					"type": "EActorPerceptionSensitivity",
+					"value": "APS_AMBIENT"
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "3bc3370ce749c388",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"6df143df46b45e84"
+					]
+				}
+			}
+		},
+		"470bb0607212242b": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "Dr_Studio_BathroomPatrol_BalconyPatrol02",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_nPriority": {
+					"type": "int32",
+					"value": 50
+				},
+				"m_eReentryBehavior": {
+					"type": "ZDramaSituationEntity.EReentryBehavior",
+					"value": "RB_RECASTANDCONTINUE"
+				},
+				"m_nCooldown": {
+					"type": "float32",
+					"value": 35.0
+				},
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "87ca06521387dbc4",
+					"postInit": true
+				},
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"18860d2243713f31"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnDone": {
+					"SetFalse": [
+						"18860d2243713f31"
+					]
+				}
+			}
+		},
+		"517ceddad65981f2": {
+			"parent": "e4db80c6004e25c4",
+			"name": "Act_MR_Guard_Stand_ArmsCrossed01",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 76.281204,
+							"y": -11.823952,
+							"z": 44.49623
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -108.11715
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "60dc80c511b32056",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"b0929a791459b83c"
+					]
+				}
+			}
+		},
+		"c990e54840641925": {
+			"parent": "e88371d13b50ae4e",
+			"name": "Additional Items",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"14587c20436f5f3e": {
+			"parent": "4498967e4f355585",
+			"name": "Act_MR_Guard_Stand_ArmsSide",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsside.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 83.99008,
+							"y": -2.7535155,
+							"z": 54.906834
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -16.814219
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "6eaf43633d1e6309",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 10.0
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"447d7a87b64ebff8"
+					]
+				}
+			}
+		},
+		"e73f6a9cf21b4706": {
+			"parent": "c990e54840641925",
+			"name": "ItemSpawner",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 73.99672,
+							"y": -76.56076,
+							"z": 72.03482
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 176.3412
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "4ea8ed1d4b4133e4",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"de540cf2474e42ae": {
+			"parent": "0b2ff0e99382d2b7",
+			"name": "Act_MR_Guard_Stand_ArmsBack",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 75.701,
+							"y": -86.523,
+							"z": 49.697
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -139.808
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": -1.0
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "e488dfd808af040c",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"40d658be7fe15a62": {
+			"parent": "7c2d14f9a25bcb2b",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"fcc27aaa1db92a77"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"6cd25ae2b844b1b2"
+					]
+				}
+			}
+		},
+		"c4db5538cec9ea99": {
+			"parent": "e039569b94323589",
+			"name": "SetPiece_Surveillance_Camera_Atrium02",
+			"factory": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 98.673676,
+							"y": -50.933544,
+							"z": 58.708992
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -180.0
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 40000.0
+				},
+				"RotationOffset": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -27.0,
+							"y": 0.0,
+							"z": 0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"Activatable_NormalGameplay, IEntity": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"f559051a4b443064": {
+			"parent": "2ef4ded65f6cdc38",
+			"name": "Prof_Bangkok_Guard_HotelSecurity",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entityblueprint"
+		},
+		"d31985af9d1086d9": {
+			"parent": "79f89b0efea6ccea",
+			"name": "Act_MR_Guard_Stand_HandsCrossed",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_handscrossed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_handscrossed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 122.91206,
+							"y": -46.384686,
+							"z": 52.29585
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 75.579605
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "6015182f3beac98d",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"ed519bdd3ef4a5d9": {
+			"parent": "e88371d13b50ae4e",
+			"name": "Additional Characters",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"9d289a925005b407": {
+			"parent": "470bb0607212242b",
+			"name": "Act_MR_Guard_Stand_ArmsCrossed",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 85.583786,
+							"y": 11.558748,
+							"z": 64.89226
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -172.28302
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 15.0
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "663020031faafe26",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Done": [
+						"87ca06521387dbc4"
+					]
+				}
+			}
+		},
+		"6908e1476c2f1984": {
+			"parent": "7c473f124098a453",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"61ee7e836fc07372"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"ffff55b46bc2d312": {
+			"parent": "ac36591aa908ac66",
+			"name": "Prof_Bangkok_Worker_HotelStaff",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_hotelstaff.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_hotelstaff.entitytemplate].pc_entityblueprint"
+		},
+		"4ea8ed1d4b4133e4": {
+			"parent": "c990e54840641925",
+			"name": "ItemKey_Exit Key _Speedboat_",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "2cac278e-49a1-47d7-893e-ecc98f35a739"
+				}
+			}
+		},
+		"62e0b71da91d11dc": {
+			"parent": "470bb0607212242b",
+			"name": "Act_MR_Stand_Phone_Text_Pace",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text_pace.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text_pace.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 84.06605,
+							"y": 4.415827,
+							"z": 65.29159
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -140.36089
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 20.0
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "17a451c13d604fbf",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Done": [
+						"87ca06521387dbc4"
+					]
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"9639d94c19b10972": {
+			"parent": "e039569b94323589",
+			"name": "SetPiece_Surveillance_Camera_Atrium04",
+			"factory": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 87.1391,
+							"y": -27.456581,
+							"z": 53.09404
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 40000.0
+				},
+				"RotationOffset": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -8.299997,
+							"y": 0.0,
+							"z": 0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"Activatable_NormalGameplay, IEntity": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"b0929a791459b83c": {
+			"parent": "e4db80c6004e25c4",
+			"name": "Act_MR_Guard_Stand_ArmsCrossed",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 70.80121,
+							"y": 2.2134798,
+							"z": 44.509136
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 31.128742
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 10.0
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "60dc80c511b32056",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"517ceddad65981f2"
+					]
+				}
+			}
+		},
+		"8fcee9f5936adc52": {
+			"parent": "79ffab71ec12d367",
+			"name": "Prof_Bangkok_Guard_HotelSecurity",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entityblueprint"
+		},
+		"d54897c62c8add5a": {
+			"parent": "470bb0607212242b",
+			"name": "VB_Phoner_StandOrPace",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"6c2fcb965f10c607": {
+			"parent": "e039569b94323589",
+			"name": "SetPiece_Surveillance_Camera_Atrium01",
+			"factory": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 81.59842,
+							"y": -70.08064,
+							"z": 54.232365
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 89.972015
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 40000.0
+				},
+				"RotationOffset": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -11.7999935,
+							"y": 0.0,
+							"z": 0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"Activatable_NormalGameplay, IEntity": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"1e6c157f186173dd": {
+			"parent": "ac36591aa908ac66",
+			"name": "Prof_Bangkok_Guard_HotelSecurity",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entityblueprint"
+		},
+		"7ccef56924498cb7": {
+			"parent": "e039569b94323589",
+			"name": "SetPiece_Surveillance_Camera_Casino",
+			"factory": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 96.08524,
+							"y": -15.089181,
+							"z": 68.941864
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 179.96043
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 100.0
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"Activatable_NormalGameplay, IEntity": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"45bfdc1d4888186d": {
+			"parent": "79ffab71ec12d367",
+			"name": "Prof_Bangkok_Worker_HotelStaff",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_hotelstaff.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_hotelstaff.entitytemplate].pc_entityblueprint"
+		},
+		"87ca06521387dbc4": {
+			"parent": "470bb0607212242b",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"663020031faafe26",
+						"17a451c13d604fbf"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Poll": [
+						"bd75e92bccf3dcf8"
+					],
+					"Start": [
+						"9d289a925005b407"
+					]
+				}
+			}
+		},
+		"79ffab71ec12d367": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "CHAR_Basement_Office_Guard_PRO1",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 61.0511,
+							"y": -2.370512,
+							"z": 44.50796
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -91.72231
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "d454fb85-ce66-4c51-8ce0-0c88a9bd310a"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 1
+				},
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"8fcee9f5936adc52",
+						"45bfdc1d4888186d"
+					]
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Patama Roonrakwit"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"43f9a1f79c3fe54b": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "CHAR_Bodyguard_CasinoBarGuard_PRO1",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 79.519,
+							"y": 3.422,
+							"z": 65.292
+						},
+						"rotation": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -19.999998
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "ab3d7c53-ee45-43b8-9cfc-506a0afb6a32"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 0
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Joseph P. Brenner"
+				},
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"4197b63ccb408aad"
+					],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"9015f0683a1595a0": {
+			"parent": "5f261e6636d4f4e6",
+			"name": "Prof_Bangkok_Guard_CrossBodyGuard",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_crossbodyguard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_crossbodyguard.entitytemplate].pc_entityblueprint"
+		},
+		"5f261e6636d4f4e6": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "CHAR_Bodyguard_CasinoBarGuard_PRO2",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 81.489,
+							"y": 3.56,
+							"z": 65.292
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 15.551999
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "3012b8c0-dff1-44a7-921c-50d89f3624bd"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 8
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Mark Kaminsky"
+				},
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"9015f0683a1595a0",
+						"aae0e276fcd57fdb",
+						{
+							"ref": "c2a715e84d7a49ff",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"618b467d5bcdba7e": {
+			"parent": "e039569b94323589",
+			"name": "SetPiece_Surveillance_Camera_A05",
+			"factory": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 125.82,
+							"y": -5.231884,
+							"z": 54.08078
+						},
+						"rotation": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -89.99994
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"RotationOffset": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -11.0,
+							"y": 0.0,
+							"z": 0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"Activatable_NormalGameplay, IEntity": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"b6143fb47b44d146": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "CHAR_Additional_FrontKitchenChef_PRO1",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 83.16529,
+							"y": -72.97414,
+							"z": 49.69717
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 84.99981
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "4153caab-f11c-4e70-9b59-c83804594866"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "85971c2e-34ae-423f-9653-bc32c5f3e4f7"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 0
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Sunan"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"d1834af98ecaf916": {
+			"parent": "7c473f124098a453",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"6908e1476c2f1984"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"a0c6e7f239157fd9"
+					]
+				}
+			}
+		},
+		"9d424696e9a84965": {
+			"parent": "b6143fb47b44d146",
+			"name": "Prof_Bangkok_Guard_HotelSecurity",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entityblueprint"
+		},
+		"09fed9dd360a57c4": {
+			"parent": "bb77c60d3badfa49",
+			"name": "Prof_Bangkok_Guard_HotelSecurity",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_hotelsecurity.entitytemplate].pc_entityblueprint"
+		},
+		"a0c6e7f239157fd9": {
+			"parent": "7c473f124098a453",
+			"name": "Act_MR_Stand_Lean_Back_100cm",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_lean_back_100cm.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_lean_back_100cm.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 105.425934,
+							"y": -26.006495,
+							"z": 44.5039
+						},
+						"rotation": {
+							"x": -0.01999357,
+							"y": 0.019568833,
+							"z": 1.2301961
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "6908e1476c2f1984",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"4197b63ccb408aad": {
+			"parent": "43f9a1f79c3fe54b",
+			"name": "Prof_Bangkok_Guard_CrossBodyGuard",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_crossbodyguard.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_guard_crossbodyguard.entitytemplate].pc_entityblueprint"
+		},
+		"e488dfd808af040c": {
+			"parent": "0b2ff0e99382d2b7",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"9dbe7c23d8fc6e2a"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"fcc27aaa1db92a77": {
+			"parent": "7c2d14f9a25bcb2b",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"b6143fb47b44d146"
+					]
+				}
+			}
+		},
+		"7c2d14f9a25bcb2b": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "DR_AdditioanCef_FrontKitchen_Watch",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "40d658be7fe15a62"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"b6143fb47b44d146"
+					]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "fcc27aaa1db92a77"
+					}
+				]
+			}
+		},
+		"2ef4ded65f6cdc38": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "CHAR_HotelSecurity_LobbyRear_PRO2",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 113.554955,
+							"y": -28.769716,
+							"z": 49.696445
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -78.16806
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "c182d96c-7811-4860-840c-1ba6fee685fc"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 6
+				},
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"f559051a4b443064"
+					]
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Somporn"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"e88371d13b50ae4e": {
+			"parent": "fffffffffffffffe",
+			"name": "Ruddy",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"447d7a87b64ebff8": {
+			"parent": "4498967e4f355585",
+			"name": "Act_MR_Guard_Stand_ArmsCrossed01",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 94.87468,
+							"y": -10.352418,
+							"z": 54.905956
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -60.429035
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "6eaf43633d1e6309",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 20.0
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"aa3cebd5fcb9623d"
+					]
+				}
+			}
+		},
+		"e039569b94323589": {
+			"parent": "e88371d13b50ae4e",
+			"name": "Additional Cameras",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"31f56ad365e0c89a": {
+			"parent": "4498967e4f355585",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"6eaf43633d1e6309"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"aa3cebd5fcb9623d"
+					]
+				}
+			}
+		},
+		"35ffe86fe80a81b6": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "CHAR_HotelSecurity_Basement_Guard_B_PRO1",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 54.34,
+							"y": 13.334,
+							"z": 44.503
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -165.0
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "91432cd7-adb6-4993-9387-4f3099c34ac8"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 4
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Sarathoon"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"7c473f124098a453": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "DR_BasementExit_Sit_Guard",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "d1834af98ecaf916"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"61ee7e836fc07372"
+					],
+					"postInit": true
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "6908e1476c2f1984"
+					}
+				]
+			}
+		},
+		"aae0e276fcd57fdb": {
+			"parent": "5f261e6636d4f4e6",
+			"name": "Prof_Bangkok_Worker_RecordingCrew",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_recordingcrew.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_bangkok_worker_recordingcrew.entitytemplate].pc_entityblueprint"
+		},
+		"656e21e784e83ef3": {
+			"parent": "79f89b0efea6ccea",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 119.653206,
+							"y": -47.209743,
+							"z": 52.303368
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 1.832696
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.9669599533081057,
+						"y": 3.295229911804199,
+						"z": 2.717210054397583
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"8421dee7b6e80113": {
+			"parent": "e039569b94323589",
+			"name": "SetPiece_Surveillance_Camera_Hut",
+			"factory": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 81.47883,
+							"y": -89.61257,
+							"z": 52.88822
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 200.0
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"Activatable_NormalGameplay, IEntity": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"ac36591aa908ac66": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "CHAR_1st_Floor_Patrol_PRO1",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 114.4583,
+							"y": -15.1759,
+							"z": 54.8965
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 155.00002
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "ef3dcaf5-b69a-4a49-9374-47854c19f243"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 3
+				},
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"1e6c157f186173dd",
+						"ffff55b46bc2d312"
+					]
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Tarben"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"bd75e92bccf3dcf8": {
+			"parent": "470bb0607212242b",
+			"name": "VBP_Phoner_StandOrPace01",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "d54897c62c8add5a"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"Start": [
+						"b38a14cc8bad24d8"
+					],
+					"SetFalse": [
+						"d54897c62c8add5a"
+					]
+				},
+				"PollFalse": {
+					"Start": [
+						"62e0b71da91d11dc"
+					],
+					"SetTrue": [
+						"d54897c62c8add5a"
+					]
+				}
+			}
+		},
+		"bb77c60d3badfa49": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "CHAR_HotelSecurity_StaffParking_PRO1",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 127.405365,
+							"y": -2.5741978,
+							"z": 49.71642
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -80.24449
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "df9a6590-e32d-425e-8fa8-9fc940dafdb8"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 5
+				},
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"09fed9dd360a57c4"
+					]
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Udom"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"3a07dd7e8d05c84b": {
+			"parent": "ed6d0e9a9a1633fa",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"fdeb801f13267301"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"97e06ff3e9d8e2ad"
+					]
+				}
+			}
+		},
+		"6ff03a7f951b394b": {
+			"parent": "79f89b0efea6ccea",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"6015182f3beac98d"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"d31985af9d1086d9"
+					]
+				}
+			}
+		},
+		"91410b3a7e733817": {
+			"parent": "18860d2243713f31",
+			"name": "VB_SmokeBathroom",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"6eaf43633d1e6309": {
+			"parent": "4498967e4f355585",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"ac36591aa908ac66"
+					]
+				}
+			}
+		},
+		"4498967e4f355585": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "Dr_1st floor_Patrol_BaseBehavior",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "31f56ad365e0c89a"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"ac36591aa908ac66"
+					]
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 0
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "6eaf43633d1e6309"
+					}
+				]
+			}
+		},
+		"cbac2f0b9ecf8897": {
+			"parent": "e4db80c6004e25c4",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"60dc80c511b32056"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"b0929a791459b83c"
+					]
+				}
+			}
+		},
+		"17a451c13d604fbf": {
+			"parent": "470bb0607212242b",
+			"name": "Role_Phoner",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bRequired": {
+					"type": "bool",
+					"value": true
+				},
+				"m_aWaypoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"97e06ff3e9d8e2ad"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"bb2c0ca0a367dfe1": {
+			"parent": "4a4b5742c4aa4813",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"3bc3370ce749c388"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"e451c6c843487e9d"
+					]
+				}
+			}
+		},
+		"6cd25ae2b844b1b2": {
+			"parent": "7c2d14f9a25bcb2b",
+			"name": "Act_MR_Guard_Stand_ArmsBack",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 83.165,
+							"y": -72.974,
+							"z": 49.697
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 85.0
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "fcc27aaa1db92a77",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"b38a14cc8bad24d8": {
+			"parent": "470bb0607212242b",
+			"name": "Act_MR_Stand_Phone_Text",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 81.88787,
+							"y": 8.563066,
+							"z": 65.291595
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -52.354687
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "17a451c13d604fbf"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Done": [
+						"87ca06521387dbc4"
+					]
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"11dcdb10f4e6dc4a": {
+			"parent": "470af875685a2cd0",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"79ffab71ec12d367"
+					]
+				}
+			}
+		},
+		"470af875685a2cd0": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "Dr_ManagerOffice_Guard_PRO1",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"79ffab71ec12d367"
+					]
+				},
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "c9e70518a186214c",
+					"postInit": true
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "11dcdb10f4e6dc4a"
+					}
+				]
+			}
+		},
+		"d47691faa27fb7eb": {
+			"parent": "18860d2243713f31",
+			"name": "InvertedCondition",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "91410b3a7e733817"
+				}
+			}
+		},
+		"60dc80c511b32056": {
+			"parent": "e4db80c6004e25c4",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"35ffe86fe80a81b6"
+					]
+				}
+			}
+		},
+		"e4db80c6004e25c4": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "DR_BasementExit_Patrol_Guard",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cbac2f0b9ecf8897"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"35ffe86fe80a81b6"
+					]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "60dc80c511b32056"
+					}
+				]
+			}
+		},
+		"fffffffffffffffe": {
+			"parent": null,
+			"name": "Difficulty_Traditions",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint"
+		},
+		"582bae7251e9ca27": {
+			"parent": "e039569b94323589",
+			"name": "SetPiece_Surveillance_Camera_SecRoom01",
+			"factory": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 108.331665,
+							"y": -20.155972,
+							"z": 58.36465
+						},
+						"rotation": {
+							"x": -0.013984045,
+							"y": 0.013992409,
+							"z": 89.96574
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 100.0
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			},
+			"subsets": {
+				"Activatable_NormalGameplay, IEntity": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"3bc3370ce749c388": {
+			"parent": "4a4b5742c4aa4813",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"5f261e6636d4f4e6"
+					]
+				}
+			}
+		},
+		"4a4b5742c4aa4813": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "Dr_Studio_Bathroom_Guard_PRO02",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "bb2c0ca0a367dfe1"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"5f261e6636d4f4e6"
+					]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "3bc3370ce749c388"
+					}
+				]
+			}
+		},
+		"0b2ff0e99382d2b7": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "DR_RestaurantToiletGuard_PRO1",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "3a667aa16e810818",
+					"postInit": true
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"9dbe7c23d8fc6e2a"
+					],
+					"postInit": true
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "e488dfd808af040c"
+					}
+				]
+			}
+		},
+		"c9e70518a186214c": {
+			"parent": "470af875685a2cd0",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"11dcdb10f4e6dc4a"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"e2d9be0d01e5e571"
+					]
+				}
+			}
+		},
+		"3a667aa16e810818": {
+			"parent": "0b2ff0e99382d2b7",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"e488dfd808af040c"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"de540cf2474e42ae"
+					]
+				}
+			}
+		},
+		"6cbaf520bf8de4b3": {
+			"parent": "e039569b94323589",
+			"name": "SetPiece_Surveillance_Camera_Atrium03",
+			"factory": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 93.33479,
+							"y": -27.282347,
+							"z": 58.91139
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 40000.0
+				},
+				"RotationOffset": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -23.999998,
+							"y": 0.0,
+							"z": 0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			},
+			"subsets": {
+				"Activatable_NormalGameplay, IEntity": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"6df143df46b45e84": {
+			"parent": "4a4b5742c4aa4813",
+			"name": "Act_MR_Stand_Phone_Text",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 85.86485,
+							"y": 4.0626025,
+							"z": 65.29158
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 133.07602
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "3bc3370ce749c388"
+				},
+				"m_ePerceptionSensitivity": {
+					"type": "EActorPerceptionSensitivity",
+					"value": "APS_AMBIENT"
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 15.0
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"e451c6c843487e9d"
+					]
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"9dbe7c23d8fc6e2a": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "CHAR_HotelSecurity_ToiletGuard_PRO1",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 75.70053,
+							"y": -86.52319,
+							"z": 49.69717
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -139.80771
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "a1a9ba4f-8ff3-4688-8d7b-a5752f5b2a9a"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 7
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Lael"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"663020031faafe26": {
+			"parent": "470bb0607212242b",
+			"name": "Role_Smoker",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bRequired": {
+					"type": "bool",
+					"value": true
+				},
+				"m_aWaypoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"6df143df46b45e84",
+						"e451c6c843487e9d"
+					]
+				}
+			}
+		},
+		"61ee7e836fc07372": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "CHAR_HotelSecurity_Basement_Guard_A_PRO1",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 53.81099,
+							"y": 16.36722,
+							"z": 44.50331
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -175.00015
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "404bf5fe-9b11-4132-9d97-05e49a10c91e"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "07f3479a-29fc-45e0-bb80-e49a41c0c410"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 2
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Rangsiman"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"e2d9be0d01e5e571": {
+			"parent": "470af875685a2cd0",
+			"name": "Act_MR_Guard_Stand_ArmsBack",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 66.18143,
+							"y": -21.908915,
+							"z": 49.700096
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -126.17724
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "11dcdb10f4e6dc4a",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"97e06ff3e9d8e2ad": {
+			"parent": "ed6d0e9a9a1633fa",
+			"name": "Act_MR_Guard_Stand_Armscrossed",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 80.55998,
+							"y": 0.19758417,
+							"z": 65.309456
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -74.279015
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": -1.0
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "fdeb801f13267301",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"202e7310a952a74a": {
+			"parent": "79f89b0efea6ccea",
+			"name": "Prof_Agent47",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entityblueprint"
+		},
+		"18860d2243713f31": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "EC_smokeBathroom",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"91410b3a7e733817"
+					],
+					"postInit": true
+				}
+			},
+			"inputForwardings": {
+				"SetTrue": {
+					"SetTrue": [
+						"91410b3a7e733817"
+					]
+				},
+				"SetFalse": {
+					"SetFalse": [
+						"91410b3a7e733817"
+					]
+				}
+			}
+		},
+		"aa3cebd5fcb9623d": {
+			"parent": "4498967e4f355585",
+			"name": "Act_MR_Guard_Stand_ArmsCrossed",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 119.943344,
+							"y": -24.485867,
+							"z": 57.4946
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 170.28899
+						}
+					}
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "6eaf43633d1e6309",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 20.0
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"14587c20436f5f3e"
+					]
+				}
+			}
+		},
+		"1dff770fde2e6330": {
+			"parent": "79f89b0efea6ccea",
+			"name": "VolumeBox01",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 53.62745,
+							"y": -70.48878,
+							"z": 50.55481
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5.551259994506836,
+						"y": 7.29394006729126,
+						"z": 2.717210054397583
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"ce9e388f3c9f441a": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "DR_MorganSecurity_Landing_PRO1",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"bb77c60d3badfa49"
+					]
+				},
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "da238ab5f4909d1f",
+					"postInit": true
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "1bd4233130ee4844"
+					}
+				]
+			}
+		},
+		"fdeb801f13267301": {
+			"parent": "ed6d0e9a9a1633fa",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"43f9a1f79c3fe54b"
+					]
+				}
+			}
+		},
+		"ed6d0e9a9a1633fa": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "Dr_Studio_Bathroom_Guard_PRO01",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "3a07dd7e8d05c84b"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"43f9a1f79c3fe54b"
+					]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "fdeb801f13267301"
+					}
+				]
+			}
+		},
+		"da238ab5f4909d1f": {
+			"parent": "ce9e388f3c9f441a",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"1bd4233130ee4844"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"3009790bbb571cc8"
+					]
+				}
+			}
+		},
+		"3009790bbb571cc8": {
+			"parent": "ce9e388f3c9f441a",
+			"name": "Act_MR_Guard_Stand_ArmsBack",
+			"factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 127.405365,
+							"y": -2.5741978,
+							"z": 49.71642
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -80.24449
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": -1.0
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "1bd4233130ee4844",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"a74de96817246232": {
+			"parent": "18860d2243713f31",
+			"name": "TimerConditional",
+			"factory": "[assembly:/_pro/design/logic.template?/timerconditional.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timerconditional.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "d47691faa27fb7eb"
+				},
+				"m_nInterval": {
+					"type": "int32",
+					"value": 50000
+				},
+				"m_bResetWhenStopped": {
+					"type": "bool",
+					"value": true
+				}
+			},
+			"events": {
+				"TimeOut": {
+					"SetTrue": [
+						"91410b3a7e733817"
+					]
+				}
+			}
+		},
+		"6015182f3beac98d": {
+			"parent": "79f89b0efea6ccea",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"2ef4ded65f6cdc38"
+					]
+				}
+			}
+		},
+		"79f89b0efea6ccea": {
+			"parent": "ed519bdd3ef4a5d9",
+			"name": "DR_MorganSecurity_Landing_PRO2",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "6ff03a7f951b394b"
+				},
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"2ef4ded65f6cdc38"
+					]
+				}
+			},
+			"propertyAliases": {
+				"m_aActors": [
+					{
+						"originalProperty": "m_aActors",
+						"originalEntity": "6015182f3beac98d"
+					}
+				]
+			}
+		}
+	},
+	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "7f9c5f820b20d7f7",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_aCameras": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "5405aa59c4df148a",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "6e7c4d4c59ec5810",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "98e0867e37dd65b3",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "e3140015e2808d59",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "7938f17181a2b90d",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "abb851c1e56258ae",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "c9a75ba84263da63",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "97ca9d1126d80b66",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "70ebe2faafd0f45c",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "672255676a9e27b4",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "67ea514efe9b7944",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "1e4735c14a72a701",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "080a7b26e5bfac9f",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						"618b467d5bcdba7e",
+						"6c2fcb965f10c607",
+						"c4db5538cec9ea99",
+						"6cbaf520bf8de4b3",
+						"9639d94c19b10972",
+						"8421dee7b6e80113",
+						"582bae7251e9ca27",
+						"7ccef56924498cb7",
+						{
+							"ref": "cafea93a0add70ad",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafece8d1f3d950a",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafec52942aefd0d",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafeee00e04cd818",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafecad11a702ca3",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafe3a186d090492",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "c54e64eb431e7efc",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
+				},
+				{
+					"ref": "6184125dd8d23d29",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_basement_corridor_wing_a.brick].pc_entitytype"
+				},
+				{
+					"ref": "79d8a08a407cfbe6",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_arrival.brick].pc_entitytype"
+				},
+				{
+					"ref": "70c64ea8da2032e7",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
+				},
+				{
+					"ref": "8b5c560d8f7e899c",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
+				},
+				{
+					"ref": "347189a1a602c6b1",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/dressing_basement_room_staff.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_bSpawnOnStart": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "dd5371d4a759bf6b",
+					"externalScene": "[assembly:/_pro/scenes/bricks/globaldata.brick].pc_entitytype"
+				},
+				{
+					"ref": "be72b5cdeaba10cf",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype"
+				},
+				{
+					"ref": "b6c38185eebe1826",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "b5ef2cb5d2f7dc49",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_aEnforcedOutfits": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "63a132dbde39ec53",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "b469254a082c850b",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "f597a111dba82911",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_rToolKeywordRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "fe11292302790938",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "319c6bd4e7287527",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_aSecurityDevices": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "7938f17181a2b90d",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "e3140015e2808d59",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "98e0867e37dd65b3",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "6e7c4d4c59ec5810",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "5405aa59c4df148a",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "abb851c1e56258ae",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "c9a75ba84263da63",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "67ea514efe9b7944",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "672255676a9e27b4",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "70ebe2faafd0f45c",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "97ca9d1126d80b66",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "080a7b26e5bfac9f",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						{
+							"ref": "1e4735c14a72a701",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype"
+						},
+						"618b467d5bcdba7e",
+						"6c2fcb965f10c607",
+						"c4db5538cec9ea99",
+						"6cbaf520bf8de4b3",
+						"9639d94c19b10972",
+						"8421dee7b6e80113",
+						"582bae7251e9ca27",
+						"7ccef56924498cb7",
+						{
+							"ref": "cafea93a0add70ad",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafece8d1f3d950a",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafec52942aefd0d",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafeee00e04cd818",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafecad11a702ca3",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafe3a186d090492",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		}
+	],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [
+		"[assembly:/_pro/scenes/bricks/globaldata.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/dressing_basement_room_staff.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/dressing_arrival.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/dressing_basement_corridor_wing_a.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+	],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

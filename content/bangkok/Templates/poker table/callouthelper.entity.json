@@ -1,0 +1,1566 @@
+{
+	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entityblueprint",
+	"subType": "template",
+	"rootEntity": "cb7da4b83c3fc69d",
+	"subEntities": {
+		"640ead515aa7c9b3": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 16",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "9d44c64eff8811bd",
+					"postInit": true
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"e6f8e8bc1cd796e9": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Galveston",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_mistergalveston.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"86d2414991fdcb84": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_POKER_PAGE",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_page.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_page.entitytemplate].pc_entityblueprint"
+		},
+		"4b904eaee2bf0313": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_POKER_GARCIA",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_garcia.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_garcia.entitytemplate].pc_entityblueprint"
+		},
+		"e4b280ebf6d70641": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_POKER_CRAWFORD",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_crawford.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_crawford.entitytemplate].pc_entityblueprint"
+		},
+		"5f2f11023302ca87": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_POKER_JONES",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_jones.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_jones.entitytemplate].pc_entityblueprint"
+		},
+		"c9ccf41b29e1840f": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "TimerSimple",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"outputForwardings": {
+				"Out": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"887682aa67ce9161": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Le Chiffre",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_004.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"e22a8fb96abbee3f": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 3",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "698ec92aa80fec4d",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Start": [
+						"cb6ab67df3b1cbe8"
+					]
+				},
+				"OnFalse": {
+					"Get": [
+						"e72b96994b870a8a"
+					]
+				}
+			}
+		},
+		"003dde8c5b477a9f": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 14",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "8879f4e7af75ed66",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Get": [
+						"3d8719f85c6980cb"
+					]
+				},
+				"OnTrue": {
+					"Start": [
+						"9d44c64eff8811bd"
+					]
+				}
+			}
+		},
+		"37b8b7b4e0b623ff": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Anderson",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_017.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"cb6ab67df3b1cbe8": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Bai",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_002.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"8393ab40febbc0ec": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "SignalBranch_Simple_01",
+			"factory": "[assembly:/_pro/design/logic.template?/signalbranch_simple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/signalbranch_simple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"MaxOutputPinNumber": {
+					"type": "int32",
+					"value": 2
+				}
+			},
+			"events": {
+				"Out00": {
+					"Start": [
+						"e265bea23769a1ae"
+					]
+				},
+				"Out01": {
+					"Start": [
+						"efb3e8c092ce94b0"
+					]
+				},
+				"Out02": {
+					"Start": [
+						"e265bea23769a1ae"
+					]
+				},
+				"Out03": {
+					"Start": [
+						"efb3e8c092ce94b0"
+					]
+				}
+			}
+		},
+		"00bd2457b0d19af3": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_POKER_QUINN",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_quinn.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_quinn.entitytemplate].pc_entityblueprint"
+		},
+		"9d44c64eff8811bd": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout West",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_015.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"2cbe1e625026a8d4": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Smith",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_003.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"c4c7b7988984d13b": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_POKER_ASHTON",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_ashton.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_ashton.entitytemplate].pc_entityblueprint"
+		},
+		"a108216df0a26583": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 8",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "b9d93950f6c1817b",
+					"postInit": true
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"032384a49f2af7a1": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 7",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "1366a4edcb712171",
+					"postInit": true
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"a5084dbde9057873": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "887682aa67ce9161"
+				},
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"3da4fd84d02aac76": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Le Chiffre 2",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_032.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"3d8719f85c6980cb": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 15",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "5f2f11023302ca87"
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Get": [
+						"0cb096d8f35448fc"
+					]
+				},
+				"OnTrue": {
+					"Start": [
+						"d496a85db3349f1a"
+					]
+				}
+			}
+		},
+		"1366a4edcb712171": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Crawford",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_missuscrawford.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"42ad96f3e7a7553a": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_POKER_ANDERSON",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_anderson.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_anderson.entitytemplate].pc_entityblueprint"
+		},
+		"8f011f1e436f9d7e": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "4906453ebde4f9b4",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Get": [
+						"24192caa8835cb94"
+					]
+				},
+				"OnTrue": {
+					"In": [
+						"5dba305a1da62cd8"
+					]
+				}
+			}
+		},
+		"4ffec069443fcc07": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 3",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "cb6ab67df3b1cbe8"
+				},
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"da5147774c8caaa3": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 6",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "c4c7b7988984d13b"
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Get": [
+						"94d26c1facd14a38"
+					]
+				},
+				"OnTrue": {
+					"Start": [
+						"b9d93950f6c1817b"
+					]
+				}
+			}
+		},
+		"af26530b48f16651": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 8",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "00bd2457b0d19af3"
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Get": [
+						"2f9e636b34f69576"
+					]
+				},
+				"OnTrue": {
+					"Start": [
+						"e59d9d5d49bb15a4"
+					]
+				}
+			}
+		},
+		"8879f4e7af75ed66": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_POKER_WEST",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_west.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_west.entitytemplate].pc_entityblueprint"
+		},
+		"b864834650447abd": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 12",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "cea5df7b373f4537",
+					"postInit": true
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"ba524765490f932e": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 2",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "e265bea23769a1ae",
+					"postInit": true
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"efb3e8c092ce94b0": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Rangan 2",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_005.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"8a0900a6c16f48a5": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 5",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "e4b280ebf6d70641"
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Get": [
+						"da5147774c8caaa3"
+					]
+				},
+				"OnTrue": {
+					"Start": [
+						"1366a4edcb712171"
+					]
+				}
+			}
+		},
+		"822e764e0f80f1ac": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_POKER_SANTORO",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_santoro.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_santoro.entitytemplate].pc_entityblueprint"
+		},
+		"e86ab2f23737bc65": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_POKER_KINGSLEY",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_kingsley.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_kingsley.entitytemplate].pc_entityblueprint"
+		},
+		"b9d93950f6c1817b": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Ashton",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_007.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"71e724d1e2b8428d": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Garcia",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_012.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"4fdbd81694e8b38f": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 6",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "efb3e8c092ce94b0"
+				},
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"8f7b836e43773147": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 18",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "37b8b7b4e0b623ff"
+				},
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"f1815f548725bb59": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_HIGHROLLER",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_highroller.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_highroller.entitytemplate].pc_entityblueprint"
+		},
+		"a3aca0e2597a0eae": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Rodriguez",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_013.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"052ae542bd0ca045": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 10",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "e59d9d5d49bb15a4",
+					"postInit": true
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"cea5df7b373f4537": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Page",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_011.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"2f9e636b34f69576": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 9",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "822e764e0f80f1ac"
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Get": [
+						"96dbad4eee149e7f"
+					]
+				},
+				"OnTrue": {
+					"Start": [
+						"2203d8248b76aefb"
+					]
+				}
+			}
+		},
+		"96dbad4eee149e7f": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 10",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "86d2414991fdcb84"
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Get": [
+						"1f87a2051b2945fd"
+					]
+				},
+				"OnTrue": {
+					"Start": [
+						"cea5df7b373f4537"
+					]
+				}
+			}
+		},
+		"c9ebcb012f3dc368": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 13",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "71e724d1e2b8428d"
+				},
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"b16f28b025bb13ca": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 15",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "e6f8e8bc1cd796e9"
+				},
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"5c60c708c5b8b7d4": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 12",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "805205550e37b961",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Get": [
+						"055d782faf749002"
+					]
+				},
+				"OnTrue": {
+					"Start": [
+						"a3aca0e2597a0eae"
+					]
+				}
+			}
+		},
+		"a85d3324aebeea06": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 14",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "a3aca0e2597a0eae"
+				},
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"055d782faf749002": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 13",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "6703625a90720594",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Get": [
+						"003dde8c5b477a9f"
+					]
+				},
+				"OnTrue": {
+					"Start": [
+						"e6f8e8bc1cd796e9"
+					]
+				}
+			}
+		},
+		"65cf61fe52b7cfaa": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 11",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "2203d8248b76aefb",
+					"postInit": true
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"c8d98f1e3793978d": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 5",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "3da4fd84d02aac76"
+				},
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"0cb096d8f35448fc": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 16",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "42ad96f3e7a7553a"
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"In": [
+						"c9ccf41b29e1840f"
+					]
+				},
+				"OnTrue": {
+					"Start": [
+						"37b8b7b4e0b623ff"
+					]
+				}
+			}
+		},
+		"5d4501664284a4b1": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 17",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "d496a85db3349f1a",
+					"postInit": true
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"2203d8248b76aefb": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Santoro",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_010.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"805205550e37b961": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_POKER_RODRIGUEZ",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_rodriguez.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_rodriguez.entitytemplate].pc_entityblueprint"
+		},
+		"5af08a2c3bcd0bf0": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Kingsley",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_008.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"3ed1094f23533b62": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 4",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "2cbe1e625026a8d4"
+				},
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"4906453ebde4f9b4": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_FRENCHTINI",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_frenchtini.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_frenchtini.entitytemplate].pc_entityblueprint"
+		},
+		"5dba305a1da62cd8": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "SignalBranch_Simple",
+			"factory": "[assembly:/_pro/design/logic.template?/signalbranch_simple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/signalbranch_simple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"MaxOutputPinNumber": {
+					"type": "int32",
+					"value": 2
+				}
+			},
+			"events": {
+				"Out00": {
+					"Start": [
+						"887682aa67ce9161"
+					]
+				},
+				"Out01": {
+					"Start": [
+						"3da4fd84d02aac76"
+					]
+				},
+				"Out02": {
+					"Start": [
+						"3da4fd84d02aac76"
+					]
+				},
+				"Out03": {
+					"Start": [
+						"887682aa67ce9161"
+					]
+				}
+			}
+		},
+		"24192caa8835cb94": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 2",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "f1815f548725bb59"
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"In": [
+						"8393ab40febbc0ec"
+					]
+				},
+				"OnFalse": {
+					"Get": [
+						"e22a8fb96abbee3f"
+					]
+				}
+			}
+		},
+		"e59d9d5d49bb15a4": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Quinn",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_009.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"698ec92aa80fec4d": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_LADYGAMBLER",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_ladygambler.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_ladygambler.entitytemplate].pc_entityblueprint"
+		},
+		"d496a85db3349f1a": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Jones",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_misterjones.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"94d26c1facd14a38": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 7",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "e86ab2f23737bc65"
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Get": [
+						"af26530b48f16651"
+					]
+				},
+				"OnTrue": {
+					"Start": [
+						"5af08a2c3bcd0bf0"
+					]
+				}
+			}
+		},
+		"e265bea23769a1ae": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Callout Rangan",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_001.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"280de4b4ca3207ae": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "DialogLineCondition 9",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rTarget": {
+					"type": "SEntityTemplateReference",
+					"value": "5af08a2c3bcd0bf0"
+				},
+				"m_fTimeOffset": {
+					"type": "float32",
+					"value": 0.5
+				}
+			},
+			"outputForwardings": {
+				"OnTrue": {
+					"Done": [
+						"cb7da4b83c3fc69d"
+					]
+				}
+			}
+		},
+		"1f87a2051b2945fd": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 11",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "4b904eaee2bf0313"
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Get": [
+						"5c60c708c5b8b7d4"
+					]
+				},
+				"OnTrue": {
+					"Start": [
+						"71e724d1e2b8428d"
+					]
+				}
+			}
+		},
+		"aea334a35c75dd63": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_SMITH",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_smith.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_smith.entitytemplate].pc_entityblueprint"
+		},
+		"6703625a90720594": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "Keyword_DIALOGUE_NPC_POKER_GALVESTON",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_galveston.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_poker_galveston.entitytemplate].pc_entityblueprint"
+		},
+		"e72b96994b870a8a": {
+			"parent": "cb7da4b83c3fc69d",
+			"name": "ActorKeywordCondition 4",
+			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "aea334a35c75dd63"
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Start": [
+						"2cbe1e625026a8d4"
+					]
+				},
+				"OnFalse": {
+					"Get": [
+						"8a0900a6c16f48a5"
+					]
+				}
+			}
+		},
+		"cb7da4b83c3fc69d": {
+			"parent": null,
+			"name": "SetpieceHelper_FrenchMartini_DealerCalloutPlayerName",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+			"inputForwardings": {
+				"Start": {
+					"Get": [
+						"8f011f1e436f9d7e"
+					]
+				}
+			},
+			"propertyAliases": {
+				"Dealer": [
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "887682aa67ce9161"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "e265bea23769a1ae"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "cb6ab67df3b1cbe8"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "2cbe1e625026a8d4"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "3da4fd84d02aac76"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "efb3e8c092ce94b0"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "1366a4edcb712171"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "b9d93950f6c1817b"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "5af08a2c3bcd0bf0"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "e59d9d5d49bb15a4"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "2203d8248b76aefb"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "cea5df7b373f4537"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "71e724d1e2b8428d"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "a3aca0e2597a0eae"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "e6f8e8bc1cd796e9"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "9d44c64eff8811bd"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "d496a85db3349f1a"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "37b8b7b4e0b623ff"
+					}
+				],
+				"Player": [
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "8f011f1e436f9d7e"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "24192caa8835cb94"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "e22a8fb96abbee3f"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "e72b96994b870a8a"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "8a0900a6c16f48a5"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "da5147774c8caaa3"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "94d26c1facd14a38"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "af26530b48f16651"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "2f9e636b34f69576"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "96dbad4eee149e7f"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "1f87a2051b2945fd"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "5c60c708c5b8b7d4"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "055d782faf749002"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "003dde8c5b477a9f"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "3d8719f85c6980cb"
+					},
+					{
+						"originalProperty": "m_rActor",
+						"originalEntity": "0cb096d8f35448fc"
+					}
+				]
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

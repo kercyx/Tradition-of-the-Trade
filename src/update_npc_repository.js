@@ -1,5 +1,5 @@
 const fg = require("fast-glob")
-const { readFile, writeFile } = require("fs-extra")
+const { readFile, writeFile, appendFile } = require("fs-extra")
 const { randomUUID } = require("crypto")
 const LosslessJSON = require("lossless-json")
 
@@ -11,6 +11,7 @@ async function main() {
 	const paths = await fg("content/**/+([!.]).entity.json")
 	const uniques = JSON.parse(await readFile(UNIQUE_NPCS_PATH))
 	const npcs = JSON.parse(await readFile(NPCS_PATH))
+	const unnamed = []
 
 	const actors = {}
 
@@ -74,6 +75,17 @@ async function main() {
 				]
 			}
 
+			if (data.name === "John Doe" || data.name === "Jane Doe") {
+				console.log(
+					`NPC ${data.id} is named ${data.name} and should be properly named before release!`
+				)
+				unnamed.push({
+					path,
+					entity: id,
+					id: data.id,
+					name: data.name
+				})
+			}
 			actors[id] = data
 		}
 
@@ -147,6 +159,37 @@ async function main() {
 			4
 		)
 	)
+	if (unnamed.length > 0) {
+		console.log(`${unnamed.length} NPCs to name properly.`)
+
+		// Emit non-failing GitHub Actions warning annotations and a step
+		// summary so placeholder-named NPCs are visible in the workflow UI.
+		if (process.env.GITHUB_ACTIONS) {
+			for (const npc of unnamed) {
+				console.log(
+					`::warning file=${npc.path},title=Unnamed NPC::Entity ${npc.entity} (repository id ${npc.id}) is named "${npc.name}" and should be properly named before release.`
+				)
+			}
+
+			if (process.env.GITHUB_STEP_SUMMARY) {
+				const lines = [
+					`### :memo: ${unnamed.length} NPC${unnamed.length == 1 ? "" : "s"} to name properly`,
+					"",
+					"| Entity file | Entity ID | Repository ID | Placeholder name |",
+					"| --- | --- | --- | --- |",
+					...unnamed.map(
+						(npc) =>
+							`| \`${npc.path}\` | \`${npc.entity}\` | \`${npc.id}\` | ${npc.name} |`
+					),
+					""
+				]
+				await appendFile(
+					process.env.GITHUB_STEP_SUMMARY,
+					lines.join("\n")
+				)
+			}
+		}
+	}
 	console.log("Successfully updated NPC repository entries.")
 }
 

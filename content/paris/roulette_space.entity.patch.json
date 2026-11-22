@@ -1,0 +1,80 @@
+{
+	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_roulette_space.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_roulette_space.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"506f4be39683598a",
+				{
+					"PatchPropertyValue": [
+						"m_eEvaluation",
+						{
+							"Set": {
+								"type": "ZValueInt_Comparator.EEvaluationType",
+								"value": "LESS_OR_EQUAL"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"506f4be39683598a",
+				{
+					"PatchPropertyValue": [
+						"m_rFirstValueInt",
+						{
+							"Set": {
+								"type": "SEntityTemplateReference",
+								"value": null
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"506f4be39683598a",
+				{
+					"SetPropertyPostInit": [
+						"m_rFirstValueInt",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3006d7c3d70b4cfe",
+				{
+					"RemovePropertyAlias": [
+						"m_Bet",
+						{
+							"originalProperty": "m_rFirstValueInt",
+							"originalEntity": "506f4be39683598a"
+						}
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3f5f22a157137e15",
+				{
+					"AddPropertyAlias": [
+						"m_BetIncrement",
+						{
+							"originalProperty": "m_rFirstValueInt",
+							"originalEntity": "506f4be39683598a"
+						}
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,6 +1,6 @@
 {
-	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_frenchmartini_pokertable_edited.entitytemplate].pc_entitytype",
-	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_frenchmartini_pokertable_edited.entitytemplate].pc_entityblueprint",
+	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_frenchmartini_pokertable_traditions.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_frenchmartini_pokertable_traditions.entitytemplate].pc_entityblueprint",
 	"subType": "template",
 	"rootEntity": "a3c5d4eb3a12955c",
 	"subEntities": {
@@ -96,13 +96,13 @@
 		},
 		"811c34be34e9af48": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "Sixteen Million",
+			"name": "Sixteen K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 16000000
+					"value": 16000
 				}
 			}
 		},
@@ -281,8 +281,8 @@
 							"z": 0.745919
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": -179.2753
 						}
 					}
@@ -440,7 +440,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3770_vipnextmove.sweetdialog?/dr3770_vipnextmove_civmale06_005.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_mistermetzger.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},
@@ -460,6 +460,10 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -471,17 +475,13 @@
 						"rotation": {
 							"x": -177.09183,
 							"y": 63.856567,
-							"z": 50.76228
+							"z": 50.762283
 						}
 					}
 				},
 				"m_bVisible": {
 					"type": "bool",
 					"value": true
-				},
-				"FaceUp": {
-					"type": "bool",
-					"value": false
 				},
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
@@ -523,7 +523,7 @@
 		},
 		"99d30ff9211fab61": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "Eight Million DL",
+			"name": "Eight K DL",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -678,21 +678,6 @@
 				}
 			}
 		},
-		"790740a665297799": {
-			"parent": "16fd517ddb5c1728",
-			"name": "P3 Place Bet",
-			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
-			"properties": {
-				"m_Receivers": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"7e0ee7b34486ff71"
-					],
-					"postInit": true
-				}
-			}
-		},
 		"d67d7350de13bbfd": {
 			"parent": "73e8a1b561c92ba7",
 			"name": "Spatial",
@@ -708,7 +693,7 @@
 							"z": 0.753408
 						},
 						"rotation": {
-							"x": 8.68719,
+							"x": 8.687189,
 							"y": 16.610388,
 							"z": 148.81206
 						}
@@ -951,22 +936,6 @@
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint"
 		},
-		"6fe83ebdf610bc89": {
-			"parent": "4a47033cd815891a",
-			"name": "All other players are all in and someone has won",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"47022bf3bfb19545",
-						"336a1ce5b62d5060"
-					],
-					"postInit": true
-				}
-			}
-		},
 		"f1cfd8eafb0a5ef8": {
 			"parent": "40f2dbc9c8d3f264",
 			"name": "ValueInt_Poll_02",
@@ -1122,13 +1091,13 @@
 		},
 		"4ec38ea943b36e1b": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "400000",
+			"name": "400",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 400000
+					"value": 400
 				}
 			}
 		},
@@ -1384,21 +1353,6 @@
 				}
 			}
 		},
-		"c5109704eeeb8bf2": {
-			"parent": "16fd517ddb5c1728",
-			"name": "P3 Fold",
-			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
-			"properties": {
-				"m_Receivers": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"d1855d2c172fb876"
-					],
-					"postInit": true
-				}
-			}
-		},
 		"5cf9dfc69c75acaa": {
 			"parent": "a3c5d4eb3a12955c",
 			"name": "Hitman Card 2_Index",
@@ -1527,7 +1481,7 @@
 							"z": 0.753408
 						},
 						"rotation": {
-							"x": 8.68719,
+							"x": 8.687189,
 							"y": 16.610388,
 							"z": 148.81206
 						}
@@ -1613,14 +1567,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -1681,9 +1635,9 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 105.761284
+							"x": -0.0,
+							"y": 0.0,
+							"z": 105.76128
 						}
 					}
 				},
@@ -1696,7 +1650,7 @@
 		},
 		"ec3a238bade0c77c": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "Set Small Blind at 1 mil",
+			"name": "Set Small Blind at 100",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_set.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_set.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -1759,6 +1713,10 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -1781,10 +1739,6 @@
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
-				},
-				"FaceUp": {
-					"type": "bool",
-					"value": false
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -1821,8 +1775,8 @@
 							"z": 0.75
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": -90.037415
 						}
 					}
@@ -1839,24 +1793,24 @@
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
 				},
-				"Player1_Card1_Type": {
-					"type": "SEntityTemplateReference",
-					"value": "5d57e09cdf9d48d9",
-					"postInit": true
-				},
-				"Player1_Card1_Index": {
-					"type": "SEntityTemplateReference",
-					"value": "bfec19c5619afaa2",
-					"postInit": true
-				},
 				"Player1_Card2_Type": {
 					"type": "SEntityTemplateReference",
 					"value": "f9a3eca0c1bbb4ca",
 					"postInit": true
 				},
+				"Player1_Card1_Type": {
+					"type": "SEntityTemplateReference",
+					"value": "5d57e09cdf9d48d9",
+					"postInit": true
+				},
 				"Player1_Card2_Index": {
 					"type": "SEntityTemplateReference",
 					"value": "8fba5a53107e1835",
+					"postInit": true
+				},
+				"Player1_Card1_Index": {
+					"type": "SEntityTemplateReference",
+					"value": "bfec19c5619afaa2",
 					"postInit": true
 				},
 				"m_B": {
@@ -2104,8 +2058,7 @@
 					"value": [
 						"3b07f3251dd95093",
 						"9df0dbcb33c8bb7b",
-						"0e51a90f5d71d52d",
-						"606949a9e754af64"
+						"0e51a90f5d71d52d"
 					],
 					"postInit": true
 				}
@@ -2117,6 +2070,10 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": true
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -2126,17 +2083,13 @@
 							"z": -0.40206
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
 				"m_bVisible": {
-					"type": "bool",
-					"value": true
-				},
-				"FaceUp": {
 					"type": "bool",
 					"value": true
 				},
@@ -2337,13 +2290,13 @@
 		},
 		"56f3f8a32e792f0a": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "OneHundredTwentyEight Million",
+			"name": "128 K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 64000000
+					"value": 64000
 				}
 			}
 		},
@@ -2353,6 +2306,10 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -2363,7 +2320,7 @@
 						},
 						"rotation": {
 							"x": -17.746058,
-							"y": -2.0157394,
+							"y": -2.01574,
 							"z": -58.338825
 						}
 					}
@@ -2375,10 +2332,6 @@
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
-				},
-				"FaceUp": {
-					"type": "bool",
-					"value": false
 				},
 				"m_bForceVisible": {
 					"type": "bool",
@@ -2534,6 +2487,14 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": false
+				},
+				"CardTypeIndex": {
+					"type": "SEntityTemplateReference",
+					"value": "5f13b3f12a70a347"
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -2543,21 +2504,13 @@
 							"z": 0.752331
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 90
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
 						}
 					}
 				},
 				"m_bVisible": {
-					"type": "bool",
-					"value": false
-				},
-				"CardTypeIndex": {
-					"type": "SEntityTemplateReference",
-					"value": "5f13b3f12a70a347"
-				},
-				"FaceUp": {
 					"type": "bool",
 					"value": false
 				},
@@ -2579,6 +2532,14 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": false
+				},
+				"CardIndex": {
+					"type": "SEntityTemplateReference",
+					"value": "80a2beeeaf4db5b5"
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -2598,17 +2559,9 @@
 					"type": "bool",
 					"value": true
 				},
-				"FaceUp": {
-					"type": "bool",
-					"value": false
-				},
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
-				},
-				"CardIndex": {
-					"type": "SEntityTemplateReference",
-					"value": "80a2beeeaf4db5b5"
 				},
 				"CardTypeIndex": {
 					"type": "SEntityTemplateReference",
@@ -2772,21 +2725,6 @@
 				}
 			}
 		},
-		"cd31017b1739a828": {
-			"parent": "7032a610c5a77600",
-			"name": "P4 All In",
-			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
-			"properties": {
-				"m_Receivers": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"340c6a46502a9be8"
-					],
-					"postInit": true
-				}
-			}
-		},
 		"3bc3b49879947886": {
 			"parent": "a3c5d4eb3a12955c",
 			"name": "Dealer",
@@ -2812,12 +2750,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"80a2beeeaf4db5b5"
-					]
-				}
+				"ValueInt 1": "80a2beeeaf4db5b5"
 			}
 		},
 		"74bbf0d50363657f": {
@@ -2880,7 +2813,7 @@
 							"z": 0.753408
 						},
 						"rotation": {
-							"x": 8.68719,
+							"x": 8.687189,
 							"y": 16.610388,
 							"z": 148.81206
 						}
@@ -2915,7 +2848,7 @@
 		},
 		"fc857b1206a03839": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "If ThirtTwo Million",
+			"name": "If ThirtTwo K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -2945,13 +2878,13 @@
 		},
 		"5b889c7fabf67255": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "800000",
+			"name": "800",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 800000
+					"value": 800
 				}
 			}
 		},
@@ -3063,13 +2996,6 @@
 			"name": "DialogLineCondition 29",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rTarget": {
-					"type": "SEntityTemplateReference",
-					"value": "2c66a84b085dea86",
-					"postInit": true
-				}
-			},
 			"events": {
 				"OnTrue": {
 					"Poll": [
@@ -3119,8 +3045,8 @@
 							"z": 0.006196
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": -108.050766
 						}
 					}
@@ -3185,7 +3111,7 @@
 		},
 		"68d613dde0d66f47": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "If Eight Million",
+			"name": "If Eight K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -3219,6 +3145,10 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -3228,17 +3158,13 @@
 							"z": 0.752331
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 90
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
 						}
 					}
 				},
 				"m_bVisible": {
-					"type": "bool",
-					"value": false
-				},
-				"FaceUp": {
 					"type": "bool",
 					"value": false
 				},
@@ -3326,13 +3252,13 @@
 		},
 		"5dd2a3b775ae6095": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "ThirtyTwo Million",
+			"name": "ThirtyTwo K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 32000000
+					"value": 32000
 				}
 			}
 		},
@@ -3385,8 +3311,8 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": 84.862686
 						}
 					}
@@ -3471,8 +3397,8 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": -149.40842
 						}
 					}
@@ -3555,29 +3481,6 @@
 					"SetValue": [
 						"31d7b773874d86dd"
 					]
-				}
-			}
-		},
-		"fbedeff82fe4d49b": {
-			"parent": "a3c5d4eb3a12955c",
-			"name": "200k",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pAudioEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_007.sweetdialogitem].pc_dialogevent",
-						"type": "normal"
-					}
-				},
-				"m_rCharacter": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "25c474574a86ceba",
-						"exposedEntity": "Role"
-					},
-					"postInit": true
 				}
 			}
 		},
@@ -3877,19 +3780,6 @@
 				}
 			}
 		},
-		"b8c028066b47a40a": {
-			"parent": "69e2d6042e58b41f",
-			"name": "P4 not all in",
-			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_rCondition": {
-					"type": "SEntityTemplateReference",
-					"value": "978ebd959e1e47af",
-					"postInit": true
-				}
-			}
-		},
 		"0f9f8187dd68a7d6": {
 			"parent": "0999a5e444fa9f83",
 			"name": "ValueInt_Set",
@@ -3909,6 +3799,10 @@
 			"factory": "[assembly:/templates/ui/controls/basiccontrols.template?/uitextbox.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/ui/controls/basiccontrols.template?/uitextbox.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"DropShadow": {
+					"type": "bool",
+					"value": true
+				},
 				"Text": {
 					"type": "ZString",
 					"value": "99%"
@@ -3959,10 +3853,6 @@
 				"m_eAlignment": {
 					"type": "ZUIControlEntity.EAlignment",
 					"value": "TopLeft"
-				},
-				"DropShadow": {
-					"type": "bool",
-					"value": true
 				},
 				"m_eScaleMode": {
 					"type": "ZUIControlEntity.EScaleMode",
@@ -4175,8 +4065,8 @@
 		"a1e9813580ab09a2": {
 			"parent": "73e8a1b561c92ba7",
 			"name": "SetpieceHelper_FrenchMartini_DealerCalloutPlayerName",
-			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"Dealer": {
 					"type": "SEntityTemplateReference",
@@ -4279,8 +4169,8 @@
 							"z": 0.750807
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": -90.09998
 						}
 					}
@@ -4434,22 +4324,6 @@
 				"m_rCondition": {
 					"type": "SEntityTemplateReference",
 					"value": "b0d1a287c929092c",
-					"postInit": true
-				}
-			}
-		},
-		"3cf30d40bfe0194b": {
-			"parent": "69e2d6042e58b41f",
-			"name": "P3 is in but not all in",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"a883550869bf0a6c",
-						"4c29a17b4e22bbf9"
-					],
 					"postInit": true
 				}
 			}
@@ -4674,8 +4548,8 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": 0.0,
+							"y": 0.0,
 							"z": -74.722694
 						}
 					}
@@ -4742,21 +4616,6 @@
 				}
 			}
 		},
-		"e72d4b7ab2cdc89d": {
-			"parent": "e6147ed0a8f2e8a3",
-			"name": "Le Chiffre comments on 47 folding",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pAudioEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3758_vipfrentinimove.sweetdialog?/dr3758_vipfrentinimove_et_frentini_018.sweetdialogitem].pc_dialogevent",
-						"type": "normal"
-					}
-				}
-			}
-		},
 		"03d25dbf1a5a506a": {
 			"parent": "7c3bd45397d20c8b",
 			"name": "Set Bai Card 1 Type",
@@ -4773,10 +4632,10 @@
 		"5f60e262d51a5111": {
 			"parent": "a3c5d4eb3a12955c",
 			"name": "Diana Turn Advice",
-			"factory": "[assembly:/_pro/design/gamecore/intel.template?/dianaspeak.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/dianaspeak.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_pHandlerSpeak": {
+				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
 						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_handler/ds3717_pokeradvice.sweetdialog?/ds3717_pokeradvice_diana_003.sweetdialogitem].pc_dialogevent",
@@ -4785,7 +4644,7 @@
 				}
 			},
 			"events": {
-				"AudioDone": {
+				"Completed": {
 					"MyTurn": [
 						"1e709df3a423df4a"
 					],
@@ -4853,6 +4712,20 @@
 				}
 			}
 		},
+		"c5109704eeeb8bf2": {
+			"parent": "16fd517ddb5c1728",
+			"name": "P3 Fold",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"d1855d2c172fb876"
+					]
+				}
+			}
+		},
 		"e8569125170ec31e": {
 			"parent": "151cdd70b3050bad",
 			"name": "HM matched the bet or inactive",
@@ -4887,35 +4760,6 @@
 				}
 			}
 		},
-		"b5ca5c4733d3b2a8": {
-			"parent": "40c19b3fdeafe955",
-			"name": "Someone hasnt won and other players arent all in",
-			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_rCondition": {
-					"type": "SEntityTemplateReference",
-					"value": "e334a0aba35bb905",
-					"postInit": true
-				}
-			}
-		},
-		"1a2da44e65606054": {
-			"parent": "69e2d6042e58b41f",
-			"name": "HM is in but not all in",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"4ea7628400da4f0b",
-						"43804223e13d5abf"
-					],
-					"postInit": true
-				}
-			}
-		},
 		"35f2174eb776174d": {
 			"parent": "a3c5d4eb3a12955c",
 			"name": "Game Available and Dealer Conditions Met",
@@ -4927,22 +4771,6 @@
 					"value": [
 						"43348c94837900e3",
 						"fd9f3020c79ee205"
-					],
-					"postInit": true
-				}
-			}
-		},
-		"aa2f6da0a8dacbe1": {
-			"parent": "69e2d6042e58b41f",
-			"name": "P4 is in but not all in",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"b8c028066b47a40a",
-						"fca8878e24c43955"
 					],
 					"postInit": true
 				}
@@ -4982,10 +4810,10 @@
 		"49ec4c4583629a79": {
 			"parent": "a3c5d4eb3a12955c",
 			"name": "Diana Flop Advice",
-			"factory": "[assembly:/_pro/design/gamecore/intel.template?/dianaspeak.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/dianaspeak.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_pHandlerSpeak": {
+				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
 						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_handler/ds3717_pokeradvice.sweetdialog?/ds3717_pokeradvice_diana_002.sweetdialogitem].pc_dialogevent",
@@ -4994,7 +4822,7 @@
 				}
 			},
 			"events": {
-				"AudioDone": {
+				"Completed": {
 					"AdviceGiven": [
 						"123c31cecdff2fc5"
 					],
@@ -5055,8 +4883,8 @@
 							"z": -0.0007180171
 						},
 						"rotation": {
-							"x": 0.0000000018500681,
-							"y": 0.000000000087286976,
+							"x": 1.8500681e-9,
+							"y": 8.728697e-11,
 							"z": 12.179778
 						}
 					}
@@ -5129,13 +4957,13 @@
 		},
 		"4416457de920f4a7": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "6400000",
+			"name": "6400",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 6400000
+					"value": 6400
 				}
 			}
 		},
@@ -5253,9 +5081,9 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 90
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
 						}
 					}
 				},
@@ -5313,8 +5141,8 @@
 							"z": 0.745919
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": -168.42258
 						}
 					}
@@ -5328,7 +5156,7 @@
 		},
 		"1f993b22ba728864": {
 			"parent": "f49bbb7a2e106304",
-			"name": "P4 richer than P1",
+			"name": "P3 richer than P1",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -5338,7 +5166,7 @@
 				},
 				"m_rFirstValueInt": {
 					"type": "SEntityTemplateReference",
-					"value": "948179a5ed245b07",
+					"value": "b73fbc34a33d0327",
 					"postInit": true
 				},
 				"m_rSecondValueInt": {
@@ -5368,6 +5196,21 @@
 					"type": "SEntityTemplateReference",
 					"value": "cf3792fa97148bb7"
 				},
+				"CurrentBet": {
+					"type": "SEntityTemplateReference",
+					"value": "92aab92304f4f6b5",
+					"postInit": true
+				},
+				"River": {
+					"type": "SEntityTemplateReference",
+					"value": "33984a7b827529c0",
+					"postInit": true
+				},
+				"PlayerChipsValue": {
+					"type": "SEntityTemplateReference",
+					"value": "b73fbc34a33d0327",
+					"postInit": true
+				},
 				"Flop": {
 					"type": "SEntityTemplateReference",
 					"value": "8c7f5879bc9214a8",
@@ -5376,21 +5219,6 @@
 				"Turn": {
 					"type": "SEntityTemplateReference",
 					"value": "f434a2ee91ce90ba",
-					"postInit": true
-				},
-				"River": {
-					"type": "SEntityTemplateReference",
-					"value": "33984a7b827529c0",
-					"postInit": true
-				},
-				"CurrentBet": {
-					"type": "SEntityTemplateReference",
-					"value": "92aab92304f4f6b5",
-					"postInit": true
-				},
-				"PlayerChipsValue": {
-					"type": "SEntityTemplateReference",
-					"value": "b73fbc34a33d0327",
 					"postInit": true
 				}
 			},
@@ -5516,8 +5344,8 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": 7.086349
 						}
 					}
@@ -5612,7 +5440,7 @@
 		},
 		"f6d707ba746d72e4": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "If Sixteen Million",
+			"name": "If Sixteen K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -5645,6 +5473,10 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -5667,10 +5499,6 @@
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
-				},
-				"FaceUp": {
-					"type": "bool",
-					"value": false
 				},
 				"CardTypeIndex": {
 					"type": "SEntityTemplateReference",
@@ -5731,7 +5559,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_003.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_bigblind.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},
@@ -5789,29 +5617,6 @@
 				}
 			}
 		},
-		"2c66a84b085dea86": {
-			"parent": "1007ffa9759915c1",
-			"name": "Dealer Introduces Small Blind High Stakes",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pAudioEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3754_vipgamebegin.sweetdialog?/dr3754_vipgamebegin_civmale06_003.sweetdialogitem].pc_dialogevent",
-						"type": "normal"
-					}
-				},
-				"m_rCharacter": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "25c474574a86ceba",
-						"exposedEntity": "Role"
-					},
-					"postInit": true
-				}
-			}
-		},
 		"aa4e67bfcba60f85": {
 			"parent": "359b2ca3e2628a5f",
 			"name": "ValueInt 1",
@@ -5830,33 +5635,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"aa4e67bfcba60f85"
-					]
-				}
-			}
-		},
-		"6568b877aaa06393": {
-			"parent": "40c19b3fdeafe955",
-			"name": "None of the other players are in",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "NONE"
-				},
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"3cf30d40bfe0194b",
-						"aa2f6da0a8dacbe1",
-						"b984c43cd216c4a4"
-					],
-					"postInit": true
-				}
+				"ValueInt 1": "aa4e67bfcba60f85"
 			}
 		},
 		"f8cbf67d723ca04d": {
@@ -6084,12 +5863,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"e4ea715a9cdb6c53"
-					]
-				}
+				"ValueInt 1": "e4ea715a9cdb6c53"
 			}
 		},
 		"7cb807dbd5d118bd": {
@@ -6130,7 +5904,7 @@
 		},
 		"8bd7c5ced37f1cd0": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "Two Million DL",
+			"name": "Two K DL",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -6753,7 +6527,7 @@
 			},
 			"events": {
 				"PollTrue": {
-					"Trigger": [
+					"Start": [
 						"f88a5ae6ada5effa"
 					]
 				},
@@ -6761,29 +6535,6 @@
 					"Get": [
 						"2f56324eb72b35a6"
 					]
-				}
-			}
-		},
-		"60c463e1ba11de30": {
-			"parent": "1007ffa9759915c1",
-			"name": "Dealer Introduces Big Blind High Stakes",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pAudioEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3754_vipgamebegin.sweetdialog?/dr3754_vipgamebegin_civmale06_004.sweetdialogitem].pc_dialogevent",
-						"type": "normal"
-					}
-				},
-				"m_rCharacter": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "25c474574a86ceba",
-						"exposedEntity": "Role"
-					},
-					"postInit": true
 				}
 			}
 		},
@@ -6923,7 +6674,7 @@
 						},
 						"rotation": {
 							"x": 179.98648,
-							"y": 0.07144788,
+							"y": 0.07144789,
 							"z": -158.59123
 						}
 					}
@@ -6949,7 +6700,7 @@
 		},
 		"5b035ac7be2450e8": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "One Million DL",
+			"name": "One K DL",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -6979,7 +6730,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_006.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_mistermetzger.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},
@@ -7054,8 +6805,7 @@
 					"value": [
 						"c15f8f4ac5a71dbb",
 						"4a7c4f23fa0789e9",
-						"8c6a8c50a3da0cd0",
-						"b5ca5c4733d3b2a8"
+						"8c6a8c50a3da0cd0"
 					],
 					"postInit": true
 				}
@@ -7122,9 +6872,9 @@
 							"z": -2.941772
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -7163,21 +6913,6 @@
 					"SetValue": [
 						"6f22f5f717c5f93c"
 					]
-				}
-			}
-		},
-		"da676d6683657b9c": {
-			"parent": "16fd517ddb5c1728",
-			"name": "P3 All in",
-			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
-			"properties": {
-				"m_Receivers": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"f4e90a63dfc23d0f"
-					],
-					"postInit": true
 				}
 			}
 		},
@@ -7256,8 +6991,8 @@
 		"724513cb7e18aaad": {
 			"parent": "73e8a1b561c92ba7",
 			"name": "SetpieceHelper_FrenchMartini_DealerCalloutPlayerName_02",
-			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"Dealer": {
 					"type": "SEntityTemplateReference",
@@ -7305,12 +7040,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"f7a60a94640214de"
-					]
-				}
+				"ValueInt 1": "f7a60a94640214de"
 			}
 		},
 		"b2f9e1230a3d8d90": {
@@ -7346,22 +7076,6 @@
 					"Poll": [
 						"fc36c82ae6c127ed"
 					]
-				}
-			}
-		},
-		"051202187ae12a3d": {
-			"parent": "7b80d0c73c4c4345",
-			"name": "All other players are all in and someone has won",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"bbf78f8fb08cbb1d",
-						"336a1ce5b62d5060"
-					],
-					"postInit": true
 				}
 			}
 		},
@@ -7455,7 +7169,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_018.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_theriver.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},
@@ -7510,14 +7224,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0.0000001104038,
-							"y": -0.0000002216196,
-							"z": 0
+							"x": 1.104038e-7,
+							"y": -2.216196e-7,
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 0.00000044238448
+							"x": -0.0,
+							"y": 0.0,
+							"z": 4.4238448e-7
 						}
 					}
 				},
@@ -7554,8 +7268,8 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": 0.0,
+							"y": 0.0,
 							"z": -86.05488
 						}
 					}
@@ -7569,13 +7283,13 @@
 		},
 		"4590a49f482d39bd": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "3200000",
+			"name": "3200",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 3200000
+					"value": 3200
 				}
 			}
 		},
@@ -7594,9 +7308,9 @@
 							"z": -1.489929
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -7696,9 +7410,9 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 105.761284
+							"x": -0.0,
+							"y": 0.0,
+							"z": 105.76128
 						}
 					}
 				},
@@ -7749,20 +7463,9 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_hips_sit_poker.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_hips_sit_poker.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -1.264252,
-							"y": 0.099999,
-							"z": 0.000001
-						},
-						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 74.154526
-						}
-					}
+				"MinimumBuyIn": {
+					"type": "int32",
+					"value": 0
 				},
 				"CallCost": {
 					"type": "SEntityTemplateReference",
@@ -7772,9 +7475,35 @@
 					"type": "SEntityTemplateReference",
 					"value": null
 				},
-				"MinimumBuyIn": {
-					"type": "int32",
-					"value": 0
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -1.264252,
+							"y": 0.099999,
+							"z": 0.000001
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 74.154526
+						}
+					}
+				},
+				"CurrentBet": {
+					"type": "SEntityTemplateReference",
+					"value": "92aab92304f4f6b5",
+					"postInit": true
+				},
+				"ShowdownState": {
+					"type": "SEntityTemplateReference",
+					"value": "cdf8581e8e4508f3",
+					"postInit": true
+				},
+				"RaiseCost": {
+					"type": "SEntityTemplateReference",
+					"value": "8d81d53fb506f827",
+					"postInit": true
 				},
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -7783,21 +7512,6 @@
 						"c9567d8fe730145d",
 						"b4ef36252ea0b315"
 					],
-					"postInit": true
-				},
-				"RaiseCost": {
-					"type": "SEntityTemplateReference",
-					"value": "8d81d53fb506f827",
-					"postInit": true
-				},
-				"ShowdownState": {
-					"type": "SEntityTemplateReference",
-					"value": "cdf8581e8e4508f3",
-					"postInit": true
-				},
-				"CurrentBet": {
-					"type": "SEntityTemplateReference",
-					"value": "92aab92304f4f6b5",
 					"postInit": true
 				},
 				"m_rUsableConditionKeywordsA": {
@@ -7860,7 +7574,8 @@
 						"07847257ce57ffe0"
 					],
 					"In": [
-						"c487c0f8afee5c0b"
+						"c487c0f8afee5c0b",
+						"44d0fea104fd1a59"
 					]
 				},
 				"OnLeft": {
@@ -7869,9 +7584,6 @@
 					]
 				},
 				"Fold": {
-					"Poll": [
-						"e6147ed0a8f2e8a3"
-					],
 					"SetTrue": [
 						"69e81b628aef7c05"
 					]
@@ -7894,21 +7606,6 @@
 				"m_nValue": {
 					"type": "int32",
 					"value": 2
-				}
-			}
-		},
-		"e3ac9fc00d0cfc41": {
-			"parent": "7032a610c5a77600",
-			"name": "P4 Place Bet",
-			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
-			"properties": {
-				"m_Receivers": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"92c4257ebed38302"
-					],
-					"postInit": true
 				}
 			}
 		},
@@ -8143,11 +7840,6 @@
 					"SetTrue": [
 						"a152a818eeaeafd6"
 					]
-				},
-				"OnFalse": {
-					"SetFalse": [
-						"a152a818eeaeafd6"
-					]
 				}
 			}
 		},
@@ -8166,9 +7858,9 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 90
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
 						}
 					}
 				},
@@ -8294,13 +7986,13 @@
 		},
 		"56669ecdfd0bf6b0": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "Four Million",
+			"name": "Four K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 4000000
+					"value": 4000
 				}
 			}
 		},
@@ -8354,7 +8046,7 @@
 		},
 		"43eb7217ad8439fd": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "If 128 million",
+			"name": "If 128 K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -8400,8 +8092,8 @@
 			},
 			"events": {
 				"GetTrue": {
-					"Start": [
-						"fbedeff82fe4d49b"
+					"In": [
+						"b99d2bdc0975a24f"
 					]
 				},
 				"GetFalse": {
@@ -8501,7 +8193,7 @@
 						"rotation": {
 							"x": 90.00069,
 							"y": 89.99886,
-							"z": 0.00000000433734
+							"z": 4.33734e-9
 						}
 					}
 				},
@@ -8535,6 +8227,10 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_casinochipsstack_dynamic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_casinochipsstack_dynamic.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"ChipsValue": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -8544,8 +8240,8 @@
 							"z": 0.752863
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": 90.112816
 						}
 					}
@@ -8553,10 +8249,6 @@
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
-				},
-				"ChipsValue": {
-					"type": "SEntityTemplateReference",
-					"value": null
 				},
 				"SetpieceActive": {
 					"type": "SEntityTemplateReference",
@@ -8871,7 +8563,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_008.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_400euros.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},
@@ -8960,12 +8652,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"5d57e09cdf9d48d9"
-					]
-				}
+				"ValueInt 1": "5d57e09cdf9d48d9"
 			}
 		},
 		"f0063744a3b8823e": {
@@ -9219,6 +8906,18 @@
 			"factory": "[modules:/zlerpspatialentity.class].pc_entitytype",
 			"blueprint": "[modules:/zlerpspatialentity.class].pc_entityblueprint",
 			"properties": {
+				"Player1_Card1_Type": {
+					"type": "SEntityTemplateReference",
+					"value": "c0ccc311c629e122"
+				},
+				"Player1_Card2_Index": {
+					"type": "SEntityTemplateReference",
+					"value": "aa4e67bfcba60f85"
+				},
+				"Player1_Card1_Index": {
+					"type": "SEntityTemplateReference",
+					"value": "80a2beeeaf4db5b5"
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -9228,8 +8927,8 @@
 							"z": 0.75
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": -90.037415
 						}
 					}
@@ -9237,18 +8936,6 @@
 				"m_bVisible": {
 					"type": "bool",
 					"value": false
-				},
-				"Player1_Card1_Type": {
-					"type": "SEntityTemplateReference",
-					"value": "c0ccc311c629e122"
-				},
-				"Player1_Card1_Index": {
-					"type": "SEntityTemplateReference",
-					"value": "80a2beeeaf4db5b5"
-				},
-				"Player1_Card2_Index": {
-					"type": "SEntityTemplateReference",
-					"value": "aa4e67bfcba60f85"
 				},
 				"m_A": {
 					"type": "SEntityTemplateReference",
@@ -9315,9 +9002,9 @@
 							"z": 0.005505
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -9366,22 +9053,6 @@
 				}
 			}
 		},
-		"7051df7d0fc293de": {
-			"parent": "69e2d6042e58b41f",
-			"name": "All other players are all in and someone has won",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"c6490ed8586ba200",
-						"336a1ce5b62d5060"
-					],
-					"postInit": true
-				}
-			}
-		},
 		"3f9a14544c2326f9": {
 			"parent": "2ec125cc1c60f385",
 			"name": "GameEventListener",
@@ -9422,13 +9093,13 @@
 		},
 		"75a062898a36f5a8": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "Two Million",
+			"name": "Two K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 2000000
+					"value": 2000
 				}
 			}
 		},
@@ -9453,7 +9124,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_013.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_showdown.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},
@@ -9500,8 +9171,8 @@
 							"z": 0.745919
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": 166.2307
 						}
 					}
@@ -9561,12 +9232,12 @@
 						"position": {
 							"x": 0.04,
 							"y": 0.07,
-							"z": 0
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -9653,12 +9324,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"cc3176ba246413db"
-					]
-				}
+				"ValueInt 1": "cc3176ba246413db"
 			}
 		},
 		"5295b15cf71465c4": {
@@ -9720,27 +9386,6 @@
 				}
 			}
 		},
-		"47022bf3bfb19545": {
-			"parent": "4a47033cd815891a",
-			"name": "None of the other players are in",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "NONE"
-				},
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"aa2f6da0a8dacbe1",
-						"b984c43cd216c4a4",
-						"1a2da44e65606054"
-					],
-					"postInit": true
-				}
-			}
-		},
 		"5e90483203e3b62f": {
 			"parent": "b9ce4e65dcdf426e",
 			"name": "Turn Advice Given",
@@ -9787,7 +9432,7 @@
 					]
 				},
 				"PollTrue": {
-					"Trigger": [
+					"Start": [
 						"5f60e262d51a5111"
 					]
 				}
@@ -9797,38 +9442,6 @@
 					"SetTrue": [
 						"b9ce4e65dcdf426e"
 					]
-				}
-			}
-		},
-		"bb15291c0bcef770": {
-			"parent": "7b80d0c73c4c4345",
-			"name": "Someone hasnt won and other players arent all in",
-			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_rCondition": {
-					"type": "SEntityTemplateReference",
-					"value": "051202187ae12a3d"
-				}
-			}
-		},
-		"9a47b4c7f0c92f31": {
-			"parent": "1007ffa9759915c1",
-			"name": "47 Dealer Introduces High Stakes Blinds",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pAudioEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3779_47dealerplay.sweetdialog?/dr3779_47dealerplay_47_001.sweetdialogitem].pc_dialogevent",
-						"type": "normal"
-					}
-				},
-				"m_rCharacter": {
-					"type": "SEntityTemplateReference",
-					"value": "7f53aac79683dbd4",
-					"postInit": true
 				}
 			}
 		},
@@ -9911,12 +9524,6 @@
 			"name": "DialogLineCondition 10",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rTarget": {
-					"type": "SEntityTemplateReference",
-					"value": "60c463e1ba11de30"
-				}
-			},
 			"outputForwardings": {
 				"OnTrue": {
 					"HighStakes_BigBlind": [
@@ -10019,9 +9626,9 @@
 							"z": 15.37165
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -10083,7 +9690,7 @@
 		},
 		"efefcfd919d62706": {
 			"parent": "f49bbb7a2e106304",
-			"name": "P4 richer than HM",
+			"name": "P3 richer than HM",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -10097,7 +9704,7 @@
 				},
 				"m_rFirstValueInt": {
 					"type": "SEntityTemplateReference",
-					"value": "948179a5ed245b07",
+					"value": "b73fbc34a33d0327",
 					"postInit": true
 				}
 			}
@@ -10108,10 +9715,6 @@
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_rSecondValueInt": {
-					"type": "SEntityTemplateReference",
-					"value": null
-				},
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
@@ -10214,28 +9817,6 @@
 				}
 			}
 		},
-		"aa8e71f0a9f56f6e": {
-			"parent": "f98cdb773119ad98",
-			"name": "P4 Turn",
-			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
-			"properties": {
-				"m_Receivers": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"95ca07fd07594e85"
-					],
-					"postInit": true
-				}
-			},
-			"events": {
-				"OnEvent": {
-					"Start": [
-						"c4ff4639c820c530"
-					]
-				}
-			}
-		},
 		"5eb1059ee5ee3e67": {
 			"parent": "a3c5d4eb3a12955c",
 			"name": "P4 Out",
@@ -10304,12 +9885,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 2": {
-					"isArray": false,
-					"refersTo": [
-						"5f13b3f12a70a347"
-					]
-				}
+				"ValueInt 2": "5f13b3f12a70a347"
 			}
 		},
 		"4e6e4b5b82ce81c1": {
@@ -10360,9 +9936,9 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 70.10759
+							"x": -0.0,
+							"y": 0.0,
+							"z": 70.10758
 						}
 					}
 				},
@@ -10599,9 +10175,9 @@
 							"z": -3.21168
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -10847,12 +10423,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"36fdc02e51456988"
-					]
-				}
+				"ValueInt 1": "36fdc02e51456988"
 			}
 		},
 		"f584adca1667620b": {
@@ -10940,26 +10511,26 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_dramasituation.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
-						}
-					}
-				},
 				"FoldedCondition": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
 						"5eb1059ee5ee3e67"
 					]
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
 				},
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -11045,7 +10616,7 @@
 		},
 		"7c8f50716dbec297": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "If Two Million",
+			"name": "If Two K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -11110,19 +10681,19 @@
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 100000
+					"value": 100
 				}
 			}
 		},
 		"a8ee80da9b6b7838": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "1600000",
+			"name": "1600",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 1600000
+					"value": 1600
 				}
 			}
 		},
@@ -11307,8 +10878,8 @@
 		"c4ff4639c820c530": {
 			"parent": "f98cdb773119ad98",
 			"name": "SetpieceHelper_FrenchMartini_DealerCalloutPlayerName",
-			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"Player": {
 					"type": "SEntityTemplateReference",
@@ -11334,27 +10905,11 @@
 				}
 			}
 		},
-		"b984c43cd216c4a4": {
-			"parent": "69e2d6042e58b41f",
-			"name": "P1 is in but not all in",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"b2f9e1230a3d8d90",
-						"eabbe8d320fc7ee7"
-					],
-					"postInit": true
-				}
-			}
-		},
 		"f41fa0ca947779b6": {
 			"parent": "b7ce6e6c4e00fec4",
 			"name": "SetpieceHelper_FrenchMartini_DealerCalloutPlayerName",
-			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"Dealer": {
 					"type": "SEntityTemplateReference",
@@ -11429,9 +10984,9 @@
 							"z": 0.0055
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -11466,7 +11021,7 @@
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 100000
+					"value": 200
 				}
 			}
 		},
@@ -11483,26 +11038,6 @@
 				}
 			}
 		},
-		"bbf78f8fb08cbb1d": {
-			"parent": "7b80d0c73c4c4345",
-			"name": "None of the other players are in",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "NONE"
-				},
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"b984c43cd216c4a4",
-						"1a2da44e65606054",
-						"3cf30d40bfe0194b"
-					]
-				}
-			}
-		},
 		"696cba3f51d26ad8": {
 			"parent": "7b80d0c73c4c4345",
 			"name": "P4 Turns are Valid",
@@ -11514,8 +11049,7 @@
 					"value": [
 						"02c7badbf5091345",
 						"56efdd5d76b71723",
-						"3f659ac6e4f1f6cf",
-						"bb15291c0bcef770"
+						"3f659ac6e4f1f6cf"
 					],
 					"postInit": true
 				}
@@ -11570,6 +11104,10 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_player_behaviourtree.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_player_behaviourtree.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"CurrentBet": {
+					"type": "SEntityTemplateReference",
+					"value": "92aab92304f4f6b5"
+				},
 				"Confidence": {
 					"type": "int32",
 					"value": 1
@@ -11578,18 +11116,9 @@
 					"type": "SEntityTemplateReference",
 					"value": "f434a2ee91ce90ba"
 				},
-				"CurrentBet": {
-					"type": "SEntityTemplateReference",
-					"value": "92aab92304f4f6b5"
-				},
 				"LastplayerOrRichestPlayer": {
 					"type": "SEntityTemplateReference",
 					"value": "44ebca8b3a0df62d"
-				},
-				"Flop": {
-					"type": "SEntityTemplateReference",
-					"value": "8c7f5879bc9214a8",
-					"postInit": true
 				},
 				"River": {
 					"type": "SEntityTemplateReference",
@@ -11599,6 +11128,11 @@
 				"PlayerChipsValue": {
 					"type": "SEntityTemplateReference",
 					"value": "948179a5ed245b07",
+					"postInit": true
+				},
+				"Flop": {
+					"type": "SEntityTemplateReference",
+					"value": "8c7f5879bc9214a8",
 					"postInit": true
 				}
 			},
@@ -11682,6 +11216,18 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": true
+				},
+				"CardTypeIndex": {
+					"type": "SEntityTemplateReference",
+					"value": "cddec50915e5b891"
+				},
+				"CardIndex": {
+					"type": "SEntityTemplateReference",
+					"value": "fc67f48008b3dca5"
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -11691,27 +11237,15 @@
 							"z": -0.40206
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
-				},
-				"FaceUp": {
-					"type": "bool",
-					"value": true
 				},
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
-				},
-				"CardTypeIndex": {
-					"type": "SEntityTemplateReference",
-					"value": "cddec50915e5b891"
-				},
-				"CardIndex": {
-					"type": "SEntityTemplateReference",
-					"value": "fc67f48008b3dca5"
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -11807,7 +11341,7 @@
 		},
 		"dfb2a030e2e7ca85": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "If One Million",
+			"name": "If One K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -11868,12 +11402,6 @@
 			"name": "DialogLineCondition 11",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rTarget": {
-					"type": "SEntityTemplateReference",
-					"value": "9a47b4c7f0c92f31"
-				}
-			},
 			"outputForwardings": {
 				"OnTrue": {
 					"HighStakes_BigBlind": [
@@ -11898,19 +11426,6 @@
 					"AType": [
 						"5cbca8ec3fc380e4"
 					]
-				}
-			}
-		},
-		"43804223e13d5abf": {
-			"parent": "69e2d6042e58b41f",
-			"name": "HM not all in",
-			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_rCondition": {
-					"type": "SEntityTemplateReference",
-					"value": "65a062f0ece5dc11",
-					"postInit": true
 				}
 			}
 		},
@@ -11939,6 +11454,20 @@
 				}
 			}
 		},
+		"cd31017b1739a828": {
+			"parent": "7032a610c5a77600",
+			"name": "P4 All In",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"340c6a46502a9be8"
+					]
+				}
+			}
+		},
 		"dd59004aa9fb4c54": {
 			"parent": "a3c5d4eb3a12955c",
 			"name": "Dealer Announces The Flop",
@@ -11948,7 +11477,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_016.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_flop.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},
@@ -12143,28 +11672,6 @@
 				}
 			}
 		},
-		"8b51587eb6e77f59": {
-			"parent": "73e8a1b561c92ba7",
-			"name": "P4 Turn",
-			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
-			"properties": {
-				"m_Receivers": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"95ca07fd07594e85"
-					],
-					"postInit": true
-				}
-			},
-			"events": {
-				"OnEvent": {
-					"Start": [
-						"a1e9813580ab09a2"
-					]
-				}
-			}
-		},
 		"f50d962df992ed06": {
 			"parent": "a3c5d4eb3a12955c",
 			"name": "ValueInt_Comparator_04",
@@ -12270,7 +11777,7 @@
 		},
 		"37f8c7de093ea682": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "Eight Million DL 2",
+			"name": "Eight K DL 2",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -12337,6 +11844,54 @@
 					"OverrideWinner": [
 						"73e8a1b561c92ba7"
 					]
+				}
+			}
+		},
+		"77c2dad6516c7ebf": {
+			"parent": "a3c5d4eb3a12955c",
+			"name": "carpet_beige_velvet_a",
+			"factory": "[assembly:/_pro/environment/materials/generic/floor/carpet_hotel_livingroom_a_red.mi].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/materials/generic/floor/carpet_hotel_livingroom_a_red.mi].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -196.0578,
+							"y": 13.84333,
+							"z": -2.941772
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"Override": {
+					"type": "bool",
+					"value": true
+				},
+				"ConstantColorRGB_02_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantColorRGB_02_Value": {
+					"type": "SColorRGB",
+					"value": "#2ec400"
+				},
+				"ConstantVector1D_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eLeave"
+				},
+				"ConstantVector1D_01_Value": {
+					"type": "float32",
+					"value": 1
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "a3c5d4eb3a12955c",
+					"postInit": true
 				}
 			}
 		},
@@ -12425,12 +11980,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"f9a3eca0c1bbb4ca"
-					]
-				}
+				"ValueInt 1": "f9a3eca0c1bbb4ca"
 			}
 		},
 		"bcf0e86ab13f1c9f": {
@@ -12538,33 +12088,9 @@
 				}
 			},
 			"events": {
-				"PollFalse": {
-					"Start": [
-						"60c463e1ba11de30"
-					]
-				},
 				"PollTrue": {
 					"In": [
 						"9aed85eab75f52fe"
-					]
-				}
-			}
-		},
-		"ed2c4e55d7440976": {
-			"parent": "a3c5d4eb3a12955c",
-			"name": "NPC version",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rValueEntity": {
-					"type": "SEntityTemplateReference",
-					"value": "30f79678c687cf37"
-				}
-			},
-			"events": {
-				"PollFalse": {
-					"Get": [
-						"4eebb1ea1378e938"
 					]
 				}
 			}
@@ -12640,6 +12166,14 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": false
+				},
+				"CardTypeIndex": {
+					"type": "SEntityTemplateReference",
+					"value": "7568494068cd446f"
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -12649,21 +12183,13 @@
 							"z": 0.752331
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 90
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
 						}
 					}
 				},
 				"m_bVisible": {
-					"type": "bool",
-					"value": false
-				},
-				"CardTypeIndex": {
-					"type": "SEntityTemplateReference",
-					"value": "7568494068cd446f"
-				},
-				"FaceUp": {
 					"type": "bool",
 					"value": false
 				},
@@ -12719,25 +12245,6 @@
 				}
 			}
 		},
-		"595d2f6faded6bbb": {
-			"parent": "e6147ed0a8f2e8a3",
-			"name": "DialogLineCondition",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rTarget": {
-					"type": "SEntityTemplateReference",
-					"value": "e72d4b7ab2cdc89d"
-				}
-			},
-			"outputForwardings": {
-				"OnTrue": {
-					"Done": [
-						"e6147ed0a8f2e8a3"
-					]
-				}
-			}
-		},
 		"c9864eede23b1069": {
 			"parent": "7c3bd45397d20c8b",
 			"name": "River Index",
@@ -12747,18 +12254,6 @@
 				"m_nValue": {
 					"type": "int32",
 					"value": 3
-				}
-			}
-		},
-		"d7a4b56907e36884": {
-			"parent": "4a47033cd815891a",
-			"name": "Someone hasnt won and other players arent all in",
-			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_rCondition": {
-					"type": "SEntityTemplateReference",
-					"value": "6fe83ebdf610bc89"
 				}
 			}
 		},
@@ -12840,18 +12335,6 @@
 				}
 			}
 		},
-		"a883550869bf0a6c": {
-			"parent": "69e2d6042e58b41f",
-			"name": "p3 not all in",
-			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_rCondition": {
-					"type": "SEntityTemplateReference",
-					"value": "49e88756a89c3322"
-				}
-			}
-		},
 		"a14f057a4a0634a7": {
 			"parent": "8e80459b28ea6b62",
 			"name": "P1 richer than P3",
@@ -12892,12 +12375,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"c0efb1c873d3a866"
-					]
-				}
+				"ValueInt 1": "c0efb1c873d3a866"
 			}
 		},
 		"ba2e48dd30425901": {
@@ -12946,13 +12424,13 @@
 		},
 		"b64bd4473123a264": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "SixtyFour Million",
+			"name": "SixtyFour K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 64000000
+					"value": 64000
 				}
 			}
 		},
@@ -13040,22 +12518,7 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0.198166,
-							"y": -0.077456,
-							"z": 0.752331
-						},
-						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 90
-						}
-					}
-				},
-				"m_bVisible": {
+				"FaceUp": {
 					"type": "bool",
 					"value": false
 				},
@@ -13067,7 +12530,22 @@
 					"type": "SEntityTemplateReference",
 					"value": "e4ea715a9cdb6c53"
 				},
-				"FaceUp": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.198166,
+							"y": -0.077456,
+							"z": 0.752331
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"m_bVisible": {
 					"type": "bool",
 					"value": false
 				},
@@ -13134,9 +12612,9 @@
 							"z": -0.0007179976
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 12.179776
+							"x": -0.0,
+							"y": 0.0,
+							"z": 12.179777
 						}
 					}
 				},
@@ -13240,8 +12718,7 @@
 					"value": [
 						"2c4ee8e932971446",
 						"bf00e7a9e11e3741",
-						"0a5563282bb03a93",
-						"d7a4b56907e36884"
+						"0a5563282bb03a93"
 					]
 				}
 			}
@@ -13255,6 +12732,20 @@
 				"EventReceived": {
 					"place_bet": [
 						"9c545fe133212c51"
+					]
+				}
+			}
+		},
+		"e3ac9fc00d0cfc41": {
+			"parent": "7032a610c5a77600",
+			"name": "P4 Place Bet",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"92c4257ebed38302"
 					]
 				}
 			}
@@ -13366,11 +12857,6 @@
 					"Start": [
 						"e9c00e56750184f7"
 					]
-				},
-				"PollTrue": {
-					"Start": [
-						"2c66a84b085dea86"
-					]
 				}
 			}
 		},
@@ -13380,13 +12866,6 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_player_dialoguelines_parent.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_player_dialoguelines_parent.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_rCharacter": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "9c545fe133212c51",
-						"exposedEntity": "Role"
-					}
-				},
 				"CurrentBet": {
 					"type": "SEntityTemplateReference",
 					"value": "92aab92304f4f6b5"
@@ -13394,6 +12873,13 @@
 				"High_Stakes": {
 					"type": "SEntityTemplateReference",
 					"value": "c699d8be2836c203"
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "9c545fe133212c51",
+						"exposedEntity": "Role"
+					}
 				}
 			},
 			"events": {
@@ -13487,120 +12973,6 @@
 				}
 			}
 		},
-		"16fd517ddb5c1728": {
-			"parent": "a3c5d4eb3a12955c",
-			"name": "SetpieceHelper_FrenchMartini_Poker_Player_DialogueLines_01",
-			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_player_dialoguelines_parent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_player_dialoguelines_parent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"CurrentBet": {
-					"type": "SEntityTemplateReference",
-					"value": "92aab92304f4f6b5"
-				},
-				"High_Stakes": {
-					"type": "SEntityTemplateReference",
-					"value": "c699d8be2836c203"
-				},
-				"m_rCharacter": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "f06a2f77217e2a22",
-						"exposedEntity": "Role"
-					},
-					"postInit": true
-				}
-			},
-			"events": {
-				"Raise": {
-					"In": [
-						"44d0fea104fd1a59",
-						"604cde029a57ff27"
-					],
-					"Crowd_Reaction": [
-						"1fb3f6e57d4c79f6"
-					]
-				},
-				"Fold": {
-					"SetFalse": [
-						"4c29a17b4e22bbf9"
-					],
-					"Signal": [
-						"7939d5c911b42206"
-					]
-				},
-				"Call": {
-					"In": [
-						"604cde029a57ff27"
-					],
-					"Signal": [
-						"7939d5c911b42206"
-					]
-				},
-				"Check": {
-					"In": [
-						"604cde029a57ff27"
-					],
-					"Signal": [
-						"7939d5c911b42206"
-					]
-				},
-				"Bet_Small": {
-					"In": [
-						"604cde029a57ff27"
-					],
-					"Poll": [
-						"b42eabb09522e81d",
-						"9802f4af0e807648"
-					]
-				},
-				"Bet_Big": {
-					"In": [
-						"604cde029a57ff27",
-						"fd0305752408e7d7"
-					],
-					"Poll": [
-						"09e61d1adfcb5098",
-						"9802f4af0e807648"
-					]
-				},
-				"AllIn": {
-					"In": [
-						"604cde029a57ff27"
-					],
-					"Get": [
-						"8e3461c811e8e030"
-					],
-					"Poll": [
-						"9802f4af0e807648"
-					],
-					"Crowd_Reaction_Big": [
-						"1fb3f6e57d4c79f6"
-					]
-				}
-			},
-			"inputForwardings": {
-				"Fold": {
-					"TransmitEvent": [
-						"c5109704eeeb8bf2"
-					]
-				},
-				"Call": {
-					"TransmitEvent": [
-						"790740a665297799"
-					]
-				},
-				"Raise": {
-					"TransmitEvent": [
-						"790740a665297799"
-					]
-				},
-				"AllIn": {
-					"TransmitEvent": [
-						"da676d6683657b9c"
-					]
-				}
-			}
-		},
 		"09e61d1adfcb5098": {
 			"parent": "a3c5d4eb3a12955c",
 			"name": "Is Big bet high stakes",
@@ -13619,7 +12991,7 @@
 							"ref": "0813922a207f5392",
 							"value": {
 								"type": "int32",
-								"value": 200000
+								"value": 200
 							}
 						}
 					]
@@ -13630,7 +13002,7 @@
 							"ref": "0813922a207f5392",
 							"value": {
 								"type": "int32",
-								"value": 4000000
+								"value": 4000
 							}
 						}
 					]
@@ -13695,14 +13067,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
-							"y": 0,
+							"x": 0.0,
+							"y": 0.0,
 							"z": 0.0055
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -13956,9 +13328,9 @@
 							"z": 15.37165
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -14518,24 +13890,8 @@
 					{
 						"originalProperty": "m_rSecondValueInt",
 						"originalEntity": "1b6fd3bfccc4545f"
-					},
-					{
-						"originalProperty": "m_rSecondValueInt",
-						"originalEntity": "f49bbb7a2e106304"
 					}
 				]
-			}
-		},
-		"606949a9e754af64": {
-			"parent": "69e2d6042e58b41f",
-			"name": "Someone hasnt won and other players arent all in",
-			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_rCondition": {
-					"type": "SEntityTemplateReference",
-					"value": "7051df7d0fc293de"
-				}
 			}
 		},
 		"219bad16c554ead8": {
@@ -14577,9 +13933,9 @@
 							"z": -0.0007179976
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 12.179776
+							"x": -0.0,
+							"y": 0.0,
+							"z": 12.179777
 						}
 					}
 				},
@@ -14634,12 +13990,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"f24afd966e07ba75"
-					]
-				}
+				"ValueInt 1": "f24afd966e07ba75"
 			}
 		},
 		"365979c0999e521d": {
@@ -14681,21 +14032,6 @@
 				}
 			}
 		},
-		"0dbc8b46e09367e2": {
-			"parent": "0dfc70b3f8ef9de7",
-			"name": "P1 All In",
-			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
-			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
-			"properties": {
-				"m_Receivers": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"2898195d9684b8d8"
-					],
-					"postInit": true
-				}
-			}
-		},
 		"0ddc4719916f451d": {
 			"parent": "73e8a1b561c92ba7",
 			"name": "P4 Won",
@@ -14730,6 +14066,18 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": false
+				},
+				"CardTypeIndex": {
+					"type": "SEntityTemplateReference",
+					"value": "0011f9af0832ffbd"
+				},
+				"CardIndex": {
+					"type": "SEntityTemplateReference",
+					"value": "4f2cccb5f93aa539"
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -14739,7 +14087,7 @@
 							"z": -0.038696
 						},
 						"rotation": {
-							"x": -15.411929,
+							"x": -15.411927,
 							"y": 5.2309217,
 							"z": -84.966545
 						}
@@ -14749,10 +14097,6 @@
 					"type": "bool",
 					"value": true
 				},
-				"FaceUp": {
-					"type": "bool",
-					"value": false
-				},
 				"m_bForceVisible": {
 					"type": "bool",
 					"value": false
@@ -14760,14 +14104,6 @@
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
-				},
-				"CardTypeIndex": {
-					"type": "SEntityTemplateReference",
-					"value": "0011f9af0832ffbd"
-				},
-				"CardIndex": {
-					"type": "SEntityTemplateReference",
-					"value": "4f2cccb5f93aa539"
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -14782,6 +14118,22 @@
 			"factory": "[modules:/zlerpspatialentity.class].pc_entitytype",
 			"blueprint": "[modules:/zlerpspatialentity.class].pc_entityblueprint",
 			"properties": {
+				"Player1_Card2_Type": {
+					"type": "SEntityTemplateReference",
+					"value": "f7a60a94640214de"
+				},
+				"Player1_Card1_Type": {
+					"type": "SEntityTemplateReference",
+					"value": "0011f9af0832ffbd"
+				},
+				"Player1_Card2_Index": {
+					"type": "SEntityTemplateReference",
+					"value": "f24afd966e07ba75"
+				},
+				"Player1_Card1_Index": {
+					"type": "SEntityTemplateReference",
+					"value": "4f2cccb5f93aa539"
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -14791,8 +14143,8 @@
 							"z": 0.75
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": -90.037415
 						}
 					}
@@ -14800,22 +14152,6 @@
 				"m_bVisible": {
 					"type": "bool",
 					"value": false
-				},
-				"Player1_Card1_Type": {
-					"type": "SEntityTemplateReference",
-					"value": "0011f9af0832ffbd"
-				},
-				"Player1_Card1_Index": {
-					"type": "SEntityTemplateReference",
-					"value": "4f2cccb5f93aa539"
-				},
-				"Player1_Card2_Type": {
-					"type": "SEntityTemplateReference",
-					"value": "f7a60a94640214de"
-				},
-				"Player1_Card2_Index": {
-					"type": "SEntityTemplateReference",
-					"value": "f24afd966e07ba75"
 				},
 				"m_A": {
 					"type": "SEntityTemplateReference",
@@ -14875,7 +14211,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_009.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_800euros.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},
@@ -14920,11 +14256,11 @@
 					]
 				},
 				"HighStakes_BigBlind": {
+					"Get": [
+						"4eebb1ea1378e938"
+					],
 					"SetTrue": [
 						"85eee93a991d89ef"
-					],
-					"Poll": [
-						"ed2c4e55d7440976"
 					]
 				}
 			},
@@ -14978,6 +14314,18 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": true
+				},
+				"CardTypeIndex": {
+					"type": "SEntityTemplateReference",
+					"value": "34f2ef140b079334"
+				},
+				"CardIndex": {
+					"type": "SEntityTemplateReference",
+					"value": "5cf9dfc69c75acaa"
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -14987,27 +14335,15 @@
 							"z": -0.402161
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
-				},
-				"FaceUp": {
-					"type": "bool",
-					"value": true
 				},
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_DYNAMIC"
-				},
-				"CardTypeIndex": {
-					"type": "SEntityTemplateReference",
-					"value": "34f2ef140b079334"
-				},
-				"CardIndex": {
-					"type": "SEntityTemplateReference",
-					"value": "5cf9dfc69c75acaa"
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -15022,6 +14358,22 @@
 			"factory": "[modules:/zspatialentity.class].pc_entitytype",
 			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
 			"properties": {
+				"HMCard2Index": {
+					"type": "SEntityTemplateReference",
+					"value": "5cf9dfc69c75acaa"
+				},
+				"HMCard2Type": {
+					"type": "SEntityTemplateReference",
+					"value": "34f2ef140b079334"
+				},
+				"HMCard1Index": {
+					"type": "SEntityTemplateReference",
+					"value": "fc67f48008b3dca5"
+				},
+				"HMCard1Type": {
+					"type": "SEntityTemplateReference",
+					"value": "cddec50915e5b891"
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -15031,9 +14383,9 @@
 							"z": -0.000027
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -15041,62 +14393,10 @@
 					"type": "bool",
 					"value": false
 				},
-				"HMCard1Type": {
-					"type": "SEntityTemplateReference",
-					"value": "cddec50915e5b891"
-				},
-				"HMCard1Index": {
-					"type": "SEntityTemplateReference",
-					"value": "fc67f48008b3dca5"
-				},
-				"HMCard2Type": {
-					"type": "SEntityTemplateReference",
-					"value": "34f2ef140b079334"
-				},
-				"HMCard2Index": {
-					"type": "SEntityTemplateReference",
-					"value": "5cf9dfc69c75acaa"
-				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "a3c5d4eb3a12955c",
 					"postInit": true
-				}
-			},
-			"platformSpecificProperties": {
-				"VR": {
-					"m_mTransform": {
-						"type": "SMatrix43",
-						"value": {
-							"position": {
-								"x": 0.139988,
-								"y": -0.034322,
-								"z": 0.049973
-							},
-							"rotation": {
-								"x": 31.034698,
-								"y": -2.5711896,
-								"z": 2.5461519
-							}
-						}
-					}
-				},
-				"VR_PS4": {
-					"m_mTransform": {
-						"type": "SMatrix43",
-						"value": {
-							"position": {
-								"x": -0.000012,
-								"y": 0.045678,
-								"z": -0.000027
-							},
-							"rotation": {
-								"x": -0,
-								"y": 0,
-								"z": -0
-							}
-						}
-					}
 				}
 			},
 			"inputForwardings": {
@@ -15141,22 +14441,10 @@
 				]
 			},
 			"exposedEntities": {
-				"Card1_Type": {
-					"isArray": false,
-					"refersTo": []
-				},
-				"Card1_Index": {
-					"isArray": false,
-					"refersTo": []
-				},
-				"Card2_Type": {
-					"isArray": false,
-					"refersTo": []
-				},
-				"Card2_Index": {
-					"isArray": false,
-					"refersTo": []
-				}
+				"Card1_Type": null,
+				"Card1_Index": null,
+				"Card2_Type": null,
+				"Card2_Index": null
 			}
 		},
 		"aaea64fee44586b1": {
@@ -15235,10 +14523,6 @@
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_rTarget": {
-					"type": "SEntityTemplateReference",
-					"value": "9a47b4c7f0c92f31"
-				},
 				"m_eState": {
 					"type": "ZCharacterSpeakCondition.EState",
 					"value": "Playing"
@@ -15327,8 +14611,8 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": 0.0,
+							"y": 0.0,
 							"z": -74.722694
 						}
 					}
@@ -15402,8 +14686,8 @@
 		"ffde6508e8f89441": {
 			"parent": "c850274645972ef2",
 			"name": "SetpieceHelper_FrenchMartini_DealerCalloutPlayerName",
-			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"Dealer": {
 					"type": "SEntityTemplateReference",
@@ -15472,7 +14756,7 @@
 		},
 		"7d50af313866674c": {
 			"parent": "f49bbb7a2e106304",
-			"name": "P4 richer than P3",
+			"name": "P3 richer than P4",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -15482,12 +14766,12 @@
 				},
 				"m_rFirstValueInt": {
 					"type": "SEntityTemplateReference",
-					"value": "948179a5ed245b07",
+					"value": "b73fbc34a33d0327",
 					"postInit": true
 				},
 				"m_rSecondValueInt": {
 					"type": "SEntityTemplateReference",
-					"value": "b73fbc34a33d0327",
+					"value": "948179a5ed245b07",
 					"postInit": true
 				}
 			}
@@ -15702,8 +14986,8 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": 7.0864058
 						}
 					}
@@ -15795,6 +15079,20 @@
 				}
 			}
 		},
+		"da676d6683657b9c": {
+			"parent": "16fd517ddb5c1728",
+			"name": "P3 All in",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"f4e90a63dfc23d0f"
+					]
+				}
+			}
+		},
 		"02012ac342eec83a": {
 			"parent": "adb25c7d3f8e491f",
 			"name": "ValueInt_Poll_02",
@@ -15824,17 +15122,17 @@
 					"type": "SEntityTemplateReference",
 					"value": "d3da258b31afef3f"
 				},
-				"Index": {
+				"CardBIndex": {
 					"type": "SEntityTemplateReference",
-					"value": "6ae8469fa4b8bcd5"
+					"value": "faf09eb70a7ccb1e"
 				},
 				"CardBType": {
 					"type": "SEntityTemplateReference",
 					"value": "42f62168ad65b35d"
 				},
-				"CardBIndex": {
+				"Index": {
 					"type": "SEntityTemplateReference",
-					"value": "faf09eb70a7ccb1e"
+					"value": "6ae8469fa4b8bcd5"
 				}
 			},
 			"events": {
@@ -15911,9 +15209,9 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 70.10759
+							"x": -0.0,
+							"y": 0.0,
+							"z": 70.10758
 						}
 					}
 				},
@@ -15980,7 +15278,7 @@
 						"rotation": {
 							"x": 90.00075,
 							"y": 89.998695,
-							"z": 0.0000000046027275
+							"z": 4.6027275e-9
 						}
 					}
 				},
@@ -16035,17 +15333,17 @@
 					"type": "SEntityTemplateReference",
 					"value": "d3da258b31afef3f"
 				},
-				"Index": {
+				"CardBIndex": {
 					"type": "SEntityTemplateReference",
-					"value": "6ae8469fa4b8bcd5"
+					"value": "faf09eb70a7ccb1e"
 				},
 				"CardBType": {
 					"type": "SEntityTemplateReference",
 					"value": "42f62168ad65b35d"
 				},
-				"CardBIndex": {
+				"Index": {
 					"type": "SEntityTemplateReference",
-					"value": "faf09eb70a7ccb1e"
+					"value": "6ae8469fa4b8bcd5"
 				}
 			},
 			"events": {
@@ -16131,12 +15429,12 @@
 						"position": {
 							"x": -0.0089674,
 							"y": -0.02371502,
-							"z": 0
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -16222,17 +15520,12 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"db9003265c070a75"
-					]
-				}
+				"ValueInt 1": "db9003265c070a75"
 			}
 		},
 		"da52bc6b73df49f1": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "Four Million DL",
+			"name": "Four K DL",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -16268,9 +15561,9 @@
 							"z": 15.37165
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -16325,7 +15618,7 @@
 		},
 		"43b19b7615f6f5cd": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "SixtyFour Million DL",
+			"name": "SixtyFour K DL",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -16422,8 +15715,8 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": -93.17839
 						}
 					}
@@ -16509,6 +15802,18 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FaceUp": {
+					"type": "bool",
+					"value": true
+				},
+				"CardTypeIndex": {
+					"type": "SEntityTemplateReference",
+					"value": "34f2ef140b079334"
+				},
+				"CardIndex": {
+					"type": "SEntityTemplateReference",
+					"value": "5cf9dfc69c75acaa"
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -16518,9 +15823,9 @@
 							"z": -0.402161
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -16532,21 +15837,9 @@
 					"type": "ZSpatialEntity.ERoomBehaviour",
 					"value": "ROOM_STATIC"
 				},
-				"FaceUp": {
-					"type": "bool",
-					"value": true
-				},
 				"m_bForceVisible": {
 					"type": "bool",
 					"value": false
-				},
-				"CardTypeIndex": {
-					"type": "SEntityTemplateReference",
-					"value": "34f2ef140b079334"
-				},
-				"CardIndex": {
-					"type": "SEntityTemplateReference",
-					"value": "5cf9dfc69c75acaa"
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -16616,12 +15909,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"7568494068cd446f"
-					]
-				}
+				"ValueInt 1": "7568494068cd446f"
 			}
 		},
 		"ef4737a899a89b0c": {
@@ -16723,12 +16011,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"d8831ce832342182"
-					]
-				}
+				"ValueInt 1": "d8831ce832342182"
 			}
 		},
 		"4e72668713d7aa9c": {
@@ -16746,8 +16029,8 @@
 							"z": 1.15439
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": 93.46047
 						}
 					}
@@ -16823,6 +16106,20 @@
 				}
 			}
 		},
+		"0dbc8b46e09367e2": {
+			"parent": "0dfc70b3f8ef9de7",
+			"name": "P1 All In",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"2898195d9684b8d8"
+					]
+				}
+			}
+		},
 		"bf2543da6e9c1d2f": {
 			"parent": "dd7d344ae6c1c26e",
 			"name": "Light",
@@ -16838,9 +16135,9 @@
 							"z": 15.37165
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -16969,6 +16266,10 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_player_behaviourtree.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_player_behaviourtree.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"CurrentBet": {
+					"type": "SEntityTemplateReference",
+					"value": "92aab92304f4f6b5"
+				},
 				"Confidence": {
 					"type": "int32",
 					"value": 7
@@ -16977,18 +16278,9 @@
 					"type": "SEntityTemplateReference",
 					"value": "f434a2ee91ce90ba"
 				},
-				"CurrentBet": {
-					"type": "SEntityTemplateReference",
-					"value": "92aab92304f4f6b5"
-				},
 				"LastplayerOrRichestPlayer": {
 					"type": "SEntityTemplateReference",
 					"value": "3964e25e81e407ac"
-				},
-				"Flop": {
-					"type": "SEntityTemplateReference",
-					"value": "8c7f5879bc9214a8",
-					"postInit": true
 				},
 				"River": {
 					"type": "SEntityTemplateReference",
@@ -16998,6 +16290,11 @@
 				"PlayerChipsValue": {
 					"type": "SEntityTemplateReference",
 					"value": "9f064eb475d27921",
+					"postInit": true
+				},
+				"Flop": {
+					"type": "SEntityTemplateReference",
+					"value": "8c7f5879bc9214a8",
 					"postInit": true
 				}
 			},
@@ -17033,6 +16330,10 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
 			"properties": {
+				"Type": {
+					"type": "SEntityTemplateReference",
+					"value": "f584adca1667620b"
+				},
 				"CardBIndex": {
 					"type": "SEntityTemplateReference",
 					"value": "09cc183971c1c310"
@@ -17044,10 +16345,6 @@
 				"Index": {
 					"type": "SEntityTemplateReference",
 					"value": "d9cf25ccf42b6b79"
-				},
-				"Type": {
-					"type": "SEntityTemplateReference",
-					"value": "f584adca1667620b"
 				}
 			},
 			"events": {
@@ -17107,26 +16404,6 @@
 						"originalEntity": "619198eaf3183498"
 					}
 				]
-			}
-		},
-		"c6490ed8586ba200": {
-			"parent": "69e2d6042e58b41f",
-			"name": "None of the other players are in",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "NONE"
-				},
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"1a2da44e65606054",
-						"3cf30d40bfe0194b",
-						"aa2f6da0a8dacbe1"
-					]
-				}
 			}
 		},
 		"27328e7f421f24c6": {
@@ -17266,12 +16543,7 @@
 				]
 			},
 			"exposedEntities": {
-				"Can Be The Dealer": {
-					"isArray": false,
-					"refersTo": [
-						"43348c94837900e3"
-					]
-				}
+				"Can Be The Dealer": "43348c94837900e3"
 			}
 		},
 		"d175c6141037d293": {
@@ -17304,13 +16576,13 @@
 		},
 		"41d6e5c3bd78c0df": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "Eight Million",
+			"name": "Eight K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 8000000
+					"value": 8000
 				}
 			}
 		},
@@ -17348,12 +16620,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"4f2cccb5f93aa539"
-					]
-				}
+				"ValueInt 1": "4f2cccb5f93aa539"
 			}
 		},
 		"55d7b5ada4773053": {
@@ -17444,8 +16711,8 @@
 							"z": 0.000001
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
+							"x": -0.0,
+							"y": 0.0,
 							"z": -149.40842
 						}
 					}
@@ -17675,6 +16942,10 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
 			"properties": {
+				"Type": {
+					"type": "SEntityTemplateReference",
+					"value": "f584adca1667620b"
+				},
 				"CardBIndex": {
 					"type": "SEntityTemplateReference",
 					"value": "09cc183971c1c310"
@@ -17686,10 +16957,6 @@
 				"Index": {
 					"type": "SEntityTemplateReference",
 					"value": "d9cf25ccf42b6b79"
-				},
-				"Type": {
-					"type": "SEntityTemplateReference",
-					"value": "f584adca1667620b"
 				}
 			},
 			"events": {
@@ -17763,12 +17030,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"0011f9af0832ffbd"
-					]
-				}
+				"ValueInt 1": "0011f9af0832ffbd"
 			}
 		},
 		"3cedbe0b3a975659": {
@@ -17881,8 +17143,8 @@
 		"3d771db1d62790ca": {
 			"parent": "73e8a1b561c92ba7",
 			"name": "SetpieceHelper_FrenchMartini_DealerCalloutPlayerName_01",
-			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_dealercalloutplayername_traditions.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"Dealer": {
 					"type": "SEntityTemplateReference",
@@ -17977,14 +17239,10 @@
 		"f88a5ae6ada5effa": {
 			"parent": "73e8a1b561c92ba7",
 			"name": "Handler P1 Showdown Reaction",
-			"factory": "[assembly:/_pro/design/gamecore/intel.template?/dianaspeak.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/dianaspeak.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_bPlayDuringStoryDrama": {
-					"type": "bool",
-					"value": true
-				},
-				"m_pHandlerSpeak": {
+				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
 						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_handler/ds3717_pokeradvice.sweetdialog?/ds3717_pokeradvice_diana_006.sweetdialogitem].pc_dialogevent",
@@ -17993,12 +17251,7 @@
 				}
 			},
 			"events": {
-				"AudioDone": {
-					"Start": [
-						"1eceb898e674a747"
-					]
-				},
-				"TimeOut": {
+				"Completed": {
 					"Start": [
 						"1eceb898e674a747"
 					]
@@ -18245,22 +17498,7 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0.198166,
-							"y": 0.06919,
-							"z": 0.752331
-						},
-						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": 90
-						}
-					}
-				},
-				"m_bVisible": {
+				"FaceUp": {
 					"type": "bool",
 					"value": false
 				},
@@ -18272,7 +17510,22 @@
 					"type": "SEntityTemplateReference",
 					"value": "cc3176ba246413db"
 				},
-				"FaceUp": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.198166,
+							"y": 0.06919,
+							"z": 0.752331
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"m_bVisible": {
 					"type": "bool",
 					"value": false
 				},
@@ -18347,38 +17600,6 @@
 				}
 			}
 		},
-		"eabbe8d320fc7ee7": {
-			"parent": "69e2d6042e58b41f",
-			"name": "P1 is not all in",
-			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_rCondition": {
-					"type": "SEntityTemplateReference",
-					"value": "f6c911d97377fea1",
-					"postInit": true
-				}
-			}
-		},
-		"bf9fb4b9b5f13aa8": {
-			"parent": "a3c5d4eb3a12955c",
-			"name": "DialogLineCondition 12",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialoglinecondition.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rTarget": {
-					"type": "SEntityTemplateReference",
-					"value": "fbedeff82fe4d49b"
-				}
-			},
-			"events": {
-				"OnTrue": {
-					"In": [
-						"b99d2bdc0975a24f"
-					]
-				}
-			}
-		},
 		"e9c00e56750184f7": {
 			"parent": "1007ffa9759915c1",
 			"name": "Dealer Introduces Small Blind",
@@ -18388,7 +17609,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_002.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_smallblind.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},
@@ -18442,9 +17663,137 @@
 				}
 			}
 		},
+		"790740a665297799": {
+			"parent": "16fd517ddb5c1728",
+			"name": "P3 Place Bet",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"7e0ee7b34486ff71"
+					]
+				}
+			}
+		},
+		"16fd517ddb5c1728": {
+			"parent": "a3c5d4eb3a12955c",
+			"name": "SetpieceHelper_FrenchMartini_Poker_Player_DialogueLines_01",
+			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_player_dialoguelines_parent.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_player_dialoguelines_parent.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"CurrentBet": {
+					"type": "SEntityTemplateReference",
+					"value": "92aab92304f4f6b5"
+				},
+				"High_Stakes": {
+					"type": "SEntityTemplateReference",
+					"value": "c699d8be2836c203"
+				},
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "f06a2f77217e2a22",
+						"exposedEntity": "Role"
+					},
+					"postInit": true
+				}
+			},
+			"events": {
+				"Raise": {
+					"In": [
+						"44d0fea104fd1a59",
+						"604cde029a57ff27"
+					],
+					"Crowd_Reaction": [
+						"1fb3f6e57d4c79f6"
+					]
+				},
+				"Fold": {
+					"SetFalse": [
+						"4c29a17b4e22bbf9"
+					],
+					"Signal": [
+						"7939d5c911b42206"
+					]
+				},
+				"Call": {
+					"In": [
+						"604cde029a57ff27"
+					],
+					"Signal": [
+						"7939d5c911b42206"
+					]
+				},
+				"Check": {
+					"In": [
+						"604cde029a57ff27"
+					],
+					"Signal": [
+						"7939d5c911b42206"
+					]
+				},
+				"Bet_Small": {
+					"In": [
+						"604cde029a57ff27"
+					],
+					"Poll": [
+						"b42eabb09522e81d",
+						"9802f4af0e807648"
+					]
+				},
+				"Bet_Big": {
+					"In": [
+						"604cde029a57ff27",
+						"fd0305752408e7d7"
+					],
+					"Poll": [
+						"09e61d1adfcb5098",
+						"9802f4af0e807648"
+					]
+				},
+				"AllIn": {
+					"In": [
+						"604cde029a57ff27"
+					],
+					"Get": [
+						"8e3461c811e8e030"
+					],
+					"Poll": [
+						"9802f4af0e807648"
+					],
+					"Crowd_Reaction_Big": [
+						"1fb3f6e57d4c79f6"
+					]
+				}
+			},
+			"inputForwardings": {
+				"Fold": {
+					"TransmitEvent": [
+						"c5109704eeeb8bf2"
+					]
+				},
+				"Call": {
+					"TransmitEvent": [
+						"790740a665297799"
+					]
+				},
+				"Raise": {
+					"TransmitEvent": [
+						"790740a665297799"
+					]
+				},
+				"AllIn": {
+					"TransmitEvent": [
+						"da676d6683657b9c"
+					]
+				}
+			}
+		},
 		"acf687f473e8f922": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "ThirtyTwo Million DL",
+			"name": "ThirtyTwo K DL",
 			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dialogline.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -18490,6 +17839,10 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
 			"properties": {
+				"Type": {
+					"type": "SEntityTemplateReference",
+					"value": "d078865c070aa78f"
+				},
 				"CardBIndex": {
 					"type": "SEntityTemplateReference",
 					"value": "83a7caa222de1bf0"
@@ -18501,10 +17854,6 @@
 				"Index": {
 					"type": "SEntityTemplateReference",
 					"value": "dea49170879ba5db"
-				},
-				"Type": {
-					"type": "SEntityTemplateReference",
-					"value": "d078865c070aa78f"
 				}
 			},
 			"events": {
@@ -18646,7 +17995,7 @@
 		},
 		"bbb46b480a6ae241": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "If SixtyFour Million",
+			"name": "If SixtyFour K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -18734,6 +18083,12 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_dramasituation.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"FoldedCondition": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"83c85ea5dde1d0b6"
+					]
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -18743,17 +18098,11 @@
 							"z": 0.005907
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
-				},
-				"FoldedCondition": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"83c85ea5dde1d0b6"
-					]
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -18824,9 +18173,9 @@
 							"z": 1.148048
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -18944,7 +18293,7 @@
 							"ref": "0813922a207f5392",
 							"value": {
 								"type": "int32",
-								"value": 100000
+								"value": 100
 							}
 						}
 					]
@@ -18955,7 +18304,7 @@
 							"ref": "0813922a207f5392",
 							"value": {
 								"type": "int32",
-								"value": 2000000
+								"value": 2000
 							}
 						}
 					]
@@ -19045,18 +18394,22 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_dramasituation_dealer.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_dramasituation_dealer.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"47dealer": {
+					"type": "SEntityTemplateReference",
+					"value": "dd24d68edd18b4b4"
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -19069,10 +18422,6 @@
 					"value": [
 						"b92bb3e59a9ca76b"
 					]
-				},
-				"47dealer": {
-					"type": "SEntityTemplateReference",
-					"value": "dd24d68edd18b4b4"
 				},
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -19132,21 +18481,6 @@
 				}
 			}
 		},
-		"e334a0aba35bb905": {
-			"parent": "40c19b3fdeafe955",
-			"name": "All other players are all in and someone has won",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"6568b877aaa06393",
-						"336a1ce5b62d5060"
-					]
-				}
-			}
-		},
 		"4f1f5e2d4c05f43f": {
 			"parent": "a3c5d4eb3a12955c",
 			"name": "Dealer Hand Attacher",
@@ -19162,9 +18496,9 @@
 							"z": 8.391371
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -19277,7 +18611,7 @@
 		},
 		"bc5c0388f05311c1": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "If Four Million",
+			"name": "If Four K",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator_poll.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -19312,6 +18646,48 @@
 				"EventReceived": {
 					"CallOutP4": [
 						"d13535d96c6fb1ad"
+					]
+				}
+			}
+		},
+		"aa8e71f0a9f56f6e": {
+			"parent": "f98cdb773119ad98",
+			"name": "P4 Turn",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"95ca07fd07594e85"
+					]
+				}
+			},
+			"events": {
+				"OnEvent": {
+					"Start": [
+						"c4ff4639c820c530"
+					]
+				}
+			}
+		},
+		"8b51587eb6e77f59": {
+			"parent": "73e8a1b561c92ba7",
+			"name": "P4 Turn",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"95ca07fd07594e85"
+					]
+				}
+			},
+			"events": {
+				"OnEvent": {
+					"Start": [
+						"a1e9813580ab09a2"
 					]
 				}
 			}
@@ -19351,8 +18727,8 @@
 							"z": 0.756003
 						},
 						"rotation": {
-							"x": -180,
-							"y": -0.00000000000000000000002371463,
+							"x": -180.0,
+							"y": -2.371463e-23,
 							"z": 168.88196
 						}
 					}
@@ -19582,12 +18958,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"52bd6307f7d30e59"
-					]
-				}
+				"ValueInt 1": "52bd6307f7d30e59"
 			}
 		},
 		"8cea985f43c550c4": {
@@ -19646,12 +19017,12 @@
 						"position": {
 							"x": -0.851715,
 							"y": -0.554007,
-							"z": 0
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -90
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.0
 						}
 					}
 				},
@@ -19660,87 +19031,6 @@
 					"value": "a3c5d4eb3a12955c",
 					"postInit": true
 				}
-			}
-		},
-		"bcfe2efc044ef6fe": {
-			"parent": "e6147ed0a8f2e8a3",
-			"name": "ActorKeywordCondition",
-			"factory": "[modules:/zactorkeywordcondition.class].pc_entitytype",
-			"blueprint": "[modules:/zactorkeywordcondition.class].pc_entityblueprint",
-			"properties": {
-				"m_bSubscribeToKeywordChanges": {
-					"type": "bool",
-					"value": true
-				},
-				"m_rRequirements": {
-					"type": "SEntityTemplateReference",
-					"value": "dbbde50a4dd23758",
-					"postInit": true
-				}
-			}
-		},
-		"643edf5e585c3725": {
-			"parent": "e6147ed0a8f2e8a3",
-			"name": "ValueBool_Poll_02",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rValueEntity": {
-					"type": "SEntityTemplateReference",
-					"value": "bcfe2efc044ef6fe"
-				}
-			},
-			"events": {
-				"PollTrue": {
-					"Start": [
-						"e72d4b7ab2cdc89d"
-					]
-				}
-			},
-			"outputForwardings": {
-				"PollFalse": {
-					"Done": [
-						"e6147ed0a8f2e8a3"
-					]
-				}
-			}
-		},
-		"e6147ed0a8f2e8a3": {
-			"parent": "a3c5d4eb3a12955c",
-			"name": "Le Chiffre comment player folding",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
-			"events": {
-				"Done": {
-					"DEBUG_ExitSafeZone": [
-						"1e709df3a423df4a"
-					],
-					"SetFalse": [
-						"4ea7628400da4f0b"
-					],
-					"Signal": [
-						"7939d5c911b42206"
-					]
-				}
-			},
-			"inputForwardings": {
-				"Poll": {
-					"Poll": [
-						"643edf5e585c3725"
-					]
-				}
-			},
-			"propertyAliases": {
-				"m_rActor": [
-					{
-						"originalProperty": "m_rActor",
-						"originalEntity": "bcfe2efc044ef6fe"
-					},
-					{
-						"originalProperty": "m_rCharacter",
-						"originalEntity": "e72d4b7ab2cdc89d"
-					}
-				]
 			}
 		},
 		"123c31cecdff2fc5": {
@@ -19761,7 +19051,7 @@
 					]
 				},
 				"PollTrue": {
-					"Trigger": [
+					"Start": [
 						"49ec4c4583629a79"
 					]
 				}
@@ -19784,14 +19074,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -19822,13 +19112,13 @@
 		},
 		"730ac3ff5f8bf6c5": {
 			"parent": "a3c5d4eb3a12955c",
-			"name": "200000",
+			"name": "200",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_nValue": {
 					"type": "int32",
-					"value": 200000
+					"value": 200
 				}
 			}
 		},
@@ -19903,17 +19193,17 @@
 					"type": "SEntityTemplateReference",
 					"value": "d3da258b31afef3f"
 				},
-				"Index": {
+				"CardBIndex": {
 					"type": "SEntityTemplateReference",
-					"value": "6ae8469fa4b8bcd5"
+					"value": "faf09eb70a7ccb1e"
 				},
 				"CardBType": {
 					"type": "SEntityTemplateReference",
 					"value": "42f62168ad65b35d"
 				},
-				"CardBIndex": {
+				"Index": {
 					"type": "SEntityTemplateReference",
-					"value": "faf09eb70a7ccb1e"
+					"value": "6ae8469fa4b8bcd5"
 				}
 			},
 			"events": {
@@ -20164,7 +19454,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_017.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_turn.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				}
@@ -20188,12 +19478,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"bfec19c5619afaa2"
-					]
-				}
+				"ValueInt 1": "bfec19c5619afaa2"
 			}
 		},
 		"62cc8391e727a743": {
@@ -20438,12 +19723,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"feda9548c950dfb4"
-					]
-				}
+				"ValueInt 1": "feda9548c950dfb4"
 			}
 		},
 		"4b28ba4de6852fec": {
@@ -20695,38 +19975,38 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_dramasituation.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
-						}
-					}
-				},
 				"FoldedCondition": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
 						"41a574082c3770cb"
 					]
 				},
+				"PlayerLostGame": {
+					"type": "SEntityTemplateReference",
+					"value": "8c5432e3776a9f2b"
+				},
 				"P1": {
 					"type": "bool",
 					"value": true
 				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "5caa51dffc7cb9b2"
-				},
-				"PlayerLostGame": {
-					"type": "SEntityTemplateReference",
-					"value": "8c5432e3776a9f2b"
 				},
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -20853,24 +20133,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"8fba5a53107e1835"
-					]
-				}
-			}
-		},
-		"dbbde50a4dd23758": {
-			"parent": "e6147ed0a8f2e8a3",
-			"name": "Keyword_DIALOGUE_NPC_FRENCHTINI",
-			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_frenchtini.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordaidialogue.template?/keyword_dialogue_npc_frenchtini.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aHolders": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				}
+				"ValueInt 1": "8fba5a53107e1835"
 			}
 		},
 		"1bf2348992f8e12c": {
@@ -20938,12 +20201,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"8be574ed32b91872"
-					]
-				}
+				"ValueInt 1": "8be574ed32b91872"
 			}
 		},
 		"b7030a3640281cad": {
@@ -21067,13 +20325,6 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
 			"properties": {
-				"Dialogue_Dealer_HandReveal_P1": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_ld/dealer_pokerlines.sweetdialog?/dealer_pokerlines_civmale02_030.sweetdialogitem].pc_dialogevent",
-						"type": "normal"
-					}
-				},
 				"Dialogue_Dealer_HandReveal_HM": {
 					"type": "ZRuntimeResourceID",
 					"value": {
@@ -21092,6 +20343,13 @@
 					"type": "ZRuntimeResourceID",
 					"value": {
 						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_ld/dealer_pokerlines.sweetdialog?/dealer_pokerlines_civmale02_032.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"Dialogue_Dealer_HandReveal_P1": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_ld/dealer_pokerlines.sweetdialog?/dealer_pokerlines_civmale02_030.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},
@@ -21182,7 +20440,7 @@
 				],
 				"HandlerShowdownReaction": [
 					{
-						"originalProperty": "m_pHandlerSpeak",
+						"originalProperty": "m_pAudioEvent",
 						"originalEntity": "f88a5ae6ada5effa"
 					}
 				],
@@ -21194,10 +20452,7 @@
 				]
 			},
 			"exposedEntities": {
-				"ShowdownWinnerIndex": {
-					"isArray": false,
-					"refersTo": []
-				}
+				"ShowdownWinnerIndex": null
 			}
 		},
 		"bf9303f57a448fea": {
@@ -21231,12 +20486,7 @@
 				}
 			},
 			"exposedEntities": {
-				"ValueInt 1": {
-					"isArray": false,
-					"refersTo": [
-						"c0ccc311c629e122"
-					]
-				}
+				"ValueInt 1": "c0ccc311c629e122"
 			}
 		},
 		"a3c5d4eb3a12955c": {
@@ -21245,28 +20495,6 @@
 			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
 			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
 			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -11.78156,
-							"y": 2.301014,
-							"z": 0
-						},
-						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
-						}
-					}
-				},
-				"Dialogue_Dealer_HandReveal_P1": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_ld/dealer_pokerlines.sweetdialog?/dealer_pokerlines_civmale02_030.sweetdialogitem].pc_dialogevent",
-						"type": "normal"
-					}
-				},
 				"Dialogue_Dealer_HandReveal_HM": {
 					"type": "ZRuntimeResourceID",
 					"value": {
@@ -21274,14 +20502,14 @@
 						"type": "normal"
 					}
 				},
-				"Dialogue_Dealer_HandReveal_P3": {
+				"HandlerAdviceTurn": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_ld/dealer_pokerlines.sweetdialog?/dealer_pokerlines_civmale02_032.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_handler/ds3717_pokeradvice.sweetdialog?/ds3717_pokeradvice_diana_003.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},
-				"Dialogue_Dealer_HandReveal_P4": {
+				"Dialogue_Dealer_HandReveal_P3": {
 					"type": "ZRuntimeResourceID",
 					"value": {
 						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_ld/dealer_pokerlines.sweetdialog?/dealer_pokerlines_civmale02_032.sweetdialogitem].pc_dialogevent",
@@ -21295,10 +20523,17 @@
 						"type": "normal"
 					}
 				},
-				"HandlerAdviceTurn": {
+				"Dialogue_Dealer_HandReveal_P4": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_handler/ds3717_pokeradvice.sweetdialog?/ds3717_pokeradvice_diana_003.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_ld/dealer_pokerlines.sweetdialog?/dealer_pokerlines_civmale02_032.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"Dialogue_Dealer_HandReveal_P1": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_ld/dealer_pokerlines.sweetdialog?/dealer_pokerlines_civmale02_030.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},
@@ -21307,6 +20542,21 @@
 					"value": {
 						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_handler/ds3717_pokeradvice.sweetdialog?/ds3717_pokeradvice_diana_006.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -11.78156,
+							"y": 2.301014,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
 					}
 				}
 			},
@@ -21551,13 +20801,13 @@
 				],
 				"HanderAdviceFlop": [
 					{
-						"originalProperty": "m_pHandlerSpeak",
+						"originalProperty": "m_pAudioEvent",
 						"originalEntity": "49ec4c4583629a79"
 					}
 				],
 				"HandlerAdviceTurn": [
 					{
-						"originalProperty": "m_pHandlerSpeak",
+						"originalProperty": "m_pAudioEvent",
 						"originalEntity": "5f60e262d51a5111"
 					}
 				],
@@ -21697,10 +20947,6 @@
 					{
 						"originalProperty": "m_rActorProvider",
 						"originalEntity": "e189f7c1a48e53b4"
-					},
-					{
-						"originalProperty": "m_rActor",
-						"originalEntity": "e6147ed0a8f2e8a3"
 					}
 				],
 				"Player3": [
@@ -21796,54 +21042,33 @@
 						"originalProperty": "m_aHigherPriority",
 						"originalEntity": "e189f7c1a48e53b4"
 					}
+				],
+				"Agent47_Default": [
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "f88a5ae6ada5effa"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "49ec4c4583629a79"
+					},
+					{
+						"originalProperty": "m_rCharacter",
+						"originalEntity": "5f60e262d51a5111"
+					}
 				]
 			},
 			"exposedEntities": {
-				"PriorityNode": {
-					"isArray": false,
-					"refersTo": [
-						"137ce97911dd2b26"
-					]
-				},
+				"PriorityNode": "137ce97911dd2b26",
 				"IsInUse": {
-					"isArray": false,
-					"refersTo": [
-						{
-							"ref": "1e709df3a423df4a",
-							"exposedEntity": "IsInUse"
-						}
-					]
+					"ref": "1e709df3a423df4a",
+					"exposedEntity": "IsInUse"
 				},
-				"StartDramaCondition": {
-					"isArray": false,
-					"refersTo": [
-						"37eca21d0eb85834"
-					]
-				},
-				"EndDramaCondition": {
-					"isArray": false,
-					"refersTo": [
-						"1a961a29342a52e3"
-					]
-				},
-				"47Won": {
-					"isArray": false,
-					"refersTo": [
-						"b9f4015d7039f044"
-					]
-				},
-				"RanganWon": {
-					"isArray": false,
-					"refersTo": [
-						"ff2bb943b0d66729"
-					]
-				},
-				"BaiWon": {
-					"isArray": false,
-					"refersTo": [
-						"73d648b0eb4a0065"
-					]
-				}
+				"StartDramaCondition": "37eca21d0eb85834",
+				"EndDramaCondition": "1a961a29342a52e3",
+				"47Won": "b9f4015d7039f044",
+				"RanganWon": "ff2bb943b0d66729",
+				"BaiWon": "73d648b0eb4a0065"
 			}
 		},
 		"fa9b5b5ec26d42b4": {
@@ -21877,11 +21102,6 @@
 				}
 			},
 			"events": {
-				"PollTrue": {
-					"Start": [
-						"9a47b4c7f0c92f31"
-					]
-				},
 				"PollFalse": {
 					"In": [
 						"04176599680bf271"
@@ -22042,7 +21262,7 @@
 				"m_pAudioEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/paris/3000_elusive/3700_frenchmartini/3700_story/dr3760_vipdealermove.sweetdialog?/dr3760_vipdealermove_civmale06_014.sweetdialogitem].pc_dialogevent",
+						"resource": "[assembly:/localization/hitman6/conversations/traditions/poker_croupier_win_metzger.sweetdialogitem].pc_dialogevent",
 						"type": "normal"
 					}
 				},

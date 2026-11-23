@@ -115581,7 +115581,71 @@
 			"parent": "cafe08e52144b6aa",
 			"name": "Setpiece_Traditions_Purchase_Suit",
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_traditions_unique.template?/setpiece_traditions_purchase_suit.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_traditions_unique.template?/setpiece_traditions_purchase_suit.entitytemplate].pc_entityblueprint"
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_traditions_unique.template?/setpiece_traditions_purchase_suit.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4.4150925,
+							"y": -9.026772,
+							"z": 0.9879494
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"AvailableFunds": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "feed629c739528c9",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+					}
+				},
+				"ChipsBalanceReceiver": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "cafefa4f653d1e8d",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "b1fc2eff1c6290c0",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				}
+			},
+			"events": {
+				"BlackSuitPurchased": {
+					"Purchased": [
+						{
+							"ref": "cafe899d90235da8",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					]
+				},
+				"GraySuitPurchased": {
+					"Purchased": [
+						{
+							"ref": "cafed5eb68f8902a",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						}
+					]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
 		}
 	},
 	"propertyOverrides": [

@@ -54,12 +54,12 @@
 						"position": {
 							"x": -0.007355,
 							"y": -0.732506,
-							"z": 0
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -180
+							"x": -0.0,
+							"y": 0.0,
+							"z": -180.0
 						}
 					}
 				},
@@ -67,14 +67,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
+							"x": 0.0,
 							"y": -0.6,
 							"z": 1.2
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -95,14 +95,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -130,6 +130,13 @@
 							"exposedEntity": "PromptSpatial"
 						}
 					]
+				},
+				"LegalityCondition": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe550b74aabee0"
+					],
+					"postInit": true
 				},
 				"m_bCanBeOperatedFromAnyAngle": {
 					"type": "bool",
@@ -277,13 +284,13 @@
 					"value": {
 						"position": {
 							"x": -0.014976501,
-							"y": 0.00024414063,
+							"y": 0.00024414062,
 							"z": 0.4170494
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -90
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.0
 						}
 					}
 				},
@@ -312,14 +319,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -348,36 +355,33 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
 				"m_sId": {
 					"type": "ZGuid",
 					"value": "889967e4-b4a1-45dc-8c19-1e75e86de0b8"
-				},
-				"m_bIsIllegal": {
-					"type": "bool",
-					"value": true
+				}
+			},
+			"inputForwardings": {
+				"Purchased": {
+					"SetTrue": [
+						"cafec786e1e2861e"
+					]
 				}
 			},
 			"propertyAliases": {
 				"m_sId": [
 					{
 						"originalProperty": "m_sId",
-						"originalEntity": "7c3c911ca8966a7b"
-					}
-				],
-				"m_bIsIllegal": [
-					{
-						"originalProperty": "m_bIsIllegal",
 						"originalEntity": "7c3c911ca8966a7b"
 					}
 				]
@@ -408,6 +412,30 @@
 				"m_RepositoryId": {
 					"type": "ZGuid",
 					"value": "cebd2b06-eda0-44ed-a6e0-6dcc8068ea8d"
+				}
+			}
+		},
+		"cafec786e1e2861e": {
+			"parent": "d60fef459f457ba9",
+			"name": "Purchased",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe550b74aabee0": {
+			"parent": "d60fef459f457ba9",
+			"name": "valuebool_operation",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "NONE"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafec786e1e2861e"
+					]
 				}
 			}
 		}

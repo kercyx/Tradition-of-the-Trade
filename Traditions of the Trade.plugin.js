@@ -2005,6 +2005,111 @@ const budapestChallenges = [
 					"easy",
 					"feats"
 				]
+			},
+			{
+				Id: "9f79a521-508f-410f-8b07-6356010627cc",
+				Name: "UI_CHALLENGES_TRADITIONS_BUY_SUIT_GREY_NAME",
+				ImageName:
+					"images/challenges/traditions/buy_suit_grey.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_BUY_SUIT_GREY_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [
+					"TOKEN_OUTFIT_REWARD_SZURKE"
+				],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "contract",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: [
+										"$Value.Event_metricvalue",
+										"GraySuitBought"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"feats"
+				],
+				InclusionData: {
+					ContractIds: [
+						"8ca492f0-f5c0-4d8f-8f3d-414604464428"
+					]
+				}
+			},
+			{
+				Id: "95d8614a-6bcc-4700-b538-fb314c2d95af",
+				Name: "UI_CHALLENGES_TRADITIONS_BUY_SUIT_BLACK_NAME",
+				ImageName:
+					"images/challenges/traditions/buy_suit_black.jpg",
+				Description:
+					"UI_CHALLENGES_TRADITIONS_BUY_SUIT_BLACK_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [
+					"TOKEN_OUTFIT_REWARD_FEKETE"
+				],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "contract",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: [
+										"$Value.Event_metricvalue",
+										"BlackSuitBought"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"feats"
+				],
+				InclusionData: {
+					ContractIds: [
+						"8ca492f0-f5c0-4d8f-8f3d-414604464428"
+					]
+				}
 			}
 		]
 	},
@@ -3979,10 +4084,6 @@ const budapestMastery = {
 			Level: 5
 		},
 		{
-			Id: "TOKEN_OUTFIT_REWARD_FEKETE",
-			Level: 6
-		},
-		{
 			Id: "STARTING_LOCATION_TRADITIONS_CASINO_BAR",
 			Level: 7
 		},
@@ -3993,10 +4094,6 @@ const budapestMastery = {
 		{
 			Id: "FIREARMS_HERO_REVOLVER",
 			Level: 9
-		},
-		{
-			Id: "TOKEN_OUTFIT_REWARD_SZURKE",
-			Level: 10
 		},
 		{
 			Id: "STARTING_LOCATION_TRADITIONS_KITCHEN_STAFF",

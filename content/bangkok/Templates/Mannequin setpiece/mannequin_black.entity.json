@@ -385,6 +385,11 @@
 						"originalEntity": "7c3c911ca8966a7b"
 					}
 				]
+			},
+			"exposedEntities": {
+				"Volumes": [
+					"cafe7395e67892de"
+				]
 			}
 		},
 		"a4b639559259201f": {
@@ -419,7 +424,19 @@
 			"parent": "d60fef459f457ba9",
 			"name": "Purchased",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": {
+					"MakeInvisible": [
+						"cafe0e9e35aa1530"
+					]
+				},
+				"OnFalse": {
+					"MakeVisible": [
+						"cafe0e9e35aa1530"
+					]
+				}
+			}
 		},
 		"cafe7e8e82c8c037": {
 			"parent": "d60fef459f457ba9",
@@ -436,6 +453,94 @@
 					"value": [
 						"cafe950b373f759a"
 					]
+				}
+			}
+		},
+		"cafe7395e67892de": {
+			"parent": "d60fef459f457ba9",
+			"name": "Boundary",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.65,
+						"y": 0.35,
+						"z": 0.95
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 1.1754799
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "d60fef459f457ba9",
+					"postInit": true
+				}
+			}
+		},
+		"cafe0e9e35aa1530": {
+			"parent": "76160f02f577c012",
+			"name": "office_postit_k_00",
+			"factory": "[assembly:/_pro/environment/geometry/props/office_props/office_papers_a.wl2?/office_postit_k_00.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "76160f02f577c012"
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.14628601,
+							"y": -0.11645805,
+							"z": 0.9277725
+						},
+						"rotation": {
+							"x": -47.013775,
+							"y": -69.53711,
+							"z": 122.43241
+						}
+					}
+				}
+			}
+		},
+		"cafea40345b26dea": {
+			"parent": "d60fef459f457ba9",
+			"name": "bulletin_board_notes_a",
+			"factory": "[assembly:/_pro/environment/materials/props/office_props/bulletin_board_notes_a.mi].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/materials/props/office_props/bulletin_board_notes_a.mi].pc_entityblueprint",
+			"properties": {
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe0e9e35aa1530"
+					]
+				},
+				"Texture2D_01": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/environment/textures/props/office_props/bulletin_board_notes_a.texture?/diffuse_traditions.tex](ascolormap).pc_tex",
+						"type": "normal"
+					}
+				},
+				"Texture2D_01_enab": {
+					"type": "bool",
+					"value": true
 				}
 			}
 		}

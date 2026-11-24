@@ -64,9 +64,9 @@
 							"z": -1.984
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -180
+							"x": -0.0,
+							"y": 0.0,
+							"z": -180.0
 						}
 					}
 				},
@@ -74,14 +74,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
+							"x": 0.0,
 							"y": -0.6,
 							"z": 1.2
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -102,14 +102,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -292,9 +292,9 @@
 							"z": 0.02136397
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -323,14 +323,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -361,12 +361,12 @@
 						"position": {
 							"x": -2.441261,
 							"y": -9.884184,
-							"z": 0
+							"z": 0.0
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -427,8 +427,8 @@
 							"z": -0.370145
 						},
 						"rotation": {
-							"x": 0,
-							"y": 0,
+							"x": 0.0,
+							"y": 0.0,
 							"z": -0.027960338
 						}
 					}
@@ -463,8 +463,8 @@
 							"z": 0.021
 						},
 						"rotation": {
-							"x": 0,
-							"y": 0,
+							"x": 0.0,
+							"y": 0.0,
 							"z": -0.138
 						}
 					}
@@ -501,6 +501,48 @@
 				"EventName_MetricValue": {
 					"type": "ZString",
 					"value": "47_Taken_Robe"
+				}
+			}
+		},
+		"cafeb0844264e166": {
+			"parent": "d60fef459f457ba9",
+			"name": "GameEventListener",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eEvent": {
+					"type": "EGameEventType",
+					"value": "GET_SavegameRestored"
+				}
+			},
+			"events": {
+				"EventOccurred": {
+					"Poll": [
+						"cafe1ed77892c470"
+					]
+				}
+			}
+		},
+		"cafe1ed77892c470": {
+			"parent": "14b89569eea33b16",
+			"name": "valuebool_poll",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "14b89569eea33b16"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"MakeInvisible": [
+						"76160f02f577c012",
+						"cafe1d41e530b2c6"
+					],
+					"MakeVisible": [
+						"cafe15dcbe8b9909"
+					]
 				}
 			}
 		}

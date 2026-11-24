@@ -4085,35 +4085,35 @@ const budapestMastery = {
 		},
 		{
 			Id: "STARTING_LOCATION_TRADITIONS_CASINO_BAR",
-			Level: 7
+			Level: 6
 		},
 		{
 			Id: "AGENCYPICKUP_TRADITIONS_UN_OFFICE",
-			Level: 8
+			Level: 7
 		},
 		{
 			Id: "FIREARMS_HERO_REVOLVER",
-			Level: 9
+			Level: 8
 		},
 		{
 			Id: "STARTING_LOCATION_TRADITIONS_KITCHEN_STAFF",
-			Level: 11
+			Level: 9
 		},
 		{
 			Id: "AGENCYPICKUP_TRADITIONS_ICEMACHINE_SHOP",
-			Level: 12
+			Level: 10
 		},
 		{
 			Id: "FIREARMS_HERO_SG220S",
-			Level: 13
+			Level: 11
 		},
 		{
 			Id: "AGENCYPICKUP_TRADITIONS_CAR_PARK_VAN",
-			Level: 14
+			Level: 12
 		},
 		{
 			Id: "STARTING_LOCATION_TRADITIONS_ATRIUM_ROOF",
-			Level: 15
+			Level: 13
 		},
 		{
 			Id: "TOKEN_OUTFIT_REWARD_TRADITIONS",

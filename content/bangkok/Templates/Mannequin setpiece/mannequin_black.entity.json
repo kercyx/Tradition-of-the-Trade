@@ -131,12 +131,9 @@
 						}
 					]
 				},
-				"LegalityCondition": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe7e8e82c8c037"
-					],
-					"postInit": true
+				"m_bIsIllegal": {
+					"type": "bool",
+					"value": true
 				},
 				"m_bCanBeOperatedFromAnyAngle": {
 					"type": "bool",
@@ -429,29 +426,17 @@
 				"OnTrue": {
 					"MakeInvisible": [
 						"cafe0e9e35aa1530"
+					],
+					"SetFalse": [
+						"cafe90b40c10ad4d"
 					]
 				},
 				"OnFalse": {
 					"MakeVisible": [
 						"cafe0e9e35aa1530"
-					]
-				}
-			}
-		},
-		"cafe7e8e82c8c037": {
-			"parent": "d60fef459f457ba9",
-			"name": "valuebool_operation",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "NONE"
-				},
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe950b373f759a"
+					],
+					"SetTrue": [
+						"cafe90b40c10ad4d"
 					]
 				}
 			}
@@ -541,6 +526,104 @@
 				"Texture2D_01_enab": {
 					"type": "bool",
 					"value": true
+				}
+			}
+		},
+		"cafe69fda8887888": {
+			"parent": "cafe90b40c10ad4d",
+			"name": "Property",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_entityproperty.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_entityproperty.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "7c3c911ca8966a7b"
+				},
+				"m_sPropertyName": {
+					"type": "ZString",
+					"value": "m_bIsIllegal"
+				}
+			}
+		},
+		"cafe90b40c10ad4d": {
+			"parent": "d60fef459f457ba9",
+			"name": "SetIsIllegal",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe69fda8887888",
+					"postInit": true
+				}
+			}
+		},
+		"cafe64942dfcd72c": {
+			"parent": "cafe950b373f759a",
+			"name": "valuebool_poll",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe950b373f759a"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"MakeInvisible": [
+						"cafe0e9e35aa1530"
+					],
+					"SetFalse": [
+						"cafe90b40c10ad4d"
+					]
+				},
+				"PollFalse": {
+					"MakeVisible": [
+						"cafe0e9e35aa1530"
+					],
+					"SetTrue": [
+						"cafe90b40c10ad4d"
+					]
+				}
+			}
+		},
+		"cafe6c07645dd312": {
+			"parent": "d60fef459f457ba9",
+			"name": "GameEventListener",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eEvent": {
+					"type": "EGameEventType",
+					"value": "GET_SavegameRestored"
+				}
+			},
+			"events": {
+				"EventOccurred": {
+					"Poll": [
+						"cafe64942dfcd72c",
+						"cafee0a64ceb69b9"
+					]
+				}
+			}
+		},
+		"cafee0a64ceb69b9": {
+			"parent": "14b89569eea33b16",
+			"name": "valuebool_poll",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "14b89569eea33b16"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"MakeInvisible": [
+						"76160f02f577c012"
+					]
 				}
 			}
 		}

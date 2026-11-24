@@ -26,6 +26,14 @@
 					{
 						"originalProperty": "m_rFirstValueInt",
 						"originalEntity": "cafe6d4abd92ee0e"
+					},
+					{
+						"originalProperty": "m_rValue1",
+						"originalEntity": "cafe9fd9854e86b7"
+					},
+					{
+						"originalProperty": "m_rValueEntity",
+						"originalEntity": "cafe21898b4ecf2e"
 					}
 				],
 				"SuitCost": [
@@ -36,12 +44,6 @@
 					{
 						"originalProperty": "m_nValue",
 						"originalEntity": "cafe606c381f4077"
-					}
-				],
-				"ChipsBalanceReceiver": [
-					{
-						"originalProperty": "m_Receivers",
-						"originalEntity": "cafe292103246509"
 					}
 				],
 				"Boundary_BlackSuit": [
@@ -359,11 +361,11 @@
 					"SetTrue": [
 						"cafe381c34dafeed"
 					],
-					"Get": [
-						"cafe62781f0ffa47"
-					],
 					"Send": [
 						"cafe3f8834a5b041"
+					],
+					"Subtract": [
+						"cafe9fd9854e86b7"
 					]
 				}
 			}
@@ -457,11 +459,11 @@
 					"SetTrue": [
 						"cafe1380770f14d2"
 					],
-					"Get": [
-						"cafe62781f0ffa47"
-					],
 					"Send": [
 						"cafe6bae5a1b362b"
+					],
+					"Subtract": [
+						"cafe9fd9854e86b7"
 					]
 				}
 			}
@@ -748,37 +750,6 @@
 				}
 			}
 		},
-		"cafe292103246509": {
-			"parent": "cafeeff74bb360ea",
-			"name": "Adjust Casino Chips Balance",
-			"factory": "[modules:/zeventtransmitterentity_int32.class].pc_entitytype",
-			"blueprint": "[modules:/zeventtransmitterentity_int32.class].pc_entityblueprint",
-			"properties": {
-				"m_Receivers": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				}
-			}
-		},
-		"cafe62781f0ffa47": {
-			"parent": "cafeeff74bb360ea",
-			"name": "Pay",
-			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_rValueEntity": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe9f7967301882"
-				}
-			},
-			"events": {
-				"GetValue": {
-					"TransmitEvent": [
-						"cafe292103246509"
-					]
-				}
-			}
-		},
 		"cafe6bae5a1b362b": {
 			"parent": "cafee65da98cce83",
 			"name": "BlackSuitBought",
@@ -816,6 +787,45 @@
 				"EventName_MetricValue": {
 					"type": "ZString",
 					"value": "GraySuitBought"
+				}
+			}
+		},
+		"cafe9fd9854e86b7": {
+			"parent": "cafeeff74bb360ea",
+			"name": "Pay",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValue1": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rValue2": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe9f7967301882"
+				},
+				"m_rResult": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe17f902963ac6"
+				}
+			}
+		},
+		"cafe21898b4ecf2e": {
+			"parent": "cafe9fd9854e86b7",
+			"name": "Set Chips",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_set.entitytemplate].pc_entityblueprint"
+		},
+		"cafe17f902963ac6": {
+			"parent": "cafe9fd9854e86b7",
+			"name": "Result",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnValue": {
+					"SetValue": [
+						"cafe21898b4ecf2e"
+					]
 				}
 			}
 		}

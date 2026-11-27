@@ -480,8 +480,8 @@
 		"cafea052b04ea757": {
 			"parent": "76160f02f577c012",
 			"name": "office_postit_k_00",
-			"factory": "[assembly:/_pro/environment/geometry/props/office_props/office_papers_a.wl2?/office_postit_k_00.prim].pc_entitytype",
-			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/office_props/office_papers_a.wl2?/office_postit_k_00.prim].pc_entitytype,[modules:/zvisibilitysaveaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].entitytype,[modules:/zvisibilitysaveaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -555,6 +555,49 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafefc7e2c6c810d",
 					"postInit": true
+				}
+			}
+		},
+		"cafe66a8a425a20d": {
+			"parent": "cafec786e1e2861e",
+			"name": "valuebool_poll",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec786e1e2861e"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"SetFalse": [
+						"cafe18d4c8f98411"
+					]
+				},
+				"PollFalse": {
+					"SetTrue": [
+						"cafe18d4c8f98411"
+					]
+				}
+			}
+		},
+		"cafed3fd30a9a8da": {
+			"parent": "d60fef459f457ba9",
+			"name": "GameEventListener",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eEvent": {
+					"type": "EGameEventType",
+					"value": "GET_SavegameRestored"
+				}
+			},
+			"events": {
+				"EventOccurred": {
+					"Poll": [
+						"cafe66a8a425a20d"
+					]
 				}
 			}
 		}

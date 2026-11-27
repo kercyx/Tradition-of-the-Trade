@@ -19,9 +19,9 @@
 							"z": -5.033911
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -91,8 +91,8 @@
 		"1a132e06880cd509": {
 			"parent": null,
 			"name": "ItemArt_grenade_a_Guru_Emetic_A",
-			"factory": "[assembly:/_pro/items/templates/itemartbase.template?/itemart_base.entitytemplate](geometry+[assembly:/_pro/items/geometry/poison/emeticgrenade_a.wl2?/emeticgrenade_a.prim].entitytype).pc_entitytype",
-			"blueprint": "[assembly:/_pro/items/templates/itemartbase.template?/itemart_base.entitytemplate](geometry+[assembly:/_pro/items/geometry/poison/emeticgrenade_a.wl2?/emeticgrenade_a.prim].entitytype).pc_entityblueprint",
+			"factory": "[assembly:/_pro/items/templates/itemartbase.template?/itemart_base.entitytemplate](geometry+[assembly:/_pro/items/geometry/poison/vr_emeticgrenade_a_base.wl2?/vr_emeticgrenade_a_base.prim].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/_pro/items/templates/itemartbase.template?/itemart_base.entitytemplate](geometry+[assembly:/_pro/items/geometry/poison/vr_emeticgrenade_a_base.wl2?/vr_emeticgrenade_a_base.prim].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -103,9 +103,9 @@
 							"z": 0.149687
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -117,14 +117,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
-							"y": 0,
+							"x": 0.0,
+							"y": 0.0,
 							"z": -0.053
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -132,14 +132,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
+							"x": 0.0,
 							"y": -0.006,
 							"z": -0.01
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -155,14 +155,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0,
-							"y": 0,
+							"x": 0.0,
+							"y": 0.0,
 							"z": 0.01
 						},
 						"rotation": {
-							"x": -0,
-							"y": 0,
-							"z": -0
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
 						}
 					}
 				},
@@ -180,6 +180,50 @@
 					"ConstantVector1D_07_Value": [
 						"33c6a5e2d74fce8b"
 					]
+				},
+				"SetVisible": {
+					"SetVisible": [
+						"cafec0cb5ad6a00d"
+					]
+				}
+			},
+			"exposedEntities": {
+				"VR_Button": "cafec0cb5ad6a00d"
+			}
+		},
+		"cafec0cb5ad6a00d": {
+			"parent": "1a132e06880cd509",
+			"name": "vr_emeticgrenade_a_button",
+			"factory": "[assembly:/_pro/items/geometry/poison/vr_emeticgrenade_a_button.wl2?/vr_emeticgrenade_a_button.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eGlowType": {
+					"type": "ERenderGlowTypes",
+					"value": "ERENDERGLOWTYPE_ITEMS"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "1a132e06880cd509",
+					"postInit": true
 				}
 			}
 		}

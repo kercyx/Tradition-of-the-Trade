@@ -1,0 +1,400 @@
+{
+	"factory": "[assembly:/_pro/design/gamecore/helpers_evergreen.template?/helper_setpiece_purchase_suit.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/gamecore/helpers_evergreen.template?/helper_setpiece_purchase_suit.entitytemplate].pc_entityblueprint",
+	"subType": "template",
+	"rootEntity": "8bf79692ee8eb8af",
+	"subEntities": {
+		"9b25ea03ce67bae3": {
+			"parent": "8bf79692ee8eb8af",
+			"name": "Interaction Enabled",
+			"factory": "[modules:/zvaluebool.class].pc_entitytype",
+			"blueprint": "[modules:/zvaluebool.class].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"d2238696f7e44cf7": {
+			"parent": "8bf79692ee8eb8af",
+			"name": "VRConfig Disable Rotation and Zoom",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrconfig_trigger.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrconfig_trigger.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eCameraRotationAllowed": {
+					"type": "EVRConfigCameraRotationAllowed",
+					"value": "EVRCCRA_RotationDisabled"
+				},
+				"m_eCameraZoomAllowed": {
+					"type": "EVRConfigCameraZoomAllowed",
+					"value": "EVRCCZA_ZoomDisabled"
+				}
+			}
+		},
+		"098c4764d5ae64a6": {
+			"parent": "8bf79692ee8eb8af",
+			"name": "VRConfig Fade to Black",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrconfig_trigger.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrconfig_trigger.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_eFadeType": {
+					"type": "eVRFadeType",
+					"value": "FadeToBlack_HighPriority"
+				}
+			}
+		},
+		"1c815b1c2669ae62": {
+			"parent": "8bf79692ee8eb8af",
+			"name": "Safe zone origin",
+			"factory": "[modules:/zdebuggizmoentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdebuggizmoentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 2.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_GizmoGeomRID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/geometry/g2/gizmos.wl2?/gizmo_setpiece_characterpos.prim].pc_prim",
+						"type": "normal"
+					}
+				},
+				"m_eDrawLayer": {
+					"type": "ZDebugGizmoEntity.EDrawLayer",
+					"value": "DL_ALIGNMENT"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "8bf79692ee8eb8af",
+					"postInit": true
+				}
+			}
+		},
+		"e34a049f07c61813": {
+			"parent": "8bf79692ee8eb8af",
+			"name": "Usable Conditions",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"9b25ea03ce67bae3"
+					]
+				}
+			}
+		},
+		"fd5af2aa326be97d": {
+			"parent": "8bf79692ee8eb8af",
+			"name": "In use",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"30b8a2409698e0be": {
+			"parent": "8bf79692ee8eb8af",
+			"name": "SetpieceHelper_FocusedInteraction_Logic",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelper_focusedinteraction_logic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelper_focusedinteraction_logic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.253074,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.019767044
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "4fc75f46-9963-45d5-8b06-f17fa7f272c9"
+				},
+				"m_RuntimeNetworkResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/animationnetworks/hitman01/contextactions/s03_setpiece_hm_exit.aln].pc_rtn",
+						"type": "weak"
+					}
+				},
+				"m_bHideItems": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bDropAndPickupLeftHandItem": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanBeOperatedFromAnyAngle": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rPromptTextResourceenter": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/gamemode_evergreen/evergreen_setpieces.sweetmenutext?/evergreen_setpieces_gearwall_text.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_fOverrideInteractionRangeValue": {
+					"type": "float32",
+					"value": 3.0
+				},
+				"m_bOverrideInteractionRange": {
+					"type": "bool",
+					"value": true
+				},
+				"m_pSafeZoneOrigin": {
+					"type": "SEntityTemplateReference",
+					"value": "1c815b1c2669ae62"
+				},
+				"PromptPoint": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"InteractionPoint": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.2,
+							"z": 1.4
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_rPromptDescriptionTextPassiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/gamemode_evergreen/evergreen_setpieces.sweetmenutext?/evergreen_setpieces_gearwall_desc_empty.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_bVROverrideInteractionRange": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fVROverrideInteractionRangeValue": {
+					"type": "float32",
+					"value": 1.2999999523162842
+				},
+				"m_aValuesconditionsvisible": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_aValuesothercond": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"e34a049f07c61813"
+					]
+				},
+				"m_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_rPromptTextPassiveResource": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_aUIHighlightGeom": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"MayLeaveConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "8bf79692ee8eb8af",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEntering": {
+					"SetTrue": [
+						"fd5af2aa326be97d"
+					],
+					"Trigger": [
+						"d2238696f7e44cf7",
+						"098c4764d5ae64a6"
+					]
+				},
+				"OnLeaving": {
+					"SetFalse": [
+						"fd5af2aa326be97d"
+					]
+				},
+				"OnEntered": {
+					"Trigger": [
+						"d2238696f7e44cf7"
+					]
+				}
+			},
+			"outputForwardings": {
+				"OnEntering": {
+					"OnEntering": [
+						"8bf79692ee8eb8af"
+					]
+				},
+				"OnLeaving": {
+					"OnLeaving": [
+						"8bf79692ee8eb8af"
+					]
+				}
+			}
+		},
+		"8bf79692ee8eb8af": {
+			"parent": null,
+			"name": "Helper_Evergreen_GearWall_Interaction",
+			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+			"inputForwardings": {
+				"DEBUG_ExitSafeZone": {
+					"DEBUG_ExitSafeZone": [
+						"30b8a2409698e0be"
+					]
+				}
+			},
+			"propertyAliases": {
+				"MayLeaveConditions": [
+					{
+						"originalProperty": "MayLeaveConditions",
+						"originalEntity": "30b8a2409698e0be"
+					}
+				],
+				"CategoryName": [
+					{
+						"originalProperty": "m_rPromptDescriptionTextResource",
+						"originalEntity": "30b8a2409698e0be"
+					},
+					{
+						"originalProperty": "m_rPromptTextPassiveResource",
+						"originalEntity": "30b8a2409698e0be"
+					}
+				],
+				"SafeZoneOrigin_TransformParent": [
+					{
+						"originalProperty": "m_eidParent",
+						"originalEntity": "1c815b1c2669ae62"
+					}
+				],
+				"Enabled": [
+					{
+						"originalProperty": "m_aValues",
+						"originalEntity": "e34a049f07c61813"
+					}
+				],
+				"m_rPromptTextResource": [
+					{
+						"originalProperty": "m_rPromptTextResourceenter",
+						"originalEntity": "30b8a2409698e0be"
+					}
+				],
+				"m_bOverrideInteractionRange": [
+					{
+						"originalProperty": "m_bOverrideInteractionRange",
+						"originalEntity": "30b8a2409698e0be"
+					},
+					{
+						"originalProperty": "m_bVROverrideInteractionRange",
+						"originalEntity": "30b8a2409698e0be"
+					}
+				],
+				"m_aValuesconditionsvisible": [
+					{
+						"originalProperty": "m_aValuesconditionsvisible",
+						"originalEntity": "30b8a2409698e0be"
+					}
+				],
+				"m_aUIHighlightGeom": [
+					{
+						"originalProperty": "m_aUIHighlightGeom",
+						"originalEntity": "30b8a2409698e0be"
+					}
+				],
+				"InteractionPoint": [
+					{
+						"originalProperty": "InteractionPoint",
+						"originalEntity": "30b8a2409698e0be"
+					}
+				],
+				"m_bInteractionEnabled": [
+					{
+						"originalProperty": "m_bValue",
+						"originalEntity": "9b25ea03ce67bae3"
+					}
+				],
+				"m_mSafeZoneOriginTransform": [
+					{
+						"originalProperty": "m_mTransform",
+						"originalEntity": "1c815b1c2669ae62"
+					}
+				],
+				"m_aPromptTextPassive": [
+					{
+						"originalProperty": "m_aPromptTextPassive",
+						"originalEntity": "30b8a2409698e0be"
+					}
+				],
+				"m_aPromptDescriptionTextPassive": [
+					{
+						"originalProperty": "m_aPromptDescriptionTextPassive",
+						"originalEntity": "30b8a2409698e0be"
+					}
+				]
+			},
+			"exposedEntities": {
+				"IsInUse": "fd5af2aa326be97d"
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [
+		{
+			"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_leave.sweetline].pc_sweetline",
+			"type": "normal"
+		}
+	],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

@@ -31392,6 +31392,19 @@
 				"OnAlive": {
 					"Set": [
 						"cafee8c05f4caa96"
+					],
+					"SetFalse": [
+						"cafed49f31158213"
+					]
+				},
+				"OnPacified": {
+					"SetTrue": [
+						"cafed49f31158213"
+					]
+				},
+				"OnDead": {
+					"SetTrue": [
+						"cafed49f31158213"
 					]
 				}
 			}
@@ -34863,6 +34876,18 @@
 					"postInit": true
 				}
 			}
+		},
+		"cafed49f31158213": {
+			"parent": "cafe26a99dff463f",
+			"name": "Tailor Unavailable",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
@@ -35043,6 +35068,20 @@
 				"m_bStartEnabled": {
 					"type": "bool",
 					"value": false
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "cafef1d3dda7fae9",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_bTailorUnavailable": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed49f31158213"
 				}
 			}
 		}

@@ -9,12 +9,6 @@
 			"name": "Setpiece_Traditions_Purchase_Suit",
 			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
 			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
-			"properties": {
-				"SuitCost": {
-					"type": "int32",
-					"value": 10000
-				}
-			},
 			"propertyAliases": {
 				"m_aUIHighlightGeom": [
 					{
@@ -44,6 +38,10 @@
 					{
 						"originalProperty": "m_nValue",
 						"originalEntity": "cafe606c381f4077"
+					},
+					{
+						"originalProperty": "m_nValue",
+						"originalEntity": "cafe717e4fe83f4b"
 					}
 				],
 				"Boundary_BlackSuit": [
@@ -56,6 +54,12 @@
 					{
 						"originalProperty": "m_boundary",
 						"originalEntity": "cafe5d8cdc2c3696"
+					}
+				],
+				"m_bTailorUnavailable": [
+					{
+						"originalProperty": "m_rCondition",
+						"originalEntity": "cafedfd8e6e3061d"
 					}
 				]
 			},
@@ -71,9 +75,9 @@
 		},
 		"cafe570977b000f9": {
 			"parent": "cafeeff74bb360ea",
-			"name": "Helper_Evergreen_GearWall_Interaction",
-			"factory": "[assembly:/_pro/design/gamecore/helpers_evergreen.template?/helper_evergreen_gearwall_interaction.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/helpers_evergreen.template?/helper_evergreen_gearwall_interaction.entitytemplate].pc_entityblueprint",
+			"name": "Helper_Setpiece_Purchase_Suit",
+			"factory": "[assembly:/_pro/design/gamecore/helpers_evergreen.template?/helper_setpiece_purchase_suit.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/helpers_evergreen.template?/helper_setpiece_purchase_suit.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -105,10 +109,6 @@
 						}
 					}
 				},
-				"m_bAlwaysVisible": {
-					"type": "bool",
-					"value": false
-				},
 				"m_bOverrideInteractionRange": {
 					"type": "bool",
 					"value": false
@@ -138,7 +138,7 @@
 				"Enabled": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafef4d9b33201d1"
+						"cafe9bf7779b6d83"
 					],
 					"postInit": true
 				},
@@ -156,6 +156,26 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafeeff74bb360ea",
 					"postInit": true
+				},
+				"m_aPromptTextPassive": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeb187ac327a6a",
+						"cafed2ce13a8f575"
+					]
+				},
+				"m_aPromptDescriptionTextPassive": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafed8569c1e212d",
+						"cafe20aeb4e486d8"
+					]
+				},
+				"m_aValuesconditionsvisible": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef4d9b33201d1"
+					]
 				}
 			},
 			"events": {
@@ -678,7 +698,7 @@
 		},
 		"cafef4d9b33201d1": {
 			"parent": "cafeeff74bb360ea",
-			"name": "InvertedCondition",
+			"name": "Both not purchased",
 			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
 			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
 			"properties": {
@@ -826,6 +846,229 @@
 					"SetValue": [
 						"cafe21898b4ecf2e"
 					]
+				}
+			}
+		},
+		"cafe9bf7779b6d83": {
+			"parent": "cafe570977b000f9",
+			"name": "Can use",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef4d9b33201d1",
+						"cafe6d4abd92ee0e",
+						"cafedfd8e6e3061d"
+					]
+				},
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ALL"
+				}
+			}
+		},
+		"cafedfd8e6e3061d": {
+			"parent": "cafe570977b000f9",
+			"name": "Tailor available",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		"cafe89d873294ee9": {
+			"parent": "cafe570977b000f9",
+			"name": "Conditionals",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe05b6aec1b9f4": {
+			"parent": "cafe89d873294ee9",
+			"name": "Show unusable prompt",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe5ab6b34e6d5a",
+						"cafe485324aec89a"
+					]
+				},
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ANY"
+				}
+			}
+		},
+		"cafe59064efe3b6c": {
+			"parent": "cafe89d873294ee9",
+			"name": "Lines",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe5ab6b34e6d5a": {
+			"parent": "cafe89d873294ee9",
+			"name": "Purchasable but too poor",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef4d9b33201d1",
+						"cafe6c8fb139c88f"
+					]
+				},
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ALL"
+				}
+			}
+		},
+		"cafe6c8fb139c88f": {
+			"parent": "cafe89d873294ee9",
+			"name": "Not enough money",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6d4abd92ee0e"
+				}
+			}
+		},
+		"cafe444af1ad7d0e": {
+			"parent": "cafe89d873294ee9",
+			"name": "Tailor unavailable",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafedfd8e6e3061d"
+				}
+			}
+		},
+		"cafe485324aec89a": {
+			"parent": "cafe89d873294ee9",
+			"name": "Purchasable but tailor gone",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef4d9b33201d1",
+						"cafe444af1ad7d0e"
+					]
+				},
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ALL"
+				}
+			}
+		},
+		"cafed2ce13a8f575": {
+			"parent": "cafe59064efe3b6c",
+			"name": "not enough chips name",
+			"factory": "[modules:/zconditionaltextlineentity.class].pc_entitytype",
+			"blueprint": "[modules:/zconditionaltextlineentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rTextLineResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/live_s3/elusive_s3/et_frenchmartini.sweetmenutext?/ui_setpiece_frenchmartini_currency_insufficient_name.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rEnableCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6c8fb139c88f",
+					"postInit": true
+				}
+			}
+		},
+		"cafe20aeb4e486d8": {
+			"parent": "cafe59064efe3b6c",
+			"name": "Not enough chips description",
+			"factory": "[modules:/zconditionalformattedtextlineentity.class].pc_entitytype",
+			"blueprint": "[modules:/zconditionalformattedtextlineentity.class].pc_entityblueprint",
+			"properties": {
+				"m_sweetText": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/live_s3/elusive_s3/et_frenchmartini.sweetmenutext?/ui_setpiece_frenchmartini_currency_insufficient_desc.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_argsText": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe717e4fe83f4b"
+					]
+				},
+				"m_isEnabled": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6c8fb139c88f",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb187ac327a6a": {
+			"parent": "cafe59064efe3b6c",
+			"name": "browse name",
+			"factory": "[modules:/zconditionaltextlineentity.class].pc_entitytype",
+			"blueprint": "[modules:/zconditionaltextlineentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rTextLineResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/gamemode_evergreen/evergreen_setpieces.sweetmenutext?/evergreen_setpieces_gearwall_text.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rEnableCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe444af1ad7d0e",
+					"postInit": true
+				}
+			}
+		},
+		"cafed8569c1e212d": {
+			"parent": "cafe59064efe3b6c",
+			"name": "Key character is unavailable",
+			"factory": "[modules:/zconditionaltextlineentity.class].pc_entitytype",
+			"blueprint": "[modules:/zconditionaltextlineentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rTextLineResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/opportunities_location/fail_messages_categories.sweetmenutext?/fail_messages_categories_003.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rEnableCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe444af1ad7d0e",
+					"postInit": true
+				}
+			}
+		},
+		"cafe717e4fe83f4b": {
+			"parent": "cafe59064efe3b6c",
+			"name": "Suit Cost UIText",
+			"factory": "[modules:/zuitextformatargument_int.class].pc_entitytype",
+			"blueprint": "[modules:/zuitextformatargument_int.class].pc_entityblueprint",
+			"properties": {
+				"m_nValue": {
+					"type": "int32",
+					"value": 10000
 				}
 			}
 		}

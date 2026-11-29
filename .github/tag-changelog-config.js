@@ -18,6 +18,7 @@ module.exports = {
 			types: [
 				"improvement",
 				"improvements",
+				"imp",
 				"enhancement"
 			],
 			label: "Improvements"

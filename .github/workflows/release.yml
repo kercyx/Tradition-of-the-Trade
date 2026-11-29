@@ -226,7 +226,7 @@ jobs:
 
             - name: Optimize PNGs
               run: |
-                  oxipng -o 5 **/*.png
+                  oxipng -o 5 -r .
 
             - name: Package mod
               if: ${{ steps.newVersion.outputs.new-release-version }}

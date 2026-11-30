@@ -1355978,6 +1355978,844 @@
 					"value": true
 				}
 			}
+		},
+		"cafe7de77b618fef": {
+			"parent": "cafec992b013acb8",
+			"name": "Passports (code for safes)",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe2bb86e2c0aa0": {
+			"parent": "cafe7de77b618fef",
+			"name": "ItemKey_passport_Bouchet",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "a072bedf-9e26-4853-bb17-00f94148fbf0"
+				}
+			}
+		},
+		"cafee07db1b6b5b2": {
+			"parent": "cafe2bb86e2c0aa0",
+			"name": "ItemSpawner",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 69.515045,
+							"y": -19.268831,
+							"z": 66.28413
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -49.725773
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2bb86e2c0aa0"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				}
+			},
+			"events": {
+				"OnPickup": {
+					"SetTrue": [
+						"cafefac7574e9304"
+					]
+				}
+			}
+		},
+		"cafea8ae3748cb3f": {
+			"parent": "cafe2bb86e2c0aa0",
+			"name": "DataPackage Passport Bouchet",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "3074ac08-1fb4-4f03-9104-443dc4bd8425"
+				},
+				"m_sHeadline": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_sText": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_rHeadlineResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_bouchet_title.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_bouchet_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_pImageRID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/online/default/cloudstorage/resources/images/traditions/frantz_note.jpg].pc_gfx",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"cafefac7574e9304": {
+			"parent": "cafe2bb86e2c0aa0",
+			"name": "Picked Up",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": {
+					"Unlock": [
+						"cafea8ae3748cb3f"
+					]
+				}
+			}
+		},
+		"cafe770fba5c80df": {
+			"parent": "cafe7de77b618fef",
+			"name": "ItemKey_passport_Binner",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "a072bedf-9e26-4853-bb17-00f94148fbf0"
+				}
+			}
+		},
+		"cafea6a9c5885e42": {
+			"parent": "cafe770fba5c80df",
+			"name": "ItemSpawner",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 69.515045,
+							"y": -19.268831,
+							"z": 66.28413
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -49.725773
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe770fba5c80df"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				}
+			},
+			"events": {
+				"OnPickup": {
+					"SetTrue": [
+						"cafe79b39a7f3a63"
+					]
+				}
+			}
+		},
+		"cafeb27834955756": {
+			"parent": "cafe770fba5c80df",
+			"name": "DataPackage Passport Binner",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "17b1a9ae-bb9f-4bc7-b8e3-43a4db8a0d74"
+				},
+				"m_sHeadline": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_sText": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_rHeadlineResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_binner_title.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_binner_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_pImageRID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/online/default/cloudstorage/resources/images/traditions/frantz_note.jpg].pc_gfx",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"cafe79b39a7f3a63": {
+			"parent": "cafe770fba5c80df",
+			"name": "Picked Up",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": {
+					"Unlock": [
+						"cafeb27834955756"
+					]
+				}
+			}
+		},
+		"cafe7f212173243f": {
+			"parent": "cafe7de77b618fef",
+			"name": "ItemKey_passport_Reine",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "a072bedf-9e26-4853-bb17-00f94148fbf0"
+				}
+			}
+		},
+		"cafe9524d023ed9c": {
+			"parent": "cafe7f212173243f",
+			"name": "ItemSpawner",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 69.515045,
+							"y": -19.268831,
+							"z": 66.28413
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -49.725773
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe7f212173243f"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				}
+			},
+			"events": {
+				"OnPickup": {
+					"SetTrue": [
+						"cafe387b5672a132"
+					]
+				}
+			}
+		},
+		"cafe862b02a3f05f": {
+			"parent": "cafe7f212173243f",
+			"name": "DataPackage Passport Reine",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "1d43d237-a40b-422a-9249-cb8c8483ccb4"
+				},
+				"m_sHeadline": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_sText": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_rHeadlineResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_reine_title.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_reine_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_pImageRID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/online/default/cloudstorage/resources/images/traditions/frantz_note.jpg].pc_gfx",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"cafe387b5672a132": {
+			"parent": "cafe7f212173243f",
+			"name": "Picked Up",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": {
+					"Unlock": [
+						"cafe862b02a3f05f"
+					]
+				}
+			}
+		},
+		"cafe634e3d5d5288": {
+			"parent": "cafe7de77b618fef",
+			"name": "ItemKey_passport_Al_Ghazali",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "a072bedf-9e26-4853-bb17-00f94148fbf0"
+				}
+			}
+		},
+		"cafe2a0ed8ab80d0": {
+			"parent": "cafe634e3d5d5288",
+			"name": "ItemSpawner",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 69.515045,
+							"y": -19.268831,
+							"z": 66.28413
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -49.725773
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe634e3d5d5288"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				}
+			},
+			"events": {
+				"OnPickup": {
+					"SetTrue": [
+						"cafed8abe07e1ef5"
+					]
+				}
+			}
+		},
+		"cafe2e17ecfd75eb": {
+			"parent": "cafe634e3d5d5288",
+			"name": "DataPackage Passport Al_Ghazali",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "0432f880-396b-4628-b160-c39d0065532e"
+				},
+				"m_sHeadline": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_sText": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_rHeadlineResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_al_ghazali_title.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_al_ghazali_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_pImageRID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/online/default/cloudstorage/resources/images/traditions/frantz_note.jpg].pc_gfx",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"cafed8abe07e1ef5": {
+			"parent": "cafe634e3d5d5288",
+			"name": "Picked Up",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": {
+					"Unlock": [
+						"cafe2e17ecfd75eb"
+					]
+				}
+			}
+		},
+		"cafee0d26cb5b9a2": {
+			"parent": "cafe7de77b618fef",
+			"name": "ItemKey_passport_Po",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "a072bedf-9e26-4853-bb17-00f94148fbf0"
+				}
+			}
+		},
+		"cafe61b335c26acb": {
+			"parent": "cafee0d26cb5b9a2",
+			"name": "ItemSpawner",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 69.515045,
+							"y": -19.268831,
+							"z": 66.28413
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -49.725773
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee0d26cb5b9a2"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				}
+			},
+			"events": {
+				"OnPickup": {
+					"SetTrue": [
+						"cafedbb98114dd08"
+					]
+				}
+			}
+		},
+		"cafe242247a8dc05": {
+			"parent": "cafee0d26cb5b9a2",
+			"name": "DataPackage Passport Po",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "4d07fff3-48b7-4f47-93da-abe2e1422894"
+				},
+				"m_sHeadline": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_sText": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_rHeadlineResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_po_title.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_po_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_pImageRID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/online/default/cloudstorage/resources/images/traditions/frantz_note.jpg].pc_gfx",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"cafedbb98114dd08": {
+			"parent": "cafee0d26cb5b9a2",
+			"name": "Picked Up",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": {
+					"Unlock": [
+						"cafe242247a8dc05"
+					]
+				}
+			}
+		},
+		"cafe0d4e1e10a542": {
+			"parent": "cafe7de77b618fef",
+			"name": "ItemKey_passport_Johansson",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "a072bedf-9e26-4853-bb17-00f94148fbf0"
+				}
+			}
+		},
+		"cafe848d6708d813": {
+			"parent": "cafe0d4e1e10a542",
+			"name": "ItemSpawner",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 69.515045,
+							"y": -19.268831,
+							"z": 66.28413
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -49.725773
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe0d4e1e10a542"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				}
+			},
+			"events": {
+				"OnPickup": {
+					"SetTrue": [
+						"cafe9699bff000c3"
+					]
+				}
+			}
+		},
+		"cafeee9513a784d1": {
+			"parent": "cafe0d4e1e10a542",
+			"name": "DataPackage Passport Johansson",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "5afb7ece-9e36-4a54-a99b-89a62d6ad5c7"
+				},
+				"m_sHeadline": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_sText": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_rHeadlineResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_johansson_title.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_johansson_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_pImageRID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/online/default/cloudstorage/resources/images/traditions/frantz_note.jpg].pc_gfx",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"cafe9699bff000c3": {
+			"parent": "cafe0d4e1e10a542",
+			"name": "Picked Up",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": {
+					"Unlock": [
+						"cafeee9513a784d1"
+					]
+				}
+			}
+		},
+		"cafe23eb68a2a115": {
+			"parent": "cafe7de77b618fef",
+			"name": "ItemKey_passport_Walsh",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "a072bedf-9e26-4853-bb17-00f94148fbf0"
+				}
+			}
+		},
+		"cafe1e2b20b18bf1": {
+			"parent": "cafe23eb68a2a115",
+			"name": "ItemSpawner",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 69.515045,
+							"y": -19.268831,
+							"z": 66.28413
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -49.725773
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe23eb68a2a115"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				}
+			},
+			"events": {
+				"OnPickup": {
+					"SetTrue": [
+						"cafee0d521ffbc2d"
+					]
+				}
+			}
+		},
+		"cafe113a7f6e428d": {
+			"parent": "cafe23eb68a2a115",
+			"name": "DataPackage Passport Walsh",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "0116dd02-5a47-4352-9c25-8ff1b7262e5c"
+				},
+				"m_sHeadline": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_sText": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_rHeadlineResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_walsh_title.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_walsh_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_pImageRID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/online/default/cloudstorage/resources/images/traditions/frantz_note.jpg].pc_gfx",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"cafee0d521ffbc2d": {
+			"parent": "cafe23eb68a2a115",
+			"name": "Picked Up",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": {
+					"Unlock": [
+						"cafe113a7f6e428d"
+					]
+				}
+			}
+		},
+		"cafe18588e4714ec": {
+			"parent": "cafe7de77b618fef",
+			"name": "ItemKey_passport_Oijofor",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "a072bedf-9e26-4853-bb17-00f94148fbf0"
+				}
+			}
+		},
+		"cafe83b989bf0986": {
+			"parent": "cafe18588e4714ec",
+			"name": "ItemSpawner",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 69.515045,
+							"y": -19.268831,
+							"z": 66.28413
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -49.725773
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe18588e4714ec"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				}
+			},
+			"events": {
+				"OnPickup": {
+					"SetTrue": [
+						"cafe281527ba0fa7"
+					]
+				}
+			}
+		},
+		"cafef27acadb44ca": {
+			"parent": "cafe18588e4714ec",
+			"name": "DataPackage Passport Oijofor",
+			"factory": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/intel.template?/datapackage.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "724025fd-48bb-466e-aa44-fae1b1ee48a1"
+				},
+				"m_sHeadline": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_sText": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_rHeadlineResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_oijofor_title.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_budapest/traditions_questitems.sweetmenutext?/traditions_passport_oijofor_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_pImageRID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/_pro/online/default/cloudstorage/resources/images/traditions/frantz_note.jpg].pc_gfx",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"cafe281527ba0fa7": {
+			"parent": "cafe18588e4714ec",
+			"name": "Picked Up",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": {
+					"Unlock": [
+						"cafef27acadb44ca"
+					]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [

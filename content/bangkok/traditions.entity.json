@@ -649598,6 +649598,13 @@
 					"value": "fffffffffffffffe"
 				}
 			},
+			"events": {
+				"OnPickup": {
+					"TransmitEvent": [
+						"cafe49f4536b64cf"
+					]
+				}
+			},
 			"subsets": {
 				"AudioEmitters": [
 					"fffffffffffffffe"
@@ -1086269,6 +1086276,13 @@
 					"value": "fffffffffffffffe"
 				}
 			},
+			"events": {
+				"OnPickup": {
+					"TransmitEvent": [
+						"cafe49f4536b64cf"
+					]
+				}
+			},
 			"subsets": {
 				"AudioEmitters": [
 					"fffffffffffffffe"
@@ -1357061,6 +1357075,58 @@
 			"name": "NEW VOLUMEBOXES",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe49f4536b64cf": {
+			"parent": "feed7f96584d7e28",
+			"name": "Give 47 1200 in Chips",
+			"factory": "[modules:/zeventtransmitterentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtransmitterentity_void.class].pc_entityblueprint",
+			"properties": {
+				"m_Receivers": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafecc9bd2bca2c5"
+					]
+				}
+			}
+		},
+		"cafe688261724ac5": {
+			"parent": "cafecc9bd2bca2c5",
+			"name": "TimerSimple 4",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 33
+				}
+			},
+			"events": {
+				"Out": {
+					"TransmitEvent": [
+						{
+							"ref": "cafe43e2f3e311d8",
+							"value": {
+								"type": "int32",
+								"value": 1200
+							}
+						}
+					]
+				}
+			}
+		},
+		"cafecc9bd2bca2c5": {
+			"parent": "cafe49f4536b64cf",
+			"name": "Give 1200",
+			"factory": "[modules:/zeventreceiverentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zeventreceiverentity_void.class].pc_entityblueprint",
+			"events": {
+				"EventReceived": {
+					"In": [
+						"cafe688261724ac5"
+					]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
@@ -1387895,7 +1387961,8 @@
 		"[assembly:/_pro/scenes/missions/bangkok/dressing_wing_a_floor0_room_storage.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/bangkok/dressing_basement_room_washing.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/bangkok/dressing_basement_corridor_middlesection.brick].pc_entitytype",
-		"[assembly:/_pro/scenes/missions/bangkok/dressing_basement.brick].pc_entitytype"
+		"[assembly:/_pro/scenes/missions/bangkok/dressing_basement.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 	],
 	"quickEntityVersion": 3.2,
 	"extraFactoryReferences": [

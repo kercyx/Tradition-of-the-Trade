@@ -1011130,6 +1011130,14 @@
 						"type": "normal"
 					}
 				}
+			},
+			"subsets": {
+				"AudioVolumetricGeom": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
 			}
 		},
 		"cafea6efa253aec6": {
@@ -1076434,54 +1076442,11 @@
 				}
 			}
 		},
-		"cafe51532f60d557": {
-			"parent": "cafeb62460f8461e",
-			"name": "AG_FireAlarm_REF",
-			"factory": "[modules:/zsoundambienceelementref.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambienceelementref.class].pc_entityblueprint",
-			"properties": {
-				"m_pAmbienceElement": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "7bfb66199ef789c2",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-					},
-					"postInit": true
-				}
-			}
-		},
-		"cafeb62460f8461e": {
-			"parent": "cafe5bca705f430c",
-			"name": "AG_Bangkok_Elevator_Main",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 117.114,
-							"y": -8.158,
-							"z": 51.068
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				}
-			}
-		},
 		"cafea5c8cb52e3ae": {
 			"parent": "cafe7cef71a3dc76",
 			"name": "Occ_1",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1076517,109 +1076482,11 @@
 				}
 			}
 		},
-		"cafeac4899c1b820": {
-			"parent": "cafe7bc1382e0c1f",
-			"name": "AG_Small_BG_3DAE",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0.0,
-							"y": 0.0,
-							"z": 0.0
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_bUseRaycastObstruction": {
-					"type": "bool",
-					"value": false
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe7bc1382e0c1f",
-					"postInit": true
-				}
-			},
-			"subsets": {
-				"AudioEmitters": [
-					"cafe7bc1382e0c1f"
-				]
-			}
-		},
-		"cafe6e4956a35f80": {
-			"parent": "cafe7bc1382e0c1f",
-			"name": "Play_Bangkok1stFloor_GenSmall_SmallRoomTone",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aEmitters": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafeac4899c1b820"
-					]
-				},
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/mission_tiger/bangkok_1stfloor/genericsmall/play_bangkok1stfloor_gensmall_smallroomtone.wwiseevent].pc_wwisebank",
-						"type": "normal"
-					}
-				}
-			}
-		},
-		"cafe7bc1382e0c1f": {
-			"parent": "cafeb62460f8461e",
-			"name": "Bangkok_Small_BG_Reverb",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0.0,
-							"y": 0.0,
-							"z": 0.0
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafeb62460f8461e",
-					"postInit": true
-				}
-			}
-		},
-		"cafecbd4868bf4b3": {
-			"parent": "cafe7bc1382e0c1f",
-			"name": "AmbienceReverb_SmallRoom",
-			"factory": "[modules:/zaudioambiencereverb.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioambiencereverb.class].pc_entityblueprint",
-			"properties": {
-				"m_sAuxBusName": {
-					"type": "ZString",
-					"value": "FX_ConvReverb_Room_Domestic_Small"
-				}
-			}
-		},
 		"cafe7cef71a3dc76": {
-			"parent": "cafeb62460f8461e",
+			"parent": "cafe10f3b96bb5f9",
 			"name": "Occlusion",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1076646,59 +1076513,16 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafeb62460f8461e",
+					"value": "cafe10f3b96bb5f9",
 					"postInit": true
-				}
-			}
-		},
-		"cafed45aafb0d07d": {
-			"parent": "cafe972ed0b7b2e6",
-			"name": "AG_FireAlarm_REF",
-			"factory": "[modules:/zsoundambienceelementref.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambienceelementref.class].pc_entityblueprint",
-			"properties": {
-				"m_pAmbienceElement": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "7bfb66199ef789c2",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-					},
-					"postInit": true
-				}
-			}
-		},
-		"cafe972ed0b7b2e6": {
-			"parent": "cafe5bca705f430c",
-			"name": "AG_Bangkok_Elevator_Staff",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 121.047,
-							"y": -7.820629,
-							"z": 45.86817
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
 				}
 			}
 		},
 		"cafe7d42f7181741": {
 			"parent": "cafe405236a7542f",
 			"name": "Occ_1",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1076734,109 +1076558,11 @@
 				}
 			}
 		},
-		"cafee9f5ec982b2b": {
-			"parent": "cafe02c2b88c17f5",
-			"name": "AG_Small_BG_3DAE",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0.0,
-							"y": 0.0,
-							"z": 0.0
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_bUseRaycastObstruction": {
-					"type": "bool",
-					"value": false
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe02c2b88c17f5",
-					"postInit": true
-				}
-			},
-			"subsets": {
-				"AudioEmitters": [
-					"cafe02c2b88c17f5"
-				]
-			}
-		},
-		"cafe55ea90f01446": {
-			"parent": "cafe02c2b88c17f5",
-			"name": "Play_BangkokBasement_GenSmall_RoomToneSmall",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aEmitters": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafee9f5ec982b2b"
-					]
-				},
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/mission_tiger/bangkok_basement/gensmall/play_bangkokbasement_gensmall_roomtonesmall.wwiseevent].pc_wwisebank",
-						"type": "normal"
-					}
-				}
-			}
-		},
-		"cafe02c2b88c17f5": {
-			"parent": "cafe972ed0b7b2e6",
-			"name": "Bangkok_Small_BG_Reverb",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0.0,
-							"y": 0.0,
-							"z": 0.0
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe972ed0b7b2e6",
-					"postInit": true
-				}
-			}
-		},
-		"cafea50c034ff21e": {
-			"parent": "cafe02c2b88c17f5",
-			"name": "AmbienceReverb_SmallRoom",
-			"factory": "[modules:/zaudioambiencereverb.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioambiencereverb.class].pc_entityblueprint",
-			"properties": {
-				"m_sAuxBusName": {
-					"type": "ZString",
-					"value": "FX_ConvReverb_Room_Domestic_Small"
-				}
-			}
-		},
 		"cafe405236a7542f": {
-			"parent": "cafe972ed0b7b2e6",
+			"parent": "cafed9048b979edd",
 			"name": "Occlusion",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1076863,7 +1076589,7 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafe972ed0b7b2e6",
+					"value": "cafed9048b979edd",
 					"postInit": true
 				}
 			}
@@ -1135098,6 +1134824,9 @@
 			"subsets": {
 				"AudioVolumetricGeom": [
 					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
 				]
 			}
 		},
@@ -1135260,6 +1134989,9 @@
 			},
 			"subsets": {
 				"AudioVolumetricGeom": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
 					"fffffffffffffffe"
 				]
 			}
@@ -1135529,6 +1135261,9 @@
 			"subsets": {
 				"AudioVolumetricGeom": [
 					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
 				]
 			}
 		},
@@ -1135796,6 +1135531,9 @@
 			},
 			"subsets": {
 				"AudioVolumetricGeom": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
 					"fffffffffffffffe"
 				]
 			}
@@ -1136065,6 +1135803,9 @@
 			"subsets": {
 				"AudioVolumetricGeom": [
 					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
 				]
 			}
 		},
@@ -1136227,6 +1135968,9 @@
 			},
 			"subsets": {
 				"AudioVolumetricGeom": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
 					"fffffffffffffffe"
 				]
 			}
@@ -1356919,7 +1356663,7 @@
 			}
 		},
 		"cafe4fc43592b5c6": {
-			"parent": "cafef3c65c875c1b",
+			"parent": "cafe15eabe0f89d5",
 			"name": "3DAmbE_Amb_Elm_StaticProps_Fridge_Play",
 			"factory": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entityblueprint",
@@ -1356941,180 +1356685,18 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafef3c65c875c1b",
+					"value": "cafe15eabe0f89d5",
 					"postInit": true
 				}
 			},
 			"subsets": {
 				"AudioEmitters": [
-					"cafef3c65c875c1b"
+					"cafe15eabe0f89d5"
 				]
-			}
-		},
-		"cafe81760d36a02b": {
-			"parent": "cafe5bca705f430c",
-			"name": "AG_Bakery_Inside",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 127.979,
-							"y": -122.71,
-							"z": 51.3215
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 90.0
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 0.0,
-						"y": 0.0,
-						"z": 0.0
-					}
-				},
-				"m_fDefaultOcclusionFactor": {
-					"type": "float32",
-					"value": 1.0
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafe77220288122b": {
-			"parent": "cafe56ed4188df9a",
-			"name": "OCC",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -4.356339,
-							"y": 0.4892769,
-							"z": 1.086368
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 13.700499534606934,
-						"y": 15.319000244140623,
-						"z": 3.245850086212158
-					}
-				},
-				"m_fDefaultOcclusionFactor": {
-					"type": "float32",
-					"value": 1.0
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe56ed4188df9a",
-					"postInit": true
-				}
-			}
-		},
-		"cafe8569a0aa286c": {
-			"parent": "cafe9e94731a7695",
-			"name": "2DAmbE_Play_AMB_Roomtone_Shops",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/2dambienceemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/2dambienceemitter.entitytemplate].pc_entityblueprint",
-			"subsets": {
-				"AudioEmitters": [
-					"cafe9e94731a7695"
-				]
-			}
-		},
-		"cafe42faaadc8a5f": {
-			"parent": "cafe9e94731a7695",
-			"name": "AE_Play_AMB_Roomtone_Shops",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe8569a0aa286c"
-				},
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/inside/play_amb_roomtone_shops.wwiseevent].pc_wwisebank",
-						"type": "normal"
-					}
-				}
-			}
-		},
-		"cafe10340289ae9f": {
-			"parent": "cafe9e94731a7695",
-			"name": "FX_AmbienceReverb_SmallShops",
-			"factory": "[modules:/zaudioambiencereverb.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioambiencereverb.class].pc_entityblueprint",
-			"properties": {
-				"m_sAuxBusName": {
-					"type": "ZString",
-					"value": "FX_ConvReverb_Room_Domestic_Large"
-				}
-			}
-		},
-		"cafe780142b40111": {
-			"parent": "cafe56ed4188df9a",
-			"name": "OCC01",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -2.619629,
-							"y": -8.846662,
-							"z": 1.086368
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 10.227100372314451,
-						"y": 3.3133699893951416,
-						"z": 3.245850086212158
-					}
-				},
-				"m_fDefaultOcclusionFactor": {
-					"type": "float32",
-					"value": 1.0
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe56ed4188df9a",
-					"postInit": true
-				}
 			}
 		},
 		"cafe1c034ee6a424": {
-			"parent": "cafef3c65c875c1b",
+			"parent": "cafe15eabe0f89d5",
 			"name": "3DAmbE_Play_Amb_Elm_PipesTuning3D",
 			"factory": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entityblueprint",
@@ -1357136,18 +1356718,18 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafef3c65c875c1b",
+					"value": "cafe15eabe0f89d5",
 					"postInit": true
 				}
 			},
 			"subsets": {
 				"AudioEmitters": [
-					"cafef3c65c875c1b"
+					"cafe15eabe0f89d5"
 				]
 			}
 		},
 		"cafe45c8befbb3fc": {
-			"parent": "cafef3c65c875c1b",
+			"parent": "cafe15eabe0f89d5",
 			"name": "AE_Play_Amb_Elm_PipesTuning3D",
 			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
@@ -1357169,62 +1356751,8 @@
 				}
 			}
 		},
-		"cafe9e94731a7695": {
-			"parent": "cafe81760d36a02b",
-			"name": "AG_Bakery_Inside_BG_Reverb",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 4.35634,
-							"y": -0.4892769,
-							"z": -1.086368
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe81760d36a02b"
-				}
-			}
-		},
-		"cafe56ed4188df9a": {
-			"parent": "cafe81760d36a02b",
-			"name": "OcclusionGroups",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 4.356339,
-							"y": -0.489277,
-							"z": -1.086368
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe81760d36a02b"
-				}
-			}
-		},
 		"cafeb3d9b7a0bf9a": {
-			"parent": "cafef3c65c875c1b",
+			"parent": "cafe15eabe0f89d5",
 			"name": "AE_Amb_Elm_StaticProps_Fridge_Play",
 			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
@@ -1357243,7 +1356771,7 @@
 			}
 		},
 		"cafe83b99151d2ae": {
-			"parent": "cafef3c65c875c1b",
+			"parent": "cafe15eabe0f89d5",
 			"name": "3DAmbE_Play_Amb_3D_Ventilation01",
 			"factory": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entityblueprint",
@@ -1357265,18 +1356793,18 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafef3c65c875c1b",
+					"value": "cafe15eabe0f89d5",
 					"postInit": true
 				}
 			},
 			"subsets": {
 				"AudioEmitters": [
-					"cafef3c65c875c1b"
+					"cafe15eabe0f89d5"
 				]
 			}
 		},
 		"cafec65de26a14c2": {
-			"parent": "cafef3c65c875c1b",
+			"parent": "cafe15eabe0f89d5",
 			"name": "AE_Play_Amb_3D_Ventilation01",
 			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
@@ -1357295,7 +1356823,7 @@
 			}
 		},
 		"cafe5da64a7d07c1": {
-			"parent": "cafef3c65c875c1b",
+			"parent": "cafe15eabe0f89d5",
 			"name": "3DAmbE_Play_Amb_3D_Ventilation",
 			"factory": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entityblueprint",
@@ -1357317,18 +1356845,18 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafef3c65c875c1b",
+					"value": "cafe15eabe0f89d5",
 					"postInit": true
 				}
 			},
 			"subsets": {
 				"AudioEmitters": [
-					"cafef3c65c875c1b"
+					"cafe15eabe0f89d5"
 				]
 			}
 		},
 		"cafecf20f4bbd9d3": {
-			"parent": "cafef3c65c875c1b",
+			"parent": "cafe15eabe0f89d5",
 			"name": "AE_Play_Amb_3D_Ventilation",
 			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
@@ -1357346,49 +1356874,11 @@
 				}
 			}
 		},
-		"cafef3c65c875c1b": {
-			"parent": "cafe81760d36a02b",
-			"name": "AG_Bakery_Inside_3D",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 4.35634,
-							"y": -0.4892769,
-							"z": -1.086368
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe81760d36a02b"
-				}
-			}
-		},
-		"cafe1a1a6542cd90": {
-			"parent": "cafe3ce0c0dab19e",
-			"name": "2DAE_Amb_Cafe",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/2dambienceemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/2dambienceemitter.entitytemplate].pc_entityblueprint",
-			"subsets": {
-				"AudioEmitters": [
-					"cafe3ce0c0dab19e"
-				]
-			}
-		},
 		"cafe8cb6ab363146": {
 			"parent": "cafef7c0a8ed1921",
 			"name": "OCC02",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1357423,8 +1356913,8 @@
 		"cafe72e8b4c2920f": {
 			"parent": "cafef7c0a8ed1921",
 			"name": "OCC",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1357459,8 +1356949,8 @@
 		"cafe1c381a4ba219": {
 			"parent": "cafef7c0a8ed1921",
 			"name": "OCC04",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1357492,94 +1356982,11 @@
 				}
 			}
 		},
-		"cafeb276644c0216": {
-			"parent": "cafe5bca705f430c",
-			"name": "AG_Cafe",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 70.00831,
-							"y": -109.07223,
-							"z": 51.936317
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 90.0
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 0.0,
-						"y": 0.0,
-						"z": 0.0
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafe7ccc5c94b8d9": {
-			"parent": "cafeb276644c0216",
-			"name": "Amb_Ref_AG_CafeMusic_PlazaCafe_forREF",
-			"factory": "[modules:/zsoundambienceelementref.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambienceelementref.class].pc_entityblueprint",
-			"properties": {
-				"m_fLowPassFilter": {
-					"type": "float32",
-					"value": 0.0
-				},
-				"m_pAmbienceElement": {
-					"type": "SEntityTemplateReference",
-					"value": null,
-					"postInit": true
-				}
-			}
-		},
-		"cafe3ecdd066693e": {
-			"parent": "cafe3ce0c0dab19e",
-			"name": "2DAE_Amb_CafeNoise",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/2dambienceemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/2dambienceemitter.entitytemplate].pc_entityblueprint",
-			"subsets": {
-				"AudioEmitters": [
-					"cafe3ce0c0dab19e"
-				]
-			}
-		},
-		"cafe266b9051d14c": {
-			"parent": "cafe3ce0c0dab19e",
-			"name": "AE_Amb_Cafe",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe1a1a6542cd90"
-				},
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/cafe_int/play_amb_cafe_chatter.wwiseevent].pc_wwisebank",
-						"type": "normal"
-					}
-				}
-			}
-		},
 		"cafe08ab5aea68a1": {
 			"parent": "cafef7c0a8ed1921",
 			"name": "OCC01",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1357611,23 +1357018,11 @@
 				}
 			}
 		},
-		"cafe1144c5c64793": {
-			"parent": "cafe3ce0c0dab19e",
-			"name": "FX_AmbienceReverb_SmallShops",
-			"factory": "[modules:/zaudioambiencereverb.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioambiencereverb.class].pc_entityblueprint",
-			"properties": {
-				"m_sAuxBusName": {
-					"type": "ZString",
-					"value": "FX_ConvReverb_Room_Domestic_Large"
-				}
-			}
-		},
 		"cafef7c0a8ed1921": {
-			"parent": "cafeb276644c0216",
-			"name": "OcclusionGroups",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"parent": "cafe9d1ace50b340",
+			"name": "SoundOcclusionGroup",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1357646,15 +1357041,15 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafeb276644c0216"
+					"value": "cafe9d1ace50b340"
 				}
 			}
 		},
 		"cafedc8fb6dfa351": {
 			"parent": "cafef7c0a8ed1921",
 			"name": "OCC03",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1357685,38 +1357080,11 @@
 				}
 			}
 		},
-		"cafe3ce0c0dab19e": {
-			"parent": "cafeb276644c0216",
-			"name": "AG_Cafe_BG_Reverbs",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -1.124982,
-							"y": -3.358734,
-							"z": -1.76379
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 7.0000386
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafeb276644c0216"
-				}
-			}
-		},
 		"cafe9313499561a9": {
 			"parent": "cafef7c0a8ed1921",
 			"name": "OCC06",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1357750,8 +1357118,8 @@
 		"cafef409af4e2de1": {
 			"parent": "cafef7c0a8ed1921",
 			"name": "OCC05",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1357785,8 +1357153,8 @@
 		"cafe153e3b86d200": {
 			"parent": "cafef7c0a8ed1921",
 			"name": "OCC07",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1357817,155 +1357185,11 @@
 				}
 			}
 		},
-		"cafe4bc7090e22de": {
-			"parent": "cafeb276644c0216",
-			"name": "AG_Cafe_3D",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -1.124982,
-							"y": -3.358734,
-							"z": -1.76379
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 7.0000386
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafeb276644c0216"
-				}
-			}
-		},
-		"cafe6be2433b7273": {
-			"parent": "cafe3ce0c0dab19e",
-			"name": "AE_Amb_CafeNoise",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe3ecdd066693e"
-				},
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/cafe_int/play_amb_cafe_noises.wwiseevent].pc_wwisebank",
-						"type": "normal"
-					}
-				}
-			}
-		},
-		"cafe89531c03a403": {
-			"parent": "cafeea9c41916763",
-			"name": "AG_CafeKitchen_3D",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -1.683938,
-							"y": 2.589191,
-							"z": -1.944201
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 7.0000386
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafeea9c41916763",
-					"postInit": true
-				}
-			}
-		},
-		"cafede9288cf3a4c": {
-			"parent": "cafe95f884713e95",
-			"name": "FX_AmbienceReverb_SmallShops",
-			"factory": "[modules:/zaudioambiencereverb.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioambiencereverb.class].pc_entityblueprint",
-			"properties": {
-				"m_sAuxBusName": {
-					"type": "ZString",
-					"value": "FX_ConvReverb_Room_Domestic_Large"
-				}
-			}
-		},
-		"cafee13cecc84bda": {
-			"parent": "cafe95f884713e95",
-			"name": "2DAE_Amb_Kitchen",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/2dambienceemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/2dambienceemitter.entitytemplate].pc_entityblueprint",
-			"subsets": {
-				"AudioEmitters": [
-					"cafe95f884713e95"
-				]
-			}
-		},
-		"cafeea9c41916763": {
-			"parent": "cafe5bca705f430c",
-			"name": "AG_CafeKitchen",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 79.79798,
-							"y": -108.65961,
-							"z": 51.80013
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 90.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafe684f64c0b1af": {
-			"parent": "cafe95f884713e95",
-			"name": "AE_Amb_Kitchen",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafee13cecc84bda"
-				},
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/kitchen/play_amb_kitchen_01.wwiseevent].pc_wwisebank",
-						"type": "normal"
-					}
-				}
-			}
-		},
 		"cafee77134bba889": {
 			"parent": "cafe5512f8cdf676",
 			"name": "OCC",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1358001,49 +1357225,11 @@
 				}
 			}
 		},
-		"cafe00dc2a859eb8": {
-			"parent": "cafe95f884713e95",
-			"name": "2DAE_Amb_Kitchen01",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/2dambienceemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/2dambienceemitter.entitytemplate].pc_entityblueprint",
-			"subsets": {
-				"AudioEmitters": [
-					"cafe95f884713e95"
-				]
-			}
-		},
-		"cafe95f884713e95": {
-			"parent": "cafeea9c41916763",
-			"name": "AG_CafeKitchen_BG_Reverb",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -1.683938,
-							"y": 2.589191,
-							"z": -1.944201
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": 7.0000386
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafeea9c41916763"
-				}
-			}
-		},
 		"cafe8cc8e34c3167": {
 			"parent": "cafe5512f8cdf676",
 			"name": "OCC01",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1358075,51 +1357261,11 @@
 				}
 			}
 		},
-		"cafe4131ae2084d8": {
-			"parent": "cafeea9c41916763",
-			"name": "Amb_Ref_AG_CafeMusic_PlazaCafe_forREF",
-			"factory": "[modules:/zsoundambienceelementref.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambienceelementref.class].pc_entityblueprint",
-			"properties": {
-				"m_fLowPassFilter": {
-					"type": "float32",
-					"value": 0.0
-				},
-				"m_fAttenuation": {
-					"type": "float32",
-					"value": -3.0
-				},
-				"m_pAmbienceElement": {
-					"type": "SEntityTemplateReference",
-					"value": null,
-					"postInit": true
-				}
-			}
-		},
-		"cafe4cdc84cc4a30": {
-			"parent": "cafe95f884713e95",
-			"name": "AE_Amb_CafeKitchenChatter",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe00dc2a859eb8"
-				},
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/cafe_int/play_amb_cafekitchen_chatter2d.wwiseevent].pc_wwisebank",
-						"type": "normal"
-					}
-				}
-			}
-		},
 		"cafe5512f8cdf676": {
-			"parent": "cafeea9c41916763",
-			"name": "OcclusionGroups",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"parent": "cafe913dd9e09dea",
+			"name": "SoundOcclusionGroup",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1358138,21 +1357284,395 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafeea9c41916763"
+					"value": "cafe913dd9e09dea"
 				}
 			}
 		},
-		"cafe6476cca06394": {
-			"parent": "cafec8f847936d7d",
-			"name": "AmbienceTrigger01",
-			"factory": "[modules:/zsoundambiencetrigger.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencetrigger.class].pc_entityblueprint"
+		"cafe282800a89d07": {
+			"parent": "cafe64539b3671da",
+			"name": "3DAmbE_Play_RefridgeratorStatic",
+			"factory": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -1.162413,
+							"y": 2.029495,
+							"z": 0.5978136
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe64539b3671da",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"cafe64539b3671da"
+				]
+			}
 		},
-		"cafef0e92da32f02": {
-			"parent": "cafe88844868e734",
-			"name": "OCC",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+		"cafef3799fd0f3fc": {
+			"parent": "cafe64539b3671da",
+			"name": "AE_Play_RefridgeratorStatic",
+			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pEmitter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe282800a89d07"
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/mansion/refridgeratoronoff/play_refridgeratorstatic.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"cafe9d95c9da99c6": {
+			"parent": "cafe3e86ab70faa4",
+			"name": "FREEZER_Loop_3DAE",
+			"factory": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -2.263458,
+							"y": -1.240645,
+							"z": 1.681229
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_bUseRaycastObstruction": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3e86ab70faa4",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"cafe3e86ab70faa4"
+				]
+			}
+		},
+		"cafeae313f0640b0": {
+			"parent": "cafe3e86ab70faa4",
+			"name": "AmbienceEvent",
+			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pEmitter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe9d95c9da99c6"
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_elements_serpienza/fans/play_amb_freezer_stereo_loop_01.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"cafefed6cdaf8442": {
+			"parent": "cafe5bca705f430c",
+			"name": "AG_Bakery_Inside",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 127.979,
+							"y": -122.71,
+							"z": 51.3215
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"m_sAuxBusName": {
+					"type": "ZString",
+					"value": "FX_ConvReverb_Room_Domestic_Large"
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/inside/play_amb_roomtone_shops.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioVolumetricGeom": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe15eabe0f89d5": {
+			"parent": "cafefed6cdaf8442",
+			"name": "Positionals",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundgroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundgroup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4.35634,
+							"y": -0.4892769,
+							"z": -1.086368
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafefed6cdaf8442"
+				}
+			}
+		},
+		"cafe62059386456c": {
+			"parent": "cafefed6cdaf8442",
+			"name": "SoundOcclusionGroup",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4.356339,
+							"y": -0.489277,
+							"z": -1.086368
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafefed6cdaf8442"
+				}
+			}
+		},
+		"cafe1e8e8d53e9a0": {
+			"parent": "cafe62059386456c",
+			"name": "Occ1",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -2.619629,
+							"y": -8.846662,
+							"z": 1.086368
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 10.227100372314451,
+						"y": 3.3133699893951416,
+						"z": 3.245850086212158
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe62059386456c"
+				}
+			}
+		},
+		"cafe000c507447dc": {
+			"parent": "cafe62059386456c",
+			"name": "Occ",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4.356339,
+							"y": 0.4892769,
+							"z": 1.086368
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 13.700499534606934,
+						"y": 15.319000244140623,
+						"z": 3.245850086212158
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe62059386456c"
+				}
+			}
+		},
+		"cafe69a61d7eb2ed": {
+			"parent": "cafe5bca705f430c",
+			"name": "AG_Butcher",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 127.54771,
+							"y": -142.10655,
+							"z": 50.655087
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_sAuxBusName": {
+					"type": "ZString",
+					"value": "FX_ConvReverb_Room_Domestic_Medium"
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/roomtones/play_amb_roomtonehouse_sapienzagardenshed.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioVolumetricGeom": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe64539b3671da": {
+			"parent": "cafe69a61d7eb2ed",
+			"name": "Positionals",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundgroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundgroup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.6683102,
+							"y": -1.302274,
+							"z": -0.5976896
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe69a61d7eb2ed"
+				}
+			}
+		},
+		"cafef2252787067e": {
+			"parent": "cafe69a61d7eb2ed",
+			"name": "SoundOcclusionGroup",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.66831,
+							"y": -1.302274,
+							"z": -0.597687
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe69a61d7eb2ed"
+				}
+			}
+		},
+		"cafef2da0b88d220": {
+			"parent": "cafef2252787067e",
+			"name": "Occ",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1358179,66 +1357699,23 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafe88844868e734",
-					"postInit": true
+					"value": "cafef2252787067e"
 				}
 			}
 		},
-		"cafe3601a151954b": {
-			"parent": "cafec85c61bbc79e",
-			"name": "2DAmbE_Play_AMB_RoomToneHouse_SapienzaGardenShed",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/2dambienceemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/2dambienceemitter.entitytemplate].pc_entityblueprint",
-			"subsets": {
-				"AudioEmitters": [
-					"cafec85c61bbc79e"
-				]
-			}
-		},
-		"cafe4ab1a6b6bf43": {
-			"parent": "cafec85c61bbc79e",
-			"name": "AE_Play_AMB_RoomToneHouse_SapienzaGardenShed",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe3601a151954b"
-				},
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/roomtones/play_amb_roomtonehouse_sapienzagardenshed.wwiseevent].pc_wwisebank",
-						"type": "normal"
-					}
-				}
-			}
-		},
-		"cafe9e2a91954748": {
-			"parent": "cafec85c61bbc79e",
-			"name": "FX_AmbienceReverb_SmallShops",
-			"factory": "[modules:/zaudioambiencereverb.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioambiencereverb.class].pc_entityblueprint",
-			"properties": {
-				"m_sAuxBusName": {
-					"type": "ZString",
-					"value": "FX_ConvReverb_Room_Domestic_Medium"
-				}
-			}
-		},
-		"cafec8f847936d7d": {
+		"cafe14e1037c8666": {
 			"parent": "cafe5bca705f430c",
-			"name": "AG_Butcher",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"name": "AG_Butcher_BackRoom",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 127.54771,
-							"y": -142.10655,
-							"z": 50.655087
+							"x": 121.09853,
+							"y": -141.21655,
+							"z": 50.498466
 						},
 						"rotation": {
 							"x": -0.0,
@@ -1358247,12 +1357724,15 @@
 						}
 					}
 				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
+				"m_sAuxBusName": {
+					"type": "ZString",
+					"value": "FX_ConvReverb_Room_Stone_Small"
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
 					"value": {
-						"x": 0.0,
-						"y": 0.0,
-						"z": 0.0
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/shops/play_amb_roomtone_freezer_3dspred.wwiseevent].pc_wwisebank",
+						"type": "normal"
 					}
 				},
 				"m_eidParent": {
@@ -1358260,183 +1357740,21 @@
 					"value": "fffffffffffffffe",
 					"postInit": true
 				}
-			}
-		},
-		"cafec85c61bbc79e": {
-			"parent": "cafec8f847936d7d",
-			"name": "AG_ShopE_BG_Reverb",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0.6683102,
-							"y": -1.302274,
-							"z": -0.5976896
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafec8f847936d7d"
-				}
-			}
-		},
-		"cafe88844868e734": {
-			"parent": "cafec8f847936d7d",
-			"name": "Occlusiongroups",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0.66831,
-							"y": -1.302274,
-							"z": -0.597687
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafec8f847936d7d"
-				}
-			}
-		},
-		"cafe282800a89d07": {
-			"parent": "cafe6059ac91120e",
-			"name": "3DAmbE_Play_RefridgeratorStatic",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -1.162413,
-							"y": 2.029495,
-							"z": 0.5978136
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe6059ac91120e",
-					"postInit": true
-				}
 			},
 			"subsets": {
+				"AudioVolumetricGeom": [
+					"fffffffffffffffe"
+				],
 				"AudioEmitters": [
-					"cafe6059ac91120e"
+					"fffffffffffffffe"
 				]
 			}
 		},
-		"cafef3799fd0f3fc": {
-			"parent": "cafe6059ac91120e",
-			"name": "AE_Play_RefridgeratorStatic",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe282800a89d07"
-				},
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/mansion/refridgeratoronoff/play_refridgeratorstatic.wwiseevent].pc_wwisebank",
-						"type": "normal"
-					}
-				}
-			}
-		},
-		"cafe6059ac91120e": {
-			"parent": "cafec8f847936d7d",
-			"name": "AG_ShopE_3D",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0.6683102,
-							"y": -1.302274,
-							"z": -0.5976896
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafec8f847936d7d"
-				}
-			}
-		},
-		"cafeae9b32c87221": {
-			"parent": "cafe7cf10f22be7e",
-			"name": "3DAE_Play_Amb_RoomTone_Freezer",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -1.02946,
-							"y": 1.006596,
-							"z": 2.078512
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_bUseRaycastObstruction": {
-					"type": "bool",
-					"value": false
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe7cf10f22be7e",
-					"postInit": true
-				}
-			},
-			"subsets": {
-				"AudioEmitters": [
-					"cafe7cf10f22be7e"
-				]
-			}
-		},
-		"cafe7cf10f22be7e": {
-			"parent": "cafef4e5111181e7",
-			"name": "AG_ShopE_BackRoom_BG_Reverb",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+		"cafe3e86ab70faa4": {
+			"parent": "cafe14e1037c8666",
+			"name": "Positionals",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundgroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundgroup.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1358455,35 +1357773,42 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafef4e5111181e7",
-					"postInit": true
+					"value": "cafe14e1037c8666"
 				}
 			}
 		},
-		"cafe379973b20b9f": {
-			"parent": "cafe7cf10f22be7e",
-			"name": "AmbienceEvent01",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
+		"cafe60c00c11953b": {
+			"parent": "cafe14e1037c8666",
+			"name": "SoundOcclusionGroup",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusiongroup.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafeae9b32c87221"
-				},
-				"m_pMainEvent": {
-					"type": "ZRuntimeResourceID",
+				"m_mTransform": {
+					"type": "SMatrix43",
 					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/shops/play_amb_roomtone_freezer_3dspred.wwiseevent].pc_wwisebank",
-						"type": "normal"
+						"position": {
+							"x": 0.635097,
+							"y": 0.447361,
+							"z": 0.710824
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
 					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe14e1037c8666"
 				}
 			}
 		},
-		"cafe2933190479a9": {
-			"parent": "cafe430c96107abc",
-			"name": "OCC",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+		"cafe43ca29b2df90": {
+			"parent": "cafe60c00c11953b",
+			"name": "Occ",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundocclusionshape.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1358510,38 +1357835,40 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cafe430c96107abc",
-					"postInit": true
+					"value": "cafe60c00c11953b"
 				}
 			}
 		},
-		"cafef4e5111181e7": {
+		"cafe9d1ace50b340": {
 			"parent": "cafe5bca705f430c",
-			"name": "AG_Butcher_BackRoom",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+			"name": "AG_Cafe",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 121.09853,
-							"y": -141.21655,
-							"z": 50.498466
+							"x": 70.00831,
+							"y": -109.07223,
+							"z": 51.936317
 						},
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -0.0
+							"z": 90.0
 						}
 					}
 				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
+				"m_sAuxBusName": {
+					"type": "ZString",
+					"value": "FX_ConvReverb_Room_Domestic_Large"
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
 					"value": {
-						"x": 0.0,
-						"y": 0.0,
-						"z": 0.0
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/cafe_int/play_amb_cafe_noises.wwiseevent].pc_wwisebank",
+						"type": "normal"
 					}
 				},
 				"m_eidParent": {
@@ -1358549,129 +1357876,198 @@
 					"value": "fffffffffffffffe",
 					"postInit": true
 				}
-			}
-		},
-		"cafe430c96107abc": {
-			"parent": "cafef4e5111181e7",
-			"name": "Occlusiongroups",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0.635097,
-							"y": 0.447361,
-							"z": 0.710824
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafef4e5111181e7"
-				}
-			}
-		},
-		"cafe9d95c9da99c6": {
-			"parent": "cafe84888242f636",
-			"name": "FREEZER_Loop_3DAE",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/3dambienceemitter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -2.263458,
-							"y": -1.240645,
-							"z": 1.681229
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_bUseRaycastObstruction": {
-					"type": "bool",
-					"value": false
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe84888242f636",
-					"postInit": true
-				}
 			},
 			"subsets": {
+				"AudioVolumetricGeom": [
+					"fffffffffffffffe"
+				],
 				"AudioEmitters": [
-					"cafe84888242f636"
+					"fffffffffffffffe"
 				]
 			}
 		},
-		"cafe84888242f636": {
-			"parent": "cafef4e5111181e7",
-			"name": "AG_ShopE_BackRoom_3D",
-			"factory": "[modules:/zsoundambiencegroup.class].pc_entitytype",
-			"blueprint": "[modules:/zsoundambiencegroup.class].pc_entityblueprint",
+		"cafe913dd9e09dea": {
+			"parent": "cafe5bca705f430c",
+			"name": "AG_CafeKitchen",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 0.6350994,
-							"y": 0.4473611,
-							"z": 0.7108192
+							"x": 79.79798,
+							"y": -108.65961,
+							"z": 51.80013
 						},
 						"rotation": {
 							"x": -0.0,
 							"y": 0.0,
-							"z": -0.0
+							"z": 90.0
 						}
 					}
 				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafef4e5111181e7"
-				}
-			}
-		},
-		"cafeae313f0640b0": {
-			"parent": "cafe84888242f636",
-			"name": "AmbienceEvent",
-			"factory": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/ambience.template?/ambienceevent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_pEmitter": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe9d95c9da99c6"
+				"m_sAuxBusName": {
+					"type": "ZString",
+					"value": "FX_ConvReverb_Room_Domestic_Large"
 				},
 				"m_pMainEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_elements_serpienza/fans/play_amb_freezer_stereo_loop_01.wwiseevent].pc_wwisebank",
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/ambience_events/amb_serpienza/amb_backgrounds_serpienza/kitchen/play_amb_kitchen_01.wwiseevent].pc_wwisebank",
 						"type": "normal"
 					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioVolumetricGeom": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe10f3b96bb5f9": {
+			"parent": "cafe5bca705f430c",
+			"name": "AG_Bangkok_Elevator_Main",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 117.114,
+							"y": -8.158,
+							"z": 51.068
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_sAuxBusName": {
+					"type": "ZString",
+					"value": "FX_ConvReverb_Room_Domestic_Small"
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/mission_tiger/bangkok_1stfloor/genericsmall/play_bangkok1stfloor_gensmall_smallroomtone.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			},
+			"subsets": {
+				"AudioVolumetricGeom": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe2dfe17edde3f": {
+			"parent": "cafe47a7a8f45eaf",
+			"name": "AG_FireAlarm_REF",
+			"factory": "[modules:/zsoundambienceelementref.class].pc_entitytype",
+			"blueprint": "[modules:/zsoundambienceelementref.class].pc_entityblueprint",
+			"properties": {
+				"m_pAmbienceElement": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "7bfb66199ef789c2",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					},
+					"postInit": true
 				}
 			}
 		},
-		"cafe26b6b6334365": {
-			"parent": "cafe7cf10f22be7e",
-			"name": "FX_AmbienceReverb_FreezerRoomTiled",
-			"factory": "[modules:/zaudioambiencereverb.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioambiencereverb.class].pc_entityblueprint",
+		"cafe47a7a8f45eaf": {
+			"parent": "cafe10f3b96bb5f9",
+			"name": "References",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafed9048b979edd": {
+			"parent": "cafe5bca705f430c",
+			"name": "AG_Bangkok_Elevator_Staff",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/soundparentambiencegroup.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 117.114,
+							"y": -8.158,
+							"z": 51.068
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
 				"m_sAuxBusName": {
 					"type": "ZString",
-					"value": "FX_ConvReverb_Room_Stone_Small"
+					"value": "FX_ConvReverb_Room_Domestic_Small"
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/mission_tiger/bangkok_1stfloor/genericsmall/play_bangkok1stfloor_gensmall_smallroomtone.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			},
+			"subsets": {
+				"AudioVolumetricGeom": [
+					"fffffffffffffffe"
+				],
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafeb7c53c317590": {
+			"parent": "cafed659e7541740",
+			"name": "AG_FireAlarm_REF",
+			"factory": "[modules:/zsoundambienceelementref.class].pc_entitytype",
+			"blueprint": "[modules:/zsoundambienceelementref.class].pc_entityblueprint",
+			"properties": {
+				"m_pAmbienceElement": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "7bfb66199ef789c2",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					},
+					"postInit": true
 				}
 			}
+		},
+		"cafed659e7541740": {
+			"parent": "cafed9048b979edd",
+			"name": "References",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		}
 	},
 	"propertyOverrides": [

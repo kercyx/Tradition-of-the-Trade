@@ -437,6 +437,12 @@
 				"FritzWasKilled": {
 					"Send": [
 						"cafeb69f677a32ab"
+					],
+					"EnableHitmanCollision": [
+						"cafe2cb3d94f8b78"
+					],
+					"Enable": [
+						"cafe62a2f5e0a6b3"
 					]
 				}
 			},
@@ -85652,6 +85658,84 @@
 					"NextState": [
 						"cafeb3ac6f665682"
 					]
+				}
+			}
+		},
+		"cafe2cb3d94f8b78": {
+			"parent": "cafedc535e812e19",
+			"name": "collisionbox",
+			"factory": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bCollideCamera": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCollideHitman": {
+					"type": "bool",
+					"value": false
+				},
+				"m_vBoxSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.0,
+						"y": 1.7999999523162842,
+						"z": 1.0
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 141.99622,
+							"y": -39.54268,
+							"z": 48.942337
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				}
+			}
+		},
+		"cafe62a2f5e0a6b3": {
+			"parent": "cafedc535e812e19",
+			"name": "zpfobstacleentity",
+			"factory": "[modules:/zpfobstacleentity.class].pc_entitytype",
+			"blueprint": "[modules:/zpfobstacleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 141.99622,
+							"y": -39.54268,
+							"z": 48.942337
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.0,
+						"y": 1.7999999523162842,
+						"z": 1.0
+					}
+				},
+				"m_fPenaltyMultiplier": {
+					"type": "float32",
+					"value": 2
 				}
 			}
 		}

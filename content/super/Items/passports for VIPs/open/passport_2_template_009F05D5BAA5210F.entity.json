@@ -34,7 +34,7 @@
 		},
 		"86699adef9126d9d": {
 			"parent": "820da34bcffa955e",
-			"name": "bulldog_abdicationletter_a",
+			"name": "passport_open",
 			"factory": "[assembly:/_pro/environment/templates/props/gameplay/budapest/passport_open.prim].pc_entitytype",
 			"blueprint": "[assembly:/templates/geometrytemplaterigidbody.template?/geomentity01.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -71,7 +71,7 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": null
+					"value": "820da34bcffa955e"
 				},
 				"m_eRoomBehaviour": {
 					"type": "ZSpatialEntity.ERoomBehaviour",
@@ -110,7 +110,7 @@
 				"m_GizmoGeomRID": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/geometry/g2/actspecific_gizmos.wl2?/debug_misc_horiz_4x4.prim].pc_prim",
+						"id": "[assembly:/geometry/g2/actspecific_gizmos.wl2?/debug_misc_horiz_4x4.prim].pc_prim",
 						"type": "normal"
 					}
 				},
@@ -144,7 +144,7 @@
 				"m_GizmoGeomRID": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/geometry/g2/actspecific_gizmos.wl2?/debug_misc_horiz_4x4.prim].pc_prim",
+						"id": "[assembly:/geometry/g2/actspecific_gizmos.wl2?/debug_misc_horiz_4x4.prim].pc_prim",
 						"type": "normal"
 					}
 				},
@@ -183,7 +183,7 @@
 		},
 		"820da34bcffa955e": {
 			"parent": null,
-			"name": "ItemArt_Bulldog_AbdicationLetter",
+			"name": "ItemArt_Passport_Open",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
 			"properties": {
@@ -238,6 +238,12 @@
 						"originalProperty": "m_mTransform",
 						"originalEntity": "86699adef9126d9d"
 					}
+				],
+				"Texture2D_01": [
+					{
+						"originalProperty": "Texture2D_01",
+						"originalEntity": "cafeae4e4ddaafee"
+					}
 				]
 			},
 			"exposedEntities": {
@@ -252,6 +258,24 @@
 				"ZGeomEntity": "86699adef9126d9d",
 				"IDynamicPhysics": "86699adef9126d9d"
 			}
+		},
+		"cafeae4e4ddaafee": {
+			"parent": "820da34bcffa955e",
+			"name": "passport_a",
+			"factory": "[assembly:/_pro/environment/materials/props/misc/passport_a.mi].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/materials/props/misc/passport_a.mi].pc_entityblueprint",
+			"properties": {
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"86699adef9126d9d"
+					]
+				},
+				"Texture2D_01_enab": {
+					"type": "bool",
+					"value": true
+				}
+			}
 		}
 	},
 	"propertyOverrides": [],
@@ -262,15 +286,15 @@
 	"quickEntityVersion": 3.2,
 	"extraFactoryReferences": [
 		{
-			"resource": "[assembly:/geometry/g2/actspecific_gizmos.wl2?/debug_misc_tableplacement.prim].pc_prim",
+			"id": "[assembly:/geometry/g2/actspecific_gizmos.wl2?/debug_misc_tableplacement.prim].pc_prim",
 			"type": "normal"
 		},
 		{
-			"resource": "[assembly:/_pro/environment/geometry/props/books/passport_a.wl2?/passport_open_a.prim].pc_prim",
+			"id": "[assembly:/_pro/environment/geometry/props/books/passport_a.wl2?/passport_open_a.prim].pc_prim",
 			"type": "normal"
 		},
 		{
-			"resource": "005BA2B10E4919C6",
+			"id": "005BA2B10E4919C6",
 			"type": "normal"
 		}
 	],

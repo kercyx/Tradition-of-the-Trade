@@ -1,12 +1,12 @@
 {
-	"factory": "[assembly:/_pro/environment/templates/props/gameplay/budapest/passport_open_runtime.entitytemplate].pc_entitytemplate",
-	"blueprint": "[assembly:/_pro/environment/templates/props/gameplay/budapest/passport_open_runtime.entitytemplate].pc_entityblueprint",
+	"factory": "[assembly:/_pro/environment/templates/props/gameplay/budapest/passport_open_johansson_runtime.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/environment/templates/props/gameplay/budapest/passport_open_johansson_runtime.entitytemplate].pc_entityblueprint",
 	"subType": "template",
 	"rootEntity": "e7ff4916334ec39b",
 	"subEntities": {
 		"5d782815dda2bbdd": {
 			"parent": "e7ff4916334ec39b",
-			"name": "ItemArt_Bulldog_AbdicationLetter",
+			"name": "ItemArt_Passport_Open",
 			"factory": "[assembly:/_pro/environment/templates/props/gameplay/budapest/passport_open.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/props/gameplay/budapest/passport_open.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -25,9 +25,16 @@
 						}
 					}
 				},
+				"Texture2D_01": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/_pro/environment/textures/props/misc/passports_a.texture?/diffuse_johansson.tex](ascolormap).pc_tex",
+						"type": "normal"
+					}
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": null,
+					"value": "e7ff4916334ec39b",
 					"postInit": true
 				}
 			}
@@ -135,7 +142,7 @@
 		},
 		"e7ff4916334ec39b": {
 			"parent": null,
-			"name": "Prop_QuestItem_Bulldog_AbdicationLetter_Runtime",
+			"name": "Prop_QuestItem_Traditions_Passport_Runtime",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
 			"properties": {
@@ -179,20 +186,6 @@
 				"ZSpatialEntity": "5d782815dda2bbdd"
 			}
 		},
-		"ec1730c3d7c54f23": {
-			"parent": "e7ff4916334ec39b",
-			"name": "Keyword_QUESTITEM_BULLDOG_ABDICATIONLETTER",
-			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_bulldog_abdicationletter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_questitem_bulldog_abdicationletter.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aHolders": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"5d782815dda2bbdd"
-					]
-				}
-			}
-		},
 		"eb0e7be12fa92695": {
 			"parent": "e7ff4916334ec39b",
 			"name": "SoundSetup_Item",
@@ -210,14 +203,14 @@
 				"PropEquipped_Sound": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_equip_unequip/equip/play_fol_item_equip_paper.wwiseevent].pc_wwisebank",
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_equip_unequip/equip/play_fol_item_equip_paper.wwiseevent].pc_wwisebank",
 						"type": "normal"
 					}
 				},
 				"PropUnEquipped_Sound": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_equip_unequip/unequip/play_fol_item_unequip_paper.wwiseevent].pc_wwisebank",
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/item_equip_unequip/unequip/play_fol_item_unequip_paper.wwiseevent].pc_wwisebank",
 						"type": "normal"
 					}
 				},
@@ -242,15 +235,15 @@
 	"quickEntityVersion": 3.2,
 	"extraFactoryReferences": [
 		{
-			"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/itemtemplateevents/item_closecombat_impact_play.wwiseevent].pc_wwisebank",
+			"id": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/itemtemplateevents/item_closecombat_impact_play.wwiseevent].pc_wwisebank",
 			"type": "normal"
 		},
 		{
-			"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/itemtemplateevents/item_deadlythrowimpact_play.wwiseevent].pc_wwisebank",
+			"id": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/itemtemplateevents/item_deadlythrowimpact_play.wwiseevent].pc_wwisebank",
 			"type": "normal"
 		},
 		{
-			"resource": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/itemtemplateevents/item_foley_item_place_play.wwiseevent].pc_wwisebank",
+			"id": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/itemtemplateevents/item_foley_item_place_play.wwiseevent].pc_wwisebank",
 			"type": "normal"
 		}
 	],

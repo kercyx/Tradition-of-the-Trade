@@ -187,6 +187,18 @@
 					],
 					"postInit": true
 				}
+			},
+			"inputForwardings": {
+				"EnableShooting": {
+					"SetFalse": [
+						"cafeac0bc938f3e1"
+					]
+				},
+				"DisableShooting": {
+					"SetTrue": [
+						"cafeac0bc938f3e1"
+					]
+				}
 			}
 		},
 		"52b4cb0f6715e4e3": {
@@ -292,6 +304,89 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "b12698289ce7aef4"
+				}
+			}
+		},
+		"cafee77a6ba8c771": {
+			"parent": "b12698289ce7aef4",
+			"name": "KinematicLinkedPhysics",
+			"factory": "[modules:/zkinematiclinkedphysicsentity.class].pc_entitytype",
+			"blueprint": "[modules:/zkinematiclinkedphysicsentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pCollisionResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg_collide/male_reg_collider.wl2?/male_reg_full_body.weightedprim].pc_coll",
+						"type": "normal"
+					}
+				},
+				"m_pLinked": {
+					"type": "SEntityTemplateReference",
+					"value": "b12698289ce7aef4"
+				},
+				"m_pOwner": {
+					"type": "SEntityTemplateReference",
+					"value": "b12698289ce7aef4"
+				},
+				"m_bRemovePhysics": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafed000c9aca090": {
+			"parent": "b12698289ce7aef4",
+			"name": "FX_Logic_ShotActivate",
+			"factory": "[assembly:/_pro/effects/templates/logic/fx_logic_shotactivate.template?/fx_logic_shotactivate.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/templates/logic/fx_logic_shotactivate.template?/fx_logic_shotactivate.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bReset": {
+					"type": "bool",
+					"value": false
+				},
+				"m_Listener": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafee77a6ba8c771"
+					],
+					"postInit": true
+				}
+			},
+			"outputForwardings": {
+				"OnHit": {
+					"OnHit": [
+						"b12698289ce7aef4"
+					]
+				}
+			}
+		},
+		"cafeac0bc938f3e1": {
+			"parent": "b12698289ce7aef4",
+			"name": "valuebool_set",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValueEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe48b5c4570738"
+					]
+				}
+			}
+		},
+		"cafe48b5c4570738": {
+			"parent": "b12698289ce7aef4",
+			"name": "valuebool_entityproperty",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_entityproperty.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_entityproperty.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee77a6ba8c771"
+				},
+				"m_sPropertyName": {
+					"type": "ZString",
+					"value": "m_bRemovePhysics"
 				}
 			}
 		}

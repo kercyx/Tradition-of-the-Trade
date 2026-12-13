@@ -1361416,6 +1361416,13 @@
 					"type": "bool",
 					"value": false
 				}
+			},
+			"events": {
+				"OnHit": {
+					"Poll": [
+						"cafe12eba9528720"
+					]
+				}
 			}
 		},
 		"cafe40173bce3c7e": {
@@ -1361675,8 +1361682,14 @@
 			"events": {
 				"Out": {
 					"MakeVisible": [
-						"cafe7f48aec78108",
-						"cafef9e8f141069b"
+						"cafe7f48aec78108"
+					],
+					"EnableShooting": [
+						"cafe7f48aec78108"
+					],
+					"SetTrue": [
+						"cafe1cf7f0ab002d",
+						"cafeec7078feeb2b"
 					],
 					"In": [
 						"cafea3e745c23273"
@@ -1361700,8 +1361713,14 @@
 					"MakeInvisible": [
 						"cafe7f48aec78108"
 					],
-					"SetTrue": [
-						"cafe1cf7f0ab002d"
+					"DisableShooting": [
+						"cafe7f48aec78108"
+					],
+					"In": [
+						"cafeade10608172a"
+					],
+					"SetFalse": [
+						"cafeec7078feeb2b"
 					]
 				}
 			}
@@ -1361742,6 +1361761,75 @@
 				"m_bVisible": {
 					"type": "bool",
 					"value": false
+				}
+			}
+		},
+		"cafeade10608172a": {
+			"parent": "cafea843fd978d53",
+			"name": "timersimple 3",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 1000
+				}
+			},
+			"events": {
+				"Out": {
+					"Break": [
+						"feed82f4a9a1a808",
+						"feed46c7541af537",
+						"feed67f336463042"
+					],
+					"MakeVisible": [
+						"cafef9e8f141069b"
+					]
+				}
+			}
+		},
+		"cafeec7078feeb2b": {
+			"parent": "cafea843fd978d53",
+			"name": "Can be shot",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe12eba9528720": {
+			"parent": "cafea843fd978d53",
+			"name": "Can be shot poll",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeec7078feeb2b"
+				}
+			},
+			"events": {
+				"PollTrue": {
+					"Send": [
+						"cafeb95a39319776"
+					]
+				}
+			}
+		},
+		"cafeb95a39319776": {
+			"parent": "cafea843fd978d53",
+			"name": "Ghost Shot",
+			"factory": "[assembly:/templates/online/contractstemplates.template?/level_setup_events_template.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/online/contractstemplates.template?/level_setup_events_template.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Location_MetricValue": {
+					"type": "ZString",
+					"value": "Budapest"
+				},
+				"Contract_MetricValue": {
+					"type": "ZString",
+					"value": "Traditions"
+				},
+				"EventName_MetricValue": {
+					"type": "ZString",
+					"value": "Ghost_Shot"
 				}
 			}
 		}

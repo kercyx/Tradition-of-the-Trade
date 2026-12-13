@@ -2110,6 +2110,55 @@ const budapestChallenges = [
 						"8ca492f0-f5c0-4d8f-8f3d-414604464428"
 					]
 				}
+			},
+			{
+				Id: "bcdf5899-4c82-4ad8-9444-93f22168e31f",
+				Name: "UI_CHALLENGES_TRADITIONS_SHOOT_GHOST_NAME",
+				ImageName: "images/challenges/traditions/shoot_ghost.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_SHOOT_GHOST_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "contract",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: [
+										"$Value.Event_metricvalue",
+										"Ghost_Shot"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"feats"
+				],
+				InclusionData: {
+					ContractIds: [
+						"124b6964-b3bb-4457-b085-08f9a7dc7fb7"
+					]
+				}
 			}
 		]
 	},

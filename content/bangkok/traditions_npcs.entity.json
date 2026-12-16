@@ -36665,7 +36665,7 @@
 				},
 				"m_nOutfitVariation": {
 					"type": "int32",
-					"value": 2
+					"value": 1
 				},
 				"m_sActorName": {
 					"type": "ZString",
@@ -50279,6 +50279,10 @@
 					"value": [],
 					"postInit": true
 				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALE02"
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
@@ -50755,6 +50759,9 @@
 					],
 					"ChangeOutfit": [
 						"cafe4f924dbd7f92"
+					],
+					"SetTrue": [
+						"cafee59627f93da4"
 					]
 				}
 			}
@@ -50905,6 +50912,9 @@
 					],
 					"ChangeOutfit": [
 						"cafe28d04dcb71e2"
+					],
+					"SetFalse": [
+						"cafee59627f93da4"
 					]
 				}
 			}
@@ -84496,7 +84506,8 @@
 						"cafe07c71b281bb8",
 						"cafe605e0767559d",
 						"cafe8a34525e00f7",
-						"cafec056dae36909"
+						"cafec056dae36909",
+						"cafe839a5d6f7175"
 					],
 					"postInit": true
 				}
@@ -85796,6 +85807,100 @@
 			"name": "room 206",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafee59627f93da4": {
+			"parent": "cafe3fc5b8bb12dd",
+			"name": "Bouchet Changed",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe839a5d6f7175": {
+			"parent": "cafe928819e489b1",
+			"name": "IntermediateAct 6",
+			"factory": "[assembly:/_pro/design/gamecore/escorthelpers.template?/intermediateact.entitytemplate](actmale+[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsback.entitytemplate].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/escorthelpers.template?/intermediateact.entitytemplate](actmale+[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armsback.entitytemplate].entitytype).pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 71.0605,
+							"y": -6.851229,
+							"z": 71.28594
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 73.766335
+						}
+					}
+				},
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2c2197965bad"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe2c2197965bad": {
+			"parent": "cafe928819e489b1",
+			"name": "VIP_getting_massage",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_TriggerEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef514c39c3982"
+					]
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafea1736968bee3"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafea1736968bee3": {
+			"parent": "cafe2c2197965bad",
+			"name": "getting massage",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 75.69605,
+							"y": -7.728891,
+							"z": 72.76796
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 179.96043
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 4.0,
+						"y": 3.0999999046325684,
+						"z": 3.0
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
@@ -86853,6 +86958,86 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
 						"cafefa3d4eb3b153"
+					]
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "cafe9aef03626553",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef514c39c3982"
+					]
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "cafe5fbe86e13ca6",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef514c39c3982"
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "cafebf8dd244d09b",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef514c39c3982"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef514c39c3982"
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "cafebf8dd244d09b",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "cafeac78ea134e17",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafef2ed53ab2735",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafe201870515b67",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						{
+							"ref": "cafef2b26972c64d",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
+						},
+						"cafee59627f93da4"
 					]
 				}
 			}

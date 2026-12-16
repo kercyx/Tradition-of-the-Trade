@@ -1361984,7 +1361984,16 @@
 				"m_aWaypoints": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafe9de7a5c033d3"
+						"cafe9de7a5c033d3",
+						"cafe14d406c2954f",
+						"cafe0d1564c8b61e",
+						"cafe268e08b712fb",
+						"cafeec38fce3929c",
+						"cafeb635d0e9b7a4",
+						"cafe7f6f33c35d59",
+						"cafe93ab676bf7c4",
+						"cafed02f0af8d4e9",
+						"cafe3d3998d03dc7"
 					]
 				}
 			},
@@ -1363546,6 +1363555,3508 @@
 		},
 		"cafe6f26c2025824": {
 			"parent": "cafe57e7d1195a36",
+			"name": "VBB_Requested05",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafeb094eea8da73": {
+			"parent": "cafed4c5cc65a4c5",
+			"name": "Generics",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafebc20cb32cbba": {
+			"parent": "cafe620a7448151d",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEnterDrama": {
+					"Set": [
+						"cafee31cb2dfc956"
+					]
+				},
+				"OnLeaveDrama": {
+					"Clear": [
+						"cafee31cb2dfc956"
+					]
+				}
+			}
+		},
+		"cafee31cb2dfc956": {
+			"parent": "cafe620a7448151d",
+			"name": "AIModifierRole",
+			"factory": "[modules:/zaimodifierrole.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifierrole.class].pc_entityblueprint",
+			"properties": {
+				"m_pRole": {
+					"type": "SEntityTemplateReference",
+					"value": "cafebc20cb32cbba"
+				},
+				"m_bIgnoreSillyHitman": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe6560dd70022e": {
+			"parent": "cafef1e2051ab017",
+			"name": "VB_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe14d406c2954f": {
+			"parent": "cafe620a7448151d",
+			"name": "Act_FR_Stand_Neutral",
+			"factory": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_stand_neutral.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_stand_neutral.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 157.4626,
+							"y": -10.40173,
+							"z": 3.605051
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 86.90595
+						}
+					}
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_bUseConversationHelper": {
+					"type": "bool",
+					"value": true
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_IGNORE_POSITION"
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafebc20cb32cbba",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe55ca2fb11553": {
+			"parent": "cafe7315745701e4",
+			"name": "HitmanAsMasseurInteracting05",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe620a7448151d": {
+			"parent": "cafe7315745701e4",
+			"name": "47MassageOffer",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe55ca2fb11553"
+					]
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 20
+				},
+				"m_eReentryBehavior": {
+					"type": "ZDramaSituationEntity.EReentryBehavior",
+					"value": "RB_TERMINATE"
+				},
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeba548e143b9e",
+					"postInit": true
+				},
+				"m_ConditionList": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef1e2051ab017"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnDone": {
+					"SetTrue": [
+						"cafe992446a6576f"
+					]
+				},
+				"OnTerminate": {
+					"SetTrue": [
+						"cafe992446a6576f"
+					]
+				}
+			}
+		},
+		"cafe5f5f140a3d2d": {
+			"parent": "cafef1e2051ab017",
+			"name": "VBP_HasRequested",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe992446a6576f",
+					"postInit": true
+				}
+			}
+		},
+		"cafebc9bdc0c03fe": {
+			"parent": "cafef1e2051ab017",
+			"name": "IC_NoOneIsGettingMassage",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef4ce56c716eb",
+					"postInit": true
+				}
+			}
+		},
+		"cafef1e2051ab017": {
+			"parent": "cafe7315745701e4",
+			"name": "HitmanInteracting07",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe6d53d153f49e"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe535b2c5ee04e": {
+			"parent": "cafe620a7448151d",
+			"name": "HeroOneLiner",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/marrakech/6000_coup/6000_story/dr6218_47massageoffer.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				}
+			},
+			"events": {
+				"Speaking": {
+					"SetFalse": [
+						"cafed14fda808bc9"
+					]
+				},
+				"Aborted": {
+					"Start": [
+						"cafec516b9825b00"
+					]
+				},
+				"Completed": {
+					"Start": [
+						"cafec516b9825b00"
+					]
+				}
+			}
+		},
+		"cafeba548e143b9e": {
+			"parent": "cafe620a7448151d",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafebc20cb32cbba"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafe535b2c5ee04e",
+						"cafe14d406c2954f"
+					]
+				},
+				"OnDone": {
+					"SetFalse": [
+						"cafed14fda808bc9"
+					]
+				}
+			}
+		},
+		"cafe6d53d153f49e": {
+			"parent": "cafef1e2051ab017",
+			"name": "VBB_Interacting",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe7315745701e4": {
+			"parent": "cafeb094eea8da73",
+			"name": "F01",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe4031ece66476": {
+			"parent": "cafef1e2051ab017",
+			"name": "InvertedCondition",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5f5f140a3d2d"
+				}
+			}
+		},
+		"cafe92ab74517be4": {
+			"parent": "cafef1e2051ab017",
+			"name": "SetPiece_Activator_Dialogue",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.001,
+							"y": -0.463,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.907
+						}
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rOrientToTransform": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bForceVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_generic_offer_text.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_massage_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "ed7f8107-3921-424b-86f7-704e338d836e"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_sPromptDescriptionText": {
+					"type": "ZString",
+					"value": "Massage"
+				},
+				"m_sPromptText": {
+					"type": "ZString",
+					"value": "Offer"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe6560dd70022e",
+						"cafe4031ece66476",
+						"cafebc9bdc0c03fe",
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"Started": {
+					"SetTrue": [
+						"cafe6d53d153f49e"
+					],
+					"SetFalse": [
+						"cafe6560dd70022e"
+					]
+				}
+			}
+		},
+		"cafec516b9825b00": {
+			"parent": "cafe620a7448151d",
+			"name": "AOL_Gen_NoWay5DntBeliv_CIVFEM05",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ai/civfem05/gen_noway5dntbeliv_civfem05.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"Aborted": {
+					"Done": [
+						"cafeba548e143b9e"
+					]
+				},
+				"Completed": {
+					"Done": [
+						"cafeba548e143b9e"
+					]
+				}
+			}
+		},
+		"cafed14fda808bc9": {
+			"parent": "cafe620a7448151d",
+			"name": "VBS_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValueEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe6560dd70022e"
+					]
+				}
+			}
+		},
+		"cafe992446a6576f": {
+			"parent": "cafe7315745701e4",
+			"name": "VBB_Requested05",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe60f3ea01a305": {
+			"parent": "cafe52c5de0a1b5b",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEnterDrama": {
+					"Set": [
+						"cafed52ff9c74ef6"
+					]
+				},
+				"OnLeaveDrama": {
+					"Clear": [
+						"cafed52ff9c74ef6"
+					]
+				}
+			}
+		},
+		"cafed52ff9c74ef6": {
+			"parent": "cafe52c5de0a1b5b",
+			"name": "AIModifierRole",
+			"factory": "[modules:/zaimodifierrole.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifierrole.class].pc_entityblueprint",
+			"properties": {
+				"m_pRole": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe60f3ea01a305"
+				},
+				"m_bIgnoreSillyHitman": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe9412d89f324d": {
+			"parent": "cafe41a41ac18e10",
+			"name": "VB_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe0d1564c8b61e": {
+			"parent": "cafe52c5de0a1b5b",
+			"name": "Act_MR_Stand_Neutral",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 157.4626,
+							"y": -10.40173,
+							"z": 3.605051
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 86.90595
+						}
+					}
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_bUseConversationHelper": {
+					"type": "bool",
+					"value": true
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_IGNORE_POSITION"
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe60f3ea01a305",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeaf5ec4fa2ddb": {
+			"parent": "cafe53e025ca92c6",
+			"name": "HitmanAsMasseurInteracting05",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe52c5de0a1b5b": {
+			"parent": "cafe53e025ca92c6",
+			"name": "47MassageOffer",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeaf5ec4fa2ddb"
+					]
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 20
+				},
+				"m_eReentryBehavior": {
+					"type": "ZDramaSituationEntity.EReentryBehavior",
+					"value": "RB_TERMINATE"
+				},
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2d0058369c6d",
+					"postInit": true
+				},
+				"m_ConditionList": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe41a41ac18e10"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnDone": {
+					"SetTrue": [
+						"cafec703b8264b97"
+					]
+				},
+				"OnTerminate": {
+					"SetTrue": [
+						"cafec703b8264b97"
+					]
+				}
+			}
+		},
+		"cafeea69b5cc5ddf": {
+			"parent": "cafe41a41ac18e10",
+			"name": "VBP_HasRequested",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec703b8264b97",
+					"postInit": true
+				}
+			}
+		},
+		"cafe876336dddaf0": {
+			"parent": "cafe41a41ac18e10",
+			"name": "IC_NoOneIsGettingMassage",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef4ce56c716eb",
+					"postInit": true
+				}
+			}
+		},
+		"cafe41a41ac18e10": {
+			"parent": "cafe53e025ca92c6",
+			"name": "HitmanInteracting07",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe48ae4977ff0f"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe73c260533a9e": {
+			"parent": "cafe52c5de0a1b5b",
+			"name": "HeroOneLiner",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/marrakech/6000_coup/6000_story/dr6218_47massageoffer.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				}
+			},
+			"events": {
+				"Speaking": {
+					"SetFalse": [
+						"cafe1b00c4c22814"
+					]
+				},
+				"Aborted": {
+					"Start": [
+						"cafe53d3ec8926c0"
+					]
+				},
+				"Completed": {
+					"Start": [
+						"cafe53d3ec8926c0"
+					]
+				}
+			}
+		},
+		"cafe2d0058369c6d": {
+			"parent": "cafe52c5de0a1b5b",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe60f3ea01a305"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafe73c260533a9e",
+						"cafe0d1564c8b61e"
+					]
+				},
+				"OnDone": {
+					"SetFalse": [
+						"cafe1b00c4c22814"
+					]
+				}
+			}
+		},
+		"cafe48ae4977ff0f": {
+			"parent": "cafe41a41ac18e10",
+			"name": "VBB_Interacting",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe53e025ca92c6": {
+			"parent": "cafeb094eea8da73",
+			"name": "M01",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe6567e7d542a5": {
+			"parent": "cafe41a41ac18e10",
+			"name": "InvertedCondition",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeea69b5cc5ddf"
+				}
+			}
+		},
+		"cafe59c4c0fee83e": {
+			"parent": "cafe41a41ac18e10",
+			"name": "SetPiece_Activator_Dialogue",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.001,
+							"y": -0.463,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.907
+						}
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rOrientToTransform": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bForceVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_generic_offer_text.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_massage_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "ed7f8107-3921-424b-86f7-704e338d836e"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_sPromptDescriptionText": {
+					"type": "ZString",
+					"value": "Massage"
+				},
+				"m_sPromptText": {
+					"type": "ZString",
+					"value": "Offer"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9412d89f324d",
+						"cafe6567e7d542a5",
+						"cafe876336dddaf0",
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"Started": {
+					"SetTrue": [
+						"cafe48ae4977ff0f"
+					],
+					"SetFalse": [
+						"cafe9412d89f324d"
+					]
+				}
+			}
+		},
+		"cafe53d3ec8926c0": {
+			"parent": "cafe52c5de0a1b5b",
+			"name": "AOL_Gen_NoWay5DntBeliv_CIVMALE04",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ai/civmale04/gen_noway5dntbeliv_civmale04.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"Aborted": {
+					"Done": [
+						"cafe2d0058369c6d"
+					]
+				},
+				"Completed": {
+					"Done": [
+						"cafe2d0058369c6d"
+					]
+				}
+			}
+		},
+		"cafe1b00c4c22814": {
+			"parent": "cafe52c5de0a1b5b",
+			"name": "VBS_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValueEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9412d89f324d"
+					]
+				}
+			}
+		},
+		"cafec703b8264b97": {
+			"parent": "cafe53e025ca92c6",
+			"name": "VBB_Requested05",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe560ee73a8552": {
+			"parent": "cafe9c21716c39bc",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEnterDrama": {
+					"Set": [
+						"cafe5af53a093c5a"
+					]
+				},
+				"OnLeaveDrama": {
+					"Clear": [
+						"cafe5af53a093c5a"
+					]
+				}
+			}
+		},
+		"cafe5af53a093c5a": {
+			"parent": "cafe9c21716c39bc",
+			"name": "AIModifierRole",
+			"factory": "[modules:/zaimodifierrole.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifierrole.class].pc_entityblueprint",
+			"properties": {
+				"m_pRole": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe560ee73a8552"
+				},
+				"m_bIgnoreSillyHitman": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafee831c29a34c4": {
+			"parent": "cafebc1a3059b29a",
+			"name": "VB_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe268e08b712fb": {
+			"parent": "cafe9c21716c39bc",
+			"name": "Act_MR_Stand_Neutral",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 157.4626,
+							"y": -10.40173,
+							"z": 3.605051
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 86.90595
+						}
+					}
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_bUseConversationHelper": {
+					"type": "bool",
+					"value": true
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_IGNORE_POSITION"
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe560ee73a8552",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe75d39a81e337": {
+			"parent": "cafe43640a4fc2b3",
+			"name": "HitmanAsMasseurInteracting05",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe9c21716c39bc": {
+			"parent": "cafe43640a4fc2b3",
+			"name": "47MassageOffer",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe75d39a81e337"
+					]
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 20
+				},
+				"m_eReentryBehavior": {
+					"type": "ZDramaSituationEntity.EReentryBehavior",
+					"value": "RB_TERMINATE"
+				},
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea61fe6ca9677",
+					"postInit": true
+				},
+				"m_ConditionList": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafebc1a3059b29a"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnDone": {
+					"SetTrue": [
+						"cafe8c27b32405a1"
+					]
+				},
+				"OnTerminate": {
+					"SetTrue": [
+						"cafe8c27b32405a1"
+					]
+				}
+			}
+		},
+		"cafe8eafeb8e6769": {
+			"parent": "cafebc1a3059b29a",
+			"name": "VBP_HasRequested",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8c27b32405a1",
+					"postInit": true
+				}
+			}
+		},
+		"cafe2ae6979bc371": {
+			"parent": "cafebc1a3059b29a",
+			"name": "IC_NoOneIsGettingMassage",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef4ce56c716eb",
+					"postInit": true
+				}
+			}
+		},
+		"cafebc1a3059b29a": {
+			"parent": "cafe43640a4fc2b3",
+			"name": "HitmanInteracting07",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeecd596d69295"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe33ba2ac32c93": {
+			"parent": "cafe9c21716c39bc",
+			"name": "HeroOneLiner",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/marrakech/6000_coup/6000_story/dr6218_47massageoffer.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				}
+			},
+			"events": {
+				"Speaking": {
+					"SetFalse": [
+						"cafe18ece599f236"
+					]
+				},
+				"Aborted": {
+					"Start": [
+						"cafe7bcbf4696857"
+					]
+				},
+				"Completed": {
+					"Start": [
+						"cafe7bcbf4696857"
+					]
+				}
+			}
+		},
+		"cafea61fe6ca9677": {
+			"parent": "cafe9c21716c39bc",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe560ee73a8552"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafe33ba2ac32c93",
+						"cafe268e08b712fb"
+					]
+				},
+				"OnDone": {
+					"SetFalse": [
+						"cafe18ece599f236"
+					]
+				}
+			}
+		},
+		"cafeecd596d69295": {
+			"parent": "cafebc1a3059b29a",
+			"name": "VBB_Interacting",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe43640a4fc2b3": {
+			"parent": "cafeb094eea8da73",
+			"name": "M02",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafee742d78f77b7": {
+			"parent": "cafebc1a3059b29a",
+			"name": "InvertedCondition",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8eafeb8e6769"
+				}
+			}
+		},
+		"cafe885fa041a035": {
+			"parent": "cafebc1a3059b29a",
+			"name": "SetPiece_Activator_Dialogue",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.001,
+							"y": -0.463,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.907
+						}
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rOrientToTransform": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bForceVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_generic_offer_text.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_massage_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "ed7f8107-3921-424b-86f7-704e338d836e"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_sPromptDescriptionText": {
+					"type": "ZString",
+					"value": "Massage"
+				},
+				"m_sPromptText": {
+					"type": "ZString",
+					"value": "Offer"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafee831c29a34c4",
+						"cafee742d78f77b7",
+						"cafe2ae6979bc371",
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"Started": {
+					"SetTrue": [
+						"cafeecd596d69295"
+					],
+					"SetFalse": [
+						"cafee831c29a34c4"
+					]
+				}
+			}
+		},
+		"cafe7bcbf4696857": {
+			"parent": "cafe9c21716c39bc",
+			"name": "AOL_Gen_NoWay5DntBeliv_CIVMALE05",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ai/civmale05/gen_noway5dntbeliv_civmale05.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"Aborted": {
+					"Done": [
+						"cafea61fe6ca9677"
+					]
+				},
+				"Completed": {
+					"Done": [
+						"cafea61fe6ca9677"
+					]
+				}
+			}
+		},
+		"cafe18ece599f236": {
+			"parent": "cafe9c21716c39bc",
+			"name": "VBS_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValueEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafee831c29a34c4"
+					]
+				}
+			}
+		},
+		"cafe8c27b32405a1": {
+			"parent": "cafe43640a4fc2b3",
+			"name": "VBB_Requested05",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafec44cda1f05c7": {
+			"parent": "cafef7b456fe8c5d",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEnterDrama": {
+					"Set": [
+						"cafe3de044739df6"
+					]
+				},
+				"OnLeaveDrama": {
+					"Clear": [
+						"cafe3de044739df6"
+					]
+				}
+			}
+		},
+		"cafe3de044739df6": {
+			"parent": "cafef7b456fe8c5d",
+			"name": "AIModifierRole",
+			"factory": "[modules:/zaimodifierrole.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifierrole.class].pc_entityblueprint",
+			"properties": {
+				"m_pRole": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec44cda1f05c7"
+				},
+				"m_bIgnoreSillyHitman": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe6177453d232f": {
+			"parent": "cafe6e50a040694c",
+			"name": "VB_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafeec38fce3929c": {
+			"parent": "cafef7b456fe8c5d",
+			"name": "Act_MR_Stand_Neutral",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 157.4626,
+							"y": -10.40173,
+							"z": 3.605051
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 86.90595
+						}
+					}
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_bUseConversationHelper": {
+					"type": "bool",
+					"value": true
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_IGNORE_POSITION"
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec44cda1f05c7",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8d329fc34267": {
+			"parent": "cafe6249d9dbe02f",
+			"name": "HitmanAsMasseurInteracting05",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafef7b456fe8c5d": {
+			"parent": "cafe6249d9dbe02f",
+			"name": "47MassageOffer",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe8d329fc34267"
+					]
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 20
+				},
+				"m_eReentryBehavior": {
+					"type": "ZDramaSituationEntity.EReentryBehavior",
+					"value": "RB_TERMINATE"
+				},
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe015933282338",
+					"postInit": true
+				},
+				"m_ConditionList": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe6e50a040694c"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnDone": {
+					"SetTrue": [
+						"cafee88ffd74bbcb"
+					]
+				},
+				"OnTerminate": {
+					"SetTrue": [
+						"cafee88ffd74bbcb"
+					]
+				}
+			}
+		},
+		"cafe199df24f3815": {
+			"parent": "cafe6e50a040694c",
+			"name": "VBP_HasRequested",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee88ffd74bbcb",
+					"postInit": true
+				}
+			}
+		},
+		"cafec27de48ffe79": {
+			"parent": "cafe6e50a040694c",
+			"name": "IC_NoOneIsGettingMassage",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef4ce56c716eb",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6e50a040694c": {
+			"parent": "cafe6249d9dbe02f",
+			"name": "HitmanInteracting07",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafefa75a5371e70"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafebd36b4ad20fd": {
+			"parent": "cafef7b456fe8c5d",
+			"name": "HeroOneLiner",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/marrakech/6000_coup/6000_story/dr6218_47massageoffer.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				}
+			},
+			"events": {
+				"Speaking": {
+					"SetFalse": [
+						"cafe8ef4edd370bd"
+					]
+				},
+				"Aborted": {
+					"Start": [
+						"cafe4760f24e6947"
+					]
+				},
+				"Completed": {
+					"Start": [
+						"cafe4760f24e6947"
+					]
+				}
+			}
+		},
+		"cafe015933282338": {
+			"parent": "cafef7b456fe8c5d",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafec44cda1f05c7"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafebd36b4ad20fd",
+						"cafeec38fce3929c"
+					]
+				},
+				"OnDone": {
+					"SetFalse": [
+						"cafe8ef4edd370bd"
+					]
+				}
+			}
+		},
+		"cafefa75a5371e70": {
+			"parent": "cafe6e50a040694c",
+			"name": "VBB_Interacting",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe6249d9dbe02f": {
+			"parent": "cafeb094eea8da73",
+			"name": "M03",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe7b184618bbf0": {
+			"parent": "cafe6e50a040694c",
+			"name": "InvertedCondition",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe199df24f3815"
+				}
+			}
+		},
+		"cafe6528c9ccfde3": {
+			"parent": "cafe6e50a040694c",
+			"name": "SetPiece_Activator_Dialogue",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.001,
+							"y": -0.463,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.907
+						}
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rOrientToTransform": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bForceVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_generic_offer_text.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_massage_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "ed7f8107-3921-424b-86f7-704e338d836e"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_sPromptDescriptionText": {
+					"type": "ZString",
+					"value": "Massage"
+				},
+				"m_sPromptText": {
+					"type": "ZString",
+					"value": "Offer"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe6177453d232f",
+						"cafe7b184618bbf0",
+						"cafec27de48ffe79",
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"Started": {
+					"SetTrue": [
+						"cafefa75a5371e70"
+					],
+					"SetFalse": [
+						"cafe6177453d232f"
+					]
+				}
+			}
+		},
+		"cafe4760f24e6947": {
+			"parent": "cafef7b456fe8c5d",
+			"name": "AOL_Gen_NoWay5DntBeliv_CIVMALE02",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ai/civmale02/gen_noway5dntbeliv_civmale02.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"Aborted": {
+					"Done": [
+						"cafe015933282338"
+					]
+				},
+				"Completed": {
+					"Done": [
+						"cafe015933282338"
+					]
+				}
+			}
+		},
+		"cafe8ef4edd370bd": {
+			"parent": "cafef7b456fe8c5d",
+			"name": "VBS_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValueEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe6177453d232f"
+					]
+				}
+			}
+		},
+		"cafee88ffd74bbcb": {
+			"parent": "cafe6249d9dbe02f",
+			"name": "VBB_Requested05",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafeba8211e565df": {
+			"parent": "cafe4c49b6aa7b96",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEnterDrama": {
+					"Set": [
+						"cafe2444ee8a8018"
+					]
+				},
+				"OnLeaveDrama": {
+					"Clear": [
+						"cafe2444ee8a8018"
+					]
+				}
+			}
+		},
+		"cafe2444ee8a8018": {
+			"parent": "cafe4c49b6aa7b96",
+			"name": "AIModifierRole",
+			"factory": "[modules:/zaimodifierrole.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifierrole.class].pc_entityblueprint",
+			"properties": {
+				"m_pRole": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeba8211e565df"
+				},
+				"m_bIgnoreSillyHitman": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafed999a8d3fe29": {
+			"parent": "cafe602414d0f979",
+			"name": "VB_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafeb635d0e9b7a4": {
+			"parent": "cafe4c49b6aa7b96",
+			"name": "Act_MR_Stand_Neutral",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 157.4626,
+							"y": -10.40173,
+							"z": 3.605051
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 86.90595
+						}
+					}
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_bUseConversationHelper": {
+					"type": "bool",
+					"value": true
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_IGNORE_POSITION"
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeba8211e565df",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe0c1da153c79e": {
+			"parent": "cafe34222fd2f51d",
+			"name": "HitmanAsMasseurInteracting05",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe4c49b6aa7b96": {
+			"parent": "cafe34222fd2f51d",
+			"name": "47MassageOffer",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe0c1da153c79e"
+					]
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 20
+				},
+				"m_eReentryBehavior": {
+					"type": "ZDramaSituationEntity.EReentryBehavior",
+					"value": "RB_TERMINATE"
+				},
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5da526fa0ac0",
+					"postInit": true
+				},
+				"m_ConditionList": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe602414d0f979"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnDone": {
+					"SetTrue": [
+						"cafe139ccd7dfc7d"
+					]
+				},
+				"OnTerminate": {
+					"SetTrue": [
+						"cafe139ccd7dfc7d"
+					]
+				}
+			}
+		},
+		"cafe9a99965d29e5": {
+			"parent": "cafe602414d0f979",
+			"name": "VBP_HasRequested",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe139ccd7dfc7d",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb13f88108bae": {
+			"parent": "cafe602414d0f979",
+			"name": "IC_NoOneIsGettingMassage",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef4ce56c716eb",
+					"postInit": true
+				}
+			}
+		},
+		"cafe602414d0f979": {
+			"parent": "cafe34222fd2f51d",
+			"name": "HitmanInteracting07",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef9f32b38c15e"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafeb035e505ffb0": {
+			"parent": "cafe4c49b6aa7b96",
+			"name": "HeroOneLiner",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/marrakech/6000_coup/6000_story/dr6218_47massageoffer.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				}
+			},
+			"events": {
+				"Speaking": {
+					"SetFalse": [
+						"cafe9e4edc090e69"
+					]
+				},
+				"Aborted": {
+					"Start": [
+						"cafe90e57dabf00f"
+					]
+				},
+				"Completed": {
+					"Start": [
+						"cafe90e57dabf00f"
+					]
+				}
+			}
+		},
+		"cafe5da526fa0ac0": {
+			"parent": "cafe4c49b6aa7b96",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeba8211e565df"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafeb035e505ffb0",
+						"cafeb635d0e9b7a4"
+					]
+				},
+				"OnDone": {
+					"SetFalse": [
+						"cafe9e4edc090e69"
+					]
+				}
+			}
+		},
+		"cafef9f32b38c15e": {
+			"parent": "cafe602414d0f979",
+			"name": "VBB_Interacting",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe34222fd2f51d": {
+			"parent": "cafeb094eea8da73",
+			"name": "M04",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe2dbb6247ba68": {
+			"parent": "cafe602414d0f979",
+			"name": "InvertedCondition",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe9a99965d29e5"
+				}
+			}
+		},
+		"cafef08922a7ae14": {
+			"parent": "cafe602414d0f979",
+			"name": "SetPiece_Activator_Dialogue",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.001,
+							"y": -0.463,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.907
+						}
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rOrientToTransform": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bForceVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_generic_offer_text.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_massage_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "ed7f8107-3921-424b-86f7-704e338d836e"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_sPromptDescriptionText": {
+					"type": "ZString",
+					"value": "Massage"
+				},
+				"m_sPromptText": {
+					"type": "ZString",
+					"value": "Offer"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafed999a8d3fe29",
+						"cafe2dbb6247ba68",
+						"cafeb13f88108bae",
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"Started": {
+					"SetTrue": [
+						"cafef9f32b38c15e"
+					],
+					"SetFalse": [
+						"cafed999a8d3fe29"
+					]
+				}
+			}
+		},
+		"cafe90e57dabf00f": {
+			"parent": "cafe4c49b6aa7b96",
+			"name": "AOL_Gen_NoWay5DntBeliv_CIVMALE01",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ai/civmale01/gen_noway5dntbeliv_civmale01.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"Aborted": {
+					"Done": [
+						"cafe5da526fa0ac0"
+					]
+				},
+				"Completed": {
+					"Done": [
+						"cafe5da526fa0ac0"
+					]
+				}
+			}
+		},
+		"cafe9e4edc090e69": {
+			"parent": "cafe4c49b6aa7b96",
+			"name": "VBS_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValueEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafed999a8d3fe29"
+					]
+				}
+			}
+		},
+		"cafe139ccd7dfc7d": {
+			"parent": "cafe34222fd2f51d",
+			"name": "VBB_Requested05",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe8ab20a4b968b": {
+			"parent": "cafe9a84aa4ff70f",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEnterDrama": {
+					"Set": [
+						"cafed44cda7ed06b"
+					]
+				},
+				"OnLeaveDrama": {
+					"Clear": [
+						"cafed44cda7ed06b"
+					]
+				}
+			}
+		},
+		"cafed44cda7ed06b": {
+			"parent": "cafe9a84aa4ff70f",
+			"name": "AIModifierRole",
+			"factory": "[modules:/zaimodifierrole.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifierrole.class].pc_entityblueprint",
+			"properties": {
+				"m_pRole": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab20a4b968b"
+				},
+				"m_bIgnoreSillyHitman": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe94c170d1a4fd": {
+			"parent": "cafed23863c28352",
+			"name": "VB_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe7f6f33c35d59": {
+			"parent": "cafe9a84aa4ff70f",
+			"name": "Act_MR_Stand_Neutral",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 157.4626,
+							"y": -10.40173,
+							"z": 3.605051
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 86.90595
+						}
+					}
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_bUseConversationHelper": {
+					"type": "bool",
+					"value": true
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_IGNORE_POSITION"
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab20a4b968b",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeac1ceae1f0f4": {
+			"parent": "cafe59e77f7d619a",
+			"name": "HitmanAsMasseurInteracting05",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe9a84aa4ff70f": {
+			"parent": "cafe59e77f7d619a",
+			"name": "47MassageOffer",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeac1ceae1f0f4"
+					]
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 20
+				},
+				"m_eReentryBehavior": {
+					"type": "ZDramaSituationEntity.EReentryBehavior",
+					"value": "RB_TERMINATE"
+				},
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea83436a1b2a8",
+					"postInit": true
+				},
+				"m_ConditionList": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafed23863c28352"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnDone": {
+					"SetTrue": [
+						"cafe3a2a0bf26f50"
+					]
+				},
+				"OnTerminate": {
+					"SetTrue": [
+						"cafe3a2a0bf26f50"
+					]
+				}
+			}
+		},
+		"cafea8558c112ad2": {
+			"parent": "cafed23863c28352",
+			"name": "VBP_HasRequested",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3a2a0bf26f50",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8cad5c7ed574": {
+			"parent": "cafed23863c28352",
+			"name": "IC_NoOneIsGettingMassage",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef4ce56c716eb",
+					"postInit": true
+				}
+			}
+		},
+		"cafed23863c28352": {
+			"parent": "cafe59e77f7d619a",
+			"name": "HitmanInteracting07",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe2094c98ce0e5"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe6d4a14403b06": {
+			"parent": "cafe9a84aa4ff70f",
+			"name": "HeroOneLiner",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/marrakech/6000_coup/6000_story/dr6218_47massageoffer.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				}
+			},
+			"events": {
+				"Speaking": {
+					"SetFalse": [
+						"cafe1164fbe0b2ae"
+					]
+				},
+				"Aborted": {
+					"Start": [
+						"cafed71f4ccdb7c4"
+					]
+				},
+				"Completed": {
+					"Start": [
+						"cafed71f4ccdb7c4"
+					]
+				}
+			}
+		},
+		"cafea83436a1b2a8": {
+			"parent": "cafe9a84aa4ff70f",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe8ab20a4b968b"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafe6d4a14403b06",
+						"cafe7f6f33c35d59"
+					]
+				},
+				"OnDone": {
+					"SetFalse": [
+						"cafe1164fbe0b2ae"
+					]
+				}
+			}
+		},
+		"cafe2094c98ce0e5": {
+			"parent": "cafed23863c28352",
+			"name": "VBB_Interacting",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe59e77f7d619a": {
+			"parent": "cafeb094eea8da73",
+			"name": "M05",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafecca7085e1f48": {
+			"parent": "cafed23863c28352",
+			"name": "InvertedCondition",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafea8558c112ad2"
+				}
+			}
+		},
+		"cafe45f41bee509d": {
+			"parent": "cafed23863c28352",
+			"name": "SetPiece_Activator_Dialogue",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.001,
+							"y": -0.463,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.907
+						}
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rOrientToTransform": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bForceVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_generic_offer_text.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_massage_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "ed7f8107-3921-424b-86f7-704e338d836e"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_sPromptDescriptionText": {
+					"type": "ZString",
+					"value": "Massage"
+				},
+				"m_sPromptText": {
+					"type": "ZString",
+					"value": "Offer"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe94c170d1a4fd",
+						"cafecca7085e1f48",
+						"cafe8cad5c7ed574",
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"Started": {
+					"SetTrue": [
+						"cafe2094c98ce0e5"
+					],
+					"SetFalse": [
+						"cafe94c170d1a4fd"
+					]
+				}
+			}
+		},
+		"cafed71f4ccdb7c4": {
+			"parent": "cafe9a84aa4ff70f",
+			"name": "AOL_Gen_NoWay5DntBeliv_CIVMALE02",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ai/civmale02/gen_noway5dntbeliv_civmale02.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"Aborted": {
+					"Done": [
+						"cafea83436a1b2a8"
+					]
+				},
+				"Completed": {
+					"Done": [
+						"cafea83436a1b2a8"
+					]
+				}
+			}
+		},
+		"cafe1164fbe0b2ae": {
+			"parent": "cafe9a84aa4ff70f",
+			"name": "VBS_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValueEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe94c170d1a4fd"
+					]
+				}
+			}
+		},
+		"cafe3a2a0bf26f50": {
+			"parent": "cafe59e77f7d619a",
+			"name": "VBB_Requested05",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe716bac6ea8bb": {
+			"parent": "cafe79d589bbdcfd",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEnterDrama": {
+					"Set": [
+						"cafecee3d9b82b6a"
+					]
+				},
+				"OnLeaveDrama": {
+					"Clear": [
+						"cafecee3d9b82b6a"
+					]
+				}
+			}
+		},
+		"cafecee3d9b82b6a": {
+			"parent": "cafe79d589bbdcfd",
+			"name": "AIModifierRole",
+			"factory": "[modules:/zaimodifierrole.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifierrole.class].pc_entityblueprint",
+			"properties": {
+				"m_pRole": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe716bac6ea8bb"
+				},
+				"m_bIgnoreSillyHitman": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafef8fb1a43dc1d": {
+			"parent": "cafef458419f01ce",
+			"name": "VB_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe93ab676bf7c4": {
+			"parent": "cafe79d589bbdcfd",
+			"name": "Act_MR_Stand_Neutral",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_neutral.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 157.4626,
+							"y": -10.40173,
+							"z": 3.605051
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 86.90595
+						}
+					}
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_bUseConversationHelper": {
+					"type": "bool",
+					"value": true
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_IGNORE_POSITION"
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe716bac6ea8bb",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe4988a46a7069": {
+			"parent": "cafeace22b80e91e",
+			"name": "HitmanAsMasseurInteracting05",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe79d589bbdcfd": {
+			"parent": "cafeace22b80e91e",
+			"name": "47MassageOffer",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe4988a46a7069"
+					]
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 20
+				},
+				"m_eReentryBehavior": {
+					"type": "ZDramaSituationEntity.EReentryBehavior",
+					"value": "RB_TERMINATE"
+				},
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafecd4377cd7042",
+					"postInit": true
+				},
+				"m_ConditionList": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef458419f01ce"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnDone": {
+					"SetTrue": [
+						"cafebc2cfc1be45a"
+					]
+				},
+				"OnTerminate": {
+					"SetTrue": [
+						"cafebc2cfc1be45a"
+					]
+				}
+			}
+		},
+		"cafed9d094d82b05": {
+			"parent": "cafef458419f01ce",
+			"name": "VBP_HasRequested",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafebc2cfc1be45a",
+					"postInit": true
+				}
+			}
+		},
+		"cafeda28bd7816e2": {
+			"parent": "cafef458419f01ce",
+			"name": "IC_NoOneIsGettingMassage",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef4ce56c716eb",
+					"postInit": true
+				}
+			}
+		},
+		"cafef458419f01ce": {
+			"parent": "cafeace22b80e91e",
+			"name": "HitmanInteracting07",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe4cac0c8847bc"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafeb21684a36c14": {
+			"parent": "cafe79d589bbdcfd",
+			"name": "HeroOneLiner",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/marrakech/6000_coup/6000_story/dr6218_47massageoffer.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				}
+			},
+			"events": {
+				"Speaking": {
+					"SetFalse": [
+						"cafe5880f6812138"
+					]
+				},
+				"Aborted": {
+					"Start": [
+						"cafe6e2723b380ba"
+					]
+				},
+				"Completed": {
+					"Start": [
+						"cafe6e2723b380ba"
+					]
+				}
+			}
+		},
+		"cafecd4377cd7042": {
+			"parent": "cafe79d589bbdcfd",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe716bac6ea8bb"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafeb21684a36c14",
+						"cafe93ab676bf7c4"
+					]
+				},
+				"OnDone": {
+					"SetFalse": [
+						"cafe5880f6812138"
+					]
+				}
+			}
+		},
+		"cafe4cac0c8847bc": {
+			"parent": "cafef458419f01ce",
+			"name": "VBB_Interacting",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafeace22b80e91e": {
+			"parent": "cafeb094eea8da73",
+			"name": "M06",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe73343d4ed7ce": {
+			"parent": "cafef458419f01ce",
+			"name": "InvertedCondition",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed9d094d82b05"
+				}
+			}
+		},
+		"cafe209d88896515": {
+			"parent": "cafef458419f01ce",
+			"name": "SetPiece_Activator_Dialogue",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.001,
+							"y": -0.463,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.907
+						}
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rOrientToTransform": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bForceVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_generic_offer_text.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_massage_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "ed7f8107-3921-424b-86f7-704e338d836e"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_sPromptDescriptionText": {
+					"type": "ZString",
+					"value": "Massage"
+				},
+				"m_sPromptText": {
+					"type": "ZString",
+					"value": "Offer"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef8fb1a43dc1d",
+						"cafe73343d4ed7ce",
+						"cafeda28bd7816e2",
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"Started": {
+					"SetTrue": [
+						"cafe4cac0c8847bc"
+					],
+					"SetFalse": [
+						"cafef8fb1a43dc1d"
+					]
+				}
+			}
+		},
+		"cafe6e2723b380ba": {
+			"parent": "cafe79d589bbdcfd",
+			"name": "AOL_Gen_NoWay5DntBeliv_CIVMALE04",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ai/civmale04/gen_noway5dntbeliv_civmale04.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"Aborted": {
+					"Done": [
+						"cafecd4377cd7042"
+					]
+				},
+				"Completed": {
+					"Done": [
+						"cafecd4377cd7042"
+					]
+				}
+			}
+		},
+		"cafe5880f6812138": {
+			"parent": "cafe79d589bbdcfd",
+			"name": "VBS_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValueEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef8fb1a43dc1d"
+					]
+				}
+			}
+		},
+		"cafebc2cfc1be45a": {
+			"parent": "cafeace22b80e91e",
+			"name": "VBB_Requested05",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe155ff3724b0b": {
+			"parent": "cafed133bb1aaacc",
+			"name": "Role",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEnterDrama": {
+					"Set": [
+						"cafe833cea3ccf9f"
+					]
+				},
+				"OnLeaveDrama": {
+					"Clear": [
+						"cafe833cea3ccf9f"
+					]
+				}
+			}
+		},
+		"cafe833cea3ccf9f": {
+			"parent": "cafed133bb1aaacc",
+			"name": "AIModifierRole",
+			"factory": "[modules:/zaimodifierrole.class].pc_entitytype",
+			"blueprint": "[modules:/zaimodifierrole.class].pc_entityblueprint",
+			"properties": {
+				"m_pRole": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe155ff3724b0b"
+				},
+				"m_bIgnoreSillyHitman": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe76a78e8d3aa9": {
+			"parent": "cafea971c439e497",
+			"name": "VB_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafed02f0af8d4e9": {
+			"parent": "cafed133bb1aaacc",
+			"name": "Act_FR_Stand_Neutral",
+			"factory": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_stand_neutral.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/fr.template?/act_fr_stand_neutral.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 157.4626,
+							"y": -10.40173,
+							"z": 3.605051
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 86.90595
+						}
+					}
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_bUseConversationHelper": {
+					"type": "bool",
+					"value": true
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_IGNORE_POSITION"
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe155ff3724b0b",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafefb177790ece9": {
+			"parent": "cafe1b1f5d40da71",
+			"name": "HitmanAsMasseurInteracting05",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafed133bb1aaacc": {
+			"parent": "cafe1b1f5d40da71",
+			"name": "47MassageOffer",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafefb177790ece9"
+					]
+				},
+				"m_nPriority": {
+					"type": "int32",
+					"value": 20
+				},
+				"m_eReentryBehavior": {
+					"type": "ZDramaSituationEntity.EReentryBehavior",
+					"value": "RB_TERMINATE"
+				},
+				"m_rDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec99a848436f1",
+					"postInit": true
+				},
+				"m_ConditionList": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafea971c439e497"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnDone": {
+					"SetTrue": [
+						"cafe5a83814f728f"
+					]
+				},
+				"OnTerminate": {
+					"SetTrue": [
+						"cafe5a83814f728f"
+					]
+				}
+			}
+		},
+		"cafeb3225af09a99": {
+			"parent": "cafea971c439e497",
+			"name": "VBP_HasRequested",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5a83814f728f",
+					"postInit": true
+				}
+			}
+		},
+		"cafe479463dcd26c": {
+			"parent": "cafea971c439e497",
+			"name": "IC_NoOneIsGettingMassage",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef4ce56c716eb",
+					"postInit": true
+				}
+			}
+		},
+		"cafea971c439e497": {
+			"parent": "cafe1b1f5d40da71",
+			"name": "HitmanInteracting07",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9a3635a471a6"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe0975440e9a1d": {
+			"parent": "cafed133bb1aaacc",
+			"name": "HeroOneLiner",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/marrakech/6000_coup/6000_story/dr6218_47massageoffer.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				}
+			},
+			"events": {
+				"Speaking": {
+					"SetFalse": [
+						"cafeffb6fe7f68c8"
+					]
+				},
+				"Aborted": {
+					"Start": [
+						"cafed045ff1ad97c"
+					]
+				},
+				"Completed": {
+					"Start": [
+						"cafed045ff1ad97c"
+					]
+				}
+			}
+		},
+		"cafec99a848436f1": {
+			"parent": "cafed133bb1aaacc",
+			"name": "Screenplay",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/screenplay.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe155ff3724b0b"
+					]
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": [
+						"cafe0975440e9a1d",
+						"cafed02f0af8d4e9"
+					]
+				},
+				"OnDone": {
+					"SetFalse": [
+						"cafeffb6fe7f68c8"
+					]
+				}
+			}
+		},
+		"cafe9a3635a471a6": {
+			"parent": "cafea971c439e497",
+			"name": "VBB_Interacting",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe1b1f5d40da71": {
+			"parent": "cafeb094eea8da73",
+			"name": "Sita",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafee90a81e74d16": {
+			"parent": "cafea971c439e497",
+			"name": "InvertedCondition",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb3225af09a99"
+				}
+			}
+		},
+		"cafedb7d65d4ae36": {
+			"parent": "cafea971c439e497",
+			"name": "SetPiece_Activator_Dialogue",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_dialogue.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -0.001,
+							"y": -0.463,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -179.907
+						}
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rOrientToTransform": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "d6ed3028a877d200",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bForceVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_generic_offer_text.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/dialogue_activators/dialogueactivators_marrakesh.sweetmenutext?/dialogueactivators_marrakesh_spider_massage_description.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "ed7f8107-3921-424b-86f7-704e338d836e"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_sPromptDescriptionText": {
+					"type": "ZString",
+					"value": "Massage"
+				},
+				"m_sPromptText": {
+					"type": "ZString",
+					"value": "Offer"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe76a78e8d3aa9",
+						"cafee90a81e74d16",
+						"cafe479463dcd26c",
+						"cafef2b26972c64d"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"Started": {
+					"SetTrue": [
+						"cafe9a3635a471a6"
+					],
+					"SetFalse": [
+						"cafe76a78e8d3aa9"
+					]
+				}
+			}
+		},
+		"cafed045ff1ad97c": {
+			"parent": "cafed133bb1aaacc",
+			"name": "AOL_Gen_NoWay5DntBeliv_CIVFEMHI01",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ai/civfemhi01/gen_noway5dntbeliv_civfemhi01.sweetdialog].pc_dialogevent",
+						"type": "normal"
+					}
+				},
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"Aborted": {
+					"Done": [
+						"cafec99a848436f1"
+					]
+				},
+				"Completed": {
+					"Done": [
+						"cafec99a848436f1"
+					]
+				}
+			}
+		},
+		"cafeffb6fe7f68c8": {
+			"parent": "cafed133bb1aaacc",
+			"name": "VBS_ShowInteraction",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValueEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe76a78e8d3aa9"
+					]
+				}
+			}
+		},
+		"cafe5a83814f728f": {
+			"parent": "cafe1b1f5d40da71",
 			"name": "VBB_Requested05",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"

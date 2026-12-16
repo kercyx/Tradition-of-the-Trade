@@ -28,7 +28,8 @@ const chameleonOutfits = Object.values({
 	"piano black": "8546e94d-a270-4190-ab72-d5dae02a833e",
 	"granite grey": "cebd2b06-eda0-44ed-a6e0-6dcc8068ea8d",
 	"hotel robes": "23deaaaf-d0af-41a5-98a3-e2708670083f",
-	police: "090b6cfd-0335-4ad5-8139-5c17388a1910"
+	police: "090b6cfd-0335-4ad5-8139-5c17388a1910",
+	masseur: "138eda40-501a-48b8-affc-928321566a4e,"
 })
 
 /**

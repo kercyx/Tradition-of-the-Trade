@@ -627646,7 +627646,7 @@
 				},
 				"DiffuseColor": {
 					"type": "SColorRGB",
-					"value": "#e6e976"
+					"value": "#fff9e8"
 				},
 				"m_vAngularAttenuation": {
 					"type": "SVector2",
@@ -646606,7 +646606,7 @@
 				},
 				"m_PostfilterParametersID": {
 					"type": "int32",
-					"value": 6
+					"value": 5
 				}
 			},
 			"subsets": {
@@ -699286,8 +699286,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 58.37337,
-							"y": -142.72772,
+							"x": 52.531696,
+							"y": -89.74752,
 							"z": 49.616768
 						},
 						"rotation": {
@@ -699300,8 +699300,8 @@
 				"m_vGlobalSize": {
 					"type": "SVector3",
 					"value": {
-						"x": 96.7979965209961,
-						"y": 74.427001953125,
+						"x": 106.7979965209961,
+						"y": 45.22700119018555,
 						"z": 9.090999603271484
 					}
 				},
@@ -717368,7 +717368,8 @@
 							"ref": "158be035048cd4e5",
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 						},
-						"cafefec1ff2127d7"
+						"cafefec1ff2127d7",
+						"cafe0c8afc878d5e"
 					],
 					"postInit": true
 				},
@@ -1149627,8 +1149628,8 @@
 					"type": "SVector3",
 					"value": {
 						"x": 17.5,
-						"y": 50,
-						"z": 6
+						"y": 50.0,
+						"z": 5.800000190734863
 					}
 				},
 				"m_eidParent": {
@@ -1367074,9 +1367075,118 @@
 					"fffffffffffffffe"
 				]
 			}
+		},
+		"cafe7907ec46e012": {
+			"parent": "cafec9093732dbc9",
+			"name": "Boat Exit",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafebf39d1bb5a66": {
+			"parent": "cafe7907ec46e012",
+			"name": "ItemSpawner",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 74.26083,
+							"y": -76.56076,
+							"z": 72.03482
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 176.3412
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe30db0db7fe40",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe30db0db7fe40": {
+			"parent": "cafe7907ec46e012",
+			"name": "ItemKey_Exit Key _Speedboat_",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "2cac278e-49a1-47d7-893e-ecc98f35a739"
+				}
+			}
 		}
 	},
 	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "35e752b8fd4a2d78",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_zika.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "158be035048cd4e5",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "38625bdf224042c4",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						"cafe0c8afc878d5e",
+						"cafefec1ff2127d7",
+						"cafe9d1efeaa837d"
+					]
+				},
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "38625bdf224042c4",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						{
+							"ref": "158be035048cd4e5",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+						},
+						"cafefec1ff2127d7",
+						"cafe9d1efeaa837d"
+					]
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "f597a111dba82911",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_rToolKeywordRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "fe11292302790938",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				}
+			}
+		},
 		{
 			"entities": [
 				{
@@ -1368189,6 +1368299,36 @@
 		{
 			"entities": [
 				{
+					"ref": "991fca03dd6e1c4d",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "362d2bd83618f153",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "b1981b6c4ba3d6cb",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "33e242e0bdab2d91",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "30561f0db69a4ef4",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"Music_AmbientBiome": {
+					"type": "int32",
+					"value": 3
+				}
+			}
+		},
+		{
+			"entities": [
+				{
 					"ref": "e80ba9b6744a67a7",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				},
@@ -1368397,10 +1368537,6 @@
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				},
 				{
-					"ref": "b1981b6c4ba3d6cb",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-				},
-				{
 					"ref": "61e29a20e0fddf5c",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				},
@@ -1368410,10 +1368546,6 @@
 				},
 				{
 					"ref": "ca78d833c1b186a0",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-				},
-				{
-					"ref": "33e242e0bdab2d91",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				},
 				{
@@ -1368429,14 +1368561,6 @@
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				},
 				{
-					"ref": "30561f0db69a4ef4",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-				},
-				{
-					"ref": "362d2bd83618f153",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-				},
-				{
 					"ref": "2275543c675bf793",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				},
@@ -1368446,10 +1368570,6 @@
 				},
 				{
 					"ref": "c70406f94254f270",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-				},
-				{
-					"ref": "991fca03dd6e1c4d",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 				},
 				{

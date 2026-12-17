@@ -53,7 +53,7 @@ const budapestChallenges = [
 				Description:
 					"UI_CHALLENGES_BUDAPEST_ELIMINATE_FRANTZ_SHOWER_DESC",
 				Rewards: {
-					MasteryXP: 4000
+					MasteryXP: 2000
 				},
 				Drops: [],
 				IsPlayable: true,

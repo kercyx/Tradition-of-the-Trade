@@ -11585,7 +11585,7 @@
 				},
 				"m_eRequiredVoiceVariation": {
 					"type": "EActorVoiceVariation",
-					"value": "eAVV_CIVMALEHI01"
+					"value": "eAVV_MAELSTROM"
 				},
 				"m_InventoryItemKeys": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -30296,6 +30296,10 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
+				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVFEM09"
 				}
 			},
 			"subsets": {
@@ -38728,7 +38732,7 @@
 				},
 				"m_eRequiredVoiceVariation": {
 					"type": "EActorVoiceVariation",
-					"value": "eAVV_CIVMALEES01"
+					"value": "eAVV_STRANDBERG"
 				},
 				"m_sActorName": {
 					"type": "ZString",
@@ -50288,7 +50292,7 @@
 				},
 				"m_eRequiredVoiceVariation": {
 					"type": "EActorVoiceVariation",
-					"value": "eAVV_CIVMALE02"
+					"value": "eAVV_MENDOLA"
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -64866,7 +64870,7 @@
 			}
 		},
 		"cafe163201158e2d": {
-			"parent": "cafe84bb19b487a6",
+			"parent": "cafed9cf5c15a566",
 			"name": "Woman_date_VIP_coreloop",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -64905,62 +64909,6 @@
 						"cafef7de76a294d5"
 					]
 				}
-			}
-		},
-		"cafea297d712a363": {
-			"parent": "cafe1f2428dd1e25",
-			"name": "Any Drama Active",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe163201158e2d"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				}
-			}
-		},
-		"cafe1f2428dd1e25": {
-			"parent": "cafe84bb19b487a6",
-			"name": "Drama Active",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafea297d712a363"
-					],
-					"postInit": true
-				}
-			}
-		},
-		"cafe84bb19b487a6": {
-			"parent": "cafed9cf5c15a566",
-			"name": "Core loop",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				}
-			},
-			"propertyAliases": {
-				"m_aHigherPriority": [
-					{
-						"originalProperty": "m_aHigherPriority",
-						"originalEntity": "cafe163201158e2d"
-					}
-				]
-			},
-			"exposedInterfaces": {
-				"ZValueBoolBasic": "cafe1f2428dd1e25"
 			}
 		},
 		"cafef7de76a294d5": {
@@ -65083,7 +65031,7 @@
 			}
 		},
 		"cafe12a7048a71ea": {
-			"parent": "cafeedc4843b11a9",
+			"parent": "cafe6cd300293bb6",
 			"name": "Guy on date VIP",
 			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -65122,62 +65070,6 @@
 						"cafe43ede9d1b7e5"
 					]
 				}
-			}
-		},
-		"cafe05746190bd91": {
-			"parent": "cafe9d40a0228ef2",
-			"name": "Any Drama Active",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe12a7048a71ea"
-					]
-				},
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "ANY"
-				}
-			}
-		},
-		"cafe9d40a0228ef2": {
-			"parent": "cafeedc4843b11a9",
-			"name": "Drama Active",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe05746190bd91"
-					],
-					"postInit": true
-				}
-			}
-		},
-		"cafeedc4843b11a9": {
-			"parent": "cafe6cd300293bb6",
-			"name": "Core loop",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aHigherPriority": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": []
-				}
-			},
-			"propertyAliases": {
-				"m_aHigherPriority": [
-					{
-						"originalProperty": "m_aHigherPriority",
-						"originalEntity": "cafe12a7048a71ea"
-					}
-				]
-			},
-			"exposedInterfaces": {
-				"ZValueBoolBasic": "cafe9d40a0228ef2"
 			}
 		},
 		"cafe43ede9d1b7e5": {
@@ -85658,7 +85550,7 @@
 				},
 				"m_eRequiredVoiceVariation": {
 					"type": "EActorVoiceVariation",
-					"value": "eAVV_CIVMALE07"
+					"value": "eAVV_STRANDBERG"
 				},
 				"m_aEnforcedOutfits": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -86568,6 +86460,20 @@
 				"m_OutfitRepositoryID": {
 					"type": "ZGuid",
 					"value": "0175a893-bd88-432d-b41a-fd2f4e58f25d"
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "a1f0b0cdd9c9e0f1",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_corridors_wing_b.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_Undefined"
 				}
 			}
 		},

@@ -1087693,66 +1087693,11 @@
 				]
 			}
 		},
-		"feed7a69c060b247": {
-			"parent": "fffffffffffffffe",
-			"name": "FOR TESTING - to delete at the end",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
 		"feed0dfbbc20718f": {
 			"parent": "cafeccf7c4fd0936",
 			"name": "Rooms",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"feedbfc548d56fef": {
-			"parent": "feed7a69c060b247",
-			"name": "Staff keycard Item",
-			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
-			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
-			"properties": {
-				"m_RepositoryId": {
-					"type": "ZGuid",
-					"value": "b18bd06d-9cf2-4e2e-bff6-188034f558b2"
-				}
-			}
-		},
-		"feed2db44f25888b": {
-			"parent": "feedbfc548d56fef",
-			"name": "ItemSpawner Staff Keycard",
-			"factory": "[modules:/zitemspawner.class].pc_entitytype",
-			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0.0,
-							"y": 0.0,
-							"z": 1.0
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_eRoomBehaviour": {
-					"type": "ZSpatialEntity.ERoomBehaviour",
-					"value": "ROOM_DYNAMIC"
-				},
-				"m_rMainItemKey": {
-					"type": "SEntityTemplateReference",
-					"value": "feedbfc548d56fef",
-					"postInit": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe5757ac86e86e",
-					"postInit": true
-				}
-			}
 		},
 		"feedc080128c9132": {
 			"parent": "feed00df5f9305bb",
@@ -1352200,8 +1352145,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 98.573,
-							"y": 8.774934,
+							"x": 100.573,
+							"y": -24.725,
 							"z": 72.063995
 						},
 						"rotation": {
@@ -1352219,7 +1352164,7 @@
 					"type": "SVector3",
 					"value": {
 						"x": 2.1600000858306885,
-						"y": 22.36400032043457,
+						"y": 18.06399917602539,
 						"z": 1.6744699478149414
 					}
 				},
@@ -1368752,6 +1368697,45 @@
 						"cafe88593f49e24c"
 					],
 					"postInit": true
+				}
+			}
+		},
+		"cafea7f604b12c09": {
+			"parent": "cafe453e2d321ade",
+			"name": "PFBox 14",
+			"factory": "[modules:/zpfboxentity.class].pc_entitytype",
+			"blueprint": "[modules:/zpfboxentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 98.573,
+							"y": 8.774934,
+							"z": 72.063995
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -90.0
+						}
+					}
+				},
+				"m_eType": {
+					"type": "EPathFinderBoxType",
+					"value": "PFBT_EXCLUDE_MESH_COLLISION"
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 2.1600000858306885,
+						"y": 22.36400032043457,
+						"z": 1.6744699478149414
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
 				}
 			}
 		}

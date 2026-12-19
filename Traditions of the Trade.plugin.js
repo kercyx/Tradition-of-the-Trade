@@ -1977,9 +1977,9 @@ const budapestChallenges = [
 				CategoryName:
 					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 				Icon: "challenge_category_feats",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
+				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
+				Type: "location",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},

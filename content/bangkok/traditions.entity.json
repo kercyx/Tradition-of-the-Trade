@@ -1355228,10 +1355228,10 @@
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
 		"cafecb16b9890fa3": {
-			"parent": "cafe5fb0077a0b9f",
+			"parent": "cafe65ed05557a51",
 			"name": "VolumeBox jaccuzzi Bouchet - 3 - changing room",
-			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
-			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1355256,44 +1355256,9 @@
 						"z": 2.5
 					}
 				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": {
-						"ref": "d660c97b65c97fa5",
-						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
-					},
-					"postInit": true
-				}
-			}
-		},
-		"cafec71520c258b0": {
-			"parent": "cafe5fb0077a0b9f",
-			"name": "VolumeBox jaccuzzi 4 - always trespassing",
-			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
-			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0.57388306,
-							"y": -2.5639899,
-							"z": 0.35271454
-						},
-						"rotation": {
-							"x": -0.0,
-							"y": 0.0,
-							"z": -0.0
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 4.599999904632568,
-						"y": 3.900000095367432,
-						"z": 2.5
-					}
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_HIGH"
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -1355306,10 +1355271,10 @@
 			}
 		},
 		"cafe9e93e8b09187": {
-			"parent": "cafe5fb0077a0b9f",
+			"parent": "cafe83baa0ed5ae6",
 			"name": "VolumeBox jaccuzzi Bouchet - 1 - jacuzzi",
-			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
-			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1355334,6 +1355299,10 @@
 						"z": 2.5
 					}
 				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_HIGH"
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": {
@@ -1355345,10 +1355314,10 @@
 			}
 		},
 		"cafe88593f49e24c": {
-			"parent": "cafe5fb0077a0b9f",
+			"parent": "cafef9e726a62df4",
 			"name": "VolumeBox jaccuzzi Bouchet - 2 - shower room",
-			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
-			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"factory": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/disguise.template?/disguisezonevolume.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -1355373,6 +1355342,10 @@
 						"z": 2.5
 					}
 				},
+				"m_order": {
+					"type": "EEntityOrdering",
+					"value": "EO_HIGH"
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": {
@@ -1355382,12 +1355355,6 @@
 					"postInit": true
 				}
 			}
-		},
-		"cafe5fb0077a0b9f": {
-			"parent": "fffffffffffffffe",
-			"name": "NEW VOLUMEBOXES",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
 		"cafe49f4536b64cf": {
 			"parent": "feed7f96584d7e28",
@@ -1368677,6 +1368644,114 @@
 				"m_bSpawnOnStart": {
 					"type": "bool",
 					"value": true
+				}
+			}
+		},
+		"cafed21d0e619679": {
+			"parent": "cafef4a5e804f785",
+			"name": "Bouchet trespassing rules",
+			"factory": "[modules:/ztrespassingruleentity.class].pc_entitytype",
+			"blueprint": "[modules:/ztrespassingruleentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bDeepTrespassing": {
+					"type": "bool",
+					"value": false
+				},
+				"m_Zones": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe65ed05557a51",
+						"cafe83baa0ed5ae6",
+						"cafef9e726a62df4"
+					]
+				},
+				"m_ExcludedFromDeepTrespassingProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_KeeperProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafefec1ff2127d7",
+						"cafeece1c33b1342"
+					],
+					"postInit": true
+				},
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafefec1ff2127d7"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe83baa0ed5ae6": {
+			"parent": "cafed21d0e619679",
+			"name": "Jacuzzi",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_aExitPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe9e93e8b09187"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafe65ed05557a51": {
+			"parent": "cafed21d0e619679",
+			"name": "Changing",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_aExitPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafecb16b9890fa3"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafef9e726a62df4": {
+			"parent": "cafed21d0e619679",
+			"name": "Shower",
+			"factory": "[modules:/zdisguisezoneentity.class].pc_entitytype",
+			"blueprint": "[modules:/zdisguisezoneentity.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_aExitPoints": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe88593f49e24c"
+					],
+					"postInit": true
 				}
 			}
 		}

@@ -174,11 +174,7 @@
 				}
 			},
 			"events": {
-				"EventReceived": {
-					"Increment": [
-						"cafe307143b64430"
-					]
-				}
+				"EventReceived": { "Increment": ["cafe307143b64430"] }
 			}
 		},
 		"cafeb946c1a92594": {
@@ -240,16 +236,8 @@
 				}
 			},
 			"events": {
-				"OnPickDone": {
-					"Pick": [
-						"cafe03450fb8578f"
-					]
-				},
-				"OnPickFailed": {
-					"Pick": [
-						"cafefc0d1ca3810a"
-					]
-				}
+				"OnPickDone": { "Pick": ["cafe03450fb8578f"] },
+				"OnPickFailed": { "Pick": ["cafefc0d1ca3810a"] }
 			}
 		},
 		"cafecebaea7885bb": {
@@ -259,12 +247,8 @@
 			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
 			"events": {
 				"EventOccurred": {
-					"Pick": [
-						"cafe03450fb8578f"
-					],
-					"TransmitTrue": [
-						"cafeb946c1a92594"
-					]
+					"Pick": ["cafe03450fb8578f"],
+					"TransmitTrue": ["cafeb946c1a92594"]
 				}
 			}
 		},
@@ -296,10 +280,7 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafe3d46e16a8a19"
 				},
-				"m_nCompareTo": {
-					"type": "int32",
-					"value": 4
-				},
+				"m_nCompareTo": { "type": "int32", "value": 4 },
 				"m_eEvaluation": {
 					"type": "ZValueInt_Evaluation.EEvaluationType",
 					"value": "NOT_EQUAL"
@@ -317,13 +298,7 @@
 					"value": "cafef2d97a3e7803"
 				}
 			},
-			"events": {
-				"EventReceived": {
-					"Pick": [
-						"cafedd03d1e3a9ab"
-					]
-				}
-			}
+			"events": { "EventReceived": { "Pick": ["cafedd03d1e3a9ab"] } }
 		},
 		"cafe7055d2b9aaf7": {
 			"parent": "cafe9e3439f178ce",
@@ -388,9 +363,7 @@
 				},
 				"m_aRandomEffects": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe22c6c598b8c2"
-					]
+					"value": ["cafe7bd8e24f087a", "cafe22c6c598b8c2"]
 				},
 				"m_rForbiddenKeywords": {
 					"type": "SEntityTemplateReference",
@@ -404,6 +377,19 @@
 			"factory": "[assembly:/_pro/design/setpieces/unique/setpieces_traditions_unique.template?/keyword_traditions_roomsafe_pickedowner.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpieces_traditions_unique.template?/keyword_traditions_roomsafe_pickedowner.entitytemplate].pc_entityblueprint"
 		},
+		"cafe7bd8e24f087a": {
+			"parent": "cafedd03d1e3a9ab",
+			"name": "Exclude picked target",
+			"factory": "[modules:/zactorpickereffectkeyword.class].pc_entitytype",
+			"blueprint": "[modules:/zactorpickereffectkeyword.class].pc_entityblueprint",
+			"properties": {
+				"m_rAddKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": "cafedb36d4eee1ad",
+					"postInit": true
+				}
+			}
+		},
 		"cafe22c6c598b8c2": {
 			"parent": "cafe67899e564b14",
 			"name": "ActorPickerEffectReference",
@@ -411,15 +397,9 @@
 			"blueprint": "[modules:/zactorpickereffectreference.class].pc_entityblueprint",
 			"events": {
 				"OnIActor": {
-					"SetActor": [
-						"cafea903233f7a3b"
-					],
-					"RemoveActor": [
-						"cafedd03d1e3a9ab"
-					],
-					"In": [
-						"cafeb80ba59b055d"
-					]
+					"SetActor": ["cafea903233f7a3b"],
+					"RemoveActor": ["cafedd03d1e3a9ab"],
+					"In": ["cafeb80ba59b055d"]
 				}
 			}
 		},
@@ -428,13 +408,7 @@
 			"name": "Send event for actor",
 			"factory": "[modules:/zactormetricvalueentity.class].pc_entitytype",
 			"blueprint": "[modules:/zactormetricvalueentity.class].pc_entityblueprint",
-			"events": {
-				"ActorSet": {
-					"GetValue": [
-						"cafef818b13e5b5b"
-					]
-				}
-			}
+			"events": { "ActorSet": { "GetValue": ["cafef818b13e5b5b"] } }
 		},
 		"cafef818b13e5b5b": {
 			"parent": "cafe67899e564b14",
@@ -446,18 +420,9 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafea903233f7a3b"
 				},
-				"m_name": {
-					"type": "ZString",
-					"value": "ActorTarget"
-				}
+				"m_name": { "type": "ZString", "value": "ActorTarget" }
 			},
-			"events": {
-				"Value": {
-					"SetValue": [
-						"cafe1431dad76d70"
-					]
-				}
-			}
+			"events": { "Value": { "SetValue": ["cafe1431dad76d70"] } }
 		},
 		"cafe1431dad76d70": {
 			"parent": "cafe67899e564b14",
@@ -465,18 +430,9 @@
 			"factory": "[modules:/zcontractsevententity.class].pc_entitytype",
 			"blueprint": "[modules:/zcontractsevententity.class].pc_entityblueprint",
 			"properties": {
-				"m_bSendDirectly": {
-					"type": "bool",
-					"value": true
-				},
-				"m_sName": {
-					"type": "ZString",
-					"value": "TargetPicked"
-				},
-				"m_bTriggerOnValue": {
-					"type": "bool",
-					"value": true
-				}
+				"m_bSendDirectly": { "type": "bool", "value": true },
+				"m_sName": { "type": "ZString", "value": "TargetPicked" },
+				"m_bTriggerOnValue": { "type": "bool", "value": true }
 			}
 		},
 		"cafe67899e564b14": {
@@ -490,13 +446,7 @@
 			"name": "VariantToVoidConverter",
 			"factory": "[modules:/zvarianttovoidconverterentity.class].pc_entitytype",
 			"blueprint": "[modules:/zvarianttovoidconverterentity.class].pc_entityblueprint",
-			"events": {
-				"Out": {
-					"In": [
-						"cafea5a4115870dc"
-					]
-				}
-			}
+			"events": { "Out": { "In": ["cafea5a4115870dc"] } }
 		},
 		"cafea5a4115870dc": {
 			"parent": "cafe22c6c598b8c2",
@@ -504,18 +454,9 @@
 			"factory": "[assembly:/_pro/scenes/missions/ancestral/helpers_bulldog.template?/ld_helper_signalbranch.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/scenes/missions/ancestral/helpers_bulldog.template?/ld_helper_signalbranch.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"OutputsEnabled": {
-					"type": "int32",
-					"value": 1
-				}
+				"OutputsEnabled": { "type": "int32", "value": 1 }
 			},
-			"events": {
-				"Out1": {
-					"In": [
-						"cafe88d6df14218c"
-					]
-				}
-			}
+			"events": { "Out1": { "In": ["cafe88d6df14218c"] } }
 		},
 		"cafe88d6df14218c": {
 			"parent": "cafea5a4115870dc",
@@ -523,19 +464,12 @@
 			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"Delay time (ms)": {
-					"type": "int32",
-					"value": 100
-				}
+				"Delay time (ms)": { "type": "int32", "value": 100 }
 			},
 			"events": {
 				"Out": {
-					"Pick": [
-						"cafedd03d1e3a9ab"
-					],
-					"Trigger": [
-						"cafe1185187511ec"
-					]
+					"Pick": ["cafedd03d1e3a9ab"],
+					"Trigger": ["cafe1185187511ec"]
 				}
 			}
 		},
@@ -545,18 +479,12 @@
 			"factory": "[modules:/zcontractsevententity.class].pc_entitytype",
 			"blueprint": "[modules:/zcontractsevententity.class].pc_entityblueprint",
 			"properties": {
-				"m_bSendDirectly": {
-					"type": "bool",
-					"value": true
-				},
+				"m_bSendDirectly": { "type": "bool", "value": true },
 				"m_sName": {
 					"type": "ZString",
 					"value": "TargetsPickedDoneEvent"
 				},
-				"m_bTriggerOnValue": {
-					"type": "bool",
-					"value": true
-				}
+				"m_bTriggerOnValue": { "type": "bool", "value": true }
 			}
 		}
 	},
@@ -571,10 +499,7 @@
 			"properties": {
 				"m_pTitleResource": {
 					"type": "ZRuntimeResourceID",
-					"value": {
-						"id": "00C685B9D370F045",
-						"type": "normal"
-					}
+					"value": { "id": "00C685B9D370F045", "type": "normal" }
 				}
 			}
 		},
@@ -598,6 +523,10 @@
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 						}
 					]
+				},
+				"m_ItemRepositoryId": {
+					"type": "ZGuid",
+					"value": "44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"
 				}
 			}
 		},
@@ -621,6 +550,10 @@
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 						}
 					]
+				},
+				"m_ItemRepositoryId": {
+					"type": "ZGuid",
+					"value": "44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"
 				}
 			}
 		},
@@ -644,6 +577,10 @@
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 						}
 					]
+				},
+				"m_ItemRepositoryId": {
+					"type": "ZGuid",
+					"value": "44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"
 				}
 			}
 		},
@@ -667,6 +604,10 @@
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 						}
 					]
+				},
+				"m_ItemRepositoryId": {
+					"type": "ZGuid",
+					"value": "44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"
 				}
 			}
 		},
@@ -690,6 +631,10 @@
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 						}
 					]
+				},
+				"m_ItemRepositoryId": {
+					"type": "ZGuid",
+					"value": "44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"
 				}
 			}
 		},
@@ -713,6 +658,10 @@
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 						}
 					]
+				},
+				"m_ItemRepositoryId": {
+					"type": "ZGuid",
+					"value": "44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"
 				}
 			}
 		},
@@ -736,6 +685,10 @@
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 						}
 					]
+				},
+				"m_ItemRepositoryId": {
+					"type": "ZGuid",
+					"value": "44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"
 				}
 			}
 		},
@@ -759,45 +712,7 @@
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
 						}
 					]
-				}
-			}
-		},
-		{
-			"entities": [
-				{
-					"ref": "feed32ecc7e86c71",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 				},
-				{
-					"ref": "feed51df0f25e61b",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-				},
-				{
-					"ref": "feed276a4af67c74",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-				},
-				{
-					"ref": "feed96561cbeb5cf",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-				},
-				{
-					"ref": "feeda6e1bca2c7a7",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-				},
-				{
-					"ref": "feede11fbb44f1ec",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-				},
-				{
-					"ref": "feedbc8085e0affe",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-				},
-				{
-					"ref": "feedf875011da04b",
-					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
-				}
-			],
-			"properties": {
 				"m_ItemRepositoryId": {
 					"type": "ZGuid",
 					"value": "44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"
@@ -831,10 +746,7 @@
 	],
 	"quickEntityVersion": 3.2,
 	"extraFactoryReferences": [
-		{
-			"id": "00C685B9D370F045",
-			"type": "normal"
-		}
+		{ "id": "00C685B9D370F045", "type": "normal" }
 	],
 	"extraBlueprintReferences": [],
 	"comments": []

@@ -34952,8 +34952,12 @@
 				},
 				"m_aEnforcedOutfits": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [],
-					"postInit": true
+					"value": [
+						{
+							"ref": "cafe5e9c4a0a29f2",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+						}
+					]
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -35234,14 +35238,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 87.8309,
-							"y": 5.656793,
-							"z": 71.28619
+							"x": 95.048706,
+							"y": -47.678185,
+							"z": 54.981003
 						},
 						"rotation": {
-							"x": -0.0,
+							"x": 0.0,
 							"y": 0.0,
-							"z": -110.29907
+							"z": -75.1243
 						}
 					}
 				},
@@ -35286,6 +35290,11 @@
 					"value": [
 						null
 					],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
 					"postInit": true
 				}
 			},
@@ -35561,6 +35570,29 @@
 						"cafef9f7d63b3fe9"
 					],
 					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": [
+						"cafe3c5f43bb8879"
+					]
+				},
+				"OnTrue": {
+					"Enable": [
+						{
+							"ref": "cafe164ef14b3b67",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+						}
+					]
+				},
+				"OnFalse": {
+					"Disable": [
+						{
+							"ref": "cafe164ef14b3b67",
+							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/tod_zika_day.brick].pc_entitytype"
+						}
+					]
 				}
 			}
 		},

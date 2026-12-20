@@ -225,6 +225,7 @@ jobs:
                   exclude_types: other,docs,chore,build,ci,amend,refactor
 
             - name: Optimize PNGs
+              if: ${{ steps.newVersion.outputs.new-release-version }}
               run: |
                   oxipng -o 5 -r .
 

@@ -159,6 +159,45 @@ async function main() {
 			4
 		)
 	)
+
+	const savedNpcs = JSON.parse(await readFile(NPCS_PATH))
+	const nameCounts = new Map()
+	for (const npc of Object.values(savedNpcs)) {
+		nameCounts.set(npc.Name, (nameCounts.get(npc.Name) ?? 0) + 1)
+	}
+	const duplicateNames = Object.entries(savedNpcs).filter(
+		([, npc]) => nameCounts.get(npc.Name) > 1
+	)
+	for (const [id, npc] of duplicateNames) {
+		const message = `NPC ${id} has non-unique name ${npc.Name}!`
+		if (process.env.GITHUB_ACTIONS) {
+			console.log(
+				`::warning::${message.replace(/%/g, "%25").replace(/\r/g, "%0D").replace(/\n/g, "%0A")}`
+			)
+		} else {
+			console.log(message)
+		}
+	}
+	if (
+		duplicateNames.length > 0 &&
+		process.env.GITHUB_ACTIONS &&
+		process.env.GITHUB_STEP_SUMMARY
+	) {
+		const lines = [
+			"### :memo: The following NPCs were found to have non-unique names:",
+			"",
+			...duplicateNames.map(
+				([id, npc]) =>
+					`- \`${id}\`: ${npc.Name.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\r?\n/g, " ")}`
+			),
+			""
+		]
+		await appendFile(
+			process.env.GITHUB_STEP_SUMMARY,
+			`\n${lines.join("\n")}\n`
+		)
+	}
+
 	if (unnamed.length > 0) {
 		console.log(`${unnamed.length} NPCs to name properly.`)
 

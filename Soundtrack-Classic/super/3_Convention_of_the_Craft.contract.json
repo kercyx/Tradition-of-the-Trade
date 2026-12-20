@@ -23,135 +23,573 @@
 					"Scope": "session",
 					"States": {
 						"Start": {
-							"ItemPickedUp": [
-								{
-									"Condition": {
-										"$eq": [
-											"$Value.RepositoryId",
-											"44bf09ab-b0a5-4dd3-a0be-ad6166d445c0"
-										]
-									},
-									"Transition": "Success"
-								}
-							]
+							"TargetsPickedDoneEvent": {
+								"Transition": "Success"
+							}
 						}
 					}
 				}
 			},
 			{
+				"_comment": "----- Eliminate Walsh -----",
+				"Id": "e85cc1fc-c38a-4c8f-9193-5f7f718007fb",
+				"Primary": true,
+				"IgnoreIfInactive": true,
+				"OnInactive": {
+					"IfCompleted": {
+						"State": "Completed"
+					}
+				},
 				"Activation": {
 					"$eq": [
-						"$0c5eb0aa-6b87-4006-a80a-074612c9e782",
+						"$84ea8ee1-da2c-4382-b37a-1ac386bcc880",
 						"Completed"
 					]
 				},
-				"Comment": "--- Eliminate the Targets ---",
-				"Id": "9b045f92-a4fe-4252-a593-bc1983e3219ef",
-				"ObjectiveType": "custom",
-				"IgnoreIfInactive": true,
-				"CounterVisibleInTile": false,
-				"UpdateActivationWhileCompleted": true,
-				"OnInactive": {
+				"SuccessEvent": {
+					"EventName": "Kill",
+					"EventValues": {
+						"RepositoryId": "1907f1c6-ed0e-4c94-836b-bf10198f4f4a"
+					}
+				}
+			},
+			{
+				"_comment": "----- Hide objective to eliminate Walsh -----",
+				"Id": "84ea8ee1-da2c-4382-b37a-1ac386bcc880",
+				"Category": "Condition",
+				"ExcludeFromScoring": true,
+				"OnActive": {
+					"IfInProgress": {
+						"Visible": false
+					},
 					"IfCompleted": {
-						"State": "InProgress"
+						"Visible": false
+					},
+					"IfFailed": {
+						"Visible": false
 					}
 				},
-				"Image": "images/contracts/gamechangers/gamechanger_global_nonontargetkillpenalty.jpg",
-				"BriefingName": "$loc UI_CONTRACT_VS_RACE_TARGETS_OBJ",
-				"BriefingText": "$loc UI_CONTRACT_TRADITIONS_COTC_ELIMINATE_OBJ_DESC",
-				"Category": "primary",
+				"ObjectiveType": "custom",
 				"Type": "statemachine",
-				"HUDTemplate": {
-					"display": "$loc UI_CONTRACT_VS_RACE_TARGETS_OBJ"
-				},
 				"Definition": {
-					"ContextListeners": {
-						"TargetsCounter": {
-							"type": "objective-counter",
-							"header": "UI_CONTRACT_WHITEDRYAS_OBJ_COUNTER"
-						}
-					},
 					"Context": {
-						"KilledActors": [],
-						"Targets": [],
-						"TargetsCounter": 0
+						"Targets": []
 					},
 					"States": {
 						"Start": {
-							"TargetPicked": [
-								{
-									"Actions": {
-										"$inc": "TargetsCounter",
-										"$pushunique": [
-											"Targets",
-											"$Value.RepositoryId"
+							"TargetPicked": {
+								"Condition": {
+									"$eq": [
+										"$Value.RepositoryId",
+										"1907f1c6-ed0e-4c94-836b-bf10198f4f4a"
+									]
+								},
+								"Transition": "Success"
+							}
+						}
+					}
+				}
+			},
+			{
+				"_comment": "----- Eliminate Kalu -----",
+				"Id": "131ab95f-ae12-4c85-bb82-20b50579e888",
+				"Primary": true,
+				"IgnoreIfInactive": true,
+				"OnInactive": {
+					"IfCompleted": {
+						"State": "Completed"
+					}
+				},
+				"Activation": {
+					"$eq": [
+						"$979738b9-ce78-464d-8b80-ded5470cead1",
+						"Completed"
+					]
+				},
+				"SuccessEvent": {
+					"EventName": "Kill",
+					"EventValues": {
+						"RepositoryId": "0d7500fa-c923-4c71-b5b1-1a84e69c8ea3"
+					}
+				}
+			},
+			{
+				"_comment": "----- Hide objective to eliminate Kalu -----",
+				"Id": "979738b9-ce78-464d-8b80-ded5470cead1",
+				"Category": "Condition",
+				"ExcludeFromScoring": true,
+				"OnActive": {
+					"IfInProgress": {
+						"Visible": false
+					},
+					"IfCompleted": {
+						"Visible": false
+					},
+					"IfFailed": {
+						"Visible": false
+					}
+				},
+				"ObjectiveType": "custom",
+				"Type": "statemachine",
+				"Definition": {
+					"Context": {
+						"Targets": []
+					},
+					"States": {
+						"Start": {
+							"TargetPicked": {
+								"Condition": {
+									"$eq": [
+										"$Value.RepositoryId",
+										"0d7500fa-c923-4c71-b5b1-1a84e69c8ea3"
+									]
+								},
+								"Transition": "Success"
+							}
+						}
+					}
+				}
+			},
+			{
+				"_comment": "----- Eliminate Binner -----",
+				"Id": "83067790-0132-4c9d-aee8-3ff5322d3d7e",
+				"Primary": true,
+				"IgnoreIfInactive": true,
+				"OnInactive": {
+					"IfCompleted": {
+						"State": "Completed"
+					}
+				},
+				"Activation": {
+					"$eq": [
+						"$85d32ad3-c7ed-4c1c-a001-4f169a3d2c64",
+						"Completed"
+					]
+				},
+				"SuccessEvent": {
+					"EventName": "Kill",
+					"EventValues": {
+						"RepositoryId": "a1257ecd-c266-4230-b29a-1b2e2f3c8d62"
+					}
+				}
+			},
+			{
+				"_comment": "----- Hide objective to eliminate Binner -----",
+				"Id": "85d32ad3-c7ed-4c1c-a001-4f169a3d2c64",
+				"Category": "Condition",
+				"ExcludeFromScoring": true,
+				"OnActive": {
+					"IfInProgress": {
+						"Visible": false
+					},
+					"IfCompleted": {
+						"Visible": false
+					},
+					"IfFailed": {
+						"Visible": false
+					}
+				},
+				"ObjectiveType": "custom",
+				"Type": "statemachine",
+				"Definition": {
+					"Context": {
+						"Targets": []
+					},
+					"States": {
+						"Start": {
+							"TargetPicked": {
+								"Condition": {
+									"$eq": [
+										"$Value.RepositoryId",
+										"a1257ecd-c266-4230-b29a-1b2e2f3c8d62"
+									]
+								},
+								"Transition": "Success"
+							}
+						}
+					}
+				}
+			},
+			{
+				"_comment": "----- Eliminate Sheikh -----",
+				"Id": "fb178ef5-49ff-47df-9036-b3694fb29a17",
+				"Primary": true,
+				"IgnoreIfInactive": true,
+				"OnInactive": {
+					"IfCompleted": {
+						"State": "Completed"
+					}
+				},
+				"Activation": {
+					"$eq": [
+						"$f6b6fda5-1b98-4b6f-8434-5bc97af03c87",
+						"Completed"
+					]
+				},
+				"SuccessEvent": {
+					"EventName": "Kill",
+					"EventValues": {
+						"RepositoryId": "7a26adfc-b1e5-4af3-942f-560770978840"
+					}
+				}
+			},
+			{
+				"_comment": "----- Hide objective to eliminate Sheikh -----",
+				"Id": "f6b6fda5-1b98-4b6f-8434-5bc97af03c87",
+				"Category": "Condition",
+				"ExcludeFromScoring": true,
+				"OnActive": {
+					"IfInProgress": {
+						"Visible": false
+					},
+					"IfCompleted": {
+						"Visible": false
+					},
+					"IfFailed": {
+						"Visible": false
+					}
+				},
+				"ObjectiveType": "custom",
+				"Type": "statemachine",
+				"Definition": {
+					"Context": {
+						"Targets": []
+					},
+					"States": {
+						"Start": {
+							"TargetPicked": {
+								"Condition": {
+									"$eq": [
+										"$Value.RepositoryId",
+										"7a26adfc-b1e5-4af3-942f-560770978840"
+									]
+								},
+								"Transition": "Success"
+							}
+						}
+					}
+				}
+			},
+			{
+				"_comment": "----- Eliminate Therese -----",
+				"Id": "3f2254b3-b452-4602-b540-568a474317b6",
+				"Primary": true,
+				"IgnoreIfInactive": true,
+				"OnInactive": {
+					"IfCompleted": {
+						"State": "Completed"
+					}
+				},
+				"Activation": {
+					"$eq": [
+						"$f45edd96-c3d4-414a-952a-986e9ce55d2e",
+						"Completed"
+					]
+				},
+				"SuccessEvent": {
+					"EventName": "Kill",
+					"EventValues": {
+						"RepositoryId": "b679caee-38c1-4c13-aeab-e3903c0df832"
+					}
+				}
+			},
+			{
+				"_comment": "----- Hide objective to eliminate Therese -----",
+				"Id": "f45edd96-c3d4-414a-952a-986e9ce55d2e",
+				"Category": "Condition",
+				"ExcludeFromScoring": true,
+				"OnActive": {
+					"IfInProgress": {
+						"Visible": false
+					},
+					"IfCompleted": {
+						"Visible": false
+					},
+					"IfFailed": {
+						"Visible": false
+					}
+				},
+				"ObjectiveType": "custom",
+				"Type": "statemachine",
+				"Definition": {
+					"Context": {
+						"Targets": []
+					},
+					"States": {
+						"Start": {
+							"TargetPicked": {
+								"Condition": {
+									"$eq": [
+										"$Value.RepositoryId",
+										"b679caee-38c1-4c13-aeab-e3903c0df832"
+									]
+								},
+								"Transition": "Success"
+							}
+						}
+					}
+				}
+			},
+			{
+				"_comment": "----- Eliminate Tren Po -----",
+				"Id": "e383e74c-52b4-443b-9953-2d26c2220d59",
+				"Primary": true,
+				"IgnoreIfInactive": true,
+				"OnInactive": {
+					"IfCompleted": {
+						"State": "Completed"
+					}
+				},
+				"Activation": {
+					"$eq": [
+						"$ee6b9570-7252-45bf-a2e0-82d9adadb3cd",
+						"Completed"
+					]
+				},
+				"SuccessEvent": {
+					"EventName": "Kill",
+					"EventValues": {
+						"RepositoryId": "04d829be-a97c-4dfe-a8cd-f9a59fb9ba03"
+					}
+				}
+			},
+			{
+				"_comment": "----- Hide objective to eliminate Tren Po -----",
+				"Id": "ee6b9570-7252-45bf-a2e0-82d9adadb3cd",
+				"Category": "Condition",
+				"ExcludeFromScoring": true,
+				"OnActive": {
+					"IfInProgress": {
+						"Visible": false
+					},
+					"IfCompleted": {
+						"Visible": false
+					},
+					"IfFailed": {
+						"Visible": false
+					}
+				},
+				"ObjectiveType": "custom",
+				"Type": "statemachine",
+				"Definition": {
+					"Context": {
+						"Targets": []
+					},
+					"States": {
+						"Start": {
+							"TargetPicked": {
+								"Condition": {
+									"$eq": [
+										"$Value.RepositoryId",
+										"04d829be-a97c-4dfe-a8cd-f9a59fb9ba03"
+									]
+								},
+								"Transition": "Success"
+							}
+						}
+					}
+				}
+			},
+			{
+				"_comment": "----- Eliminate Johansson -----",
+				"Id": "dad48ebe-14ca-4cdf-a064-93f447df26ab",
+				"Primary": true,
+				"IgnoreIfInactive": true,
+				"OnInactive": {
+					"IfCompleted": {
+						"State": "Completed"
+					}
+				},
+				"Activation": {
+					"$eq": [
+						"$5a41594a-e9aa-44dd-bb86-2321b531b32a",
+						"Completed"
+					]
+				},
+				"SuccessEvent": {
+					"EventName": "Kill",
+					"EventValues": {
+						"RepositoryId": "bd7f6349-3508-4a52-9caa-a8b9e82024db"
+					}
+				}
+			},
+			{
+				"_comment": "----- Hide objective to eliminate Johansson -----",
+				"Id": "5a41594a-e9aa-44dd-bb86-2321b531b32a",
+				"Category": "Condition",
+				"ExcludeFromScoring": true,
+				"OnActive": {
+					"IfInProgress": {
+						"Visible": false
+					},
+					"IfCompleted": {
+						"Visible": false
+					},
+					"IfFailed": {
+						"Visible": false
+					}
+				},
+				"ObjectiveType": "custom",
+				"Type": "statemachine",
+				"Definition": {
+					"Context": {
+						"Targets": []
+					},
+					"States": {
+						"Start": {
+							"TargetPicked": {
+								"Condition": {
+									"$eq": [
+										"$Value.RepositoryId",
+										"bd7f6349-3508-4a52-9caa-a8b9e82024db"
+									]
+								},
+								"Transition": "Success"
+							}
+						}
+					}
+				}
+			},
+			{
+				"_comment": "----- Eliminate Bouchet -----",
+				"Id": "67653d6f-a3c7-4b95-955f-8ced8bca63f3",
+				"Primary": true,
+				"IgnoreIfInactive": true,
+				"OnInactive": {
+					"IfCompleted": {
+						"State": "Completed"
+					}
+				},
+				"Activation": {
+					"$eq": [
+						"$7c4df6ce-b175-4258-8e30-a7ace0d4e23f",
+						"Completed"
+					]
+				},
+				"SuccessEvent": {
+					"EventName": "Kill",
+					"EventValues": {
+						"RepositoryId": "3bad7588-e5d1-4c8d-8b96-4d847fdbbdae"
+					}
+				}
+			},
+			{
+				"_comment": "----- Hide objective to eliminate Bouchet -----",
+				"Id": "7c4df6ce-b175-4258-8e30-a7ace0d4e23f",
+				"Category": "Condition",
+				"ExcludeFromScoring": true,
+				"OnActive": {
+					"IfInProgress": {
+						"Visible": false
+					},
+					"IfCompleted": {
+						"Visible": false
+					},
+					"IfFailed": {
+						"Visible": false
+					}
+				},
+				"ObjectiveType": "custom",
+				"Type": "statemachine",
+				"Definition": {
+					"Context": {
+						"Targets": []
+					},
+					"States": {
+						"Start": {
+							"TargetPicked": {
+								"Condition": {
+									"$eq": [
+										"$Value.RepositoryId",
+										"3bad7588-e5d1-4c8d-8b96-4d847fdbbdae"
+									]
+								},
+								"Transition": "Success"
+							}
+						}
+					}
+				}
+			},
+			{
+				"Id": "6f7e63bc-ac2b-43e4-bc42-4e07e680ae8b",
+				"Category": "secondary",
+				"ExcludeFromScoring": true,
+				"HideInMenu": true,
+				"BriefingText": "$loc UI_CONTRACT_FRENCHMARTINI_OBJ_CURRENCY",
+				"HUDTemplate": {
+					"display": "$loc UI_CONTRACT_FRENCHMARTINI_OBJ_CURRENCY",
+					"iconType": 9
+				},
+				"ObjectiveType": "custom",
+				"Type": "statemachine",
+				"OnActive": {
+					"IfCompleted": {
+						"Visible": false
+					}
+				},
+				"Definition": {
+					"Context": {
+						"Balance": 0,
+						"Other": ""
+					},
+					"ContextListeners": {
+						"Balance": {
+							"type": "custom",
+							"HUDTemplate": {
+								"iconType": 9,
+								"display": {
+									"$loc": {
+										"key": "UI_CONTRACT_FRENCHMARTINI_OBJ_CURRENCY",
+										"data": [
+											"$formatint $.Balance",
+											"$.Other"
 										]
 									}
 								}
-							],
-							"Kill": [
-								{
-									"Actions": {
-										"$pushunique": [
-											"KilledActors",
-											"$Value.RepositoryId"
-										]
-									}
-								},
-								{
-									"Actions": {
-										"$dec": "TargetsCounter"
-									},
-									"Condition": {
-										"$inarray": {
-											"in": "$.Targets",
-											"?": {
-												"$eq": [
-													"$.#",
-													"$Value.RepositoryId"
-												]
-											}
-										}
-									}
-								},
-								{
-									"Transition": "Check"
-								}
-							]
+							}
+						}
+					},
+					"States": {
+						"Start": {
+							"-": {
+								"Transition": "Success"
+							}
 						},
-						"Check": {
-							"-": [
+						"Success": {
+							"SetBalance": {
+								"Condition": {
+									"$gt": [
+										"$Value.Chips",
+										0
+									]
+								},
+								"Actions": {
+									"$set": [
+										"Balance",
+										"$Value.Chips"
+									]
+								},
+								"Transition": "Active"
+							}
+						},
+						"Active": {
+							"SetBalance": [
+								{
+									"Actions": {
+										"$set": [
+											"Balance",
+											"$Value.Chips"
+										]
+									}
+								},
 								{
 									"Condition": {
-										"$and": [
-											{
-												"$eq": [
-													"($.Targets).Count",
-													2
-												]
-											},
-											{
-												"$all": {
-													"in": "$.Targets",
-													"?": {
-														"$any": {
-															"in": "$.KilledActors",
-															"?": {
-																"$eq": [
-																	"$.#",
-																	"$.##"
-																]
-															}
-														}
-													}
-												}
-											}
+										"$eq": [
+											"$.Balance",
+											0
 										]
 									},
 									"Transition": "Success"
-								},
-								{
-									"Transition": "Start"
 								}
 							]
 						}

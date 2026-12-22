@@ -87526,6 +87526,615 @@
 			"name": "room 002 - day time",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe023618c9f730": {
+			"parent": "cafe274a7b51fa71",
+			"name": "Civilian bus stop 2 - phone text",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 106.44552,
+							"y": -157.50429,
+							"z": 49.688797
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 9.856523
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "913108af-07cc-4258-a560-573fe728f2b9"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "d9a3ec3a-376d-487d-8686-67bae1fca6c9"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 4
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Gombos Cseke"
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 4
+				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALEES03"
+				},
+				"m_eActorGroup": {
+					"type": "EActorGroup",
+					"value": "eAG_Group_B"
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe4cc14c54f072": {
+			"parent": "cafe023618c9f730",
+			"name": "idle 3",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2situation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2situation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe6297612afae3"
+					]
+				},
+				"m_aProvidedActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe023618c9f730"
+					]
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"propertyAliases": {
+				"m_aProvidedActors": [
+					{
+						"originalProperty": "m_aProvidedActors",
+						"originalEntity": "cafe6297612afae3"
+					}
+				]
+			}
+		},
+		"cafe6b4a585839ce": {
+			"parent": "cafe4cc14c54f072",
+			"name": "Act_MR_Stand_Phone_Text_Pace",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text_pace.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text_pace.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 106.44552,
+							"y": -157.50429,
+							"z": 49.688797
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 9.856523
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 25
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6297612afae3",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe6297612afae3": {
+			"parent": "cafe4cc14c54f072",
+			"name": "Drama2Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aProvidedActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe023618c9f730"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEnterRole": {
+					"Start": [
+						"cafe6b4a585839ce"
+					]
+				}
+			}
+		},
+		"cafe5229442fcb4f": {
+			"parent": "cafe274a7b51fa71",
+			"name": "Civilian bus stop 1 - phone text",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 139.45387,
+							"y": 70.88261,
+							"z": 49.687782
+						},
+						"rotation": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -38.8119
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "913108af-07cc-4258-a560-573fe728f2b9"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "d9a3ec3a-376d-487d-8686-67bae1fca6c9"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 6
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Takács Nándor"
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 4
+				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALEES03"
+				},
+				"m_eActorGroup": {
+					"type": "EActorGroup",
+					"value": "eAG_Group_B"
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe574411d387c1": {
+			"parent": "cafe5229442fcb4f",
+			"name": "idle 3",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2situation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2situation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe2b4fd145fd12"
+					]
+				},
+				"m_aProvidedActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe5229442fcb4f"
+					]
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"propertyAliases": {
+				"m_aProvidedActors": [
+					{
+						"originalProperty": "m_aProvidedActors",
+						"originalEntity": "cafe2b4fd145fd12"
+					}
+				]
+			}
+		},
+		"cafe2205b22ec751": {
+			"parent": "cafe574411d387c1",
+			"name": "Act_MR_Stand_Phone_Text_Pace",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text_pace.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text_pace.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 139.44574,
+							"y": 70.61938,
+							"z": 49.68777
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 25
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2b4fd145fd12",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe2b4fd145fd12": {
+			"parent": "cafe574411d387c1",
+			"name": "Drama2Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aProvidedActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe5229442fcb4f"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEnterRole": {
+					"Start": [
+						"cafe2205b22ec751"
+					]
+				}
+			}
+		},
+		"cafe18146a30598c": {
+			"parent": "cafe274a7b51fa71",
+			"name": "Civilian bus stop 1 - smoking",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 165.27718,
+							"y": -134.7965,
+							"z": 49.68782
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 85.97507
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "913108af-07cc-4258-a560-573fe728f2b9"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "d9a3ec3a-376d-487d-8686-67bae1fca6c9"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 2
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Szôlôssi Barnabás"
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 4
+				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALEES03"
+				},
+				"m_eActorGroup": {
+					"type": "EActorGroup",
+					"value": "eAG_Group_B"
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe6c9da6fc09a1": {
+			"parent": "cafe18146a30598c",
+			"name": "idle 3",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2situation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2situation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe7e97b2b5cef3"
+					]
+				},
+				"m_aProvidedActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe18146a30598c"
+					]
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"propertyAliases": {
+				"m_aProvidedActors": [
+					{
+						"originalProperty": "m_aProvidedActors",
+						"originalEntity": "cafe7e97b2b5cef3"
+					}
+				]
+			}
+		},
+		"cafe0315f63cae16": {
+			"parent": "cafe6c9da6fc09a1",
+			"name": "Act_MR_Stand_Smoke",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_smoke.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_smoke.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 164.9177,
+							"y": -134.68118,
+							"z": 49.687813
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 100.3147
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 15
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe7e97b2b5cef3",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe7e97b2b5cef3": {
+			"parent": "cafe6c9da6fc09a1",
+			"name": "Drama2Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aProvidedActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe18146a30598c"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEnterRole": {
+					"Start": [
+						"cafe0315f63cae16"
+					]
+				}
+			}
+		},
+		"cafeec1cf3b5ced4": {
+			"parent": "cafe274a7b51fa71",
+			"name": "Civilian bus stop 2 - smoking",
+			"factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 84.312355,
+							"y": -157.60388,
+							"z": 49.68874
+						},
+						"rotation": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -38.8119
+						}
+					}
+				},
+				"RepositoryId": {
+					"type": "ZGuid",
+					"value": "913108af-07cc-4258-a560-573fe728f2b9"
+				},
+				"m_OutfitRepositoryID": {
+					"type": "ZGuid",
+					"value": "d9a3ec3a-376d-487d-8686-67bae1fca6c9"
+				},
+				"m_nOutfitVariation": {
+					"type": "int32",
+					"value": 11
+				},
+				"m_sActorName": {
+					"type": "ZString",
+					"value": "Forgách Bodi"
+				},
+				"m_nOutfitCharset": {
+					"type": "int32",
+					"value": 4
+				},
+				"m_eRequiredVoiceVariation": {
+					"type": "EActorVoiceVariation",
+					"value": "eAVV_CIVMALEES03"
+				},
+				"m_eActorGroup": {
+					"type": "EActorGroup",
+					"value": "eAG_Group_B"
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				],
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafed7ca20b8bed1": {
+			"parent": "cafeec1cf3b5ced4",
+			"name": "idle 3",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2situation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2situation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe6efbbb21a55e"
+					]
+				},
+				"m_aProvidedActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeec1cf3b5ced4"
+					]
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [],
+					"postInit": true
+				}
+			},
+			"propertyAliases": {
+				"m_aProvidedActors": [
+					{
+						"originalProperty": "m_aProvidedActors",
+						"originalEntity": "cafe6efbbb21a55e"
+					}
+				]
+			}
+		},
+		"cafe7e8c3f018560": {
+			"parent": "cafed7ca20b8bed1",
+			"name": "Act_MR_Stand_Smoke",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_smoke.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_smoke.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 84.305145,
+							"y": -157.22298,
+							"z": 49.68876
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -38.811905
+						}
+					}
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 15
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6efbbb21a55e",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"Replicable": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe6efbbb21a55e": {
+			"parent": "cafed7ca20b8bed1",
+			"name": "Drama2Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/drama2role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aProvidedActors": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeec1cf3b5ced4"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnEnterRole": {
+					"Start": [
+						"cafe7e8c3f018560"
+					]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [

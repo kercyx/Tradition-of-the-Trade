@@ -4182,7 +4182,7 @@ module.exports = function TraditionsOfTheTrade(controller) {
 			if (
 				!controller.smf.modEnabledForUser(
 					userId,
-					`Kercyx.Tradition@0.23.1`
+					`TeamTraditions.TraditionsOfTheTrade@0.27.1`
 				)
 			) {
 				log(

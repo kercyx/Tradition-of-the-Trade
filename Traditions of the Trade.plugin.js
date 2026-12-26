@@ -118,7 +118,7 @@ const budapestChallenges = [
 				Icon: "challenge_category_assassination",
 				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "contract",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -143,7 +143,12 @@ const budapestChallenges = [
 					"story",
 					"hard",
 					"assassination"
-				]
+				],
+				InclusionData: {
+					ContractIds: [
+						"124b6964-b3bb-4457-b085-08f9a7dc7fb7"
+					]
+				}
 			},
 			{
 				Id: "dc75d6ba-2f3c-4a90-b552-d7c1ff055448",

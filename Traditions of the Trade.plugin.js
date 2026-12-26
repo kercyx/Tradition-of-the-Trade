@@ -2160,6 +2160,50 @@ const budapestChallenges = [
 						"124b6964-b3bb-4457-b085-08f9a7dc7fb7"
 					]
 				}
+			},
+			{
+				Id: "70b7d4ab-ccde-454d-86f7-952153b88ab6",
+				Name: "UI_CHALLENGES_TRADITIONS_CRAFT_GUN_NAME",
+				ImageName: "images/challenges/traditions/craft_gun.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_CRAFT_GUN_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: [
+										"$Value.Event_metricvalue",
+										"Crafted_Gun"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"feats"
+				]
 			}
 		]
 	},

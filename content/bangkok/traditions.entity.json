@@ -1370497,6 +1370497,100 @@
 					"value": "Crafted_Gun"
 				}
 			}
+		},
+		"cafe1efc9a751683": {
+			"parent": "cafe12ab93006f8e",
+			"name": "Item_Newspaper",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_evergreen.template?/setpiece_evergreen_cosmeticitem.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_evergreen.template?/setpiece_evergreen_cosmeticitem.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.00000337454,
+							"y": -3.792711e-7,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 6.888889e-10
+						}
+					}
+				},
+				"repositoryId": {
+					"type": "ZGuid",
+					"value": "a96cdbd8-9657-416a-87bf-d2ed21840794"
+				},
+				"spawnVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bSpawnOnStart": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe12ab93006f8e",
+					"postInit": true
+				}
+			},
+			"events": {
+				"pickedUpOrDestroyed": {
+					"MakeInvisible": [
+						"cafe12ab93006f8e"
+					]
+				},
+				"itemSpawned": {
+					"MakeVisible": [
+						"cafe12ab93006f8e"
+					]
+				}
+			}
+		},
+		"cafe12ab93006f8e": {
+			"parent": "cafec992b013acb8",
+			"name": "newspaper_international_a",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/street_props/paris_newspaper_a.wl2?/newspaper_international_a.prim].pc_entitytype,[modules:/zvisibilitysaveaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].entitytype,[modules:/zvisibilitysaveaspect.class].entitytype).pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -14.51133,
+							"y": 7.9027424,
+							"z": 0.46704102
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 28.00001
+						}
+					}
+				},
+				"m_eGlowType": {
+					"type": "ERenderGlowTypes",
+					"value": "ERENDERGLOWTYPE_NONE"
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "b1fc2eff1c6290c0",
+						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+					}
+				}
+			}
 		}
 	},
 	"propertyOverrides": [

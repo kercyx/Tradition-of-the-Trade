@@ -2216,7 +2216,7 @@ const budapestChallenges = [
 				ImageName: "images/challenges/traditions/bomb_no_case.jpg",
 				Description: "UI_CHALLENGES_TRADITIONS_BOMB_NO_CASE_DESC",
 				Rewards: {
-					MasteryXP: 2000
+					MasteryXP: 4000
 				},
 				Drops: [],
 				IsPlayable: true,
@@ -2237,6 +2237,9 @@ const budapestChallenges = [
 					Context: {},
 					States: {
 						Start: {
+							BOMBSTOREDINCASE: {
+								Transition: "Failure"
+							},
 							ExitInventory: {
 								Condition: {
 									$and: [

@@ -431,6 +431,11 @@
 						"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
 						"exposedEntity": "CameraEntity01"
 					}
+				},
+				"Act": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec244c89ee883",
+					"postInit": true
 				}
 			},
 			"events": {
@@ -41778,13 +41783,13 @@
 		},
 		"cafef84b1e5ace2d": {
 			"parent": "cafe7897854db1cb",
-			"name": "Keycard (Expo)",
+			"name": "Keycard_Budapest_Parking",
 			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
 			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
 			"properties": {
 				"m_RepositoryId": {
 					"type": "ZGuid",
-					"value": "3882a95e-99a0-409e-87b1-74d320463347"
+					"value": "7e92be33-3dc8-460e-8050-0f2ce7e8f683"
 				}
 			}
 		},
@@ -88537,6 +88542,25 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafea4051280c71c": {
+			"parent": "cafedc535e812e19",
+			"name": "ActorDeath",
+			"factory": "[modules:/zactordeathentity.class].pc_entitytype",
+			"blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe832b10011dd5"
+				}
+			},
+			"events": {
+				"OnBodyBagged": {
+					"DisableHitmanCollision": [
+						"cafe2cb3d94f8b78"
+					]
 				}
 			}
 		}

@@ -118,7 +118,7 @@ const budapestChallenges = [
 				Icon: "challenge_category_assassination",
 				LocationId: "LOCATION_BUDAPEST",
 				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
+				Type: "contract",
 				DifficultyLevels: [],
 				OrderIndex: 10000,
 				XpModifier: {},
@@ -143,7 +143,12 @@ const budapestChallenges = [
 					"story",
 					"hard",
 					"assassination"
-				]
+				],
+				InclusionData: {
+					ContractIds: [
+						"124b6964-b3bb-4457-b085-08f9a7dc7fb7"
+					]
+				}
 			},
 			{
 				Id: "dc75d6ba-2f3c-4a90-b552-d7c1ff055448",
@@ -2160,6 +2165,120 @@ const budapestChallenges = [
 						"124b6964-b3bb-4457-b085-08f9a7dc7fb7"
 					]
 				}
+			},
+			{
+				Id: "70b7d4ab-ccde-454d-86f7-952153b88ab6",
+				Name: "UI_CHALLENGES_TRADITIONS_CRAFT_GUN_NAME",
+				ImageName: "images/challenges/traditions/craft_gun.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_CRAFT_GUN_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: [
+										"$Value.Event_metricvalue",
+										"Crafted_Gun"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"feats"
+				]
+			},
+			{
+				Id: "1e5aa001-ce24-4b64-b372-3d45545e65ad",
+				Name: "UI_CHALLENGES_TRADITIONS_BOMB_NO_CASE_NAME",
+				ImageName: "images/challenges/traditions/bomb_no_case.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_BOMB_NO_CASE_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					Context: {},
+					States: {
+						Start: {
+							BOMBSTOREDINCASE: {
+								Transition: "Failure"
+							},
+							ExitInventory: {
+								Condition: {
+									$and: [
+										{
+											$any: {
+												in: "$Value",
+												"?": {
+													$eq: [
+														"$.#.RepositoryId",
+														"7f90421c-fd20-499e-8821-0950cc8995ba"
+													]
+												}
+											}
+										},
+										{
+											$not: {
+												$any: {
+													in: "$Value",
+													"?": {
+														$eq: [
+															"$.#.RepositoryId",
+															"4374ae78-abf1-4217-ac3c-adb66931533b"
+														]
+													}
+												}
+											}
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"feats"
+				]
 			}
 		]
 	},
@@ -4116,6 +4235,7 @@ const budapestMastery = {
 		"h3"
 	],
 	MaxLevel: 15,
+	XpPerLevel: 4500,
 	Drops: [
 		{
 			Id: "AGENCYPICKUP_TRADITIONS_PUBLIC_TOILET",

@@ -4496,17 +4496,26 @@ module.exports = function TraditionsOfTheTrade(controller) {
 				"15daf48b-ced6-4e1c-b7e1-959ac8ebad1f"
 			]
 
-			controller.configManager.configs["PlayerProfilePage"][
-				"PlayerProfileXp"
-			]["Seasons"][0]["Locations"].push({
-				LocationId: "LOCATION_PARENT_BUDAPEST",
-				Xp: 0,
-				ActionXp: 0,
-				LocationProgression: {
-					Level: 1,
-					MaxLevel: 15
-				}
-			})
+			const profileLocations =
+				controller.configManager.configs["PlayerProfilePage"][
+					"PlayerProfileXp"
+				]["Seasons"][0]["Locations"]
+			if (
+				!profileLocations.some(
+					(location) =>
+						location.LocationId === "LOCATION_PARENT_BUDAPEST"
+				)
+			) {
+				profileLocations.push({
+					LocationId: "LOCATION_PARENT_BUDAPEST",
+					Xp: 0,
+					ActionXp: 0,
+					LocationProgression: {
+						Level: 1,
+						MaxLevel: 15
+					}
+				})
+			}
 
 			// Add area discovered persistentBools to AreaMap
 			const persistentBools = [

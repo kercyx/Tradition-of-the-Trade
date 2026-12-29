@@ -1,0 +1,37 @@
+{
+	"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_stashpointtoggleable.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_stashpointtoggleable.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"99f9484275403d9b",
+				{
+					"AddEventConnection": [
+						"PollTrue",
+						"GetKeyword",
+						"cafedcc0bf91b9ff"
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafedcc0bf91b9ff",
+				{
+					"parent": "7a3f620a1b9b7e63",
+					"name": "Keyword_ITEM_CHEMICAL_BOMB",
+					"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_chemical_bomb.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_chemical_bomb.entitytemplate].pc_entityblueprint",
+					"events": {
+						"Keyword": {
+							"AddKeyword": [
+								"f39cae97587b17b7"
+							]
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

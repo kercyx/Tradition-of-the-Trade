@@ -4457,25 +4457,6 @@ module.exports = function TraditionsOfTheTrade(controller) {
 						{}
 					)
 
-			controller.configManager.configs.LocationsData["children"] =
-				Object.entries(
-					controller.configManager.configs.LocationsData[
-						"children"
-					]
-				)
-					.sort(
-						(a, b) =>
-							a[1]["Properties"]["Order"] -
-							b[1]["Properties"]["Order"]
-					)
-					.reduce(
-						(obj, [key, value]) => ({
-							...obj,
-							[key]: value
-						}),
-						{}
-					)
-
 			controller.missionsInLocation["h3"]["LOCATION_BUDAPEST"] = [
 				"124b6964-b3bb-4457-b085-08f9a7dc7fb7",
 				"8ca492f0-f5c0-4d8f-8f3d-414604464428"

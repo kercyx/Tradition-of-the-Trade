@@ -4476,6 +4476,11 @@ module.exports = function TraditionsOfTheTrade(controller) {
 						{}
 					)
 
+			controller.missionsInLocation["h3"]["LOCATION_BUDAPEST"] = [
+				"124b6964-b3bb-4457-b085-08f9a7dc7fb7",
+				"8ca492f0-f5c0-4d8f-8f3d-414604464428"
+			]
+
 			controller.configManager.configs["Entrances"][
 				"assembly:/_pro/scenes/missions/budapest/scene_traditions_contracts.entity"
 			] = [

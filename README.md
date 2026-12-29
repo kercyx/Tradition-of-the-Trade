@@ -1,6 +1,6 @@
-# Traditions of the Trade
-Remake of Traditions of the Trade from Hitman: Contracts and C47
+# {"english":"Traditions of the Trade","spanish":"Tradiciones del oficio"}
+{"english":"Remake of Traditions of the Trade from Hitman: Contracts and C47","spanish":"Nueva versión de «Tradiciones del oficio» de Hitman: Contracts y C47"}
 
 ---
 
-`TeamTraditions.TraditionsOfTheTrade` v1.1.1, by TEAM TRADITIONS. This README was automatically generated from the mod's manifest.
+`TeamTraditions.TraditionsOfTheTrade` v1.2.0, by TEAM TRADITIONS. This README was automatically generated from the mod's manifest.

@@ -39,8 +39,8 @@
 		"2c727d14826445a3": {
 			"parent": "cafec7fc32bf1d2b",
 			"name": "shower_penthouse_glass_c_p1",
-			"factory": "[assembly:/_pro/environment/geometry/props/toilets/shower_penthouse_b.wl2?/shower_penthouse_glass_c_p1_traditions_rigid.prim].pc_entitytype",
-			"blueprint": "[assembly:/templates/geometrytemplaterigidbody.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/toilets/shower_penthouse_b.wl2?/shower_penthouse_glass_c_p1_traditions_rigid.prim].pc_entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/templates/geometrytemplaterigidbody.template?/geomentity01.entitytemplate].entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -71,8 +71,8 @@
 		"338fd92a2ce71166": {
 			"parent": "c202649eb57ee90f",
 			"name": "shower_penthouse_glass_c_p3",
-			"factory": "[assembly:/_pro/environment/geometry/props/toilets/shower_penthouse_b.wl2?/shower_penthouse_glass_c_p3.prim].pc_entitytype",
-			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/toilets/shower_penthouse_b.wl2?/shower_penthouse_glass_c_p2.prim].pc_entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -103,8 +103,8 @@
 		"a365f08c84bd33dc": {
 			"parent": "c202649eb57ee90f",
 			"name": "shower_penthouse_glass_c_p2",
-			"factory": "[assembly:/_pro/environment/geometry/props/toilets/shower_penthouse_b.wl2?/shower_penthouse_glass_c_p2.prim].pc_entitytype",
-			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/toilets/shower_penthouse_b.wl2?/shower_penthouse_glass_c_p2.prim].pc_entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -253,18 +253,8 @@
 				]
 			},
 			"exposedEntities": {
-				"bShowerOn": {
-					"isArray": false,
-					"refersTo": [
-						"cafeb6fdbe749d74"
-					]
-				},
-				"bShowerInUseByActor": {
-					"isArray": false,
-					"refersTo": [
-						"cafe552f21855db6"
-					]
-				}
+				"bShowerOn": "cafeb6fdbe749d74",
+				"bShowerInUseByActor": "cafe552f21855db6"
 			}
 		},
 		"cafec7fc32bf1d2b": {
@@ -303,35 +293,35 @@
 				"A_AudioOpenInitial": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/s2_new/open/play_door_wood_glasspane_open.wwiseevent].pc_wwisebank",
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/s2_new/open/play_door_wood_glasspane_open.wwiseevent].pc_wwisebank",
 						"type": "normal"
 					}
 				},
 				"B_AudioOpenMovement": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_subtlecarpet_squeak.wwiseevent].pc_wwisebank",
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_subtlecarpet_squeak.wwiseevent].pc_wwisebank",
 						"type": "normal"
 					}
 				},
 				"A_AudioCloseInitial": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_woodregular_close.wwiseevent].pc_wwisebank",
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_woodregular_close.wwiseevent].pc_wwisebank",
 						"type": "normal"
 					}
 				},
 				"B_AudioCloseMovement": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_regularclose_closesqueak.wwiseevent].pc_wwisebank",
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_regularclose_closesqueak.wwiseevent].pc_wwisebank",
 						"type": "normal"
 					}
 				},
 				"C_AudioCloseComplete": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_slamframe_slam.wwiseevent].pc_wwisebank",
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/doors_s2/play_door_slamframe_slam.wwiseevent].pc_wwisebank",
 						"type": "normal"
 					}
 				},
@@ -2052,7 +2042,7 @@
 				"m_pMainEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/sfx_utilities/sfx_shower/play_sfx_shower_lp_louder.wwiseevent].pc_wwisebank",
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/sfx_utilities/sfx_shower/play_sfx_shower_lp_louder.wwiseevent].pc_wwisebank",
 						"type": "normal"
 					}
 				}
@@ -2157,7 +2147,7 @@
 				"Offm_rPromptDescriptionTextResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_faucet.sweetline].pc_sweetline",
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_faucet.sweetline].pc_sweetline",
 						"type": "normal"
 					}
 				},
@@ -2185,7 +2175,7 @@
 				"Onm_rPromptDescriptionTextResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_faucet.sweetline].pc_sweetline",
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_faucet.sweetline].pc_sweetline",
 						"type": "normal"
 					}
 				},
@@ -2216,28 +2206,28 @@
 				"m_TurnOnAnim": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_sink_100cm_twist.aln].pc_rtn",
+						"id": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_sink_100cm_twist.aln].pc_rtn",
 						"type": "weak"
 					}
 				},
 				"m_TurnOffAnim": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_sink_100cm_twistoff.aln].pc_rtn",
+						"id": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_sink_100cm_twistoff.aln].pc_rtn",
 						"type": "weak"
 					}
 				},
 				"m_rPromptTextResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_turnon.sweetline].pc_sweetline",
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_turnon.sweetline].pc_sweetline",
 						"type": "normal"
 					}
 				},
 				"m_rPromptTextResourceOff": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_turnoff.sweetline].pc_sweetline",
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_turnoff.sweetline].pc_sweetline",
 						"type": "normal"
 					}
 				},
@@ -2448,7 +2438,7 @@
 				"m_RuntimeNetworkResourceID": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "[assembly:/animationnetworks/actors/acts/specific/setpieces/mr/mr_turnoff_sink_100cm.aln].pc_rtn",
+						"id": "[assembly:/animationnetworks/actors/acts/specific/setpieces/mr/mr_turnoff_sink_100cm.aln].pc_rtn",
 						"type": "weak"
 					}
 				},

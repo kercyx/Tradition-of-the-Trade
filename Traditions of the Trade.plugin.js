@@ -2279,6 +2279,148 @@ const budapestChallenges = [
 					"easy",
 					"feats"
 				]
+			},
+			{
+				Id: "03b735a3-9e92-4105-9a39-27f2b548ed9c",
+				Name: "UI_CHALLENGES_TRADITIONS_SPA_DAY_NAME",
+				ImageName: "images/challenges/traditions/spa_day.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_SPA_DAY_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						Goal: 3,
+						RequiredOutfit:
+							"00df8c42-2f8f-492f-b03c-23257b4adc2c"
+					},
+					Context: {
+						EventsSeen: [],
+						CurrentOutfit: ""
+					},
+					ContextListeners: {
+						EventsSeen: {
+							type: "challengecounter",
+							count: "($.EventsSeen).Count",
+							total: "$.Goal"
+						}
+					},
+					Scope: "session",
+					States: {
+						Start: {
+							ContractStart: {
+								Actions: {
+									$set: [
+										"CurrentOutfit",
+										"$Value.Disguise"
+									]
+								}
+							},
+							Disguise: {
+								Actions: {
+									$set: [
+										"CurrentOutfit",
+										"$Value"
+									]
+								}
+							},
+							"47_SHOWERING": [
+								{
+									Condition: {
+										$eq: [
+											"$.CurrentOutfit",
+											"$.RequiredOutfit"
+										]
+									},
+									Actions: {
+										$pushunique: [
+											"EventsSeen",
+											"EventOne"
+										]
+									}
+								},
+								{
+									Condition: {
+										$eq: [
+											"($.EventsSeen).Count",
+											"$.Goal"
+										]
+									},
+									Transition: "Success"
+								}
+							],
+							"47_IN_POOL": [
+								{
+									Condition: {
+										$eq: [
+											"$.CurrentOutfit",
+											"$.RequiredOutfit"
+										]
+									},
+									Actions: {
+										$pushunique: [
+											"EventsSeen",
+											"EventTwo"
+										]
+									}
+								},
+								{
+									Condition: {
+										$eq: [
+											"($.EventsSeen).Count",
+											"$.Goal"
+										]
+									},
+									Transition: "Success"
+								}
+							],
+							"47_IN_SAUNA": [
+								{
+									Condition: {
+										$eq: [
+											"$.CurrentOutfit",
+											"$.RequiredOutfit"
+										]
+									},
+									Actions: {
+										$pushunique: [
+											"EventsSeen",
+											"EventThree"
+										]
+									}
+								},
+								{
+									Condition: {
+										$eq: [
+											"($.EventsSeen).Count",
+											"$.Goal"
+										]
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"feats"
+				]
 			}
 		]
 	},

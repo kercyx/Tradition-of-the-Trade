@@ -2582,6 +2582,8 @@
 		{
 			"id": "aom-content",
 			"type": "conditional",
+			"name": "No Accent Overhaul",
+			"description": "Voice lines from Accent Overhaul folded into the project. Will only be loaded if AOM isn't in your load order.",
 			"condition": "!mod_enabled(`KevinRudd.AccentOverhaul@1.9.2`) && !mod_enabled(`KevinRudd.FreelancerVariations@2.0.0`)",
 			"data": {
 				"contentFolders": [
@@ -2589,6 +2591,18 @@
 				],
 				"restoreResources": [
 					"[assembly:/localization/hitman6/conversations/ai/janus/clscmbt_tnt_janus.sweetdialog].pc_dialogevent"
+				]
+			}
+		},
+		{
+			"id": "no-ucp",
+			"type": "conditional",
+			"name": "No Unofficial Community Patch",
+			"description": "Fixes from Unofficial Community Patch folded into the project. Will only be loaded if UCP isn't in your load order.",
+			"condition": "!mod_enabled(`GlacierOrganisation.CommunityPatches@2.1.0`)",
+			"data": {
+				"contentFolders": [
+					"No UCP"
 				]
 			}
 		},

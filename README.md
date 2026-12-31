@@ -3,4 +3,4 @@
 
 ---
 
-`TeamTraditions.TraditionsOfTheTrade` v1.2.1, by TEAM TRADITIONS. This README was automatically generated from the mod's manifest.
+`TeamTraditions.TraditionsOfTheTrade` v1.3.0, by TEAM TRADITIONS. This README was automatically generated from the mod's manifest.

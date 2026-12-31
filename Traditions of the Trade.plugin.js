@@ -1179,6 +1179,51 @@ const budapestChallenges = [
 				]
 			},
 			{
+				Id: "c5b47045-739d-4d4b-8d01-e7d77d9cfe7c",
+				Name: "UI_CHALLENGES_TRADITIONS_ROYAL_CRUISE_NAME",
+				ImageName: "images/challenges/traditions/royal_cruise.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_ROYAL_CRUISE_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							exit_gate: {
+								Condition: {
+									$eq: [
+										"$Value.RepositoryId",
+										"1efc13bc-350f-4e16-b446-f42e2b8cce37"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"feats"
+				]
+			},
+			{
 				Id: "bf1d5d72-31bd-4fe7-bcd7-aff7713b5b7b",
 				Name: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_DISGUISE_NAME",
 				ImageName:

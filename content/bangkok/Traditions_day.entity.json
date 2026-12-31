@@ -116832,6 +116832,50 @@
 		{
 			"entities": [
 				{
+					"ref": "b1e160fc5dd60dee",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"LightVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"FloorLightVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fDiffusePower": {
+					"type": "float32",
+					"value": 10.0
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "759e75b4d83f72be",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				},
+				{
+					"ref": "23083c2856cb688c",
+					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"LightVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"DiffuseColor": {
+					"type": "SColorRGB",
+					"value": "#d8e1ec"
+				}
+			}
+		},
+		{
+			"entities": [
+				{
 					"ref": "feed2d944f979ccf",
 					"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 				},
@@ -121421,6 +121465,10 @@
 	],
 	"overrideDeletes": [
 		{
+			"ref": "cafe9d2de8f0f274",
+			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+		},
+		{
 			"ref": "feedcf2a5e14735e",
 			"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions.brick].pc_entitytype"
 		},
@@ -122130,9 +122178,34 @@
 			"fromPin": "Item",
 			"toEntity": "cafe012887db92da",
 			"toPin": "SetItem"
+		},
+		{
+			"fromEntity": {
+				"ref": "cafe0df65b9c8d8e",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+			},
+			"fromPin": "OnActTimeout",
+			"toEntity": {
+				"ref": "cafe80044f088957",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+			},
+			"toPin": "Done"
 		}
 	],
-	"pinConnectionOverrideDeletes": [],
+	"pinConnectionOverrideDeletes": [
+		{
+			"fromEntity": {
+				"ref": "cafe0df65b9c8d8e",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+			},
+			"fromPin": "OnActTimeout",
+			"toEntity": {
+				"ref": "cafee1d78bc167ee",
+				"externalScene": "[assembly:/_pro/scenes/missions/bangkok/traditions_npcs.brick].pc_entitytype"
+			},
+			"toPin": "Start"
+		}
+	],
 	"externalScenes": [
 		"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
 		"[assembly:/_pro/scenes/missions/bangkok/tod_zika_night.brick].pc_entitytype",

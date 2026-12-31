@@ -1,0 +1,1118 @@
+{
+	"factory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_traditions_hot_water_pipe.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_traditions_hot_water_pipe.entitytemplate].pc_entityblueprint",
+	"subType": "template",
+	"rootEntity": "a15024f1e31a8997",
+	"subEntities": {
+		"a33a2c8135216440": {
+			"parent": "a15024f1e31a8997",
+			"name": "SetpieceHelper_DistractionLogic_Visual",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelper_distractionlogic_visual.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelper_distractionlogic_visual.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.543708
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "e27aeaf9-0da9-4d48-81a8-b3e2d016c8ef"
+				},
+				"m_bInitialStateOn": {
+					"type": "bool",
+					"value": false
+				},
+				"NPCDispatchKeyword": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "a15024f1e31a8997",
+					"postInit": true
+				}
+			}
+		},
+		"5a4585f05f117ca6": {
+			"parent": "a15024f1e31a8997",
+			"name": "SignalPipe_Activate",
+			"factory": "[modules:/zsignalpipeentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalpipeentity_void.class].pc_entityblueprint",
+			"events": {
+				"Out": {
+					"Start": [
+						"4eddd1cfeacb78e3",
+						"c0e42e82f9b44fce"
+					],
+					"MUSIC_STARTTENSION_GetKeyword": [
+						"92d36cbb4d7b806f"
+					],
+					"In": [
+						"7b49bcc5a24b61b6"
+					],
+					"TurnOn": [
+						"a33a2c8135216440"
+					],
+					"SetTrue": [
+						"ae32ab7deb4b126a"
+					],
+					"Activate": [
+						"b5f92c6440ecad4c",
+						"868206a4afc05c00"
+					]
+				}
+			}
+		},
+		"139e6683724bcb6f": {
+			"parent": "a15024f1e31a8997",
+			"name": "DramaPackage_Setpiece_Distraction_Pipe_Valve_Water",
+			"factory": "[assembly:/_pro/design/actor/dramapackages.template?/dramapackage_setpiece_distraction_pipe_valve_water.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramapackages.template?/dramapackage_setpiece_distraction_pipe_valve_water.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.029906
+						},
+						"rotation": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.019767044
+						}
+					}
+				},
+				"m_EnableConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "a33a2c8135216440",
+							"exposedEntity": "m_mHasAwarenessFromNPC"
+						}
+					]
+				},
+				"Roles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "a33a2c8135216440",
+							"exposedEntity": "Role"
+						}
+					]
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "a33a2c8135216440",
+						"exposedEntity": "Role"
+					},
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "a15024f1e31a8997",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeoutcleanedup": {
+					"Reset": [
+						"233b3f8070de140b"
+					],
+					"Repair": [
+						"a33a2c8135216440"
+					]
+				},
+				"OnActDone": {
+					"SetFalse": [
+						"ae32ab7deb4b126a"
+					],
+					"Deactivate": [
+						"b5f92c6440ecad4c",
+						"868206a4afc05c00"
+					]
+				}
+			}
+		},
+		"2a2868dccc8cac14": {
+			"parent": "a15024f1e31a8997",
+			"name": "Timer02",
+			"factory": "[assembly:/_pro/design/logic.template?/timer.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timer.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_nInterval": {
+					"type": "int32",
+					"value": 2500
+				},
+				"m_bEnabled": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"events": {
+				"TimeOut": {
+					"Stop": [
+						"2a2868dccc8cac14"
+					],
+					"Reset": [
+						"2a2868dccc8cac14"
+					],
+					"In": [
+						"508616b7ba574b30"
+					],
+					"Send": [
+						"9656ea27f12950e1"
+					]
+				}
+			}
+		},
+		"4eddd1cfeacb78e3": {
+			"parent": "a15024f1e31a8997",
+			"name": "Timer",
+			"factory": "[assembly:/_pro/design/logic.template?/timer.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timer.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_nInterval": {
+					"type": "int32",
+					"value": 500
+				},
+				"m_bEnabled": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"events": {
+				"TimeOut": {
+					"Stop": [
+						"4eddd1cfeacb78e3"
+					],
+					"Activate": [
+						"da73288a86abd73e"
+					]
+				}
+			}
+		},
+		"250a9363e9c984ed": {
+			"parent": "a15024f1e31a8997",
+			"name": "Keyword_ITEM_WRENCH",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_wrench.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_wrench.entitytemplate].pc_entityblueprint"
+		},
+		"c80e54fd1bf7ea2a": {
+			"parent": "a15024f1e31a8997",
+			"name": "SetPieceHelpers_InteractionSpatialsAndGizmos",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_interactionspatialsandgizmos.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "a15024f1e31a8997",
+					"postInit": true
+				}
+			}
+		},
+		"c0e42e82f9b44fce": {
+			"parent": "a15024f1e31a8997",
+			"name": "Timer01",
+			"factory": "[assembly:/_pro/design/logic.template?/timer.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timer.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_nInterval": {
+					"type": "int32",
+					"value": 3000
+				},
+				"m_bEnabled": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"events": {
+				"TimeOut": {
+					"Stop": [
+						"c0e42e82f9b44fce"
+					],
+					"Reset": [
+						"c0e42e82f9b44fce"
+					]
+				}
+			}
+		},
+		"81fd76f09611d2a4": {
+			"parent": "a15024f1e31a8997",
+			"name": "Valve_Steel_A_Small_Mount_00",
+			"factory": "[assembly:/_pro/environment/geometry/props/pipes/pipes_tileset_a.wl2?/valve_steel_a_small_mount_00.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": -0.086915,
+							"z": -0.017555
+						},
+						"rotation": {
+							"x": 90.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "c80e54fd1bf7ea2a",
+						"exposedEntity": "PromptSpatial"
+					}
+				},
+				"m_bRemovePhysics": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"7b49bcc5a24b61b6": {
+			"parent": "a15024f1e31a8997",
+			"name": "SignalGate_Void01",
+			"factory": "[modules:/zsignalgateentity_void.class].pc_entitytype",
+			"blueprint": "[modules:/zsignalgateentity_void.class].pc_entityblueprint",
+			"events": {
+				"Out": {
+					"Disable": [
+						"7b49bcc5a24b61b6"
+					],
+					"Send": [
+						"3210a152b9f757e6"
+					],
+					"Start": [
+						"2a2868dccc8cac14"
+					]
+				}
+			}
+		},
+		"ae32ab7deb4b126a": {
+			"parent": "a15024f1e31a8997",
+			"name": "ValveOpened",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"outputForwardings": {
+				"OnTrue": {
+					"OnValveOpened": [
+						"a15024f1e31a8997"
+					]
+				},
+				"OnFalse": {
+					"OnValevClosed": [
+						"a15024f1e31a8997"
+					]
+				}
+			}
+		},
+		"f3c6b58508b9e078": {
+			"parent": "a15024f1e31a8997",
+			"name": "Prof_Global_Worker",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_global_worker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_global_worker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "233b3f8070de140b",
+							"exposedEntity": "LegalProfession"
+						}
+					],
+					"postInit": true
+				}
+			}
+		},
+		"b5f92c6440ecad4c": {
+			"parent": "a15024f1e31a8997",
+			"name": "FX_E_Water_Hit_A",
+			"factory": "[assembly:/_pro/effects/templates/water/fx_water_spray.template?/fx_e_water_hit_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/templates/water/fx_water_spray.template?/fx_e_water_hit_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": -0.423104,
+							"z": -0.475658
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": 90.0
+						}
+					}
+				},
+				"m_bEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "a15024f1e31a8997",
+					"postInit": true
+				}
+			}
+		},
+		"94eb1dc5a9110535": {
+			"parent": "a15024f1e31a8997",
+			"name": "FX_Water_Leak_4x4m_A01",
+			"factory": "[assembly:/_pro/effects/templates/water/fx_water_leaks.template?/fx_water_leak_4x4m_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/templates/water/fx_water_leaks.template?/fx_water_leak_4x4m_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -180.0
+						}
+					}
+				},
+				"Texture2D_02": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/_pro/effects/textures/liquid/fx_decal_liquid_leakmasks_01.texture?/mask_g.tex](asheightmap).pc_tex",
+						"type": "normal"
+					}
+				},
+				"Texture2D_01": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/_pro/effects/textures/misc/fx_generic_flowmaps.texture?/flow_directional_b.tex](asheightmap).pc_tex",
+						"type": "normal"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "da73288a86abd73e",
+					"postInit": true
+				}
+			}
+		},
+		"22a33648014bb179": {
+			"parent": "88e754642cd9a10c",
+			"name": "pipes_tileset_a",
+			"factory": "[assembly:/_pro/environment/materials/props/pipes/pipes_tileset_a.mi].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/materials/props/pipes/pipes_tileset_a.mi].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"Override": {
+					"type": "bool",
+					"value": true
+				},
+				"Texture2D_01": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/_pro/environment/textures/constants/color_blue.texture?/diffuse_a.tex](ascolormap).pc_tex",
+						"type": "normal"
+					}
+				},
+				"Texture2D_01_enab": {
+					"type": "bool",
+					"value": true
+				},
+				"Active": {
+					"type": "bool",
+					"value": true
+				},
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"88e754642cd9a10c"
+					],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "88e754642cd9a10c",
+					"postInit": true
+				}
+			}
+		},
+		"42cc05683c5391e8": {
+			"parent": "a15024f1e31a8997",
+			"name": "ValueBool_Working",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"8c3435c20d83a293": {
+			"parent": "a15024f1e31a8997",
+			"name": "Setpiece_Trap_Pipe_Valve_Water_3dAE01",
+			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.004198,
+							"y": 0.020441,
+							"z": 0.093633
+						},
+						"rotation": {
+							"x": -90.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_bUseRaycastObstruction": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "88e754642cd9a10c",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"a15024f1e31a8997"
+				]
+			}
+		},
+		"3210a152b9f757e6": {
+			"parent": "a15024f1e31a8997",
+			"name": "Play_SFX_Pipe_Valve_Leak_Water_Loop",
+			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_aEmitters": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"8c3435c20d83a293"
+					]
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/traps/setpiece_trap_electricity_pipe_valve_water/play_sfx_pipe_valve_leak_water_loop.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				},
+				"m_fTransitionTime": {
+					"type": "float32",
+					"value": 0.4000000059604645
+				}
+			}
+		},
+		"9656ea27f12950e1": {
+			"parent": "a15024f1e31a8997",
+			"name": "Play_SFX_Pipe_Valve_Leak_Water_End",
+			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_aEmitters": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"8c3435c20d83a293"
+					]
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/traps/setpiece_trap_electricity_pipe_valve_water/play_sfx_pipe_valve_leak_water_end.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				},
+				"m_fTransitionTime": {
+					"type": "float32",
+					"value": 0.0
+				}
+			}
+		},
+		"400e887dada20829": {
+			"parent": "a15024f1e31a8997",
+			"name": "FX_E_Water_Spray_Fountain_A",
+			"factory": "[assembly:/_pro/effects/templates/water/fx_water_spray.template?/fx_e_water_spray_fountain_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/templates/water/fx_water_spray.template?/fx_e_water_spray_fountain_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.006988,
+							"z": 0.023083
+						},
+						"rotation": {
+							"x": 67.07878,
+							"y": -0.023319382,
+							"z": 0.015457832
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "81fd76f09611d2a4"
+				},
+				"m_bEnabled": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"92d36cbb4d7b806f": {
+			"parent": "a15024f1e31a8997",
+			"name": "Music_MusicKeywordTransmitter",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/music_musickeywordtransmitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/music_musickeywordtransmitter.entitytemplate].pc_entityblueprint"
+		},
+		"2b14751d313e3bd0": {
+			"parent": "a15024f1e31a8997",
+			"name": "SetpieceHelper_ShotAndImpulseListener",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelper_shotandimpulselistener.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelper_shotandimpulselistener.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "0d1eea3c-ff19-4b93-b3f6-04f299b34b75"
+				},
+				"m_ShotListenerTargets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"81fd76f09611d2a4",
+						"88e754642cd9a10c"
+					],
+					"postInit": true
+				},
+				"m_ExplosionListenerTargets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"81fd76f09611d2a4",
+						"88e754642cd9a10c"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnExplosion": {
+					"SetFalse": [
+						"42cc05683c5391e8"
+					],
+					"Disable": [
+						"2b14751d313e3bd0"
+					],
+					"In": [
+						"5a4585f05f117ca6"
+					]
+				},
+				"OnShot": {
+					"SetFalse": [
+						"42cc05683c5391e8"
+					],
+					"Disable": [
+						"2b14751d313e3bd0"
+					],
+					"In": [
+						"5a4585f05f117ca6"
+					]
+				}
+			}
+		},
+		"868206a4afc05c00": {
+			"parent": "a15024f1e31a8997",
+			"name": "FX_E_Water_Spray_Hose_01",
+			"factory": "[assembly:/_pro/effects/templates/water/fx_water_spray.template?/fx_e_water_spray_hose_01.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/templates/water/fx_water_spray.template?/fx_e_water_spray_hose_01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": -0.011378,
+							"z": 0.03784
+						},
+						"rotation": {
+							"x": -2.7714894,
+							"y": 70.05627,
+							"z": 89.84918
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "81fd76f09611d2a4"
+				},
+				"m_fTimeToLiveSecondsMin": {
+					"type": "float32",
+					"value": 0.30000001192092896
+				},
+				"m_fTimeToLiveSecondsMax": {
+					"type": "float32",
+					"value": 0.30000001192092896
+				}
+			}
+		},
+		"da73288a86abd73e": {
+			"parent": "a15024f1e31a8997",
+			"name": "PropHelper_WaterSpill",
+			"factory": "[assembly:/_pro/design/gamecore/prophelpers.template?/prophelper_waterspill.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/prophelpers.template?/prophelper_waterspill.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.365939,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": -0.019767044
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "c80e54fd1bf7ea2a"
+				}
+			},
+			"events": {
+				"WaterSpillActivated": {
+					"Activate": [
+						"94eb1dc5a9110535"
+					]
+				},
+				"WaterSpillFadeOut": {
+					"FadeOut": [
+						"94eb1dc5a9110535"
+					]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"a15024f1e31a8997"
+				]
+			}
+		},
+		"88e754642cd9a10c": {
+			"parent": "a15024f1e31a8997",
+			"name": "Valve_Steel_A_Small_00",
+			"factory": "[assembly:/_pro/environment/geometry/props/pipes/pipes_tileset_a.wl2?/valve_steel_a_small_00.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplaterigidbody.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "81fd76f09611d2a4"
+				},
+				"m_bStartSleeping": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bKinematic": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bRemovePhysics": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"78f641b98ccb7bdf": {
+			"parent": "a15024f1e31a8997",
+			"name": "ItemKey_Tool_Wrench",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "6adddf7e-6879-4d51-a7e2-6a25ffdca6ae"
+				}
+			}
+		},
+		"bddeb88152258cd1": {
+			"parent": "a15024f1e31a8997",
+			"name": "VRHelper_InteractionPackage_OmniRollValve",
+			"factory": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interactionpackage_omnirollvalve.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interactionpackage_omnirollvalve.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": -0.628799,
+							"z": 1.19821
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "a15024f1e31a8997",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": [
+					"a15024f1e31a8997"
+				]
+			}
+		},
+		"233b3f8070de140b": {
+			"parent": "a15024f1e31a8997",
+			"name": "SetPieceHelpers_Activator_SingleTool",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_singletool.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_singletool.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "00d173ad-6366-4e92-bc01-a454c6b3ea7b"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "c80e54fd1bf7ea2a"
+				},
+				"m_aPromptPositions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "c80e54fd1bf7ea2a",
+							"exposedEntity": "PromptSpatial"
+						}
+					]
+				},
+				"m_rContextObjectSpatial": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "c80e54fd1bf7ea2a",
+						"exposedEntity": "InteractionPointSpatial"
+					}
+				},
+				"m_rContextLocation": {
+					"type": "SEntityTemplateReference",
+					"value": "c80e54fd1bf7ea2a"
+				},
+				"m_rToolKeywordRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "250a9363e9c984ed"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"42cc05683c5391e8"
+					]
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_turnoffhotwater.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_bActionHasValidDisguise": {
+					"type": "bool",
+					"value": true
+				},
+				"m_TurnOnAnim": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_wrench_120cm.aln].pc_rtn",
+						"type": "weak"
+					}
+				},
+				"m_aUIHighlightGeom": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"88e754642cd9a10c"
+					]
+				},
+				"m_eActionGroupIcon": {
+					"type": "EUIActionGroupIcon",
+					"value": "EUIAGI_Wrench"
+				},
+				"m_bApplyPromptDescriptionText": {
+					"type": "bool",
+					"value": true
+				},
+				"m_RequiredItem": {
+					"type": "SEntityTemplateReference",
+					"value": "78f641b98ccb7bdf"
+				},
+				"actionm_rPromptDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext?/setpieces_localization_description_watervalve.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_bVRNoAlignment": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bVRHideAnimation": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bVRForceSwipeAnimation": {
+					"type": "bool",
+					"value": true
+				},
+				"m_vrMotionProgress": {
+					"type": "SEntityTemplateReference",
+					"value": "bddeb88152258cd1"
+				},
+				"m_rVrPromptLocationOverride": {
+					"type": "SEntityTemplateReference",
+					"value": "bddeb88152258cd1"
+				},
+				"UsabilityConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"42cc05683c5391e8"
+					],
+					"postInit": true
+				}
+			},
+			"events": {
+				"Completed": {
+					"In": [
+						"5a4585f05f117ca6"
+					],
+					"Disable": [
+						"2b14751d313e3bd0"
+					]
+				}
+			}
+		},
+		"a15024f1e31a8997": {
+			"parent": null,
+			"name": "SetPiece_Trap_Pipe_Valve_Water",
+			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 5.957586,
+							"y": -2.326217,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				}
+			},
+			"propertyAliases": {
+				"NPCDispatchKeyword": [
+					{
+						"originalProperty": "NPCDispatchKeyword",
+						"originalEntity": "a33a2c8135216440"
+					}
+				]
+			},
+			"exposedEntities": {
+				"LegalProfession": {
+					"ref": "233b3f8070de140b",
+					"exposedEntity": "LegalProfession"
+				}
+			},
+			"exposedInterfaces": {
+				"IBoolCondition": "ae32ab7deb4b126a"
+			}
+		},
+		"508616b7ba574b30": {
+			"parent": "a15024f1e31a8997",
+			"name": "Timed_Delay_Simple02",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/timed_delay_simple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/timed_delay_simple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 50
+				}
+			},
+			"events": {
+				"Out": {
+					"Stop": [
+						"3210a152b9f757e6"
+					]
+				}
+			}
+		},
+		"e4d8686dec3a29e4": {
+			"parent": "a15024f1e31a8997",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 10.0,
+						"y": 10.0,
+						"z": 3.0
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "a33a2c8135216440"
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [
+		{
+			"id": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_missingsomeitem.sweetline].pc_sweetline",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/geometry/props/pipes/pipes_tileset_a.wl2?/valve_steel_a_small_00.prim].pc_prim",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/geometry/props/pipes/pipes_tileset_a.wl2?/valve_steel_a_small_00.prim].pc_coll",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/textures/props/pipes/pipes_tileset_a.texture?/normal_a.tex](asnormalmap).pc_tex",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/textures/props/pipes/pipes_tileset_a.texture?/specular_a.tex](ascolormap).pc_tex",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/textures/constants/color_black.texture?/diffuse_a.tex](ascolormap).pc_tex",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/geometry/props/pipes/pipes_tileset_a.wl2?/valve_steel_a_small_mount_00.prim].pc_prim",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/geometry/props/pipes/pipes_tileset_a.wl2?/valve_steel_a_small_mount_00.prim].pc_coll",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/geometry/g2/gizmos.wl2?/gizmo_trigger_01.prim].pc_prim",
+			"type": "normal"
+		}
+	],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

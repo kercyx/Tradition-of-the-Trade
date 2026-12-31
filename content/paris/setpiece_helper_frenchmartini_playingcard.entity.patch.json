@@ -1,0 +1,32 @@
+{
+	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_playingcard.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"AddEntity": [
+				"cafe8bd01c1892b3",
+				{
+					"parent": "25680a491dbdab75",
+					"name": "GameEventListener_SavegameRestored",
+					"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+					"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+					"properties": {
+						"m_eEvent": {
+							"type": "EGameEventType",
+							"value": "GET_SavegameRestored"
+						}
+					},
+					"events": {
+						"EventOccurred": {
+							"In": [
+								"05dd843d5fa5dec6",
+								"b4fbeb73a73633dd"
+							]
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

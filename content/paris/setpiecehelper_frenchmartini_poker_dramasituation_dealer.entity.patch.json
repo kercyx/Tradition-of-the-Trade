@@ -1,0 +1,79 @@
+{
+	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_dramasituation_dealer.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_poker_dramasituation_dealer.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"45ba8cd950d8eabc",
+				{
+					"PatchPropertyValue": [
+						"m_PrimitiveScale",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": {
+									"x": 0.25,
+									"y": 0.2300000041723251,
+									"z": 0.6899999976158142
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe4e4202929688",
+				{
+					"parent": "2819e327439a169e",
+					"name": "GameEventListener_SavegameRestored",
+					"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+					"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+					"properties": {
+						"m_eEvent": {
+							"type": "EGameEventType",
+							"value": "GET_SavegameRestored"
+						}
+					},
+					"events": {
+						"EventOccurred": {
+							"Poll": [
+								"cafed7524800c8f1"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafed7524800c8f1",
+				{
+					"parent": "2819e327439a169e",
+					"name": "Poll_IsActRunning",
+					"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_rValueEntity": {
+							"type": "SEntityTemplateReference",
+							"value": "515e87624632f1a2"
+						}
+					},
+					"events": {
+						"PollTrue": {
+							"Attach": [
+								"c368dbe46270a701"
+							],
+							"MakeVisible": [
+								"9aefd3d89cc3c205"
+							]
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

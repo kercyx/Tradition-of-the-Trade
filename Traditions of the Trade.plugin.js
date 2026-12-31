@@ -1048,6 +1048,137 @@ const budapestChallenges = [
 		OrderIndex: 1,
 		Challenges: [
 			{
+				Id: "9e0734df-61f0-4baa-b7db-143bc92cd8f0",
+				Name: "UI_CHALLENGES_TRADITIONS_HOTEL_ROBE_NAME",
+				ImageName:
+					"images/challenges/traditions/free_hotel_stuff.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_HOTEL_ROBE_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [
+					"TOKEN_OUTFIT_HERO_HOTEL_ROBES"
+				],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							Level_Setup_Events: {
+								Condition: {
+									$eq: [
+										"$Value.Event_metricvalue",
+										"47_Taken_Robe"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"feats"
+				]
+			},
+			{
+				Id: "301cb971-7e2e-4643-80a1-6db08ffdda66",
+				Name: "UI_CHALLENGES_TRADITIONS_FIND_LETTERS_NAME",
+				ImageName: "images/challenges/traditions/find_letters.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_FIND_LETTERS_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						Goal: 2
+					},
+					Context: {
+						LettersTaken: []
+					},
+					ContextListeners: {
+						LettersTaken: {
+							type: "challengecounter",
+							count: "($.LettersTaken).Count",
+							total: "$.Goal"
+						}
+					},
+					Scope: "session",
+					States: {
+						Start: {
+							ItemPickedUp: [
+								{
+									Condition: {
+										$or: [
+											{
+												$eq: [
+													"$Value.RepositoryId",
+													"93e91592-2261-4222-9b39-aed99bc21bb9"
+												]
+											},
+											{
+												$eq: [
+													"$Value.RepositoryId",
+													"a072bedf-9e26-4853-bb17-00f94148fbf0"
+												]
+											}
+										]
+									},
+									Actions: {
+										$pushunique: [
+											"LettersTaken",
+											"$Value.RepositoryId"
+										]
+									}
+								},
+								{
+									Condition: {
+										$eq: [
+											"($.LettersTaken).Count",
+											"$.Goal"
+										]
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"discovery",
+					"easy"
+				]
+			},
+			{
 				Id: "bf1d5d72-31bd-4fe7-bcd7-aff7713b5b7b",
 				Name: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_DISGUISE_NAME",
 				ImageName:
@@ -1560,89 +1691,6 @@ const budapestChallenges = [
 				]
 			},
 			{
-				Id: "301cb971-7e2e-4643-80a1-6db08ffdda66",
-				Name: "UI_CHALLENGES_TRADITIONS_FIND_LETTERS_NAME",
-				ImageName: "images/challenges/traditions/find_letters.jpg",
-				Description: "UI_CHALLENGES_TRADITIONS_FIND_LETTERS_DESC",
-				Rewards: {
-					MasteryXP: 1000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "location",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Constants: {
-						Goal: 2
-					},
-					Context: {
-						LettersTaken: []
-					},
-					ContextListeners: {
-						LettersTaken: {
-							type: "challengecounter",
-							count: "($.LettersTaken).Count",
-							total: "$.Goal"
-						}
-					},
-					Scope: "session",
-					States: {
-						Start: {
-							ItemPickedUp: [
-								{
-									Condition: {
-										$or: [
-											{
-												$eq: [
-													"$Value.RepositoryId",
-													"93e91592-2261-4222-9b39-aed99bc21bb9"
-												]
-											},
-											{
-												$eq: [
-													"$Value.RepositoryId",
-													"a072bedf-9e26-4853-bb17-00f94148fbf0"
-												]
-											}
-										]
-									},
-									Actions: {
-										$pushunique: [
-											"LettersTaken",
-											"$Value.RepositoryId"
-										]
-									}
-								},
-								{
-									Condition: {
-										$eq: [
-											"($.LettersTaken).Count",
-											"$.Goal"
-										]
-									},
-									Transition: "Success"
-								}
-							]
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"discovery",
-					"easy"
-				]
-			},
-			{
 				Id: "32a361a2-df5e-43e4-b009-d417cbabb1ac",
 				Name: "UI_CHALLENGES_BUDAPEST_AREA_DISCOVERED_NAME",
 				ImageName:
@@ -1722,54 +1770,6 @@ const budapestChallenges = [
 			"UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_COMMUNITY",
 		OrderIndex: 2,
 		Challenges: [
-			{
-				Id: "9e0734df-61f0-4baa-b7db-143bc92cd8f0",
-				Name: "UI_CHALLENGES_TRADITIONS_HOTEL_ROBE_NAME",
-				ImageName:
-					"images/challenges/traditions/free_hotel_stuff.jpg",
-				Description: "UI_CHALLENGES_TRADITIONS_HOTEL_ROBE_DESC",
-				Rewards: {
-					MasteryXP: 1000
-				},
-				Drops: [
-					"TOKEN_OUTFIT_HERO_HOTEL_ROBES"
-				],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
-				Icon: "challenge_category_feats",
-				LocationId: "LOCATION_PARENT_BUDAPEST",
-				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
-				Type: "parentlocation",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Context: {},
-					Scope: "session",
-					States: {
-						Start: {
-							Level_Setup_Events: {
-								Condition: {
-									$eq: [
-										"$Value.Event_metricvalue",
-										"47_Taken_Robe"
-									]
-								},
-								Transition: "Success"
-							}
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"easy",
-					"feats"
-				]
-			},
 			{
 				Id: "527adf00-af5e-42cd-a579-057e31acaae0",
 				Name: "UI_CHALLENGES_TRADITIONS_DENTIST_DOOR_NAME",

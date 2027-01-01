@@ -1365267,9 +1365267,22 @@
 				}
 			},
 			"events": {
+				"OnPlay": {
+					"SetTrue": [
+						"cafea2206fbe7bee"
+					]
+				},
+				"OnSkip": {
+					"SetFalse": [
+						"cafea2206fbe7bee"
+					]
+				},
 				"OnStop": {
 					"Trigger": [
 						"cafe9d9779f208dc"
+					],
+					"SetFalse": [
+						"cafea2206fbe7bee"
 					]
 				}
 			}
@@ -1365343,6 +1365356,68 @@
 							"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
 						}
 					]
+				}
+			}
+		},
+		"cafea2206fbe7bee": {
+			"parent": "cafe884e2f25b1e0",
+			"name": "VBB_Cutscene_Subway_Audio",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe076ea8cc93f5": {
+			"parent": "cafea2206fbe7bee",
+			"name": "VBO_Cutscene_Subway_Audio",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafea2206fbe7bee"
+					]
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Send": [
+						"cafe9aa97757ce82"
+					]
+				},
+				"OnFalse": {
+					"Stop": [
+						"cafe9aa97757ce82"
+					]
+				}
+			}
+		},
+		"cafedfbf49774c07": {
+			"parent": "cafe076ea8cc93f5",
+			"name": "2DAE_Cutscenes",
+			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/2daudioemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/2daudioemitter.entitytemplate].pc_entityblueprint",
+			"subsets": {
+				"AudioEmitters": [
+					"fffffffffffffffe"
+				]
+			}
+		},
+		"cafe9aa97757ce82": {
+			"parent": "cafe076ea8cc93f5",
+			"name": "play_sfx_amb_pos_rat_train_station_start_depart_r",
+			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/loc_rat/mission_rat/rat_walkways/rat_walkways_pos/play_sfx_amb_pos_rat_train_station_start_depart_r.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				},
+				"m_pEmitter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafedfbf49774c07"
 				}
 			}
 		}

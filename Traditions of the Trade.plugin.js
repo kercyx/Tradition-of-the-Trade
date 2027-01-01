@@ -1224,6 +1224,53 @@ const budapestChallenges = [
 				]
 			},
 			{
+				Id: "ea309940-4a5a-40c9-8366-38289ec312d0",
+				Name: "UI_CHALLENGES_TRADITIONS_PUBLIC_TRANSIT_NAME",
+				ImageName:
+					"images/challenges/traditions/public_transit.jpg",
+				Description:
+					"UI_CHALLENGES_TRADITIONS_PUBLIC_TRANSIT_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {},
+					Scope: "session",
+					States: {
+						Start: {
+							exit_gate: {
+								Condition: {
+									$eq: [
+										"$Value.RepositoryId",
+										"cf3ea2c6-b488-4b26-a2e5-93ec6ebe993f"
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"feats"
+				]
+			},
+			{
 				Id: "bf1d5d72-31bd-4fe7-bcd7-aff7713b5b7b",
 				Name: "UI_CHALLENGES_BUDAPEST_47_MASTER_OF_DISGUISE_NAME",
 				ImageName:

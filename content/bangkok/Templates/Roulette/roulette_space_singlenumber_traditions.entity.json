@@ -1,0 +1,292 @@
+{
+	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_roulette_space_singlenumber_traditions.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_roulette_space_singlenumber_traditions.entitytemplate].pc_entityblueprint",
+	"subType": "template",
+	"rootEntity": "ac416cdef7c0594f",
+	"subEntities": {
+		"15116326c8ef7bf5": {
+			"parent": "ac416cdef7c0594f",
+			"name": "Match value argument",
+			"factory": "[modules:/zuitextformatargument_int.class].pc_entitytype",
+			"blueprint": "[modules:/zuitextformatargument_int.class].pc_entityblueprint",
+			"properties": {
+				"m_bUseThousandsSeparator": {
+					"type": "bool",
+					"value": false
+				},
+				"m_nValue": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		"353002d91351e3d2": {
+			"parent": "ac416cdef7c0594f",
+			"name": "SetpieceHelper_FrenchMartini_Roulette_Space",
+			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_roulette_space_traditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_roulette_space_traditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_NameSweet": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/live_s3/elusive_s3/et_frenchmartini.sweetmenutext?/ui_et_frenchmartini_setpiece_roulette_space_singlenumber.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_NameArguments": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"15116326c8ef7bf5"
+					]
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.10206100344657898,
+						"y": 0.08822440356016159,
+						"z": 0.009999999776482582
+					}
+				},
+				"m_Balance": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_PayoutRate": {
+					"type": "float32",
+					"value": 35.0
+				},
+				"m_MaximumBet": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_BetIncrement": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_SingleBetAmount": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_SingleBetEnabled": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_Actor": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_DialogueLine": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
+				"m_HeroPresent": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_Acceptable": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_Evaluator": {
+					"type": "SEntityTemplateReference",
+					"value": "ce18057581d66cc9",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "ac416cdef7c0594f",
+					"postInit": true
+				}
+			}
+		},
+		"ce18057581d66cc9": {
+			"parent": "ac416cdef7c0594f",
+			"name": "SetpieceHelper_FrenchMartini_Roulette_ValueRangeEvaluator",
+			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_roulette_valuerangeevaluator.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_roulette_valuerangeevaluator.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Comparator": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		"ac416cdef7c0594f": {
+			"parent": null,
+			"name": "SetpieceHelper_FrenchMartini_Roulette_Space_SingleNumber",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_PayoutRate": {
+					"type": "float32",
+					"value": 35.0
+				}
+			},
+			"inputForwardings": {
+				"SetBet": {
+					"SetBet": [
+						"353002d91351e3d2"
+					]
+				}
+			},
+			"propertyAliases": {
+				"m_vGlobalSize": [
+					{
+						"originalProperty": "m_vGlobalSize",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_Balance": [
+					{
+						"originalProperty": "m_Balance",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_PayoutRate": [
+					{
+						"originalProperty": "m_PayoutRate",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_MatchValue": [
+					{
+						"originalProperty": "m_Comparator",
+						"originalEntity": "ce18057581d66cc9"
+					},
+					{
+						"originalProperty": "m_nValue",
+						"originalEntity": "15116326c8ef7bf5"
+					}
+				],
+				"m_MaximumBet": [
+					{
+						"originalProperty": "m_MaximumBet",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_SingleBet": [
+					{
+						"originalProperty": "m_SingleBet",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_BetIncrement": [
+					{
+						"originalProperty": "m_BetIncrement",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_SingleBetAmount": [
+					{
+						"originalProperty": "m_SingleBetAmount",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_SingleBetEnabled": [
+					{
+						"originalProperty": "m_SingleBetEnabled",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_DisappearanceAnimationsDestination1": [
+					{
+						"originalProperty": "m_DisappearanceAnimationsDestination1",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_DisappearanceAnimationsDestination2": [
+					{
+						"originalProperty": "m_DisappearanceAnimationsDestination2",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_DisappearanceAnimationsDestination3": [
+					{
+						"originalProperty": "m_DisappearanceAnimationsDestination3",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_DisappearanceAnimationsDestination4": [
+					{
+						"originalProperty": "m_DisappearanceAnimationsDestination4",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_DisappearanceAnimationsDestination5": [
+					{
+						"originalProperty": "m_DisappearanceAnimationsDestination5",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_DisappearanceAnimationsDestination6": [
+					{
+						"originalProperty": "m_DisappearanceAnimationsDestination6",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_Actor": [
+					{
+						"originalProperty": "m_Actor",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_DialogueLine": [
+					{
+						"originalProperty": "m_DialogueLine",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_HeroPresent": [
+					{
+						"originalProperty": "m_HeroPresent",
+						"originalEntity": "353002d91351e3d2"
+					}
+				],
+				"m_Acceptable": [
+					{
+						"originalProperty": "m_Acceptable",
+						"originalEntity": "353002d91351e3d2"
+					}
+				]
+			},
+			"exposedEntities": {
+				"SingleBetMenuEntry": {
+					"ref": "353002d91351e3d2",
+					"exposedEntity": "SingleBetMenuEntry"
+				},
+				"Geometry": [
+					{
+						"ref": "353002d91351e3d2",
+						"exposedEntity": "Geometry"
+					}
+				]
+			},
+			"exposedInterfaces": {
+				"ZEventReceiverEntity_int32": "353002d91351e3d2",
+				"ZEvergreenMenuEntryEntity": "353002d91351e3d2",
+				"IBoxVolumeEntity": "353002d91351e3d2",
+				"ZBoundedEntity": "353002d91351e3d2",
+				"ZBoxVolumeEntity": "353002d91351e3d2",
+				"ITriggerVolume": "353002d91351e3d2",
+				"ZEventReceiverEntity_bool": "353002d91351e3d2",
+				"IBoolCondition": "353002d91351e3d2",
+				"ZEventReceiverEntity_float32": "353002d91351e3d2",
+				"ZEventReceiverEntity_void": "353002d91351e3d2"
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [
+		{
+			"id": "[assembly:/geometry/g2/gizmos.wl2?/gizmo_trigger_01.prim].pc_prim",
+			"type": "normal"
+		}
+	],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

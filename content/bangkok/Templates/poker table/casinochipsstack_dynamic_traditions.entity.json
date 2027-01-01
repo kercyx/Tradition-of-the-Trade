@@ -1,0 +1,357 @@
+{
+	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_casinochipsstack_dynamic_traditions.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiece_helper_frenchmartini_casinochipsstack_dynamic_traditions.entitytemplate].pc_entityblueprint",
+	"subType": "template",
+	"rootEntity": "d55dbe7df17c8de7",
+	"subEntities": {
+		"117f79203896fd29": {
+			"parent": "d55dbe7df17c8de7",
+			"name": "Spatial",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.010698,
+							"y": 0.003258,
+							"z": 0.085122
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "d55dbe7df17c8de7",
+					"postInit": true
+				}
+			}
+		},
+		"5490e445d637c9cd": {
+			"parent": "d55dbe7df17c8de7",
+			"name": "Chips Value",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_changed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_changed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			},
+			"events": {
+				"OnValue": {
+					"SetValue": [
+						"02b6ca05b18afc53"
+					]
+				}
+			}
+		},
+		"02b6ca05b18afc53": {
+			"parent": "d55dbe7df17c8de7",
+			"name": "UITextFormatArgument_int_",
+			"factory": "[modules:/zuitextformatargument_int.class].pc_entitytype",
+			"blueprint": "[modules:/zuitextformatargument_int.class].pc_entityblueprint",
+			"properties": {
+				"m_nValue": {
+					"type": "int32",
+					"value": 10
+				}
+			}
+		},
+		"e4c146f5e1ce8a17": {
+			"parent": "d55dbe7df17c8de7",
+			"name": "UiContainer",
+			"factory": "[assembly:/templates/ui/controls/basiccontrols.template?/uicontainer.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/controls/basiccontrols.template?/uicontainer.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aChildren": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"05d1861c4cb84744"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"05d1861c4cb84744": {
+			"parent": "d55dbe7df17c8de7",
+			"name": "UiTextBox",
+			"factory": "[assembly:/templates/ui/controls/basiccontrols.template?/uitextbox.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/controls/basiccontrols.template?/uitextbox.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Text": {
+					"type": "ZString",
+					"value": ""
+				},
+				"m_vPositionOffset": {
+					"type": "SVector3",
+					"value": {
+						"x": -300.0,
+						"y": 0.0,
+						"z": 0.0
+					}
+				},
+				"m_vRotation": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.0,
+						"y": 0.0,
+						"z": 0.0
+					}
+				},
+				"CheckForGlobalFont": {
+					"type": "bool",
+					"value": false
+				},
+				"TextColor": {
+					"type": "ZString",
+					"value": "ffffff"
+				},
+				"FontSize": {
+					"type": "float32",
+					"value": 20.0
+				},
+				"Font": {
+					"type": "ZString",
+					"value": "$bold"
+				},
+				"m_vLayoutSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 600.0,
+						"y": 200.0
+					}
+				},
+				"TextAlignment": {
+					"type": "ZString",
+					"value": "center"
+				},
+				"m_eAlignment": {
+					"type": "ZUIControlEntity.EAlignment",
+					"value": "TopLeft"
+				},
+				"DropShadow": {
+					"type": "bool",
+					"value": true
+				},
+				"m_pDataProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "43bc4f6f920afae2",
+					"postInit": true
+				}
+			}
+		},
+		"84d3384ca39ccbb2": {
+			"parent": "d55dbe7df17c8de7",
+			"name": "Setpiecehelper_frenchmartini_chips_traditions",
+			"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_chips_traditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_chips_traditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Value": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "d55dbe7df17c8de7",
+					"postInit": true
+				}
+			}
+		},
+		"43bc4f6f920afae2": {
+			"parent": "d55dbe7df17c8de7",
+			"name": "FormattedTextLine",
+			"factory": "[modules:/zformattedtextlineentity.class].pc_entitytype",
+			"blueprint": "[modules:/zformattedtextlineentity.class].pc_entityblueprint",
+			"properties": {
+				"m_argsText": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"02b6ca05b18afc53"
+					]
+				},
+				"m_rawText": {
+					"type": "ZString",
+					"value": "{0} $"
+				},
+				"m_sweetText": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/live_s3/elusive_s3/et_frenchmartini.sweetmenutext?/ui_et_frenchmartini_setpiece_poker_chipsvalue.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				}
+			}
+		},
+		"9f564fc3d545f06c": {
+			"parent": "d55dbe7df17c8de7",
+			"name": "LookAtTrigger",
+			"factory": "[modules:/zlookattriggerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zlookattriggerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.073928
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				},
+				"m_bNeedCollisionCheck": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "d55dbe7df17c8de7",
+					"postInit": true
+				}
+			},
+			"events": {
+				"Deactivated": {
+					"SetFalse": [
+						"abbe7c2fd1e01316"
+					]
+				}
+			}
+		},
+		"d55dbe7df17c8de7": {
+			"parent": null,
+			"name": "Setpiece_Helper_FrenchMartini_CasinoChipsStack_Dynamic",
+			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -5.415788,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": {
+							"x": -0.0,
+							"y": 0.0,
+							"z": -0.0
+						}
+					}
+				}
+			},
+			"propertyAliases": {
+				"ChipsValue": [
+					{
+						"originalProperty": "m_rValueEntity",
+						"originalEntity": "5490e445d637c9cd"
+					},
+					{
+						"originalProperty": "m_Value",
+						"originalEntity": "84d3384ca39ccbb2"
+					}
+				],
+				"SetpieceActive": [
+					{
+						"originalProperty": "m_rEnableCondition",
+						"originalEntity": "9f564fc3d545f06c"
+					}
+				]
+			}
+		},
+		"abbe7c2fd1e01316": {
+			"parent": "d55dbe7df17c8de7",
+			"name": "Looking At Stack",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnTrue": {
+					"MakeVisible": [
+						"117f79203896fd29"
+					]
+				},
+				"OnFalse": {
+					"MakeInvisible": [
+						"117f79203896fd29"
+					]
+				}
+			}
+		},
+		"11f920579b77539b": {
+			"parent": "d55dbe7df17c8de7",
+			"name": "SpatialIconView 5",
+			"factory": "[assembly:/templates/ui/controls/hudcontrols.template?/spatialiconview.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/ui/controls/hudcontrols.template?/spatialiconview.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pSpatial": {
+					"type": "SEntityTemplateReference",
+					"value": "117f79203896fd29"
+				},
+				"m_25DProjectionSettings": {
+					"type": "S25DProjectionSettings",
+					"value": {
+						"fNearDistance": 10.0,
+						"fFarDistance": 100.0,
+						"fNearScale": 100.0,
+						"fFarScale": 75.0,
+						"fNearFov": 40.0,
+						"fFarFov": 40.0,
+						"fNearScaleFov": 1.0,
+						"fFarScaleFov": 1.0,
+						"enableWorldSizeScaling": false,
+						"fWorldSizeScalingBaseDistance": 10.0,
+						"fWorldSizeScalingFactorMax": 2.5,
+						"fWorldSizeScalingFactorMin": 0.5,
+						"fScaleFactor": 1.0,
+						"fNearAlpha": 100.0,
+						"fFarAlpha": 0.0,
+						"fAlphaFactor": 1.0,
+						"aScaleCurve": [],
+						"aAlphaCurve": [],
+						"eViewportLock": "VPL_Rectangular",
+						"fViewportGutter": 64.0,
+						"sWorldSpaceSettings": {
+							"fCloseupDistance": 0.75,
+							"fScale": 8.0,
+							"bDynamicScale": true,
+							"fDynamicScaleAlpha": 0.6000000238418579,
+							"fDynamicScaleCloseupDistance": 0.0,
+							"fDynamicScaleNearDistance": 5.0,
+							"fDynamicScaleBlendRange": 2.0
+						}
+					}
+				},
+				"m_bShowOnTop": {
+					"type": "bool",
+					"value": true
+				},
+				"m_pTargetControl": {
+					"type": "SEntityTemplateReference",
+					"value": "e4c146f5e1ce8a17"
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

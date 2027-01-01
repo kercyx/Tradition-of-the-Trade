@@ -1360767,7 +1360767,15 @@
 			"parent": "cafe7fa4b17cabb9",
 			"name": "Event Track",
 			"factory": "[modules:/zeventtrack.class].pc_entitytype",
-			"blueprint": "[modules:/zeventtrack.class].pc_entityblueprint"
+			"blueprint": "[modules:/zeventtrack.class].pc_entityblueprint",
+			"properties": {
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe60d9893a305f"
+					]
+				}
+			}
 		},
 		"cafebd951fdd599e": {
 			"parent": "cafe7fa4b17cabb9",
@@ -1365280,15 +1365288,7 @@
 						"cafe7fa4b17cabb9"
 					]
 				},
-				"m_bValue": {
-					"type": "bool",
-					"value": false
-				},
-				"m_rEnableCondition": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe0daf559551a0"
-				},
-				"m_bHolsterWeaponOnStart": {
+				"m_bOriginalCameraDisabled": {
 					"type": "bool",
 					"value": true
 				},
@@ -1365296,24 +1365296,13 @@
 					"type": "bool",
 					"value": true
 				},
-				"m_bOriginalCameraDisabled": {
-					"type": "bool",
-					"value": true
-				},
-				"use3dCinematics": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bValueenabledvrcinemamode": {
+				"Music_EscapeSeq": {
 					"type": "bool",
 					"value": true
 				}
 			},
 			"events": {
 				"OnStop": {
-					"Trigger": [
-						"cafe9d9779f208dc"
-					],
 					"SetFalse": [
 						"cafea2206fbe7bee"
 					]
@@ -1365327,18 +1365316,6 @@
 					"SetFalse": [
 						"cafea2206fbe7bee"
 					]
-				}
-			}
-		},
-		"cafe0daf559551a0": {
-			"parent": "cafe884e2f25b1e0",
-			"name": "ValueBool_Basic",
-			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_bValue": {
-					"type": "bool",
-					"value": true
 				}
 			}
 		},
@@ -1365437,17 +1365414,6 @@
 				}
 			}
 		},
-		"cafedfbf49774c07": {
-			"parent": "cafe076ea8cc93f5",
-			"name": "2DAE_Cutscenes",
-			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/2daudioemitter.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/2daudioemitter.entitytemplate].pc_entityblueprint",
-			"subsets": {
-				"AudioEmitters": [
-					"fffffffffffffffe"
-				]
-			}
-		},
 		"cafe9aa97757ce82": {
 			"parent": "cafe076ea8cc93f5",
 			"name": "play_sfx_amb_pos_rat_train_station_start_depart_r",
@@ -1365463,7 +1365429,34 @@
 				},
 				"m_pEmitter": {
 					"type": "SEntityTemplateReference",
-					"value": "cafedfbf49774c07"
+					"value": "cafee970268ea759"
+				}
+			}
+		},
+		"cafe60d9893a305f": {
+			"parent": "cafe7a6ab2ed4a4f",
+			"name": "LastFrame",
+			"factory": "[modules:/zeventtrackitem.class].pc_entitytype",
+			"blueprint": "[modules:/zeventtrackitem.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 6647960
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 262144
+					}
+				}
+			},
+			"events": {
+				"Fired": {
+					"Trigger": [
+						"cafe9d9779f208dc"
+					]
 				}
 			}
 		}

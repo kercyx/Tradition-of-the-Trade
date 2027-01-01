@@ -3248,7 +3248,7 @@
 				"m_aValuesconditionsvisible": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"cafeb6fdbe749d74"
+						"cafe1799e9232024"
 					]
 				},
 				"InteractionPoint": {
@@ -3284,6 +3284,37 @@
 				"m_sName": {
 					"type": "ZString",
 					"value": "47_SHOWERING"
+				}
+			}
+		},
+		"cafe1799e9232024": {
+			"parent": "c202649eb57ee90f",
+			"name": "VBO_CanUseShower",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafeb6fdbe749d74",
+						"cafeef622587d491"
+					]
+				},
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ALL"
+				}
+			}
+		},
+		"cafeef622587d491": {
+			"parent": "cafe552f21855db6",
+			"name": "Shower not in use by actor",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe552f21855db6"
 				}
 			}
 		}

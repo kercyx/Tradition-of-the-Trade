@@ -1,0 +1,60 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/props/containers/flightcases_a.template?/evergreen_stash_crate_a.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/props/containers/flightcases_a.template?/evergreen_stash_crate_a.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"AddEntity": [
+				"cafe8ab11b3925c6",
+				{
+					"parent": "fea4cdb02ec250ba",
+					"name": "GET_SavegameRestored",
+					"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+					"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+					"properties": {
+						"m_eEvent": {
+							"type": "EGameEventType",
+							"value": "GET_SavegameRestored"
+						}
+					},
+					"events": {
+						"EventOccurred": {
+							"Poll": [
+								"cafe58adb7d73561"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe58adb7d73561",
+				{
+					"parent": "fea4cdb02ec250ba",
+					"name": "ValueBool_Poll",
+					"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_rValueEntity": {
+							"type": "SEntityTemplateReference",
+							"value": "94db88bb694c32e8"
+						}
+					},
+					"events": {
+						"PollFalse": {
+							"Start": [
+								"f2c25326b416ba7a"
+							]
+						},
+						"PollTrue": {
+							"Start": [
+								"711b84dbeeab212d"
+							]
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

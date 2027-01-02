@@ -4620,7 +4620,6 @@ const budapestMastery = {
 		"h3"
 	],
 	MaxLevel: 15,
-	XpPerLevel: 4500,
 	Drops: [
 		{
 			Id: "AGENCYPICKUP_TRADITIONS_PUBLIC_TOILET",

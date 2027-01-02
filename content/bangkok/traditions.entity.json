@@ -1124082,6 +1124082,16 @@
 				}
 			},
 			"events": {
+				"HMSatDown": {
+					"Get": [
+						"cafe76965f05a86f"
+					]
+				},
+				"HMStoodUp": {
+					"Get": [
+						"cafea0eb6ad78d1e"
+					]
+				},
 				"GameOver": {
 					"SetFalse": [
 						"cafe2f88d3846d00"
@@ -1124213,71 +1124223,11 @@
 				}
 			}
 		},
-		"cafe397803419b92": {
-			"parent": "cafe411dcf9da421",
-			"name": "chip_balance",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe56782e5b1446": {
-			"parent": "cafe397803419b92",
-			"name": "MetricValue_int32",
-			"factory": "[modules:/zmetricvalue_int32.class].pc_entitytype",
-			"blueprint": "[modules:/zmetricvalue_int32.class].pc_entityblueprint",
-			"properties": {
-				"m_name": {
-					"type": "ZString",
-					"value": "Chips"
-				}
-			}
-		},
-		"cafec4252f22fb3b": {
-			"parent": "cafe397803419b92",
-			"name": "SetBalance",
-			"factory": "[assembly:/templates/online/contractstemplates.template?/repositoryitemevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/online/contractstemplates.template?/repositoryitemevent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"Name": {
-					"type": "ZString",
-					"value": "SetBalance"
-				},
-				"m_MetricsValue": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe56782e5b1446"
-					]
-				}
-			}
-		},
-		"cafedd9bdccef621": {
-			"parent": "cafe397803419b92",
-			"name": "FinalBalance",
-			"factory": "[assembly:/templates/online/contractstemplates.template?/repositoryitemevent.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/templates/online/contractstemplates.template?/repositoryitemevent.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"Name": {
-					"type": "ZString",
-					"value": "FinalBalance"
-				},
-				"m_MetricsValue": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe56782e5b1446"
-					]
-				}
-			}
-		},
 		"cafec899cb9eed71": {
 			"parent": "cafe0ae078f48798",
 			"name": "NPCs",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe915bb79313d5": {
-			"parent": "cafe397803419b92",
-			"name": "Receiver For Value Modifications",
-			"factory": "[modules:/zeventreceiverentity_int32.class].pc_entitytype",
-			"blueprint": "[modules:/zeventreceiverentity_int32.class].pc_entityblueprint"
 		},
 		"cafe2953c9cc6082": {
 			"parent": "cafec899cb9eed71",
@@ -1125439,23 +1125389,6 @@
 					"StartDramaDone": [
 						"cafe411dcf9da421"
 					]
-				}
-			}
-		},
-		"cafe916f149b4d08": {
-			"parent": "cafe411dcf9da421",
-			"name": "47 not in any game",
-			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_eEvaluation": {
-					"type": "ZValueBool_Operation_Signal.EEvaluationType",
-					"value": "NONE"
-				},
-				"m_aValues": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [],
-					"postInit": true
 				}
 			}
 		},
@@ -1365521,6 +1365454,242 @@
 						"id": "[assembly:/_pro/environment/textures/props/misc/poker_chips_a.texture?/normal_traditions_a.tex](asnormalmap).pc_tex",
 						"type": "normal"
 					}
+				}
+			}
+		},
+		"cafe79b6a9163bbc": {
+			"parent": "cafe411dcf9da421",
+			"name": "47 Won",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eEvaluation": {
+					"type": "ZValueBool_Operation_Signal.EEvaluationType",
+					"value": "ANY"
+				},
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "cafe411dcf9da421",
+							"exposedEntity": "47Won"
+						}
+					],
+					"postInit": true
+				}
+			}
+		},
+		"cafee517c54fdb5e": {
+			"parent": "cafe411dcf9da421",
+			"name": "Chips entered table with",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe53ac643d882a": {
+			"parent": "cafe411dcf9da421",
+			"name": "Chips exited table with",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint",
+			"events": {
+				"OnValue": {
+					"Subtract": [
+						"cafe8824dcd45f17"
+					]
+				}
+			}
+		},
+		"cafe8824dcd45f17": {
+			"parent": "cafe411dcf9da421",
+			"name": "valueint_operation",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValue1": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe53ac643d882a"
+				},
+				"m_rValue2": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee517c54fdb5e"
+				},
+				"m_rResult": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe33211dc30079"
+				}
+			}
+		},
+		"cafe33211dc30079": {
+			"parent": "cafe411dcf9da421",
+			"name": "Chips diff",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint"
+		},
+		"cafe8d59d656802e": {
+			"parent": "cafe411dcf9da421",
+			"name": "valueint_comparator",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rFirstValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe33211dc30079"
+				},
+				"m_rSecondValueInt": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8159c511f644"
+				},
+				"m_eEvaluation": {
+					"type": "ZValueInt_Comparator.EEvaluationType",
+					"value": "HIGHER"
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"In": [
+						"cafea3bc396bb2d8"
+					]
+				}
+			}
+		},
+		"cafe8159c511f644": {
+			"parent": "cafe411dcf9da421",
+			"name": "Zero",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_nValue": {
+					"type": "int32",
+					"value": 0
+				}
+			}
+		},
+		"cafe04a02c6861d0": {
+			"parent": "cafe411dcf9da421",
+			"name": "WonChips",
+			"factory": "[assembly:/templates/online/contractstemplates.template?/repositoryitemevent.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/online/contractstemplates.template?/repositoryitemevent.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Name": {
+					"type": "ZString",
+					"value": "WonChips"
+				},
+				"m_MetricsValue": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe17cc68883f78"
+					]
+				}
+			}
+		},
+		"cafea3bc396bb2d8": {
+			"parent": "cafe04a02c6861d0",
+			"name": "TimerSimple",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 200
+				}
+			},
+			"events": {
+				"Out": {
+					"Get": [
+						"cafe9336f32508f4"
+					]
+				}
+			}
+		},
+		"cafe76965f05a86f": {
+			"parent": "cafee517c54fdb5e",
+			"name": "Poll starting chips",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "feed629c739528c9"
+				}
+			},
+			"events": {
+				"GetValue": {
+					"SetValue": [
+						"cafee517c54fdb5e"
+					]
+				}
+			}
+		},
+		"cafea0eb6ad78d1e": {
+			"parent": "cafe53ac643d882a",
+			"name": "Poll exit chips",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "feed629c739528c9"
+				}
+			},
+			"events": {
+				"GetValue": {
+					"SetValue": [
+						"cafe53ac643d882a"
+					]
+				}
+			}
+		},
+		"cafe17cc68883f78": {
+			"parent": "cafe04a02c6861d0",
+			"name": "MetricValue_int32",
+			"factory": "[modules:/zmetricvalue_int32.class].pc_entitytype",
+			"blueprint": "[modules:/zmetricvalue_int32.class].pc_entityblueprint",
+			"properties": {
+				"m_name": {
+					"type": "ZString",
+					"value": "Chips"
+				}
+			},
+			"events": {
+				"Value": {
+					"In": [
+						"cafeeb6c47be99da"
+					]
+				}
+			}
+		},
+		"cafeeb6c47be99da": {
+			"parent": "cafe17cc68883f78",
+			"name": "VariantToVoidConverter",
+			"factory": "[modules:/zvarianttovoidconverterentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvarianttovoidconverterentity.class].pc_entityblueprint",
+			"events": {
+				"Out": {
+					"Send": [
+						"cafe04a02c6861d0"
+					]
+				}
+			}
+		},
+		"cafe9336f32508f4": {
+			"parent": "cafea3bc396bb2d8",
+			"name": "valueint_poll",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe33211dc30079"
+				}
+			},
+			"events": {
+				"GetValue": {
+					"SetValue": [
+						"cafe17cc68883f78"
+					]
 				}
 			}
 		}

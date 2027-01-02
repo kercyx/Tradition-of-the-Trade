@@ -1604,6 +1604,9 @@
 				"Out03": {
 					"Get": [
 						"4b719896c7bc0204"
+					],
+					"In": [
+						"cafe351b3dc2a594"
 					]
 				},
 				"Out04": {
@@ -13153,6 +13156,94 @@
 					"SetTrue": [
 						"221b2635b5044be9",
 						"f86ccb8b1a12a938"
+					]
+				}
+			}
+		},
+		"cafe2f994ab236bd": {
+			"parent": "864c9f1da8309e1d",
+			"name": "WonChips",
+			"factory": "[assembly:/templates/online/contractstemplates.template?/repositoryitemevent.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/online/contractstemplates.template?/repositoryitemevent.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Name": {
+					"type": "ZString",
+					"value": "WonChips"
+				},
+				"m_MetricsValue": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafefc4f937fb9b5"
+					]
+				}
+			}
+		},
+		"cafe351b3dc2a594": {
+			"parent": "cafe2f994ab236bd",
+			"name": "TimerSimple",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 200
+				}
+			},
+			"events": {
+				"Out": {
+					"Get": [
+						"cafebb74a8274ac9"
+					]
+				}
+			}
+		},
+		"cafefc4f937fb9b5": {
+			"parent": "cafe2f994ab236bd",
+			"name": "MetricValue_int32",
+			"factory": "[modules:/zmetricvalue_int32.class].pc_entitytype",
+			"blueprint": "[modules:/zmetricvalue_int32.class].pc_entityblueprint",
+			"properties": {
+				"m_name": {
+					"type": "ZString",
+					"value": "Chips"
+				}
+			},
+			"events": {
+				"Value": {
+					"In": [
+						"cafee77ae4e173a5"
+					]
+				}
+			}
+		},
+		"cafee77ae4e173a5": {
+			"parent": "cafefc4f937fb9b5",
+			"name": "VariantToVoidConverter",
+			"factory": "[modules:/zvarianttovoidconverterentity.class].pc_entitytype",
+			"blueprint": "[modules:/zvarianttovoidconverterentity.class].pc_entityblueprint",
+			"events": {
+				"Out": {
+					"Send": [
+						"cafe2f994ab236bd"
+					]
+				}
+			}
+		},
+		"cafebb74a8274ac9": {
+			"parent": "cafe351b3dc2a594",
+			"name": "valueint_poll",
+			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_poll.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rValueEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "ba079e3bf85fc351"
+				}
+			},
+			"events": {
+				"GetValue": {
+					"SetValue": [
+						"cafefc4f937fb9b5"
 					]
 				}
 			}

@@ -2596,6 +2596,74 @@ const budapestChallenges = [
 					"easy",
 					"feats"
 				]
+			},
+			{
+				Id: "03b2587e-a7bb-4314-9934-aab0361d3946",
+				Name: "UI_CHALLENGES_TRADITIONS_CHIPS_NAME",
+				ImageName: "images/challenges/traditions/chips.jpg",
+				Description: "UI_CHALLENGES_TRADITIONS_CHIPS_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Icon: "challenge_category_feats",
+				LocationId: "LOCATION_PARENT_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						Goal: 200000
+					},
+					Context: {
+						Balance: 0,
+						TotalEarned: 0
+					},
+					ContextListeners: {
+						TotalEarned: {
+							type: "challengecounter",
+							count: "$.TotalEarned",
+							total: "$.Goal"
+						}
+					},
+					Scope: "profile",
+					States: {
+						Start: {
+							WonChips: [
+								{
+									Actions: {
+										$inc: [
+											"TotalEarned",
+											"$Value.Chips"
+										]
+									}
+								},
+								{
+									Condition: {
+										$ge: [
+											"$.TotalEarned",
+											"$.Goal"
+										]
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"feats"
+				]
 			}
 		]
 	},

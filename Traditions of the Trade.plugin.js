@@ -150,6 +150,74 @@ const budapestChallenges = [
 					]
 				}
 			},
+
+			{
+				Id: "d6442eda-f3e6-4105-902f-8182ae162ce6",
+				Name: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRANTZ_BALCONY_NAME",
+				ImageName:
+					"images/challenges/traditions/frantz_balcony.jpg",
+				Description:
+					"UI_CHALLENGES_BUDAPEST_ELIMINATE_FRANTZ_BALCONY_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							setpieces: {
+								Condition: {
+									$eq: [
+										"$Value.RepositoryId",
+										"b3f01212-0bf4-4a11-a6a0-3d62ebe8329a"
+									]
+								},
+								Transition: "PushPrimed"
+							}
+						},
+						PushPrimed: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: [
+												"$Value.RepositoryId",
+												"7a43073b-f3cc-42d6-92b7-ad6e1a46ccea"
+											]
+										},
+										{
+											$eq: [
+												"$Value.KillMethodStrict",
+												"accident_push"
+											]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"hard",
+					"assassination"
+				]
+			},
 			{
 				Id: "dc75d6ba-2f3c-4a90-b552-d7c1ff055448",
 				Name: "UI_CHALLENGES_BUDAPEST_ELIMINATE_FRITZ_SAUNA_NAME",

@@ -743,6 +743,60 @@ const budapestChallenges = [
 				]
 			},
 			{
+				Id: "26780e71-2e7a-4a7d-b559-8fc60cca22d5",
+				Name: "UI_CHALLENGES_COTC_KILL_MASSAGE_NAME",
+				ImageName: "images/challenges/traditions/cotc_massage.jpg",
+				Description: "UI_CHALLENGES_COTC_KILL_MASSAGE_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_BUDAPEST_CONVENTION",
+				ParentLocationId: "LOCATION_PARENT_BUDAPEST",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: [
+												"$Value.IsTarget",
+												true
+											]
+										},
+										{
+											$eq: [
+												"$Value.SetPieceId",
+												"18914414-5f69-4f3d-856e-a6b4a61415bf"
+											]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"assassination"
+				]
+			},
+			{
 				Id: "3fe9fe22-2dbf-465b-a217-9ea29bce61be",
 				Name: "UI_CHALLENGES_BUDAPEST_47_ASSASINATION_FIBER_NAME",
 				ImageName:

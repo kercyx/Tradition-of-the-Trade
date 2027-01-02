@@ -324,17 +324,29 @@
 		},
 		"6287ec4668f66629": {
 			"parent": "3006d7c3d70b4cfe",
-			"name": "Bet below balance and maximum",
+			"name": "Balance covers bet increment and bet below maximum",
 			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
-						"506f4be39683598a",
+						"e9c7a19a355f4b60",
 						"06a0187efc0aa64d"
 					],
 					"postInit": true
+				}
+			}
+		},
+		"e9c7a19a355f4b60": {
+			"parent": "3006d7c3d70b4cfe",
+			"name": "Balance covers bet increment",
+			"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rCondition": {
+					"type": "SEntityTemplateReference",
+					"value": "506f4be39683598a"
 				}
 			}
 		},
@@ -637,7 +649,7 @@
 		},
 		"506f4be39683598a": {
 			"parent": "3006d7c3d70b4cfe",
-			"name": "Bet below balance",
+			"name": "Balance below bet increment",
 			"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint_comparator.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -651,8 +663,7 @@
 				},
 				"m_rFirstValueInt": {
 					"type": "SEntityTemplateReference",
-					"value": "ec227dfec3437dc9",
-					"postInit": true
+					"value": null
 				}
 			}
 		},
@@ -1997,10 +2008,6 @@
 				],
 				"m_Bet": [
 					{
-						"originalProperty": "m_rFirstValueInt",
-						"originalEntity": "506f4be39683598a"
-					},
-					{
 						"originalProperty": "m_rValueInt",
 						"originalEntity": "5e1874b6ab737782"
 					},
@@ -2031,7 +2038,7 @@
 				],
 				"m_Balance": [
 					{
-						"originalProperty": "m_rSecondValueInt",
+						"originalProperty": "m_rFirstValueInt",
 						"originalEntity": "506f4be39683598a"
 					}
 				],
@@ -2217,6 +2224,10 @@
 					}
 				],
 				"m_BetIncrement": [
+					{
+						"originalProperty": "m_rSecondValueInt",
+						"originalEntity": "506f4be39683598a"
+					},
 					{
 						"originalProperty": "m_rValue2",
 						"originalEntity": "701fc7c6f5a1f6b4"

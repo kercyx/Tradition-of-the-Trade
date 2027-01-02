@@ -2692,7 +2692,6 @@ const budapestChallenges = [
 						Goal: 200000
 					},
 					Context: {
-						Balance: 0,
 						TotalEarned: 0
 					},
 					ContextListeners: {
@@ -2718,6 +2717,12 @@ const budapestChallenges = [
 									Condition: {
 										$ge: [
 											"$.TotalEarned",
+											"$.Goal"
+										]
+									},
+									Actions: {
+										$set: [
+											"TotalEarned",
 											"$.Goal"
 										]
 									},
